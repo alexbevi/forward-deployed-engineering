@@ -1,6 +1,6 @@
 {
   "fingerprint": "4cb01aa2cb6742c5a97a4919d5ab595143e009f9a5c40e578a2f737c60273d2b",
-  "source_commit": "79b73c73e7cd5be547aa72c3c26fe2e4b270bf4a",
+  "source_commit": "3f0233effec147d235ab75de30dbd9503f554647",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2218,6 +2218,53 @@
         "Connections and verification": "connections-and-verification"
       }
     },
+    "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md": {
+      "path": "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
+      "meta": {
+        "type": "article",
+        "collection": "fde",
+        "title": "How to Prioritize Technical Debt in a Business-Critical PHP App",
+        "author": [
+          "Mike Lopez"
+        ],
+        "site": "Mike Lopez",
+        "url": "https://mikelopez.com/blog/1808/",
+        "canonical_url": "https://mikelopez.com/blog/1808/",
+        "publication_date": "2026-11-22",
+        "publication_date_basis": "Visible byline and article:published_time agree at 09:00 UTC+08:00.",
+        "source_updated": "2026-11-22",
+        "source_updated_basis": "Visible update time and article:modified_time place the update at 05:37 UTC+08:00, before the listed publication time. The page gives no reason for this order.",
+        "accessed": "2026-11-23",
+        "created": "2026-11-23",
+        "updated": "2026-11-23",
+        "status": "reviewed",
+        "source_kind": "practitioner-guide",
+        "evidence_family": "lopez-workflow-technical-debt-2026",
+        "evidence_basis": [
+          "practitioner-argument",
+          "hypothetical-example"
+        ],
+        "contribution": "Connects technical debt priority to observed workflow friction, committed work, prerequisites and review triggers.",
+        "tags": [
+          "fde",
+          "fde/staff-engineering",
+          "fde/execution",
+          "technical-debt"
+        ],
+        "themes": [
+          "[[Themes/Staff engineering and influence]]",
+          "[[Themes/Field discovery and execution]]"
+        ],
+        "people": [],
+        "models": [],
+        "playbooks": [],
+        "resources": []
+      },
+      "headings": {
+        "Prioritising technical debt in a business-critical PHP app": "prioritising-technical-debt-in-a-business-critical-php-app",
+        "Connections": "connections"
+      }
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "path": "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
       "meta": {
@@ -2419,7 +2466,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-11-17",
+        "updated": "2026-11-23",
         "tags": [
           "fde"
         ]
@@ -3541,7 +3588,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-06",
-        "updated": "2026-11-17",
+        "updated": "2026-11-23",
         "tags": [
           "fde",
           "fde/staff-engineering"
@@ -3611,7 +3658,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-11-16",
+        "updated": "2026-11-23",
         "tags": [
           "fde",
           "fde/discovery",
@@ -3674,7 +3721,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-06",
-        "updated": "2026-11-17",
+        "updated": "2026-11-23",
         "tags": [
           "fde",
           "fde/staff-engineering",
@@ -5440,6 +5487,28 @@
       "source_blob": "de9263ff1ffe4d724d739a6600d8621388e3b99c",
       "sha256": "8e19c96f16fc9350f3a369e7895c213814ef4ee17e6e9c88d7414aaf5c50aff2"
     },
+    "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md": {
+      "dependencies": {
+        "Staff Engineer#Choose where attention can matter": [
+          "Staff Engineer.md",
+          "choose-where-attention-can-matter"
+        ],
+        "FDE#Current understanding of the role": [
+          "FDE.md",
+          "current-understanding-of-the-role"
+        ],
+        "Themes/Staff engineering and influence": [
+          "Themes/Staff engineering and influence.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ]
+      },
+      "source_blob": "8744c388e95af3a67145297d20d9a9c6af782898",
+      "sha256": "d5bab8410644dc20051c6606139c14509d4750d4e01b9bb56d0700fecf0048ea"
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
         "Attachments/atlassian-fde-playbook-c9cd5956a217.pdf": [
@@ -6193,7 +6262,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "9af646a57a2be256df2e708b651a79bb8b96af9abfe5b68aa8bb74ae30ee42dd",
+        "base:Bases/Sources.base": "1a5ede89da3c77a33fd3cd7b43242a4f6a6f2efb8d2d3dbbf50c40fb03793fc5",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -6418,6 +6487,10 @@
           "People/Manju George.md",
           ""
         ],
+        "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md": [
+          "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
+          ""
+        ],
         "Articles/undated - Atlassian - Forward deployed engineering playbook.md": [
           "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
           ""
@@ -6452,7 +6525,7 @@
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "2768af24f102caa2fe247c8eab4d03fd96ce212d64c5504ee8c83bb786ac0271"
+      "sha256": "ea894da58954933ff47d92f882d9f395a326232c7c34fc9d24f4ce23c7d15cbc"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -6546,6 +6619,10 @@
           "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord.md",
           ""
         ],
+        "Staff Engineer#Choose where attention can matter": [
+          "Staff Engineer.md",
+          "choose-where-attention-can-matter"
+        ],
         "Articles/2026-10-16 - McKinsey - What is a forward-deployed engineer": [
           "Articles/2026-10-16 - McKinsey - What is a forward-deployed engineer.md",
           ""
@@ -6630,10 +6707,6 @@
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
         ],
-        "Staff Engineer#Choose where attention can matter": [
-          "Staff Engineer.md",
-          "choose-where-attention-can-matter"
-        ],
         "Articles/2020-11-28 - Will Larson - What do Staff engineers actually do": [
           "Articles/2020-11-28 - Will Larson - What do Staff engineers actually do.md",
           ""
@@ -6715,8 +6788,8 @@
           ""
         ]
       },
-      "source_blob": "28326d8d1eb6b1e34235d2db66422f9fc7b4f9fb",
-      "sha256": "ff3d156339bcd58df310386c31948ed627f64ddffcd90ff4e1c91e84c672facd"
+      "source_blob": "38a3fe26349c599dffc0d137d5341ce4ec82cad0",
+      "sha256": "9e5743859a0d66b5afeee26ebae64e22a84563c716f96cf1014eb0249c90dc36"
     },
     "Operating models.md": {
       "dependencies": {
@@ -7754,6 +7827,10 @@
           "Articles/2026-08-18 - James Socol - Staff engineers must rebuild team culture.md",
           ""
         ],
+        "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app": [
+          "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
+          ""
+        ],
         "Articles/2026-10-12 - Robert Kimani - Your engineering strategy has a new failure mode": [
           "Articles/2026-10-12 - Robert Kimani - Your engineering strategy has a new failure mode.md",
           ""
@@ -7795,8 +7872,8 @@
           ""
         ]
       },
-      "source_blob": "2120ff54d9ef1b6917249df1552194ec879c11e4",
-      "sha256": "c9ccfcf21eb2c768d611b38fd678b29642963535bddb245e3e7db6b0c0e32a6a"
+      "source_blob": "25a84e0279f5ba12922de57e5747a003f2c2c694",
+      "sha256": "8ec2d5c44fbe8d19a762d1b727041536f8d32f245f2490070cee731594f490e6"
     },
     "Themes/Agent harnesses and verification.md": {
       "dependencies": {
@@ -7856,6 +7933,10 @@
     },
     "Themes/Field discovery and execution.md": {
       "dependencies": {
+        "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app": [
+          "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
+          ""
+        ],
         "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord": [
           "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord.md",
           ""
@@ -7981,8 +8062,8 @@
           ""
         ]
       },
-      "source_blob": "40ddc69fb1baec523e128108c93ff8a1706f53c9",
-      "sha256": "f43df75c9a29a48127d36d900efe3dce6ca4ca59cc6cb7d4923cc0d2379721fa"
+      "source_blob": "0d6cadbc0f991f0919856d6d2b6572a8508e9435",
+      "sha256": "b6ecd135807ff6ee666eda072850b24457b6f14e19ad987bf73355535143fc7a"
     },
     "Themes/Ownership and sustainable delivery.md": {
       "dependencies": {
@@ -8194,6 +8275,10 @@
     },
     "Themes/Staff engineering and influence.md": {
       "dependencies": {
+        "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app": [
+          "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
+          ""
+        ],
         "Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks": [
           "Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks.md",
           ""
@@ -8243,8 +8328,8 @@
           ""
         ]
       },
-      "source_blob": "0cd2c1d0251e472e93dfc3e00d08b30382b231e2",
-      "sha256": "bae558d3a91bcba5d9e047225ac98cc19728a8a163e31f223642739ac8073485"
+      "source_blob": "5e0783b3dd392c5931a4d5b140d33a7e89463e5b",
+      "sha256": "119daff6ee394fd20453f913b0b3b88892c7280da584478bbfa8e4526f5ec4e1"
     },
     "Themes/Technical and professional development.md": {
       "dependencies": {

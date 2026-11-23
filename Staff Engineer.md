@@ -24,6 +24,8 @@ Larson distinguishes easy low-impact work, visible low-impact work, and high-eff
 
 Finite capacity makes opportunity cost visible. Before taking on work, ask what will not happen as a result, whether someone else could usefully own it, and whether senior context or relationships materially improve the outcome. Work that is energising can also support a sustainable career, but personal energy does not by itself establish organisational consequence.
 
+[Lopez's PHP debt guide](Articles/2026-11-22%20-%20Mike%20Lopez%20-%20Prioritising%20technical%20debt%20in%20a%20business-critical%20PHP%20app.md) gives that choice a concrete basis. Compare the friction observed in a named workflow, the next committed change that will encounter it, and the prerequisites for a bounded repair. A blocked item needs an unblock condition. A deferred item needs a reason to revisit it. Agree what evidence would show that the selected repair reduced the original friction. Lopez illustrates the method with hypothetical cases.
+
 ### Carry engineering context across boundaries
 
 Larson describes technical direction as pragmatic advocacy for the organisation's technology, grounded in real organisational needs rather than an engineer's preferred tools. Staff engineers may also enter infrequent, consequential decisions before the usual routines have assembled the right perspectives. Their contribution is to make engineering constraints, options, and long-term consequences legible while representing engineering broadly rather than promoting a personal position.
@@ -93,5 +95,5 @@ Use [Staff engineering and influence](Themes/Staff%20engineering%20and%20influen
 | collection | fde |
 | status | evolving |
 | created | 2026-10-06 |
-| updated | 2026-11-17 |
+| updated | 2026-11-23 |
 | tags | fde; fde/staff-engineering |
