@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-11-23
 tags:
   - agentic-development
 ---
@@ -28,6 +28,8 @@ For agent-assisted optimisation, [[Articles/2026-10-23 - Sean Goedecke - Perform
 
 [[Approaches/Elephant-Goldfish design and review|EGM]] adds a proposed boundary between context-rich design and fresh-context review. Conversation isolation can expose unstated assumptions, but it does not establish independent correctness or replace acceptance evidence. Its essay and plugin share provenance.
 
+Procedural memory needs an evaluation for the model and workflow receiving it. [[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember|Jayaram et al.]] report gains for different guideline sets across models and a regression from a frequently derived rule. Keep the evidence behind each rule and compare full and selective delivery on the same agent setup before changing the default.
+
 ## Reading and evidence
 
 Start with [[Themes/Agent harnesses and verification]] and [[Themes/Agent-assisted performance engineering]]. Browse the independent source inventory below; additional themes should follow the material rather than a predetermined taxonomy.
@@ -36,7 +38,7 @@ Start with [[Themes/Agent harnesses and verification]] and [[Themes/Agent-assist
 
 ## Methods and tools
 
-The first extracted method is [[Approaches/Elephant-Goldfish design and review]], with a reviewed implementation in [[Resources/Elephant-Goldfish Model]]. These inventories remain separate from FDE/Staff methods and resources.
+For design review, see [[Approaches/Elephant-Goldfish design and review]] and its [[Resources/Elephant-Goldfish Model|companion tooling]]. For trace-derived guidance, see [[Approaches/Evaluate procedural agent memory]] and the reviewed [[Resources/altk-evolve|altk-evolve implementation]].
 
 ![[Bases/Agentic approaches.base]]
 

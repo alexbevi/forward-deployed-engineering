@@ -3,7 +3,7 @@ type: theme
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-11-23
 tags:
   - agentic-development
   - agentic-development/verification
@@ -16,6 +16,7 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 
 ## Catalogue
 
+- [[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember|Jayaram et al., 2026]]. Guideline selection, provenance and regressions in trace-derived memory. See [[Approaches/Evaluate procedural agent memory]] and [[Resources/altk-evolve]].
 - [[Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents|Yao et al., AWS/Airbnb, 2026]]. Evaluation cost versus production usage.
 - [[Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost|Jain, 2026]]. Reported harness comparison; feedback cadence remains a research question.
 
