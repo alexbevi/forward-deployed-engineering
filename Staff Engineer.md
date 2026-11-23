@@ -3,7 +3,7 @@ type: synthesis
 collection: fde
 status: evolving
 created: 2026-10-06
-updated: 2026-11-17
+updated: 2026-11-23
 tags:
   - fde
   - fde/staff-engineering
@@ -34,6 +34,8 @@ The sources do not establish that larger redesigns are generally superior, that 
 Larson distinguishes easy low-impact work, visible low-impact work, and high-effort work based on a diagnosis imported from another context. His alternative is conditional: address existential risks when they threaten the organisation; otherwise look for consequential work with room to contribute and enough attention to sustain the result. This is a judgment aid rather than an impact score. Organisational attention can be distorted, and Larson explicitly recognises an ethical case for advocating for important work the organisation undervalues.
 
 Finite capacity makes opportunity cost visible. Before taking on work, ask what will not happen as a result, whether someone else could usefully own it, and whether senior context or relationships materially improve the outcome. Work that is energising can also support a sustainable career, but personal energy does not by itself establish organisational consequence.
+
+[[Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app|Lopez's PHP debt guide]] gives that choice a concrete basis. Compare the friction observed in a named workflow, the next committed change that will encounter it, and the prerequisites for a bounded repair. A blocked item needs an unblock condition. A deferred item needs a reason to revisit it. Agree what evidence would show that the selected repair reduced the original friction. Lopez illustrates the method with hypothetical cases.
 
 ### Carry engineering context across boundaries
 
