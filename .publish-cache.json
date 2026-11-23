@@ -1,6 +1,6 @@
 {
   "fingerprint": "4cb01aa2cb6742c5a97a4919d5ab595143e009f9a5c40e578a2f737c60273d2b",
-  "source_commit": "3f0233effec147d235ab75de30dbd9503f554647",
+  "source_commit": "150153c51a37d4100320b7c577b6bf3a0341ba99",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -24,7 +24,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-11-19",
+        "updated": "2026-11-23",
         "tags": [
           "agentic-development"
         ]
@@ -164,6 +164,33 @@
         "Source-reported mechanism": "source-reported-mechanism",
         "Conditions and limits": "conditions-and-limits",
         "Proposed evaluation": "proposed-evaluation"
+      }
+    },
+    "Approaches/Evaluate procedural agent memory.md": {
+      "path": "Approaches/Evaluate procedural agent memory.md",
+      "meta": {
+        "type": "approach",
+        "collection": "agentic-development",
+        "status": "evolving",
+        "created": "2026-11-23",
+        "updated": "2026-11-23",
+        "tags": [
+          "agentic-development",
+          "agentic-development/memory",
+          "agentic-development/verification"
+        ],
+        "purpose": "Determine which lessons from prior agent runs improve a recurring workflow.",
+        "mechanism": "Keep trace-linked guidelines and compare full or selective delivery against a no-memory baseline.",
+        "application_scope": "Repeated agent tasks with recorded traces, independent acceptance checks and separate tasks for extraction, tuning and final evaluation.",
+        "evidence_status": "source-reported",
+        "application_status": "proposed",
+        "sources": [
+          "[[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember]]"
+        ],
+        "local_observations": []
+      },
+      "headings": {
+        "Evaluate procedural agent memory": "evaluate-procedural-agent-memory"
       }
     },
     "Articles/2020-09-04 - Will Larson - Work on what matters.md": {
@@ -2218,6 +2245,70 @@
         "Connections and verification": "connections-and-verification"
       }
     },
+    "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md": {
+      "path": "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-development",
+        "title": "How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents",
+        "author": [
+          "K. R. Jayaram",
+          "Vatche Isahagian",
+          "Aswath Vaithinathan Aravindan",
+          "Vinod Muthusamy",
+          "Punleuk Oum",
+          "Gaodan Fang",
+          "Michal Ulewicz",
+          "Gegi Thomas",
+          "Evelyn Duesterwald"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "IBM",
+        "url": "https://arxiv.org/html/2611.26361v1",
+        "canonical_url": "https://arxiv.org/abs/2611.26361v1",
+        "primary_source_url": "https://arxiv.org/html/2611.26361v1",
+        "source_format": "html",
+        "publication_date": "2026-11-19",
+        "publication_date_basis": "arXiv v1 submission history, 16:29:16 UTC.",
+        "accessed": "2026-11-23",
+        "created": "2026-11-23",
+        "updated": "2026-11-23",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2611.26361",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "review_status_basis": "The arXiv submitter reports acceptance for an IAAI 2027 oral presentation. An official listing was not verified.",
+        "evidence_family": "arxiv-2611-26361",
+        "evidence_basis": [
+          "reported-experiment",
+          "reported-experience"
+        ],
+        "contribution": "Shows why an agent's memory policy needs per-model evaluation, provenance checks and regression tests.",
+        "tags": [
+          "agentic-development",
+          "agentic-development/memory",
+          "agentic-development/verification"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ],
+        "approaches": [
+          "[[Approaches/Evaluate procedural agent memory]]"
+        ],
+        "resources": [
+          "[[Resources/altk-evolve]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "How much should an agent remember?": "how-much-should-an-agent-remember",
+        "Method and reported results": "method-and-reported-results",
+        "Deployment evidence": "deployment-evidence",
+        "Application": "application"
+      }
+    },
     "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md": {
       "path": "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
       "meta": {
@@ -3581,6 +3672,36 @@
         "PagerDuty AI Delivery Workbench": "pagerduty-ai-delivery-workbench"
       }
     },
+    "Resources/altk-evolve.md": {
+      "path": "Resources/altk-evolve.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-development",
+        "status": "reviewed",
+        "created": "2026-11-23",
+        "updated": "2026-11-23",
+        "tags": [
+          "agentic-development",
+          "agentic-development/memory"
+        ],
+        "resource_kind": "repository",
+        "purpose": "Inspect an implementation of trace-derived guidelines, consolidation and selective retrieval.",
+        "url": "https://github.com/AgentToolkit/altk-evolve",
+        "availability": "Public GitHub repository",
+        "last_verified": "2026-11-23",
+        "reviewed_revision": "03f83be7480bf0be3f4aa6e868b832486e064718",
+        "reviewed_version": "1.10.0",
+        "license": "Apache-2.0",
+        "review_scope": "Inspected the pinned README, core manifest, license, consolidation and retrieval code, and representative consolidation tests.",
+        "sources": [
+          "[[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember]]"
+        ],
+        "local_observations": []
+      },
+      "headings": {
+        "altk-evolve": "altk-evolve"
+      }
+    },
     "Staff Engineer.md": {
       "path": "Staff Engineer.md",
       "meta": {
@@ -3617,7 +3738,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-11-19",
+        "updated": "2026-11-23",
         "tags": [
           "agentic-development",
           "agentic-development/verification",
@@ -4115,6 +4236,10 @@
           "Approaches/Elephant-Goldfish design and review.md",
           ""
         ],
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
+        ],
         "Themes/Agent harnesses and verification": [
           "Themes/Agent harnesses and verification.md",
           ""
@@ -4131,6 +4256,14 @@
           "Resources/Elephant-Goldfish Model.md",
           ""
         ],
+        "Approaches/Evaluate procedural agent memory": [
+          "Approaches/Evaluate procedural agent memory.md",
+          ""
+        ],
+        "Resources/altk-evolve": [
+          "Resources/altk-evolve.md",
+          ""
+        ],
         "Bases/Agentic approaches.base": [
           "Bases/Agentic approaches.md",
           ""
@@ -4144,8 +4277,8 @@
           ""
         ]
       },
-      "source_blob": "dda4c57eeb01ea3138fb20e3ec10e556fde2ddc1",
-      "sha256": "61f9d7cc758328f2082c83e00fddcda8bfab3a3330c68faf5f213f2ba148f4b8"
+      "source_blob": "7068f8b306c8231f8b7cdb65e836d1108562bbf2",
+      "sha256": "219ad32e16618ea8e79d84b4531a2e052ab27e5f196148e82b55be778277b20c"
     },
     "Approaches.md": {
       "dependencies": {
@@ -4258,6 +4391,16 @@
       },
       "source_blob": "bd154583522f5c86d0e79f893825697ede066710",
       "sha256": "33238a34cd1f85bf5c94dcfdfba2a5c29ba440a0c6d135970da33f61f7097c04"
+    },
+    "Approaches/Evaluate procedural agent memory.md": {
+      "dependencies": {
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
+        ]
+      },
+      "source_blob": "5580b3cd51ca08a143b4818da572b17ddd063046",
+      "sha256": "d0faa1984263dd65269c3ae6e51e3abd04bcd23c9cbf010ac007e775326abb72"
     },
     "Articles/2020-09-04 - Will Larson - Work on what matters.md": {
       "dependencies": {
@@ -5487,6 +5630,24 @@
       "source_blob": "de9263ff1ffe4d724d739a6600d8621388e3b99c",
       "sha256": "8e19c96f16fc9350f3a369e7895c213814ef4ee17e6e9c88d7414aaf5c50aff2"
     },
+    "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md": {
+      "dependencies": {
+        "Approaches/Evaluate procedural agent memory": [
+          "Approaches/Evaluate procedural agent memory.md",
+          ""
+        ],
+        "Resources/altk-evolve": [
+          "Resources/altk-evolve.md",
+          ""
+        ],
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "424fd7bc7e7963ec855d2467ac1e36c8e9bfcc40",
+      "sha256": "a9ecda96c11f3cd9dba48f9cedeb72cc1997b2b7d2a61854f8857684d686e779"
+    },
     "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md": {
       "dependencies": {
         "Staff Engineer#Choose where attention can matter": [
@@ -5718,7 +5879,7 @@
     },
     "Bases/Agentic approaches.md": {
       "dependencies": {
-        "base:Bases/Agentic approaches.base": "f960731eb8c57735e619badf0e6e39cda9a6ffb86089d3555a7deb4efeafcd27",
+        "base:Bases/Agentic approaches.base": "3d76d67e8e4727abe37780c86eda5385aab6548404af86db1ccf6c8967d97043",
         "Approaches/Elephant-Goldfish design and review.md": [
           "Approaches/Elephant-Goldfish design and review.md",
           ""
@@ -5726,14 +5887,30 @@
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
+        ],
+        "Approaches/Evaluate procedural agent memory.md": [
+          "Approaches/Evaluate procedural agent memory.md",
+          ""
+        ],
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
         ]
       },
       "source_blob": "9e917ae4d2d8ff0871f1d19f199d35ba519fb998",
-      "sha256": "4a54ccc385292b0ae1bd9a8eb976a0b8a6387c6ac7e1d3ee9bee3dcf730ffc85"
+      "sha256": "28cbf2be3bd116d8a3a4889ad1d8adaa60cf3d48d0c7b70806da0193996a92cb"
     },
     "Bases/Agentic resources.md": {
       "dependencies": {
-        "base:Bases/Agentic resources.base": "4e8d72e5243bf5c64fc8e97048b8df2ac29c8c6caacd74f9218e544e185502b8",
+        "base:Bases/Agentic resources.base": "7793c53be4195bbc148ad50bf10d5efeb1179adab1f0ffa7474f9ec84d70cdd5",
+        "Resources/altk-evolve.md": [
+          "Resources/altk-evolve.md",
+          ""
+        ],
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
+        ],
         "Resources/Elephant-Goldfish Model.md": [
           "Resources/Elephant-Goldfish Model.md",
           ""
@@ -5744,11 +5921,11 @@
         ]
       },
       "source_blob": "f510689944f2084785b68713242127709b711612",
-      "sha256": "3db7c3b26b33044e3680889019d6916324f00e12b92cef5c2e5dc1a32f74b9e4"
+      "sha256": "52c5af678d404067027418329f6ac11539fb919cfaec539c0424e3bc41c9d6f3"
     },
     "Bases/Agentic sources.md": {
       "dependencies": {
-        "base:Bases/Agentic sources.base": "47111b4c2ca6b012b8c663173210241fe4abe3bc4ce1fe29d11936a818b79af4",
+        "base:Bases/Agentic sources.base": "1303a246b252c18153767d9b0268f97cf02768f797924c8a471103a3c028d5e9",
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
@@ -5776,10 +5953,14 @@
         "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents.md": [
           "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents.md",
           ""
+        ],
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
         ]
       },
       "source_blob": "b3f4258665d082ff63547b2867ca16fab98a4bf0",
-      "sha256": "e4834f877aba2ff07970d990ff9b108a7c94f1c2410c18d97b6d347295fd7af7"
+      "sha256": "4d1623b899efb4c1cf092af204782b6ba7a4f03a702985733de47b6ccdb01f62"
     },
     "Bases/Approaches.md": {
       "dependencies": {
@@ -7805,6 +7986,20 @@
       "source_blob": "818e8c3b233b07bd301a8765e17079af247926a4",
       "sha256": "ca3bd12877e2edac12943f4bf1eda4d60b39a91b1f1d36d5331d7794c5a47117"
     },
+    "Resources/altk-evolve.md": {
+      "dependencies": {
+        "Approaches/Evaluate procedural agent memory": [
+          "Approaches/Evaluate procedural agent memory.md",
+          ""
+        ],
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
+        ]
+      },
+      "source_blob": "88edcea8e8bfd1a84d0f07966773d7c10075f837",
+      "sha256": "defec1a9ef6db136c1b978d1d1e5c61bdcb51c95a54679592ff2287b9a28b094"
+    },
     "Staff Engineer.md": {
       "dependencies": {
         "FDE": [
@@ -7877,6 +8072,18 @@
     },
     "Themes/Agent harnesses and verification.md": {
       "dependencies": {
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
+        ],
+        "Approaches/Evaluate procedural agent memory": [
+          "Approaches/Evaluate procedural agent memory.md",
+          ""
+        ],
+        "Resources/altk-evolve": [
+          "Resources/altk-evolve.md",
+          ""
+        ],
         "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents": [
           "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents.md",
           ""
@@ -7910,8 +8117,8 @@
           ""
         ]
       },
-      "source_blob": "30c65195666abbf70c1f412fab4cdcaca934d0fa",
-      "sha256": "72e26a0a184d47161275b5b7e2a050d282764d47e21d114f6794e4c8e505707e"
+      "source_blob": "e7f953ba297c0518caee78ae9b02ee64ddc4fc27",
+      "sha256": "bbd1236b12391dd25092a67369e98e883373eedcd5d18bcd4fa12daa4cc1de22"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
