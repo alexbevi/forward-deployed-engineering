@@ -2,7 +2,7 @@
 type: operating-model
 collection: fde
 created: 2026-10-05
-updated: 2026-11-16
+updated: 2026-12-08
 tags:
   - fde
 status: evolving
@@ -12,6 +12,7 @@ engagement_type: Customer engagements feeding maintained product work
 ownership: Product stewardship with customer operational responsibilities to establish
 success_measure: Customer results and accepted shared capabilities
 sources:
+  - "[[Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval]]"
   - "[[Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord]]"
   - "[[Articles/2026-10-22 - Colin Jarvis - What FDE means at OpenAI]]"
   - "[[Articles/2026-10-19 - Caroline Clark - What is a Forward Deployed Product Manager]]"
@@ -39,6 +40,8 @@ The recurring aim in [[Articles/2026-09-12 - Vinoo Ganesh - The rise of the forw
 Agree who can approve product work, who maintains the resulting capability, and who owns its operation at the customer. Cresta's reporting line and pull-request access are one organisational implementation, not requirements for every FDE function. The model does not grant an FDE authority to bypass product or engineering review.
 
 [[Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord|Encord]] reports qualified customer pods with separate code paths and debt, and feedback through shared briefings. This describes coordination, without evidence of a shared product capability.
+
+[[Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval|Gaul's Serval account]] distinguishes the pilot relationship, owned by deployment strategists, from product gaps addressed by deployed software engineers across accounts. Changes to core data, authorisation or workflow execution go to the owning pod. Founders retain product direction, and deployment success engineers take over the account after go-live. This describes a vendor-side support transition. Customer operational authority remains unspecified.
 
 ## Fit and failure modes
 
