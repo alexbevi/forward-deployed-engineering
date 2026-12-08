@@ -1,6 +1,6 @@
 {
   "fingerprint": "4cb01aa2cb6742c5a97a4919d5ab595143e009f9a5c40e578a2f737c60273d2b",
-  "source_commit": "150153c51a37d4100320b7c577b6bf3a0341ba99",
+  "source_commit": "0271af71c8acb41c0f2adedfc72346ee6af9875d",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2356,6 +2356,63 @@
         "Connections": "connections"
       }
     },
+    "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md": {
+      "path": "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
+      "meta": {
+        "type": "article",
+        "collection": "fde",
+        "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+        "author": [
+          "Lenny Rachitsky"
+        ],
+        "interview_subject": "Jack Gaul",
+        "subject_role": "Lead Deployed Software Engineer at Serval, as identified by the episode page",
+        "site": "Lenny's Podcast",
+        "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+        "canonical_url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+        "primary_source_url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+        "publication_date": "2026-12-06",
+        "publication_date_basis": "Visible newsletter date, HTML time element and Apple Podcasts listing agree.",
+        "recorded_date": "2026-11-19",
+        "source_updated": "2026-12-06",
+        "source_updated_basis": "Newsletter page article:modified_time metadata. This dates the page.",
+        "accessed": "2026-12-08",
+        "created": "2026-12-08",
+        "updated": "2026-12-08",
+        "status": "reviewed",
+        "source_kind": "practitioner-interview",
+        "evidence_family": "serval-deployment-2026",
+        "evidence_basis": [
+          "reported-experience",
+          "practitioner-argument"
+        ],
+        "contribution": "Shows how Serval splits the pilot relationship, product contributions, core system ownership and post-launch account support.",
+        "tags": [
+          "fde",
+          "fde/role",
+          "fde/execution",
+          "fde/product-feedback"
+        ],
+        "themes": [
+          "[[Themes/Role and product feedback]]",
+          "[[Themes/Field discovery and execution]]"
+        ],
+        "people": [
+          "[[People/Jack Gaul]]"
+        ],
+        "models": [
+          "[[Operating models/Product-oriented FDE]]"
+        ],
+        "playbooks": [
+          "[[Playbooks/Build and review safely]]"
+        ],
+        "resources": []
+      },
+      "headings": {
+        "Jack Gaul on deployment at Serval": "jack-gaul-on-deployment-at-serval",
+        "Evidence and access": "evidence-and-access"
+      }
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "path": "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
       "meta": {
@@ -2557,7 +2614,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-11-23",
+        "updated": "2026-12-08",
         "tags": [
           "fde"
         ]
@@ -2745,7 +2802,7 @@
         "type": "operating-model",
         "collection": "fde",
         "created": "2026-10-05",
-        "updated": "2026-11-16",
+        "updated": "2026-12-08",
         "tags": [
           "fde"
         ],
@@ -2756,6 +2813,7 @@
         "ownership": "Product stewardship with customer operational responsibilities to establish",
         "success_measure": "Customer results and accepted shared capabilities",
         "sources": [
+          "[[Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval]]",
           "[[Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord]]",
           "[[Articles/2026-10-22 - Colin Jarvis - What FDE means at OpenAI]]",
           "[[Articles/2026-10-19 - Caroline Clark - What is a Forward Deployed Product Manager]]",
@@ -2907,6 +2965,28 @@
       "headings": {
         "Erik Farr": "erik-farr",
         "Documented contributions": "documented-contributions"
+      }
+    },
+    "People/Jack Gaul.md": {
+      "path": "People/Jack Gaul.md",
+      "meta": {
+        "type": "person",
+        "collection": "fde",
+        "created": "2026-12-08",
+        "updated": "2026-12-08",
+        "tags": [
+          "fde"
+        ],
+        "status": "documented",
+        "person_name": "Jack Gaul",
+        "relevance": "Describes Serval's division of deployment work and how field requests reach core engineering.",
+        "public_url": "https://www.serval.com/careers/deployment",
+        "sources": [
+          "[[Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval]]"
+        ]
+      },
+      "headings": {
+        "Jack Gaul": "jack-gaul"
       }
     },
     "People/James Socol.md": {
@@ -3189,7 +3269,7 @@
         "type": "playbook",
         "collection": "fde",
         "created": "2026-10-05",
-        "updated": "2026-11-07",
+        "updated": "2026-12-08",
         "tags": [
           "fde"
         ],
@@ -3197,6 +3277,7 @@
         "practice_status": "proposed",
         "purpose": "Develop an unfamiliar integration or contribute to shared product code",
         "sources": [
+          "[[Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval]]",
           "[[Articles/2026-11-05 - Mat Kupczyk - Three roles in one engineer]]",
           "[[Articles/2026-09-14 - Arun Prasath E G - How an FDE engagement works]]",
           "[[Articles/2026-03-24 - Doug McClure - How FDE was born at PagerDuty]]"
@@ -3779,7 +3860,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-11-23",
+        "updated": "2026-12-08",
         "tags": [
           "fde",
           "fde/discovery",
@@ -3821,7 +3902,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-11-16",
+        "updated": "2026-12-08",
         "tags": [
           "fde",
           "fde/role",
@@ -5670,6 +5751,32 @@
       "source_blob": "8744c388e95af3a67145297d20d9a9c6af782898",
       "sha256": "d5bab8410644dc20051c6606139c14509d4750d4e01b9bb56d0700fecf0048ea"
     },
+    "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md": {
+      "dependencies": {
+        "Themes/Role and product feedback": [
+          "Themes/Role and product feedback.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ],
+        "People/Jack Gaul": [
+          "People/Jack Gaul.md",
+          ""
+        ],
+        "Operating models/Product-oriented FDE": [
+          "Operating models/Product-oriented FDE.md",
+          ""
+        ],
+        "Playbooks/Build and review safely": [
+          "Playbooks/Build and review safely.md",
+          ""
+        ]
+      },
+      "source_blob": "2e0c90739d9c45dd15568ef6e436423701e15b93",
+      "sha256": "58e4d7012746fba0818859939d3764eab4605a59ceec36823fd2d9a6179a5809"
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
         "Attachments/atlassian-fde-playbook-c9cd5956a217.pdf": [
@@ -5999,7 +6106,7 @@
     },
     "Bases/Operating models.md": {
       "dependencies": {
-        "base:Bases/Operating models.base": "fb552ab245e93acfb59fd70e448d7bbb43d9b831d47ba4f36a282f4fae308f66",
+        "base:Bases/Operating models.base": "cf1758ac2a6096c3f76d4073067bcbd26944521037c8e6aae59f0663950bf8ec",
         "Operating models/Atlassian co-engineering.md": [
           "Operating models/Atlassian co-engineering.md",
           ""
@@ -6072,6 +6179,10 @@
           "Operating models/Product-oriented FDE.md",
           ""
         ],
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
+          ""
+        ],
         "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord": [
           "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord.md",
           ""
@@ -6102,11 +6213,11 @@
         ]
       },
       "source_blob": "cbaf2207d36514483d6477bcd762aac50083ef5b",
-      "sha256": "9a0cec76456d7a1e0685ff08ebb1a97edf7f9d7c42d0bf18b1a736f782bab11d"
+      "sha256": "fe6194e43ec468f0bb83f817ec455fa6cd70bb0c94361e6c9218e479cca58147"
     },
     "Bases/People.md": {
       "dependencies": {
-        "base:Bases/People.base": "181658613b3b4333cf431d4faf6f44da7d740c496fdd8a481508b1fcf642ac2a",
+        "base:Bases/People.base": "50f557a432690149057bef2bef6a1e96e626047c9b41fbae2751f735963d50c0",
         "People/Anna Selway.md": [
           "People/Anna Selway.md",
           ""
@@ -6157,6 +6268,14 @@
         ],
         "Articles/2026-10-01 - Karthik Sonti et al - FDE pathways for AWS partners": [
           "Articles/2026-10-01 - Karthik Sonti et al - FDE pathways for AWS partners.md",
+          ""
+        ],
+        "People/Jack Gaul.md": [
+          "People/Jack Gaul.md",
+          ""
+        ],
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
           ""
         ],
         "People/James Socol.md": [
@@ -6245,13 +6364,17 @@
         ]
       },
       "source_blob": "fe5617e528b9c18e9b2873ea88897923f847faec",
-      "sha256": "9e54099b430c1b4953d36def64fab502fb4080e85abdf1e805f770ace31377bd"
+      "sha256": "8c89e860fe5f98c7039cc63b955532e9d2943c3b67b98160d7a20861775e4e36"
     },
     "Bases/Playbooks.md": {
       "dependencies": {
-        "base:Bases/Playbooks.base": "5b741ded0b490bf79b0eb20e9d1691afd8b94e84701e0ee74ead4a0f9fb4ba82",
+        "base:Bases/Playbooks.base": "05ea6e10460f7b20a5123b04325d500c6b5e4587e044fafff0f060a198702a57",
         "Playbooks/Build and review safely.md": [
           "Playbooks/Build and review safely.md",
+          ""
+        ],
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
           ""
         ],
         "Articles/2026-11-05 - Mat Kupczyk - Three roles in one engineer": [
@@ -6368,7 +6491,7 @@
         ]
       },
       "source_blob": "68cc8706522ff3e1ad8660172d56d7053ee8b215",
-      "sha256": "5c3e1ce526d91406d0159767e4d5412d78545143610d90ccb132d39eaee5d8bd"
+      "sha256": "eba71ed3f086911f1db0187872e8401c2d1c00d50b18acfe9da4358e27ebb18a"
     },
     "Bases/Resources.md": {
       "dependencies": {
@@ -6443,7 +6566,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "1a5ede89da3c77a33fd3cd7b43242a4f6a6f2efb8d2d3dbbf50c40fb03793fc5",
+        "base:Bases/Sources.base": "a0ccfefcf4da093b55b835f44d4969ea0a1e9cf4723d450e532f35cacbf6b90c",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -6672,6 +6795,14 @@
           "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
           ""
         ],
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
+          ""
+        ],
+        "People/Jack Gaul": [
+          "People/Jack Gaul.md",
+          ""
+        ],
         "Articles/undated - Atlassian - Forward deployed engineering playbook.md": [
           "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
           ""
@@ -6706,7 +6837,7 @@
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "ea894da58954933ff47d92f882d9f395a326232c7c34fc9d24f4ce23c7d15cbc"
+      "sha256": "758c3abc9eeb7d1fac86212340e5bbf6401c5b471abe0ade2671c2eb9a9ea3f3"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -6778,6 +6909,10 @@
         ],
         "Articles/2026-10-06 - Jove Zhong - Building a world-class FDE team": [
           "Articles/2026-10-06 - Jove Zhong - Building a world-class FDE team.md",
+          ""
+        ],
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
           ""
         ],
         "Operating models/Outcome-scoped missions": [
@@ -6969,8 +7104,8 @@
           ""
         ]
       },
-      "source_blob": "38a3fe26349c599dffc0d137d5341ce4ec82cad0",
-      "sha256": "9e5743859a0d66b5afeee26ebae64e22a84563c716f96cf1014eb0249c90dc36"
+      "source_blob": "69b2be391f03e734edf2a6a3bdce1e33ae37c8c8",
+      "sha256": "489b1d9e47c4b93014b25222ad2ab78063fe2a9493ea70d314fc13a15932a214"
     },
     "Operating models.md": {
       "dependencies": {
@@ -7214,6 +7349,10 @@
           "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord.md",
           ""
         ],
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
+          ""
+        ],
         "Playbooks/Evaluate outcomes and reuse": [
           "Playbooks/Evaluate outcomes and reuse.md",
           ""
@@ -7227,8 +7366,8 @@
           ""
         ]
       },
-      "source_blob": "0ecd04300e24eb56a18409077047e75854b82580",
-      "sha256": "9d7058590369b67d5a8f742d69a47efe16aafabf763d4817ec9fa7a2c4248379"
+      "source_blob": "7f5b0c5752644f5560b36b9052c658f20b3f1d1a",
+      "sha256": "b1cbdc7ddcb5dc18bd3b46a3a8b781bddb1354e5ccf24e85b08933f60fd75116"
     },
     "People.md": {
       "dependencies": {
@@ -7329,6 +7468,20 @@
       },
       "source_blob": "c213d15f9e18bc3d8d48542774f41592cd158d25",
       "sha256": "1057785e477262f4663baf26efafae33eb628b9f9c66c88456b01042558cab4d"
+    },
+    "People/Jack Gaul.md": {
+      "dependencies": {
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
+          ""
+        ],
+        "People": [
+          "People.md",
+          ""
+        ]
+      },
+      "source_blob": "9b4ac15b5d5a4bc8bdd23441963472375563ae99",
+      "sha256": "2a14921f1478c3ab6e3dbf150a4ab26374219656ceb2ddbbd45b358ba57638a4"
     },
     "People/James Socol.md": {
       "dependencies": {
@@ -7544,6 +7697,10 @@
           "Articles/2026-11-05 - Mat Kupczyk - Three roles in one engineer.md",
           ""
         ],
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
+          ""
+        ],
         "FDE#Developing strong FDE peers": [
           "FDE.md",
           "developing-strong-fde-peers"
@@ -7561,8 +7718,8 @@
           ""
         ]
       },
-      "source_blob": "8b17782d9f62f003efa7818f38bc4f8fef1a8750",
-      "sha256": "8aa85ca1b5f9ed8b7c2bf22c7ad5dfd2f056faea71cd139a2a38fda9c1e72b3e"
+      "source_blob": "363ec3209f8b246bbd57c783db6c65994fc72fa7",
+      "sha256": "e2211d56fe54c5999f1da9b77fd25b6ecb85be0312ebd61a099dea32265e8921"
     },
     "Playbooks/Evaluate outcomes and reuse.md": {
       "dependencies": {
@@ -8140,6 +8297,10 @@
     },
     "Themes/Field discovery and execution.md": {
       "dependencies": {
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
+          ""
+        ],
         "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app": [
           "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
           ""
@@ -8269,8 +8430,8 @@
           ""
         ]
       },
-      "source_blob": "0d6cadbc0f991f0919856d6d2b6572a8508e9435",
-      "sha256": "b6ecd135807ff6ee666eda072850b24457b6f14e19ad987bf73355535143fc7a"
+      "source_blob": "ab0cd49eac060b6d1615bf364a84efbd887dd144",
+      "sha256": "54813317a83bcae2ad216ee891de3efd584ab7104614b1e7a6de5967ca1a9863"
     },
     "Themes/Ownership and sustainable delivery.md": {
       "dependencies": {
@@ -8364,6 +8525,10 @@
     },
     "Themes/Role and product feedback.md": {
       "dependencies": {
+        "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
+          "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
+          ""
+        ],
         "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord": [
           "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord.md",
           ""
@@ -8477,8 +8642,8 @@
           ""
         ]
       },
-      "source_blob": "ff6fb8ff9bba40236cc7698097e5b46ca8a39aa2",
-      "sha256": "c4866be47becde9d6f5c6af9b55544fa5f463df7a0fce4d0fdd09b44f00c8683"
+      "source_blob": "5a363e37780cdfe883ce69ab3626f57d57425878",
+      "sha256": "98aff00f2694e128222f1abd967f557529127cc19b849121d77035569bcc7166"
     },
     "Themes/Staff engineering and influence.md": {
       "dependencies": {

@@ -6,6 +6,8 @@ This guide examines what good FDE work looks like, how to execute it, and how pe
 
 Customer proximity connects engineering decisions to the conditions in which software must work. The contested question is what the engagement must leave behind. A [product-oriented function](Operating%20models/Product-oriented%20FDE.md) aims for shared product improvement; [customer-owned delivery](Operating%20models/Customer-owned%20delivery.md) aims for a system the receiving team can operate and change. Those outcomes can coexist, but the sources do not agree that both define every FDE role. [Atlassian co-engineering](Operating%20models/Atlassian%20co-engineering.md) explicitly combines them as stated engagement aims, without independently proving their attainment. [Cresta's account](Articles/2026-10-06%20-%20Jove%20Zhong%20-%20Building%20a%20world-class%20FDE%20team.md) supplies one concrete product-oriented mechanism: place FDE in engineering, let field engineers contribute through the product code path, and deploy on a shared platform. That is an organisational choice, not a universal reporting-line requirement, and the account does not establish customer handover.
 
+[Serval's account](Articles/2026-12-06%20-%20Lenny%20Rachitsky%20-%20Jack%20Gaul%20on%20deployment%20at%20Serval.md) shows where product decisions sit in an engineering-led deployment team. Deployment strategists lead customer discovery, deployed engineers can ship bounded fixes, and the core pod takes changes that alter the system it owns. The founders retain product direction.
+
 Other accounts describe [outcome-scoped missions](Operating%20models/Outcome-scoped%20missions.md) or [partner delivery capabilities](Operating%20models/Partner%20production%20delivery.md). These describe different aspects of the work, so they are comparison lenses rather than mutually exclusive job categories. A capability credential does not define an engagement's ownership or business success.
 
 [OpenAI's account](Articles/2026-10-22%20-%20Colin%20Jarvis%20-%20What%20FDE%20means%20at%20OpenAI.md) adds a separate feedback route from customer evaluations into model Research. This requires access and an agreed mandate; it is not an authority implied by the FDE title.
@@ -114,5 +116,5 @@ The view below is generated from article frontmatter. Theme notes retain curated
 | collection | fde |
 | status | evolving |
 | created | 2026-10-05 |
-| updated | 2026-11-23 |
+| updated | 2026-12-08 |
 | tags | fde |
