@@ -1,0 +1,654 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Explore the sources - Forward Deployed Engineering — A Field Guide</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="field-guide-85709174.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-d09abc7e.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-8b657786.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Forward Deployed Engineering — A Field Guide</h1>
+
+                    <div class="right-buttons">
+                        <a href="https://github.com/alexbevi/forward-deployed-engineering" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="explore-the-sources"><a class="header" href="#explore-the-sources">Explore the sources</a></h1>
+<p>Search titles, authors, publishers and contributions. Follow a title to read the source note and check its evidence.</p>
+<div id="source-browser">
+<section data-collection="FDE and Staff engineering">
+<h2>FDE and Staff engineering</h2>
+
+<article data-kind="practitioner article" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-12-07%20-%20Abby%20Sticha%20-%20Anthropic%20agent%20delivery%20lifecycle.html">How Anthropic's engineers turn ideas into AI agents</a></h3>
+
+<p class="byline">Abby Sticha · Claude by Anthropic · 2026-12-07</p>
+
+<p>Separates evaluation success from operational readiness.</p>
+
+<small>practitioner article · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner interview" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-12-06%20-%20Lenny%20Rachitsky%20-%20Jack%20Gaul%20on%20deployment%20at%20Serval.html">Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)</a></h3>
+
+<p class="byline">Lenny Rachitsky · Lenny's Podcast · 2026-12-06</p>
+
+<p>Shows how Serval splits the pilot relationship, product contributions, core system ownership and post-launch account support.</p>
+
+<small>practitioner interview · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner guide" data-status="reviewed" data-evidence="practitioner argument|hypothetical example">
+<h3><a href="Articles/2026-11-22%20-%20Mike%20Lopez%20-%20Prioritising%20technical%20debt%20in%20a%20business-critical%20PHP%20app.html">How to Prioritize Technical Debt in a Business-Critical PHP App</a></h3>
+
+<p class="byline">Mike Lopez · Mike Lopez · 2026-11-22</p>
+
+<p>Connects technical debt priority to observed workflow friction, committed work, prerequisites and review triggers.</p>
+
+<small>practitioner guide · practitioner argument, hypothetical example · reviewed</small>
+</article>
+<article data-kind="practitioner essay" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-11-16%20-%20Manju%20George%20-%20Systems%20thinking%20outlasts%20frameworks.html">Systems thinking outlasts frameworks</a></h3>
+
+<p class="byline">Manju George · LeadDev · 2026-11-16</p>
+
+<p>Connects workflow review with the maintenance economics of reuse</p>
+
+<small>practitioner essay · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner profile" data-status="partial" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-11-11%20-%20Gregor%20Ojstersek%20-%20How%20an%20experienced%20Staff%20engineer%20works.html">How an Experienced Staff Engineer Works and Uses AI</a></h3>
+
+<p class="byline">Gregor Ojstersek · Engineering Leadership · 2026-11-11</p>
+
+<p>Illustrates supporting adoption while preserving another engineer's implementation ownership</p>
+
+<small>practitioner profile · reported experience, practitioner argument · partial</small>
+</article>
+<article data-kind="practitioner interview" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-11-09%20-%20Joe%20O%E2%80%99Meara%20and%20Gabor%20Soter%20-%20Running%20FDE%20at%20Encord.html">Issue #2: Lessons from Running the Forward Deployed Engineering Function at a High-Growth Startup - Justin Sharps</a></h3>
+
+<p class="byline">Joe O'Meara, Gabor Soter · Forward Deployed Engineering · 2026-11-09</p>
+
+<p>Makes exceptions to core product constraints and debt ownership explicit</p>
+
+<small>practitioner interview · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="vendor perspective" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-11-05%20-%20Mat%20Kupczyk%20-%20Three%20roles%20in%20one%20engineer.html">From Three Roles to One Forward-Deployed Engineer</a></h3>
+
+<p class="byline">Mat Kupczyk · Brival · 2026-11-05</p>
+
+<p>Distinguishes consolidated lead responsibilities from total delivery staffing</p>
+
+<small>vendor perspective · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="research paper" data-status="reviewed" data-evidence="reported experiment">
+<h3><a href="Articles/2026-11-02%20-%20Marianne%20Menglin%20Liu%20et%20al%20-%20FDE%20agent%20requirement%20discovery%20and%20delivery.html">Can LLM Agents Be Forward-Deployed Engineers? Requirement Discovery and Delivery for Enterprise Text-to-SQL</a></h3>
+
+<p class="byline">Marianne Menglin Liu, Rongguang Wang, Zheng Wang, Yewen Wang, Leonid Boytsov, Tao Sheng, Sujith Ravi, Dan Roth · arXiv · 2026-11-02</p>
+
+<p>Tests requirement discovery separately from delivery acceptance</p>
+
+<small>research paper · reported experiment · reviewed</small>
+</article>
+<article data-kind="vendor perspective" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-10-28%20-%20Kevin%20Shatzkamer%20-%20Evolution%20of%20forward-deployed%20engineering.html">Thinking about the evolution of forward-deployed engineers over the last 24 months</a></h3>
+
+<p class="byline">Kevin Shatzkamer · Command Line, a Microsoft publication · 2026-10-28</p>
+
+<p>Frames FDE as a multidisciplinary delivery capability</p>
+
+<small>vendor perspective · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="vendor perspective" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-10-22%20-%20Colin%20Jarvis%20-%20What%20FDE%20means%20at%20OpenAI.html">What FDE means at OpenAI</a></h3>
+
+<p class="byline">Colin Jarvis · OpenAI · 2026-10-22</p>
+
+<p>Separates product reuse from model-research feedback</p>
+
+<small>vendor perspective · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner essay" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-10-20%20-%20Milos%20Mandic%20-%20The%20Move-Out%20Clause.html">The Move-Out Clause</a></h3>
+
+<p class="byline">Milos Mandic · FDE Hub · 2026-10-20</p>
+
+<p>Makes process-owner rule editing a concrete handover test</p>
+
+<small>practitioner essay · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="vendor playbook" data-status="reviewed" data-evidence="vendor argument|hypothetical example">
+<h3><a href="Articles/2026-10-20%20-%20Arushi%20Jain%20-%20Implementation%20to%20adoption%20handoff.html">Implementation to Adoption: A Handoff Playbook for Forward-Deployed Engineers</a></h3>
+
+<p class="byline">Arushi Jain · Quivly · 2026-10-20</p>
+
+<p>Adds adoption ownership and bounded post-cutover support</p>
+
+<small>vendor playbook · vendor argument, hypothetical example · reviewed</small>
+</article>
+<article data-kind="practitioner overview" data-status="reviewed" data-evidence="practitioner argument|reported experience|hypothetical example">
+<h3><a href="Articles/2026-10-19%20-%20Caroline%20Clark%20-%20What%20is%20a%20Forward%20Deployed%20Product%20Manager.html">What is a Forward Deployed Product Manager, anyway?</a></h3>
+
+<p class="byline">Caroline Clark · Mind the Product · 2026-10-19</p>
+
+<p>Adjacent product role connecting customer outcomes with roadmap decisions</p>
+
+<small>practitioner overview · practitioner argument, reported experience, hypothetical example · reviewed</small>
+</article>
+<article data-kind="vendor perspective" data-status="reviewed" data-evidence="practitioner argument|reported experience">
+<h3><a href="Articles/2026-10-16%20-%20McKinsey%20-%20What%20is%20a%20forward-deployed%20engineer.html">What is a forward-deployed engineer?</a></h3>
+
+<p class="byline">McKinsey &amp; Company · McKinsey &amp; Company · 2026-10-16</p>
+
+<p>Preserves disagreement about consulting boundaries and supports workflow observation</p>
+
+<small>vendor perspective · practitioner argument, reported experience · reviewed</small>
+</article>
+<article data-kind="vendor perspective" data-status="reviewed" data-evidence="practitioner argument|reported experience|analyst advice|future expectation">
+<h3><a href="Articles/2026-10-16%20-%20Forte%20Group%20-%20FDEs%20in%20AI-shaped%20organizations.html">What Is a Forward-Deployed Engineer, and Why AI-Shaped Organizations Need One</a></h3>
+
+<p class="byline">Forte Group · Forte Group · 2026-10-16</p>
+
+<p>Extends the role discussion to internal business functions</p>
+
+<small>vendor perspective · practitioner argument, reported experience, analyst advice, future expectation · reviewed</small>
+</article>
+<article data-kind="vendor perspective" data-status="reviewed" data-evidence="vendor argument|reported experience">
+<h3><a href="Articles/2026-10-13%20-%20OrNsoft%20team%20-%20How%20a%20forward-deployed%20engagement%20works.html">How a forward-deployed engineering engagement works, week by week</a></h3>
+
+<p class="byline">OrNsoft team · OrNsoft · 2026-10-13</p>
+
+<p>Written acceptance gates and a diagnosis no-go</p>
+
+<small>vendor perspective · vendor argument, reported experience · reviewed</small>
+</article>
+<article data-kind="vendor perspective" data-status="reviewed" data-evidence="practitioner argument|reported experience|future expectation">
+<h3><a href="Articles/2026-10-13%20-%20Dominik%20Metzger%20-%20Industry%20AI%20and%20measurable%20value.html">Industry AI: Deep Industry Knowledge, Forward-Deployed Engineering, Measurable Value</a></h3>
+
+<p class="byline">Dominik Metzger · SAP News Center · 2026-10-13</p>
+
+<p>Connects industry-specific co-development to shared software ambitions</p>
+
+<small>vendor perspective · practitioner argument, reported experience, future expectation · reviewed</small>
+</article>
+<article data-kind="practitioner case study" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-10-06%20-%20Jove%20Zhong%20-%20Building%20a%20world-class%20FDE%20team.html">How Cresta Built a World-Class Forward Deployed Engineering Team in a Year</a></h3>
+
+<p class="byline">Jove Zhong · Cresta · 2026-10-06</p>
+
+<p>Adds an engineering-owned FDE model linking field delivery, evaluations, and shared product reuse</p>
+
+<small>practitioner case study · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="vendor press release" data-status="reviewed" data-evidence="vendor announcement|source reported model">
+<h3><a href="Articles/2026-10-06%20-%20CTERA%20-%20Forward%20deployed%20engineering%20for%20enterprise%20AI.html">CTERA Introduces Forward Deployed Engineering to Close the AI Skills Gap and Accelerate Enterprise Deployments</a></h3>
+
+<p class="byline">CTERA · CTERA · 2026-10-06</p>
+
+<p>Adds a data-grounded progression from one production use case to repeatable customer-owned expansion</p>
+
+<small>vendor press release · vendor announcement, source reported model · reviewed</small>
+</article>
+<article data-kind="vendor announcement" data-status="reviewed" data-evidence="vendor announcement">
+<h3><a href="Articles/2026-10-01%20-%20Karthik%20Sonti%20et%20al%20-%20FDE%20pathways%20for%20AWS%20partners.html">New FDE Pathways For AWS Partners: Get Ready for Production Agentic AI Delivery</a></h3>
+
+<p class="byline">Karthik Sonti, Priya Bains, Erik Farr · AWS Partner Network (APN) Blog · 2026-10-01</p>
+
+<p>Introduces complementary production capabilities and technical assessment</p>
+
+<small>vendor announcement · vendor announcement · reviewed</small>
+</article>
+<article data-kind="analyst press release" data-status="reviewed" data-evidence="forecast|analyst advice">
+<h3><a href="Articles/2026-09-29%20-%20Gartner%20-%20Vendor%20FDE%20abandonment%20forecast.html">Gartner Predicts 70% of Enterprises Will Abandon Agentic AI Built by Vendor Forward-Deployed Engineering by 2028</a></h3>
+
+<p class="byline">Gartner · Gartner Newsroom · 2026-09-29</p>
+
+<p>Adds customer independence and engagement structure to success criteria</p>
+
+<small>analyst press release · forecast, analyst advice · reviewed</small>
+</article>
+<article data-kind="practitioner article" data-status="reviewed" data-evidence="practitioner argument|hypothetical example">
+<h3><a href="Articles/2026-09-28%20-%20Pavan%20Belagatti%20-%20How%20to%20become%20a%20forward%20deployed%20engineer.html">How to Become a Forward Deployed Engineer (FDE) - The Hottest Tech Job Today!</a></h3>
+
+<p class="byline">Pavan Belagatti · The AI Insider on LinkedIn · 2026-09-28</p>
+
+<p>Pairs a skills roadmap with six decisions in a fictional incident investigation deployment.</p>
+
+<small>practitioner article · practitioner argument, hypothetical example · reviewed</small>
+</article>
+<article data-kind="research paper" data-status="reviewed" data-evidence="synthetic benchmark|formal accounting framework|author hypothesis">
+<h3><a href="Articles/2026-09-24%20-%20Jeremy%20Canale%20-%20The%20Last%20Human%20Gate.html">The Last Human Gate: Forward Deployed Engineering for Governance Automation</a></h3>
+
+<p class="byline">Jeremy Canale · arXiv · 2026-09-24</p>
+
+<p>Separates accepted task execution, whole-route reliability, and net human-work substitution while specifying a governed task-transfer contract</p>
+
+<small>research paper · synthetic benchmark, formal accounting framework, author hypothesis · reviewed</small>
+</article>
+<article data-kind="research paper" data-status="reviewed" data-evidence="reported experiment">
+<h3><a href="Articles/2026-09-23%20-%20Weihang%20Ding%20et%20al%20-%20FDE-Bench.html">FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration</a></h3>
+
+<p class="byline">Weihang Ding, Junfei Zhan, Yueting Li, Qirong Guo · arXiv · 2026-09-23</p>
+
+<p>Provides a candidate method for evaluating deployment reproducibility</p>
+
+<small>research paper · reported experiment · reviewed</small>
+</article>
+<article data-kind="practitioner essay" data-status="reviewed" data-evidence="practitioner argument|hypothetical example">
+<h3><a href="Articles/2026-09-21%20-%20Pablo%20Bermejo%20-%20Turning%20intelligence%20into%20lasting%20value.html">How Forward Deployed Engineering turns intelligence into lasting value</a></h3>
+
+<p class="byline">Pablo Bermejo · berme.io · 2026-09-21</p>
+
+<p>Separates correctness, operational outcomes, and reuse</p>
+
+<small>practitioner essay · practitioner argument, hypothetical example · reviewed</small>
+</article>
+<article data-kind="practitioner essay" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-09-14%20-%20Arun%20Prasath%20E%20G%20-%20What%20is%20an%20FDE.html">What is a forward deployed engineer?</a></h3>
+
+<p class="byline">Arun Prasath E G · apeg.dev · 2026-09-14</p>
+
+<p>Production accountability and domain correction</p>
+
+<small>practitioner essay · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner case study" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-09-14%20-%20Arun%20Prasath%20E%20G%20-%20How%20an%20FDE%20engagement%20works.html">Forward deployed engineering: how an engagement works, week by week</a></h3>
+
+<p class="byline">Arun Prasath E G · apeg.dev · 2026-09-14</p>
+
+<p>Delivery pipeline, checks, and explicit handover</p>
+
+<small>practitioner case study · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner guide" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-09-14%20-%20Arun%20Prasath%20E%20G%20-%20FDE%20engagements%20for%20owners.html">What a forward deployed engineer does inside your company</a></h3>
+
+<p class="byline">Arun Prasath E G · apeg.dev · 2026-09-14</p>
+
+<p>Decision authority and customer responsibilities</p>
+
+<small>practitioner guide · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner comparison" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-09-14%20-%20Arun%20Prasath%20E%20G%20-%20FDE%20and%20adjacent%20roles.html">Forward deployed engineer vs solutions engineer vs sales engineer vs solutions architect</a></h3>
+
+<p class="byline">Arun Prasath E G · apeg.dev · 2026-09-14</p>
+
+<p>Role comparisons through timing and accountability</p>
+
+<small>practitioner comparison · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner essay" data-status="reviewed" data-evidence="practitioner argument|reported experience">
+<h3><a href="Articles/2026-09-12%20-%20Vinoo%20Ganesh%20-%20The%20rise%20of%20the%20forward%20deployed%20engineer.html">The Rise of the Forward Deployed Engineer — and How To Do the Job Right</a></h3>
+
+<p class="byline">Vinoo Ganesh · Vinoo Ganesh · 2026-09-12</p>
+
+<p>Connects field learning to shared product capabilities</p>
+
+<small>practitioner essay · practitioner argument, reported experience · reviewed</small>
+</article>
+<article data-kind="practitioner essay" data-status="reviewed" data-evidence="reported experience|practitioner argument">
+<h3><a href="Articles/2026-08-26%20-%20Anna%20Selway%20-%20Staff%20engineers%20shift%20from%20solving%20problems%20to%20shaping%20systems.html">Staff engineers shift from solving problems to shaping systems</a></h3>
+
+<p class="byline">Anna Selway · LeadDev · 2026-08-26</p>
+
+<p>Frames Staff impact as finding the underlying problem, building alignment, and leaving a reusable way of thinking</p>
+
+<small>practitioner essay · reported experience, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner essay" data-status="reviewed" data-evidence="practitioner argument|reported experience">
+<h3><a href="Articles/2026-08-18%20-%20James%20Socol%20-%20Staff%20engineers%20must%20rebuild%20team%20culture.html">Staff+ engineers must rebuild team culture</a></h3>
+
+<p class="byline">James Socol · LeadDev · 2026-08-18</p>
+
+<p>Argues that Staff engineers must deliberately recreate collaboration and cultural reinforcement as AI enables more independent work</p>
+
+<small>practitioner essay · practitioner argument, reported experience · reviewed</small>
+</article>
+<article data-kind="practitioner case study" data-status="reviewed" data-evidence="reported experience">
+<h3><a href="Articles/2026-03-24%20-%20Doug%20McClure%20-%20How%20FDE%20was%20born%20at%20PagerDuty.html">From Embedded to Everywhere: How Forward Deployed Engineering Was Born at PagerDuty</a></h3>
+
+<p class="byline">Doug McClure · PagerDuty Engineering Blog · 2026-03-24</p>
+
+<p>Shows a company-specific path from bespoke services to product contribution</p>
+
+<small>practitioner case study · reported experience · reviewed</small>
+</article>
+<article data-kind="practitioner essay" data-status="reviewed" data-evidence="reported experience|future expectation">
+<h3><a href="Articles/2026-03-18%20-%20Carlos%20Becker%20-%20FDE%20evolution%20at%20HappyRobot.html">Past, Present, and Future of the Forward Deployed Engineer at HappyRobot</a></h3>
+
+<p class="byline">Carlos Becker · HappyRobot Blog · 2026-03-18</p>
+
+<p>Describes mission delivery and expected growth in domain and evaluation work</p>
+
+<small>practitioner essay · reported experience, future expectation · reviewed</small>
+</article>
+<article data-kind="practitioner guide" data-status="reviewed" data-evidence="practitioner synthesis|interview excerpts">
+<h3><a href="Articles/2020-11-28%20-%20Will%20Larson%20-%20What%20do%20Staff%20engineers%20actually%20do.html">What do Staff engineers actually do?</a></h3>
+
+<p class="byline">Will Larson · Staff Engineer · 2020-11-28</p>
+
+<p>Describes technical direction, sponsorship, engineering decision context, exploration, glue work, and variable coding as a shared Staff foundation</p>
+
+<small>practitioner guide · practitioner synthesis, interview excerpts · reviewed</small>
+</article>
+<article data-kind="practitioner guide" data-status="reviewed" data-evidence="practitioner argument|reported experience">
+<h3><a href="Articles/2020-09-04%20-%20Will%20Larson%20-%20Work%20on%20what%20matters.html">Work on what matters</a></h3>
+
+<p class="byline">Will Larson · Staff Engineer · 2020-09-04</p>
+
+<p>Adds a Staff-level work-selection lens balancing consequence, room to contribute, organisational attention, completion, and distinctive capability</p>
+
+<small>practitioner guide · practitioner argument, reported experience · reviewed</small>
+</article>
+<article data-kind="industry survey" data-status="reviewed" data-evidence="self reported survey|reported experience|practitioner argument|hypothetical example|forecast">
+<h3><a href="Articles/undated%20-%20Kusum%20Motiani%20-%20What%20133%20companies%20reveal%20about%20FDE.html">Forward Deployed Engineering in 2026: What 133 Companies Reveal</a></h3>
+
+<p class="byline">Kusum Motiani · GoodFirms · Undated</p>
+
+<p>Separates outcome responsibility from pricing and organisational form</p>
+
+<small>industry survey · self reported survey, reported experience, practitioner argument, hypothetical example, forecast · reviewed</small>
+</article>
+<article data-kind="vendor playbook" data-status="reviewed" data-evidence="reported experience|vendor argument">
+<h3><a href="Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.html">The Atlassian Forward Deployed Engineering Playbook</a></h3>
+
+<p class="byline">Atlassian · Inside Atlassian · 2026-10</p>
+
+<p>Adds a co-engineering lifecycle, staged autonomy, sustained adoption and workflow economics</p>
+
+<small>vendor playbook · reported experience, vendor argument · reviewed</small>
+</article>
+</section>
+<section data-collection="Agentic development">
+<h2>Agentic development</h2>
+
+<article data-kind="technical blog" data-status="reviewed" data-evidence="reported experiment|practitioner argument">
+<h3><a href="Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">The bitter lesson for agent memory</a></h3>
+
+<p class="byline">Arjun Kumar · Hatchery · 2026-12-02</p>
+
+<p>Query-time retrieval as a memory evaluation baseline</p>
+
+<small>technical blog · reported experiment, practitioner argument · reviewed</small>
+</article>
+<article data-kind="research paper" data-status="reviewed" data-evidence="reported experiment|reported experience">
+<h3><a href="Articles/2026-11-19%20-%20K%20R%20Jayaram%20et%20al%20-%20How%20much%20should%20an%20agent%20remember.html">How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents</a></h3>
+
+<p class="byline">K. R. Jayaram, Vatche Isahagian, Aswath Vaithinathan Aravindan, Vinod Muthusamy, Punleuk Oum, Gaodan Fang, Michal Ulewicz, Gegi Thomas, Evelyn Duesterwald · arXiv · 2026-11-19</p>
+
+<p>Shows why an agent's memory policy needs per-model evaluation, provenance checks and regression tests.</p>
+
+<small>research paper · reported experiment, reported experience · reviewed</small>
+</article>
+<article data-kind="vendor case study" data-status="reviewed" data-evidence="reported experience|reported experiment">
+<h3><a href="Articles/2026-11-18%20-%20Alan%20Yao%20et%20al%20-%20Cost%20per%20task%20for%20coding%20agents.html">How Airbnb uses cost per task to operate coding agents on Amazon Bedrock</a></h3>
+
+<p class="byline">Alan Yao, Rashim Gupta, Sang Kong, Jayadev Vadakkanmarveettil · AWS Artificial Intelligence Blog · 2026-11-18</p>
+
+<p>Distinguishes evaluation token costs from production usage and actual billing</p>
+
+<small>vendor case study · reported experience, reported experiment · reviewed</small>
+</article>
+<article data-kind="practitioner article" data-status="reviewed" data-evidence="practitioner argument|reported experience|hypothetical example">
+<h3><a href="Articles/2026-10-23%20-%20Sean%20Goedecke%20-%20Performance%20design%20before%20language%20rewrites.html">Software is slow because of bad design, not slow languages</a></h3>
+
+<p class="byline">Sean Goedecke · seangoedecke.com · 2026-10-23</p>
+
+<p>Directs agent-assisted optimisation toward measured workload constraints</p>
+
+<small>practitioner article · practitioner argument, reported experience, hypothetical example · reviewed</small>
+</article>
+<article data-kind="practitioner experiment" data-status="reviewed" data-evidence="reported experiment|practitioner argument">
+<h3><a href="Articles/2026-10-13%20-%20Naresh%20Jain%20-%20Are%20Harnesses%20Worth%20the%20Cost.html">Are Harnesses Worth the Cost?</a></h3>
+
+<p class="byline">Naresh Jain · martinfowler.com · 2026-10-13</p>
+
+<p>Separates development feedback from acceptance and questions harness economics</p>
+
+<small>practitioner experiment · reported experiment, practitioner argument · reviewed</small>
+</article>
+<article data-kind="practitioner article" data-status="reviewed" data-evidence="practitioner argument|hypothetical example">
+<h3><a href="Articles/2026-10-12%20-%20Robert%20Kimani%20-%20Your%20engineering%20strategy%20has%20a%20new%20failure%20mode.html">Your engineering strategy has a new failure mode</a></h3>
+
+<p class="byline">Robert Kimani · LeadDev · 2026-10-12</p>
+
+<p>Connects AI delivery constraints to reviewable investment assumptions</p>
+
+<small>practitioner article · practitioner argument, hypothetical example · reviewed</small>
+</article>
+<article data-kind="practitioner article" data-status="reviewed" data-evidence="practitioner argument|reported experience|forecast">
+<h3><a href="Articles/2026-04-27%20-%20Dave%20Rensin%20-%20Elephants%20Goldfish%20and%20software%20engineering.html">Elephants, Goldfish and the New Golden Age of Software Engineering</a></h3>
+
+<p class="byline">Dave Rensin · Medium · 2026-04-27</p>
+
+<p>Separates context-rich design from fresh-context review and retains design reasoning in durable documents</p>
+
+<small>practitioner article · practitioner argument, reported experience, forecast · reviewed</small>
+</article>
+</section>
+</div>
+
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="Resources/Elephant-Goldfish Model.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="Catalogue.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="Resources/Elephant-Goldfish Model.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="Catalogue.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-09f2665d.js"></script>
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="tables-1900080d.js"></script>
+        <script src="catalogue-a729ec34.js"></script>
+
+
+
+    </div>
+    </body>
+</html>
