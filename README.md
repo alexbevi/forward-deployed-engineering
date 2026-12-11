@@ -2,7 +2,7 @@
 
 An Obsidian knowledge base about forward deployed engineering, Staff-level engineering practice and agentic development. Role guidance and general technical knowledge have separate syntheses and inventories. It brings together attributed sources, evolving syntheses, practical procedures and useful tools. Source claims, proposed practices and locally observed results are kept distinct.
 
-Read the [published Markdown edition](https://github.com/alexbevi/forward-deployed-engineering/tree/published) for working links and generated catalogue tables on GitHub. It updates automatically from committed changes to `main`.
+Read [Forward Deployed Engineering — A Field Guide](https://alexbevi.github.io/forward-deployed-engineering/) for full-text search, chapter navigation and evidence notes. You can also browse the [Markdown edition](https://github.com/alexbevi/forward-deployed-engineering/tree/published) or [download the guide](https://github.com/alexbevi/forward-deployed-engineering/archive/refs/heads/mdbook.zip) and open `index.html` after extracting it. Both editions update automatically from committed changes to `main`.
 
 | Root note | Contents |
 | --- | --- |

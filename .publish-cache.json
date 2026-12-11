@@ -1,6 +1,6 @@
 {
-  "fingerprint": "4cb01aa2cb6742c5a97a4919d5ab595143e009f9a5c40e578a2f737c60273d2b",
-  "source_commit": "cf6d63d719a97c253d9ef70e78779e4ee22aa819",
+  "fingerprint": "c820970d885f74f48e5d90e3f9985835135fd01409ff1b5a128e5ca73cad7932",
+  "source_commit": "c62dbd8014df59de9246457b900286469901113a",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4330,8 +4330,8 @@
         "markdown:Skills/agentic-development-catalogue/SKILL.md": "https://github.com/alexbevi/forward-deployed-engineering/blob/main/Skills/agentic-development-catalogue/SKILL.md",
         "markdown:Skills/staff-engineer-catalogue/SKILL.md": "https://github.com/alexbevi/forward-deployed-engineering/blob/main/Skills/staff-engineer-catalogue/SKILL.md"
       },
-      "source_blob": "18fbedf1cb9033f75d65dab47a9aaf8824c45c19",
-      "sha256": "97f3a7d40a061e1a1a5096295ee4baff846db3b6b13b1971ac731bfe7601bb0e"
+      "source_blob": "e5dff72f4156a5bd2f6efecd59ee8bc5b6284d13",
+      "sha256": "3f4b7b78084b75a8c343cae37c0989ca1ae0b6732a21b6b91c9d99b1ddaecd4b"
     },
     "Agentic Development.md": {
       "dependencies": {
@@ -8004,8 +8004,8 @@
         "markdown:Resources.md": "Resources.md",
         "markdown:AGENTS.md": "AGENTS.md"
       },
-      "source_blob": "f80e4db9067c1709c7e8b32b987940425ad5f124",
-      "sha256": "745ed99023bcbe999aa5cae3e3550bc09aebc10d9a18d9ce25e5c856c208e148"
+      "source_blob": "4ee9745d42e104f674e933f07cc59b2649f3d4d2",
+      "sha256": "9d1904cb8e4fbd7b027e351e12d12db5ced8e1fbd4c8989ee6e4dd2fc7bf3770"
     },
     "Resources.md": {
       "dependencies": {
