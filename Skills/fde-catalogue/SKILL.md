@@ -100,6 +100,8 @@ Maintain `.base` files when the new material needs a useful browsing view or sch
 
 ## Verify, report, and recommend
 
+Check field guide coverage and both publication outputs as described in the Git synchronization section of `AGENTS.md`. New records in existing folders enter the guide automatically.
+
 Run `uv run --with pyyaml python Skills/fde-catalogue/scripts/validate_vault.py` when uv is available, or run the script with an existing PyYAML-enabled Python. The validator checks metadata, links, typed relationships, source identity, theme membership, and Base record coverage. It does not validate the Obsidian runtime or the correctness of editorial conclusions.
 
 When the Obsidian CLI is available, also apply [references/obsidian-cli.md](references/obsidian-cli.md) for targeted runtime checks of changed records, links, Base results and attachment search. Keep filesystem validation as the baseline. If the CLI is unavailable, continue ingestion and report that runtime checks were skipped. Do not install, upgrade or enable it merely to catalogue content.

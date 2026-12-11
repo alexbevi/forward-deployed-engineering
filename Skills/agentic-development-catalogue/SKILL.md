@@ -37,6 +37,8 @@ Edit `FDE.md` or `Staff Engineer.md` only when that application changes or quali
 
 ## Validate and publish
 
+Check field guide coverage and both publication outputs as described in the Git synchronization section of `AGENTS.md`. Keep technical sources in the guide's separate agentic development catalogue.
+
 Run the shared metadata/link/Base validator:
 
 ```sh

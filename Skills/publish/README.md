@@ -1,6 +1,14 @@
-# Publish the Markdown edition
+# Publish the Markdown edition and HTML field guide
 
-`main` holds the Obsidian source. The `Publish Markdown` GitHub Actions workflow exports it to the generated [`published` branch](https://github.com/alexbevi/forward-deployed-engineering/tree/published) after each push to `main`, or on manual dispatch. Publication commits use `docs(publish): export vault at <source commit>`.
+`main` holds the Obsidian source. After each push to `main` or manual dispatch, the workflow exports Markdown to `published` and HTML to `mdbook`. It builds both editions from the same checkout, checks them and pushes both refs atomically. A failed build leaves the previous editions in place. A separate job deploys the verified HTML artifact to GitHub Pages.
+
+## Field guide
+
+Under **Settings → Pages → Build and deployment**, select **GitHub Actions** once. Run the publication workflow again after enabling Pages. Until then the workflow publishes both branches and warns that hosting was skipped. To preview the HTML offline, extract the `mdbook` branch archive and open `index.html`.
+
+The book builder reads exported files listed in the Markdown cache. It replaces the repository README with the guide introduction and omits AGENTS.md. The reading order lives in `book/structure.yml`. Each chapter can gather children from a folder, optionally filtered by collection, with preferred titles first and other filenames sorted alphabetically. Every eligible page must have exactly one place. The main syntheses retain heading links and mdBook supplies section navigation. Book paths use typographic apostrophes because mdBook 0.5.4 embeds paths in JavaScript. Source names are unchanged.
+
+The book keeps metadata in expandable sections and identifies evidence from frontmatter. Search includes source notes and PDF text indices. Generated Base tables are omitted from search to reduce duplicate results. The HTML checker validates local links, heading IDs and files. PDF page fragments are preserved. External URL availability and PDF page contents require separate review.
 
 The exporter converts wikilinks and heading references to relative Markdown links, turns PDF embeds into attachment links, and renders frontmatter as a metadata table. Base embeds become links to generated pages containing all their views. Links to tracked workflow files excluded from the edition point back to `main`. Code examples and fenced PDF search text remain literal.
 
@@ -30,6 +38,17 @@ uv run --with pyyaml python Skills/publish/export.py \
 ```
 
 Run the export again with the same output directory to verify cache reuse. `--commit <revision>` selects another committed snapshot. Keep the output outside the source checkout. The JSON report names rendered, written, copied and removed files; rendering a page does not rewrite identical output.
+
+With [mdBook 0.5.4](https://github.com/rust-lang/mdBook/releases/tag/v0.5.4) and Node.js available, build in a fresh directory after the export above. Supply `--mdbook PATH` if the executable is outside PATH. On Windows use `python -X utf8` for these commands and substitute local temporary paths.
+
+```sh
+uv run --with pyyaml python Skills/publish/book.py --published /tmp/fde-published --work /tmp/fde-guide
+node --check /tmp/fde-guide/book/toc-*.js
+node --check /tmp/fde-guide/book/searchindex-*.js
+python -m http.server 8000 --bind 127.0.0.1 --directory /tmp/fde-guide/book
+```
+
+Inspect the opening page, a folded chapter, search results, a source table and a PDF link. When updating mdBook, update its release URL and checksum in the workflow and verify navigation in a browser.
 
 ## Supported Base syntax
 

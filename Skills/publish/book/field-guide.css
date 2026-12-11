@@ -1,0 +1,87 @@
+/* Use mdBook's theme colours so the guide follows the reader's preferences. */
+:root {
+    --sidebar-target-width: 31rem;
+    --content-max-width: 82rem;
+}
+.navy, .coal { --links: #76cdd1; --sidebar-active: #76cdd1; }
+.light {
+    --bg: #fffef9;
+    --fg: #233337;
+    --sidebar-bg: #f1f4f0;
+    --sidebar-fg: #304445;
+    --sidebar-active: #006e68;
+    --links: #006e68;
+}
+.content main { line-height: 1.68; overflow-wrap: anywhere; }
+.content main h1, .content main h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.16;
+    letter-spacing: -.025em;
+}
+.content main h1 { font-size: clamp(3.2rem, 4vw, 4.8rem); margin: .95em 0 .65em; }
+.content main h2 { font-size: 2.7rem; margin: 1.6em 0 .65em; }
+.content main li { margin-block: .45em; }
+.content main a:not(.header) { text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.cover-label, .chapter .part-title {
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-size: 1.15rem;
+}
+.cover-label { color: var(--links); border-top: 3px solid; padding-top: 1.4rem; margin-top: 4rem; }
+.cover-label + h1 { margin-top: .35em !important; }
+.cover-label + h1 + p { font: 2.15rem/1.52 Georgia, serif; }
+.chapter .part-title { margin-top: 1.6em; }
+.content main details { margin: 3rem 0; border-top: 1px solid var(--table-border-color); }
+.content main summary { cursor: pointer; font-weight: 600; padding-block: 1rem; }
+.content main table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+    font-size: 1.45rem;
+    line-height: 1.45;
+}
+.content main th, .content main td {
+    padding: .8em 1em;
+    text-align: left;
+    vertical-align: top;
+    min-width: 12rem;
+}
+.content main td:first-child { min-width: 20rem; }
+.content main details td:first-child { min-width: 13rem; }
+.content main td:has(a[href*="Articles/"]) { min-width: 24rem; }
+.content main .catalogue-table td { min-width: 16rem; }
+.content main .catalogue-table td:first-child { min-width: 25rem; }
+.content main .catalogue-table td[data-label="Contribution"] { min-width: 32rem; }
+@media (max-width: 700px) {
+    .content main h2 { font-size: 2.35rem; }
+    .content main details td:first-child { min-width: 9rem; }
+    .content main td:first-child { min-width: 16rem; }
+    .content main .catalogue-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+    .content main .catalogue-table tbody, .content main .catalogue-table tr {
+        display: block;
+    }
+    .content main .catalogue-table tr {
+        border-top: 2px solid var(--table-border-color);
+        padding-block: 1rem;
+    }
+    .content main .catalogue-table tbody tr td {
+        display: block;
+        border: none;
+        min-width: 0;
+        padding: .45rem 1rem;
+    }
+    .content main .catalogue-table tbody tr td.empty-cell { display: none; }
+    .content main .catalogue-table td:first-child { font-weight: 700; font-size: 1.65rem; }
+    .content main .catalogue-table td:not(:first-child)::before {
+        content: attr(data-label) "  ";
+        font-weight: 600;
+        margin-right: .4em;
+    }
+}

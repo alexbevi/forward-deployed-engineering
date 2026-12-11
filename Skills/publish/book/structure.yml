@@ -1,0 +1,78 @@
+# The order here is the reading order. Unlisted children follow alphabetically.
+- part: I · Forward deployed engineering
+  chapters:
+    - page: FDE.md
+      title: The role and its practice
+      folder: Themes
+      collection: fde
+      except: [Staff engineering and influence]
+      order: [Role and product feedback, Field discovery and execution, Ownership and sustainable delivery, Technical and professional development]
+
+- part: II · Operating models
+  chapters:
+    - page: Operating models.md
+      title: Compare mandates
+      folder: Operating models
+      order: [Product-oriented FDE, Customer-owned delivery, Outcome-scoped missions, Partner production delivery, Atlassian co-engineering, Ground-prove-expand-transfer delivery]
+
+- part: III · Practical playbooks
+  chapters:
+    - page: Playbooks.md
+      title: Choose a playbook
+      folder: Playbooks
+      order: [Scope an engagement, Build and review safely, Stage agent autonomy, Evaluate outcomes and reuse, Rehearse a deployment from delivered artifacts, Prove a handover]
+
+- part: IV · Technical approaches
+  chapters:
+    - page: Approaches.md
+      title: Methods for field work
+      folder: Approaches
+      collection: fde
+
+- part: V · Staff engineering
+  chapters:
+    - page: Staff Engineer.md
+      title: Scope, influence and craft
+    - page: Themes/Staff engineering and influence.md
+
+- part: VI · Agentic development
+  chapters:
+    - page: Agentic Development.md
+      title: Principles and open questions
+      folder: Themes
+      collection: agentic-development
+    - page: Bases/Agentic approaches.md
+      title: Methods
+      folder: Approaches
+      collection: agentic-development
+    - page: Bases/Agentic resources.md
+      title: Tools and resources
+      folder: Resources
+      collection: agentic-development
+
+- part: VII · Research and reference
+  chapters:
+    - page: Catalogue.md
+      title: How to use the catalogue
+    - page: Bases/Sources.md
+      title: FDE and Staff sources
+      folder: Articles
+      collection: fde
+    - page: Bases/Agentic sources.md
+      title: Agentic development sources
+      folder: Articles
+      collection: agentic-development
+    - page: People.md
+      folder: People
+    - page: Resources.md
+      folder: Resources
+      collection: fde
+    - page: inventories.md
+      title: Comparison tables
+      folder: Bases
+      except: [Sources, Agentic sources, Agentic approaches, Agentic resources]
+    - page: documents.md
+      title: Primary documents
+      folder: Attachments
+    - page: PUBLICATION.md
+      title: About this edition

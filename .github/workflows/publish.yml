@@ -1,4 +1,4 @@
-name: Publish Markdown
+name: Publish Markdown and field guide
 
 on:
   push:
@@ -15,6 +15,8 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    outputs:
+      pages: ${{ steps.hosting.outputs.enabled }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -43,16 +45,69 @@ jobs:
           SOURCE_REPOSITORY: https://github.com/${{ github.repository }}
         run: |
           python Skills/publish/export.py --output "$PUBLISH_DIR" --repository "$SOURCE_REPOSITORY"
-      - name: Commit and push publication
+      - name: Install verified mdBook
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --location --retry 3 -o mdbook.tar.gz https://github.com/rust-lang/mdBook/releases/download/v0.5.4/mdbook-v0.5.4-x86_64-unknown-linux-gnu.tar.gz
+          echo "3f28de05dafca9d0f2eab99c662116b0e37b89b1d96a08f8f430b9eeae958cd7  mdbook.tar.gz" | sha256sum --check
+          tar -xzf mdbook.tar.gz mdbook
+      - name: Build and validate the field guide
+        run: |
+          python Skills/publish/book.py --published "$RUNNER_TEMP/published" --work "$RUNNER_TEMP/guide" --mdbook "$RUNNER_TEMP/mdbook"
+          node --check "$RUNNER_TEMP"/guide/book/toc-*.js
+          node --check "$RUNNER_TEMP"/guide/book/searchindex-*.js
+          node --check Skills/publish/book/tables.js
+      - name: Upload verified site
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: ${{ runner.temp }}/guide/book
+      - name: Commit both editions and push together
         env:
           PUBLISH_DIR: ${{ runner.temp }}/published
+          BOOK_DIR: ${{ runner.temp }}/mdbook-branch
         run: |
-          git -C "$PUBLISH_DIR" config user.name 'github-actions[bot]'
-          git -C "$PUBLISH_DIR" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git show-ref --verify --quiet refs/remotes/origin/mdbook; then
+            git worktree add "$BOOK_DIR" -B mdbook origin/mdbook
+          else
+            git worktree add --detach "$BOOK_DIR" HEAD
+            git -C "$BOOK_DIR" switch --orphan mdbook
+          fi
+          rsync -a --delete --exclude=/.git "$RUNNER_TEMP/guide/book/" "$BOOK_DIR/"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          source_commit=$(git rev-parse --short HEAD)
           git -C "$PUBLISH_DIR" add --all
           git -C "$PUBLISH_DIR" diff --cached --check
+          git -C "$BOOK_DIR" add --all
           if ! git -C "$PUBLISH_DIR" diff --cached --quiet; then
-            source_commit=$(git rev-parse --short HEAD)
             git -C "$PUBLISH_DIR" commit -m "docs(publish): export vault at $source_commit"
-            git -C "$PUBLISH_DIR" push origin published
           fi
+          if ! git -C "$BOOK_DIR" diff --cached --quiet; then
+            git -C "$BOOK_DIR" commit -m "docs(mdbook): build field guide at $source_commit"
+          fi
+          git push --atomic origin published mdbook
+      - name: Check Pages availability
+        id: hosting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.has_pages')
+          echo "enabled=$enabled" >> "$GITHUB_OUTPUT"
+          if [ "$enabled" != true ]; then
+            echo "::warning::Select GitHub Actions under Settings > Pages, then rerun publication to deploy the book."
+          fi
+
+  deploy:
+    needs: publish
+    if: needs.publish.outputs.pages == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the verified field guide
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

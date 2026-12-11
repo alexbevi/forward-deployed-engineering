@@ -1,0 +1,32 @@
+[book]
+title = "Forward Deployed Engineering — A Field Guide"
+language = "en"
+
+[build]
+create-missing = false
+
+[output.html]
+additional-css = ["field-guide.css"]
+additional-js = ["tables.js"]
+no-section-label = true
+sidebar-header-nav = true
+admonitions = true
+site-url = "/forward-deployed-engineering/"
+git-repository-url = "https://github.com/alexbevi/forward-deployed-engineering"
+
+[output.html.fold]
+enable = true
+level = 0
+
+[output.html.search]
+enable = true
+heading-split-level = 3
+
+[output.html.search.chapter]
+"Bases" = { enable = false }
+
+[output.html.playground]
+runnable = false
+
+[output.html.print]
+enable = false

@@ -39,6 +39,8 @@ For a source relevant to both, use one article note with both sets of tags and t
 
 ## Verify and report
 
+Check field guide coverage and both publication outputs as described in the Git synchronization section of `AGENTS.md`. Staff articles appear in the shared FDE and Staff source catalogue.
+
 Run the shared validator with `uv run --with pyyaml python Skills/fde-catalogue/scripts/validate_vault.py`, or an existing PyYAML-enabled Python. Check YAML, wikilinks, source relationships, duplicate notes, and coverage by `Bases/Sources.base` and `Bases/People.base`. When the Obsidian CLI is available, follow [../fde-catalogue/references/obsidian-cli.md](../fde-catalogue/references/obsidian-cli.md) for targeted runtime checks; otherwise report that runtime verification was skipped.
 
 Follow the repository's Conventional Commit and push workflow in `AGENTS.md`. Report what was added, how each synthesis changed or why it did not, and any material verification or synchronization gaps. Recommend a next step only when the evidence exposes a concrete question, contradiction, or practice worth testing.
