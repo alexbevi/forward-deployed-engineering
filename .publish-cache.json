@@ -1,6 +1,6 @@
 {
   "fingerprint": "4cb01aa2cb6742c5a97a4919d5ab595143e009f9a5c40e578a2f737c60273d2b",
-  "source_commit": "0271af71c8acb41c0f2adedfc72346ee6af9875d",
+  "source_commit": "cf6d63d719a97c253d9ef70e78779e4ee22aa819",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2413,6 +2413,51 @@
         "Evidence and access": "evidence-and-access"
       }
     },
+    "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md": {
+      "path": "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
+      "meta": {
+        "type": "article",
+        "collection": "fde",
+        "title": "How Anthropic's engineers turn ideas into AI agents",
+        "author": [
+          "Abby Sticha"
+        ],
+        "site": "Claude by Anthropic",
+        "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+        "canonical_url": null,
+        "publication_date": "2026-12-07",
+        "publication_date_basis": "Visible publisher date.",
+        "accessed": "2026-12-11",
+        "created": "2026-12-11",
+        "updated": "2026-12-11",
+        "status": "reviewed",
+        "source_kind": "practitioner-article",
+        "evidence_family": "anthropic-agent-delivery-2026",
+        "evidence_basis": [
+          "reported-experience",
+          "practitioner-argument"
+        ],
+        "contribution": "Separates evaluation success from operational readiness.",
+        "tags": [
+          "fde",
+          "fde/execution",
+          "fde/ownership"
+        ],
+        "themes": [
+          "[[Themes/Field discovery and execution]]"
+        ],
+        "people": [],
+        "models": [],
+        "playbooks": [
+          "[[Playbooks/Evaluate outcomes and reuse]]"
+        ],
+        "resources": []
+      },
+      "headings": {
+        "Anthropic agent delivery lifecycle": "anthropic-agent-delivery-lifecycle",
+        "Evidence and interpretation": "evidence-and-interpretation"
+      }
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "path": "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
       "meta": {
@@ -2614,7 +2659,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-12-08",
+        "updated": "2026-12-11",
         "tags": [
           "fde"
         ]
@@ -3299,7 +3344,7 @@
         "type": "playbook",
         "collection": "fde",
         "created": "2026-10-05",
-        "updated": "2026-11-17",
+        "updated": "2026-12-11",
         "tags": [
           "fde"
         ],
@@ -3307,6 +3352,7 @@
         "practice_status": "proposed",
         "purpose": "Review a deployed capability or proposed product improvement",
         "sources": [
+          "[[Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle]]",
           "[[Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks]]",
           "[[Articles/2026-09-21 - Pablo Bermejo - Turning intelligence into lasting value]]",
           "[[Articles/2026-09-12 - Vinoo Ganesh - The rise of the forward deployed engineer]]",
@@ -3860,7 +3906,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-12-08",
+        "updated": "2026-12-11",
         "tags": [
           "fde",
           "fde/discovery",
@@ -5777,6 +5823,20 @@
       "source_blob": "2e0c90739d9c45dd15568ef6e436423701e15b93",
       "sha256": "58e4d7012746fba0818859939d3764eab4605a59ceec36823fd2d9a6179a5809"
     },
+    "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md": {
+      "dependencies": {
+        "Playbooks/Evaluate outcomes and reuse": [
+          "Playbooks/Evaluate outcomes and reuse.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ]
+      },
+      "source_blob": "b4d87b0f4e186fa6f689626871d730e7dfff9ac3",
+      "sha256": "7263ee4d50b9f7d602df85ddb0b6964f715c92f3d772f822e3e2c3584e731446"
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
         "Attachments/atlassian-fde-playbook-c9cd5956a217.pdf": [
@@ -6368,7 +6428,7 @@
     },
     "Bases/Playbooks.md": {
       "dependencies": {
-        "base:Bases/Playbooks.base": "05ea6e10460f7b20a5123b04325d500c6b5e4587e044fafff0f060a198702a57",
+        "base:Bases/Playbooks.base": "d33b7c12c3e2b17a6f530031082a2db5e0098e8e446b098d3309e692a9f554bf",
         "Playbooks/Build and review safely.md": [
           "Playbooks/Build and review safely.md",
           ""
@@ -6391,6 +6451,10 @@
         ],
         "Playbooks/Evaluate outcomes and reuse.md": [
           "Playbooks/Evaluate outcomes and reuse.md",
+          ""
+        ],
+        "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle": [
+          "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
           ""
         ],
         "Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks": [
@@ -6491,7 +6555,7 @@
         ]
       },
       "source_blob": "68cc8706522ff3e1ad8660172d56d7053ee8b215",
-      "sha256": "eba71ed3f086911f1db0187872e8401c2d1c00d50b18acfe9da4358e27ebb18a"
+      "sha256": "83c62b515076bfa3233644300352c466e86f1df9cd2ddb9d8463f8296194be54"
     },
     "Bases/Resources.md": {
       "dependencies": {
@@ -6566,7 +6630,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "a0ccfefcf4da093b55b835f44d4969ea0a1e9cf4723d450e532f35cacbf6b90c",
+        "base:Bases/Sources.base": "9fb481d9905151204bc24c466b61502fac421885981c9d564f954c2c4a242cb8",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -6803,6 +6867,10 @@
           "People/Jack Gaul.md",
           ""
         ],
+        "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md": [
+          "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
+          ""
+        ],
         "Articles/undated - Atlassian - Forward deployed engineering playbook.md": [
           "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
           ""
@@ -6837,7 +6905,7 @@
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "758c3abc9eeb7d1fac86212340e5bbf6401c5b471abe0ade2671c2eb9a9ea3f3"
+      "sha256": "c22355b279e5c187e1d6dcde5fda0c16254b65cd5635037bd820f3dbaa4cde97"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -6975,6 +7043,10 @@
           "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md",
           ""
         ],
+        "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle": [
+          "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
+          ""
+        ],
         "Playbooks/Scope an engagement": [
           "Playbooks/Scope an engagement.md",
           ""
@@ -7104,8 +7176,8 @@
           ""
         ]
       },
-      "source_blob": "69b2be391f03e734edf2a6a3bdce1e33ae37c8c8",
-      "sha256": "489b1d9e47c4b93014b25222ad2ab78063fe2a9493ea70d314fc13a15932a214"
+      "source_blob": "d44c7449aa267a9a06935faa54ff0e9e38072d81",
+      "sha256": "00b0f053a61870d35b349fbc8198fb6ee30d780e1c256c35d0ef82b223418be6"
     },
     "Operating models.md": {
       "dependencies": {
@@ -7739,6 +7811,10 @@
           "Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks.md",
           ""
         ],
+        "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle": [
+          "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
+          ""
+        ],
         "FDE#What good looks like": [
           "FDE.md",
           "what-good-looks-like"
@@ -7764,8 +7840,8 @@
           ""
         ]
       },
-      "source_blob": "1d7be755bd27ebf7dbfd8e775ee355176e1406cc",
-      "sha256": "2206d8100df48fa47a5fa756bee1fac9a52cf66c46878ebaae8b5f9ebccc6377"
+      "source_blob": "df617a3aeec617f1efec20357e47346a16ab2866",
+      "sha256": "1837c50c7a797ed2cb08332ab8144fa6857c49e69693163bc764b682ec410812"
     },
     "Playbooks/Prove a handover.md": {
       "dependencies": {
@@ -8297,6 +8373,10 @@
     },
     "Themes/Field discovery and execution.md": {
       "dependencies": {
+        "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle": [
+          "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
+          ""
+        ],
         "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval": [
           "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
           ""
@@ -8430,8 +8510,8 @@
           ""
         ]
       },
-      "source_blob": "ab0cd49eac060b6d1615bf364a84efbd887dd144",
-      "sha256": "54813317a83bcae2ad216ee891de3efd584ab7104614b1e7a6de5967ca1a9863"
+      "source_blob": "4f0403a48cb1ca02715ec98292ccdd263ca99496",
+      "sha256": "c1c1a96f79f7d0d0d1480d967420cc9d19e813553674f8e5665bfa920667d022"
     },
     "Themes/Ownership and sustainable delivery.md": {
       "dependencies": {
