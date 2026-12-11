@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   publish:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       pages: ${{ steps.hosting.outputs.enabled }}
     steps:
@@ -25,10 +25,12 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
-      - name: Install publication dependencies
+      - name: Install Python publication dependencies
+        shell: bash
         run: |
-          python -m pip install -r Skills/publish/requirements.txt
-          python -m playwright install --with-deps --only-shell chromium
+          python -m pip install -r Skills/publish/requirements.txt 2>&1 | sed 's/^ERROR: /::error::/'
+      - name: Install the Chromium renderer
+        run: python -m playwright install --only-shell chromium
       - name: Test incremental export
         run: python -m unittest discover -s Skills/tests -v
       - name: Prepare published branch and cache
