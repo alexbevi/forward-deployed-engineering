@@ -1,6 +1,6 @@
 {
-  "fingerprint": "c820970d885f74f48e5d90e3f9985835135fd01409ff1b5a128e5ca73cad7932",
-  "source_commit": "355f604de0527ee3f34aa42d776b617a8b49f31c",
+  "fingerprint": "1142397752630e43252d7f3fc5c13e907bce7412d95767e77531d67d1011d4dd",
+  "source_commit": "277ef0e2fa12a53d3403a1d233b227e13178be08",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -8068,8 +8068,8 @@
         "markdown:Resources.md": "Resources.md",
         "markdown:AGENTS.md": "AGENTS.md"
       },
-      "source_blob": "4ee9745d42e104f674e933f07cc59b2649f3d4d2",
-      "sha256": "9d1904cb8e4fbd7b027e351e12d12db5ced8e1fbd4c8989ee6e4dd2fc7bf3770"
+      "source_blob": "611cdca838f289353c45eda3b2f1375a44ccb2c7",
+      "sha256": "caec6c12faa48324362c47570bd46acb3250ec41c5e6d90cf93e494c89a60aa8"
     },
     "Resources.md": {
       "dependencies": {
