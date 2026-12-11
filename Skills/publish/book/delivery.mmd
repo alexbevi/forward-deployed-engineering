@@ -1,0 +1,13 @@
+flowchart TD
+    A[Agree on a baseline] --> B[Build a bounded change]
+    B --> C(Do the checks pass?)
+    C -- No --> D[Fix or narrow scope]
+    D --> B
+    C -- Yes --> E[Rehearse deployment and handover]
+    E --> F(Can the team run it?)
+    F -- No --> G[Fix handover gaps]
+    G --> E
+    F -- Yes --> H[Transfer ownership and review outcomes]
+    classDef decision fill:#fbf3db,stroke:#887040
+    class C,F decision
+    style H fill:#d7eee6,stroke:#137566

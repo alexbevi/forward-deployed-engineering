@@ -11,8 +11,10 @@ from urllib.parse import quote, urlsplit
 
 import yaml
 from check_book import check_site
+from editions import render_editions
 from export import CACHE, destination
 from markdown import MARKDOWN_LINK, map_prose
+from reading import backlinks, catalogue, incoming_links
 
 CONFIG = Path(__file__).with_name("book")
 EXCLUDED = {
@@ -102,9 +104,11 @@ def summary(parts, pages, records):
         "",
         "[Start here](intro.md)",
         "",
+        "[Reading paths](paths.md)",
+        "",
         "[Reading the evidence](evidence.md)",
     ]
-    seen = {"intro.md", "evidence.md"}
+    seen = {"intro.md", "paths.md", "evidence.md"}
 
     def entry(path, title, depth):
         if path not in pages or path in seen:
@@ -158,18 +162,32 @@ def build(published, work, mdbook):
     records = cache["records"]
     src = work / "src"
     src.mkdir(parents=True)
-    for name in ("book.toml", "field-guide.css", "tables.js"):
+    for name in ("book.toml", "field-guide.css", "tables.js", "catalogue.js"):
         shutil.copyfile(CONFIG / name, work / name)
-    for name in ("intro.md", "evidence.md"):
+    for name in ("intro.md", "evidence.md", "paths.md"):
         shutil.copyfile(CONFIG / name, src / name)
     pages = {
         "intro.md",
+        "paths.md",
+        "sources.md",
         "evidence.md",
         "PUBLICATION.md",
         "inventories.md",
         "documents.md",
     }
     shutil.copyfile(published / "PUBLICATION.md", src / "PUBLICATION.md")
+    (src / "sources.md").write_text(catalogue(records, book_path), encoding="utf8")
+    incoming = incoming_links(cache["outputs"], records)
+    diagrams = {
+        "Operating models.md": (
+            "models",
+            "A field outcome can lead to product maintenance, customer operation, or both. Agree who accepts each responsibility.",
+        ),
+        "Playbooks.md": (
+            "delivery",
+            "A proposed delivery sequence. Revisit scope after failed acceptance checks and repeat the handover when the receiving team encounters a gap.",
+        ),
+    }
     documents, tables = [], []
     for path in sorted(cache["outputs"]):
         if path in EXCLUDED:
@@ -190,9 +208,20 @@ def build(published, work, mdbook):
             tables.append((path, label(path, records)))
         if path.startswith("Attachments/"):
             documents.append((path, label(path, records)))
-        body = chapter(
-            source.read_text(encoding="utf8"), records.get(path, {}).get("meta", {})
-        )
+        body = source.read_text(encoding="utf8")
+        if path in diagrams:
+            key, description = diagrams[path]
+            lead, rest = body.split("\n\n", 1)
+            body = f"{lead}\n\n![{description}](diagrams/{key}.png)\n\n*{description}*\n\n{rest}"
+        if path == "Catalogue.md":
+            body = body.replace(
+                "# Catalogue\n",
+                "# Catalogue\n\n[Explore and filter all sources](sources.md)\n",
+                1,
+            )
+        body = chapter(body, records.get(path, {}).get("meta", {}))
+        related = backlinks(path, incoming[path], records, label)
+        body += map_prose(related, lambda part: MARKDOWN_LINK.sub(local_link, part))
         target.write_text(body, encoding="utf8")
     (src / "inventories.md").write_text(
         directory("Comparison tables", tables), encoding="utf8"
@@ -201,9 +230,11 @@ def build(published, work, mdbook):
         directory("Primary documents", documents), encoding="utf8"
     )
     parts = yaml.safe_load((CONFIG / "structure.yml").read_text(encoding="utf8"))
-    (src / "SUMMARY.md").write_text(summary(parts, pages, records), encoding="utf8")
+    toc = summary(parts, pages, records)
+    (src / "SUMMARY.md").write_text(toc, encoding="utf8")
     subprocess.run([mdbook, "build", str(work)], check=True)
     site = work / "book"
+    render_editions(site, toc, CONFIG, cache["source_commit"])
     check_site(site, {book_path(path) for path in pages})
     (site / ".nojekyll").touch()
     print(f"Verified {len(pages)} chapters from {cache['source_commit']} in {site}")

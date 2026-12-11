@@ -31,6 +31,23 @@
 .cover-label { color: var(--links); border-top: 3px solid; padding-top: 1.4rem; margin-top: 4rem; }
 .cover-label + h1 { margin-top: .35em !important; }
 .cover-label + h1 + p { font: 2.15rem/1.52 Georgia, serif; }
+.guide-links { display: flex; flex-wrap: wrap; gap: 1rem 2rem; padding-block: 1.3rem; border-block: 1px solid var(--table-border-color); }
+.guide-links a { font-size: 1.45rem; font-weight: 600; }
+.content main .checkbox-label > img { display: block; max-height: 72rem; margin: 0 auto; }
+.source-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr)); gap: 1.4rem; margin: 2rem 0; }
+.source-filters label { display: grid; gap: .4rem; min-width: 0; font-size: 1.4rem; font-weight: 600; }
+.source-filters input, .source-filters select, .source-filters button {
+    color: var(--fg); background: var(--bg); border: 1px solid var(--icons-hover);
+    padding: .8rem; font: inherit; min-width: 0; width: 100%; border-radius: .4rem;
+}
+.source-filters button { align-self: end; font-weight: 600; cursor: pointer; background: var(--sidebar-bg); }
+.source-filters output { grid-column: 1 / -1; color: var(--links); font-weight: 600; }
+#source-browser article { border-top: 1px solid var(--table-border-color); padding: 1.6rem 0; }
+#source-browser h3 { margin: 0; font-size: 1.9rem; }
+#source-browser p { margin: .45em 0; }
+#source-browser .byline, #source-browser small { font-size: 1.4rem; }
+#source-browser .byline { font-weight: 600; }
+.content main details.backlinks { margin-top: -2rem; }
 .chapter .part-title { margin-top: 1.6em; }
 .content main details { margin: 3rem 0; border-top: 1px solid var(--table-border-color); }
 .content main summary { cursor: pointer; font-weight: 600; padding-block: 1rem; }

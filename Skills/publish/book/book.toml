@@ -7,7 +7,7 @@ create-missing = false
 
 [output.html]
 additional-css = ["field-guide.css"]
-additional-js = ["tables.js"]
+additional-js = ["tables.js", "catalogue.js"]
 no-section-label = true
 sidebar-header-nav = true
 admonitions = true
@@ -24,6 +24,7 @@ heading-split-level = 3
 
 [output.html.search.chapter]
 "Bases" = { enable = false }
+"sources.md" = { enable = false }
 
 [output.html.playground]
 runnable = false

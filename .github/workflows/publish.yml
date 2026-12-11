@@ -25,8 +25,10 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
-      - name: Install exporter dependency
-        run: python -m pip install PyYAML==6.0.3
+      - name: Install publication dependencies
+        run: |
+          python -m pip install -r Skills/publish/requirements.txt
+          python -m playwright install --with-deps --only-shell chromium
       - name: Test incremental export
         run: python -m unittest discover -s Skills/tests -v
       - name: Prepare published branch and cache
@@ -53,10 +55,19 @@ jobs:
           tar -xzf mdbook.tar.gz mdbook
       - name: Build and validate the field guide
         run: |
+          curl --fail --location --retry 3 -o "$RUNNER_TEMP/mermaid.min.js" https://cdn.jsdelivr.net/npm/mermaid@11.12.2/dist/mermaid.min.js
           python Skills/publish/book.py --published "$RUNNER_TEMP/published" --work "$RUNNER_TEMP/guide" --mdbook "$RUNNER_TEMP/mdbook"
           node --check "$RUNNER_TEMP"/guide/book/toc-*.js
           node --check "$RUNNER_TEMP"/guide/book/searchindex-*.js
           node --check Skills/publish/book/tables.js
+          node --check Skills/publish/book/catalogue.js
+      - name: Validate the EPUB with EPUBCheck
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --location --retry 3 -o epubcheck.zip https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
+          echo "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c  epubcheck.zip" | sha256sum --check
+          unzip -q epubcheck.zip
+          java -jar epubcheck-5.4.0/epubcheck.jar guide/book/field-guide.epub
       - name: Upload verified site
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
