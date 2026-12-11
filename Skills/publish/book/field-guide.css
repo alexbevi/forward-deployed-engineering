@@ -50,9 +50,11 @@
 .content main td:first-child { min-width: 20rem; }
 .content main details td:first-child { min-width: 13rem; }
 .content main td:has(a[href*="Articles/"]) { min-width: 24rem; }
-.content main .catalogue-table td { min-width: 16rem; }
-.content main .catalogue-table td:first-child { min-width: 25rem; }
-.content main .catalogue-table td[data-label="Contribution"] { min-width: 32rem; }
+@media (min-width: 701px) {
+    .content main .catalogue-table td { min-width: 16rem; }
+    .content main .catalogue-table td:first-child { min-width: 25rem; }
+    .content main .catalogue-table td[data-label="Contribution"] { min-width: 32rem; }
+}
 @media (max-width: 700px) {
     .content main h2 { font-size: 2.35rem; }
     .content main details td:first-child { min-width: 9rem; }
