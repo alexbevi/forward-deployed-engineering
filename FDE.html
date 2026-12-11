@@ -1,0 +1,328 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>The role and its practice - Forward Deployed Engineering — A Field Guide</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="field-guide-5c7f0bf1.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-227874bc.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-d7fd21d1.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Forward Deployed Engineering — A Field Guide</h1>
+
+                    <div class="right-buttons">
+                        <a href="https://github.com/alexbevi/forward-deployed-engineering" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="forward-deployed-engineering"><a class="header" href="#forward-deployed-engineering">Forward deployed engineering</a></h1>
+<p>This guide examines what good FDE work looks like, how to execute it, and how peers can improve their technical and professional practice. It develops a working position from the catalogue, with links to detailed models and proposed procedures.</p>
+<h2 id="current-understanding-of-the-role"><a class="header" href="#current-understanding-of-the-role">Current understanding of the role</a></h2>
+<p>Customer proximity connects engineering decisions to the conditions in which software must work. The contested question is what the engagement must leave behind. A <a href="Operating%20models/Product-oriented%20FDE.html">product-oriented function</a> aims for shared product improvement; <a href="Operating%20models/Customer-owned%20delivery.html">customer-owned delivery</a> aims for a system the receiving team can operate and change. Those outcomes can coexist, but the sources do not agree that both define every FDE role. <a href="Operating%20models/Atlassian%20co-engineering.html">Atlassian co-engineering</a> explicitly combines them as stated engagement aims, without independently proving their attainment. <a href="Articles/2026-10-06%20-%20Jove%20Zhong%20-%20Building%20a%20world-class%20FDE%20team.html">Cresta’s account</a> supplies one concrete product-oriented mechanism: place FDE in engineering, let field engineers contribute through the product code path, and deploy on a shared platform. That is an organisational choice, not a universal reporting-line requirement, and the account does not establish customer handover.</p>
+<p><a href="Articles/2026-12-06%20-%20Lenny%20Rachitsky%20-%20Jack%20Gaul%20on%20deployment%20at%20Serval.html">Serval’s account</a> shows where product decisions sit in an engineering-led deployment team. Deployment strategists lead customer discovery, deployed engineers can ship bounded fixes, and the core pod takes changes that alter the system it owns. The founders retain product direction.</p>
+<p>Other accounts describe <a href="Operating%20models/Outcome-scoped%20missions.html">outcome-scoped missions</a> or <a href="Operating%20models/Partner%20production%20delivery.html">partner delivery capabilities</a>. These describe different aspects of the work, so they are comparison lenses rather than mutually exclusive job categories. A capability credential does not define an engagement’s ownership or business success.</p>
+<p><a href="Articles/2026-10-22%20-%20Colin%20Jarvis%20-%20What%20FDE%20means%20at%20OpenAI.html">OpenAI’s account</a> adds a separate feedback route from customer evaluations into model Research. This requires access and an agreed mandate; it is not an authority implied by the FDE title.</p>
+<p>The role can also be framed around an internal business function. <a href="Articles/2026-10-16%20-%20Forte%20Group%20-%20FDEs%20in%20AI-shaped%20organizations.html">Forte’s account</a> compares internal, partner and hybrid staffing. Our synthesis treats staffing source as separate from engagement mandate and ownership. The title alone does not establish shared-product contribution or receiving-team independence, and the account’s reported workflow gain does not isolate an effect of the role.</p>
+<p>Before relying on a title, establish the mandate, decision authority, operational ownership, success measures, and relationship to the product team. <a href="Articles/2026-11-09%20-%20Joe%20O%E2%80%99Meara%20and%20Gabor%20Soter%20-%20Running%20FDE%20at%20Encord.html">Encord’s account</a> makes one boundary explicit: selected customer missions can relax core product constraints while the pod owns its technical debt.</p>
+<p>One proposed field adaptation of <a href="Staff%20Engineer.html#choose-where-attention-can-matter">Lopez’s debt review</a> is to record the affected workflow, any observed friction and a review trigger when accepting a product exception. When a committed customer or product change reaches that boundary, review the debt with its owner. Decide whether to fund a bounded repair, keep the exception with the field team, or bring it to the product team for an ownership decision.</p>
+<p>Definitions can differ even within one firm, as <a href="Articles/2026-10-16%20-%20McKinsey%20-%20What%20is%20a%20forward-deployed%20engineer.html">McKinsey’s interviewees</a> illustrate. Treat outcome responsibility, decision authority, IP ownership, and billing as separate agreements. <a href="Articles/undated%20-%20Kusum%20Motiani%20-%20What%20133%20companies%20reveal%20about%20FDE.html">GoodFirms’ survey</a> reports varied structures and pricing, qualifying its own simplified FDE comparison. Responsibility should be bounded by the decisions an engineer can make and the dependencies others control. <a href="Operating%20models.html">Operating models</a> makes those differences explicit.</p>
+<h2 id="what-good-looks-like"><a class="header" href="#what-good-looks-like">What good looks like</a></h2>
+<p>Our proposed rubric asks for observable evidence. It is not a validated scoring system.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Area</th><th>Evidence to look for</th></tr>
+</thead>
+<tbody>
+<tr><td>Problem framing</td><td>A named user, concrete task, baseline, and agreed success condition.</td></tr>
+<tr><td>Technical judgment</td><td>A design whose alternatives, limits, and failure modes are understood.</td></tr>
+<tr><td>Delivery</td><td>A usable result with appropriate validation and an accountable owner.</td></tr>
+<tr><td>Sustainable ownership</td><td>A receiving team able to operate and change the solution, with understood support dependencies.</td></tr>
+<tr><td>Professional practice</td><td>Clear decision rights, accurate commitments, and explicit uncertainty.</td></tr>
+<tr><td>Peer contribution</td><td>Reviewable artifacts and reasoning another engineer can apply.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Keep agent correctness, workflow improvement, and reuse evidence separate. A system can pass evaluations without improving work, and a useful customer implementation can remain bespoke. <a href="Playbooks/Evaluate%20outcomes%20and%20reuse.html">Evaluate outcomes and reuse</a> develops this distinction from <a href="Articles/2026-09-21%20-%20Pablo%20Bermejo%20-%20Turning%20intelligence%20into%20lasting%20value.html">Bermejo’s proposed feedback model</a>. For FDE reuse decisions, we propose adapting <a href="Staff%20Engineer.html#shape-the-problem-before-scaling-the-solution">George’s internal library account</a> by comparing reuse benefits with continuing maintenance costs. Adoption inside one organisation does not establish transfer across customers.</p>
+<p>Agent-assisted discovery needs review for omissions and unresolved decisions. <a href="Articles/2026-11-02%20-%20Marianne%20Menglin%20Liu%20et%20al%20-%20FDE%20agent%20requirement%20discovery%20and%20delivery.html">One text-to-SQL case study</a> motivates this proposed check.</p>
+<p><a href="Articles/2026-10-13%20-%20Dominik%20Metzger%20-%20Industry%20AI%20and%20measurable%20value.html">SAP’s account</a> illustrates why reported customer benefit, future capability, and claimed product reuse need separate evidence.</p>
+<p><a href="Articles/2026-09-24%20-%20Jeremy%20Canale%20-%20The%20Last%20Human%20Gate.html">Canale’s synthetic governance study</a> adds another separation: acceptance of a bounded task, dependable execution of its whole route, and reduction in total human work are different claims. High automated coverage does not establish labor reduction when exceptions, verification, correction, and recurring support retain substantial effort.</p>
+<h2 id="executing-more-effectively"><a class="header" href="#executing-more-effectively">Executing more effectively</a></h2>
+<p>For agent delivery, <a href="Articles/2026-12-07%20-%20Abby%20Sticha%20-%20Anthropic%20agent%20delivery%20lifecycle.html">Anthropic’s account</a> reinforces treating evaluation results and operational readiness as separate release evidence; its reported process has no comparative outcome data.</p>
+<p>Choose a procedure for the decision in front of you:</p>
+<ul>
+<li><a href="Playbooks/Scope%20an%20engagement.html">Scope an engagement</a> establishes the task, decision owners, access, acceptance, and transition expectations.</li>
+<li><a href="Playbooks/Build%20and%20review%20safely.html">Build and review safely</a> addresses unfamiliar codebases, contribution standards, validation, and integration evidence.</li>
+<li><a href="Playbooks/Evaluate%20outcomes%20and%20reuse.html">Evaluate outcomes and reuse</a> tests behaviour, business benefit, and potential shared capabilities separately.</li>
+<li><a href="Playbooks/Prove%20a%20handover.html">Prove a handover</a> checks whether the receiving team can recover and change the system.</li>
+<li><a href="Playbooks/Rehearse%20a%20deployment%20from%20delivered%20artifacts.html">Rehearse a deployment from delivered artifacts</a> tests the delivery package in an agreed disposable environment.</li>
+<li><a href="Playbooks/Stage%20agent%20autonomy.html">Stage agent autonomy</a> makes permissions, action boundaries, and review conditions explicit.</li>
+</ul>
+<p><a href="Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.html">Atlassian’s PDF</a> adds sustained adoption and workflow economics to delivery review. Measure cost alongside the work displaced, and treat launch activity as distinct from enduring usefulness.</p>
+<p><a href="Articles/2026-10-06%20-%20CTERA%20-%20Forward%20deployed%20engineering%20for%20enterprise%20AI.html">CTERA’s launch model</a> adds a useful first-to-next-use-case sequence: ground the work in the actual environment, prove one bounded use case in production, test repeatability across another workflow, and transfer ownership. <a href="Operating%20models/Ground-prove-expand-transfer%20delivery.html">Ground-prove-expand-transfer delivery</a> treats this as a candidate model rather than a universal lifecycle. Its strongest proposed exit test is whether the receiving team can add the next use case without relying on the vendor’s private context; the announcement provides no completed-engagement evidence that this has occurred.</p>
+<p><a href="Articles/2026-10-06%20-%20Jove%20Zhong%20-%20Building%20a%20world-class%20FDE%20team.html">Cresta</a> adds a different execution pattern: concentrate short customer visits around discovery and acceptance, use remote time for building and evaluation, and continue measurement in live operation. It also recommends presenting alternatives with explicit effort and payoff, including a smaller change or no change. <a href="Playbooks/Scope%20an%20engagement.html">Scope an engagement</a> adapts that option menu. Cresta’s one-to-three-month delivery range and claimed acceleration across deployments are company-reported, not comparative evidence for a general schedule.</p>
+<p>For governed automation, define what is actually transferring before selecting an agent architecture. <a href="Approaches/Contract-based%20governed%20task%20transfer.html">Contract-based governed task transfer</a> names the input population, evidence, output, policy, authority, exceptions, and stopping criteria, then tests task acceptance and route reliability separately from human-work reduction. The supporting experiment is synthetic; this is a candidate engineering method with no local outcome evidence.</p>
+<p>For technical methods, browse <a href="Approaches.html">Approaches</a>. Research findings can suggest an exercise without establishing its effectiveness in a customer engagement.</p>
+<p>These are proposed adaptations of the sources. No local results are recorded yet. Use the engagement’s risks and constraints to choose the appropriate depth, and record what helped or failed.</p>
+<p>A handover need not remove every external dependency. <a href="Articles/2026-09-21%20-%20Pablo%20Bermejo%20-%20Turning%20intelligence%20into%20lasting%20value.html">Bermejo</a> distinguishes supportable arrangements from reliance on one engineer’s memory. <a href="Articles/2026-09-29%20-%20Gartner%20-%20Vendor%20FDE%20abandonment%20forecast.html">Gartner’s release</a> motivates attention to independence, but its abandonment figures remain forecasts.</p>
+<h2 id="developing-strong-fde-peers"><a class="header" href="#developing-strong-fde-peers">Developing strong FDE peers</a></h2>
+<p>Develop engineering judgment, domain understanding, and the ability to work with customer decision-makers together. Review how a colleague framed the problem, selected evidence, communicated uncertainty, and left work another person can maintain. Cresta assesses candidates with production scenarios about agent mistakes and unsuitable feature requests. Using incident and decision scenarios in peer practice is a plausible adaptation for exercising trade-off reasoning and difficult communication, but the source reports a selection method rather than a demonstrated learning outcome.</p>
+<p><a href="Articles/2020-09-04%20-%20Will%20Larson%20-%20Work%20on%20what%20matters.html">Larson’s Staff-level work-selection guide</a> distinguishes consequential work from easy tasks, visible activity, and large changes based on an imported diagnosis. <a href="Staff%20Engineer.html#choose-where-attention-can-matter">Staff Engineer</a> keeps the broader argument. Applied to FDE, the useful question is whether field context, technical judgment, or cross-team relationships make this a bottleneck the engineer can uniquely unblock; customer visibility and urgency are not evidence of value by themselves. This is a transfer from non-FDE practitioner guidance and remains bounded by engagement scope, decision rights, and sustainable ownership.</p>
+<p>Larson’s <a href="Articles/2020-11-28%20-%20Will%20Larson%20-%20What%20do%20Staff%20engineers%20actually%20do.html">broader Staff duties guide</a> adds a cross-boundary responsibility: inject engineering context into unusual, consequential decisions while it can still change the outcome. For a Staff-level FDE, this can mean making production, integration, support, and product consequences visible during customer, roadmap, or commercial decisions. The engineer represents broader engineering interests rather than one account and does not acquire product or commercial authority by being in the room. <a href="Staff%20Engineer.html#carry-engineering-context-across-boundaries">Staff Engineer</a> retains the non-FDE argument and its limits.</p>
+<p>For a Staff-level FDE, delivery is only part of the expected leverage. <a href="Articles/2026-08-26%20-%20Anna%20Selway%20-%20Staff%20engineers%20shift%20from%20solving%20problems%20to%20shaping%20systems.html">Selway’s Staff engineering account</a> suggests looking beneath the presented problem, treating alignment as part of system design, and spreading a method rather than preserving dependence on its author. Applied to FDE, this means testing whether a field request is a symptom of a workflow or platform issue and making the reasoning usable by customer and product peers. This is a transfer from a non-FDE practitioner essay, not evidence that every engagement warrants a larger redesign.</p>
+<p><a href="Articles/2026-08-18%20-%20James%20Socol%20-%20Staff%20engineers%20must%20rebuild%20team%20culture.html">Socol</a> adds a narrower warning: AI-enabled independent delivery may reduce the collaboration through which teams share context and reinforce norms. Staff-level FDE practice can deliberately preserve shared goals, review, and visible decision reasoning across customer and internal teams. The proposed cultural practices have not been evaluated in FDE settings, so use them as experiments rather than requirements. <a href="Staff%20Engineer.html">Staff Engineer</a> keeps the broader Staff-level synthesis separate.</p>
+<p>The <a href="Articles/2026-10-01%20-%20Karthik%20Sonti%20et%20al%20-%20FDE%20pathways%20for%20AWS%20partners.html">AWS announcement</a> offers a technical assessment example; <a href="Articles/2026-03-24%20-%20Doug%20McClure%20-%20How%20FDE%20was%20born%20at%20PagerDuty.html">PagerDuty</a> supplies product-team onboarding practices; <a href="Articles/2026-03-18%20-%20Carlos%20Becker%20-%20FDE%20evolution%20at%20HappyRobot.html">HappyRobot</a> emphasises domain depth. These inputs do not yet establish a complete development pathway.</p>
+<p>A proposed exercise is to use a real engagement artifact for peer review, select one gap, practise it with a colleague, and examine the next artifact for improvement. We need more evidence about progression, peer coaching, and whether these exercises improve delivery. See <a href="Themes/Technical%20and%20professional%20development.html">Technical and professional development</a>.</p>
+<h2 id="how-the-function-evolves"><a class="header" href="#how-the-function-evolves">How the function evolves</a></h2>
+<p>Company accounts describe different changes. <a href="Articles/2026-03-24%20-%20Doug%20McClure%20-%20How%20FDE%20was%20born%20at%20PagerDuty.html">PagerDuty</a> describes moving bespoke services toward product contributions and engineering alignment. <a href="Articles/2026-03-18%20-%20Carlos%20Becker%20-%20FDE%20evolution%20at%20HappyRobot.html">HappyRobot</a> describes embedded missions and expects better tooling to enable deeper domain and product work. <a href="Articles/2026-10-28%20-%20Kevin%20Shatzkamer%20-%20Evolution%20of%20forward-deployed%20engineering.html">Microsoft’s Shatzkamer</a> argues for multidisciplinary delivery teams that retain product feedback and transfer customer operating capability. These accounts do not establish a universal sequence or prove that faster execution produces strategic value.</p>
+<p>Compare changes in responsibilities, staffing and capabilities rather than publication dates alone. <a href="Articles/2026-11-05%20-%20Mat%20Kupczyk%20-%20Three%20roles%20in%20one%20engineer.html">Brival</a> combines several roles in one lead while retaining developers, specialists and QA. The catalogue contains practitioner arguments, overlapping engagement accounts, announcements, and forecasts. Four APEG pages share an author and examples; they are one related body of evidence, not four independent confirmations. <a href="Catalogue.html">Catalogue</a> exposes provenance for further reading.</p>
+<h2 id="questions-to-investigate"><a class="header" href="#questions-to-investigate">Questions to investigate</a></h2>
+<ul>
+<li>When should a field solution become a shared product capability, configuration, or deliberate temporary fix?</li>
+<li>Which outcomes can an individual FDE own, and which require a product or customer decision?</li>
+<li>What demonstrates that a receiving team can evolve the system?</li>
+<li>How does strong junior, senior, and staff-level FDE practice differ?</li>
+<li>Which learning exercises improve technical judgment and customer collaboration?</li>
+</ul>
+<h2 id="reading-map"><a class="header" href="#reading-map">Reading map</a></h2>
+<p>Browse <a href="Catalogue.html">Catalogue</a>, compare <a href="Operating%20models.html">Operating models</a>, or use <a href="Playbooks.html">Playbooks</a>. <a href="Staff%20Engineer.html">Staff Engineer</a> develops the parallel Staff-level synthesis. <a href="People.html">People</a> maps documented contributors and <a href="Resources.html">Resources</a> records tools and learning leads without treating mentions as endorsements.</p>
+<p>The reading themes are <a href="Themes/Role%20and%20product%20feedback.html">Role and product feedback</a>, <a href="Themes/Field%20discovery%20and%20execution.html">Field discovery and execution</a>, <a href="Themes/Ownership%20and%20sustainable%20delivery.html">Ownership and sustainable delivery</a>, <a href="Themes/Technical%20and%20professional%20development.html">Technical and professional development</a>, and <a href="Themes/Staff%20engineering%20and%20influence.html">Staff engineering and influence</a>.</p>
+<h2 id="sources"><a class="header" href="#sources">Sources</a></h2>
+<p>The view below is generated from article frontmatter. Theme notes retain curated relevance descriptions.</p>
+<p><a href="Bases/Sources.html">Sources</a></p>
+<details>
+<summary>Record details</summary>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Property</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>type</td><td>synthesis</td></tr>
+<tr><td>collection</td><td>fde</td></tr>
+<tr><td>status</td><td>evolving</td></tr>
+<tr><td>created</td><td>2026-10-05</td></tr>
+<tr><td>updated</td><td>2026-12-11</td></tr>
+<tr><td>tags</td><td>fde</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="evidence.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="Themes/Role and product feedback.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="evidence.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="Themes/Role and product feedback.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-09f2665d.js"></script>
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="tables-1900080d.js"></script>
+
+
+
+    </div>
+    </body>
+</html>
