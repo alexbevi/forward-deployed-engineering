@@ -1,6 +1,6 @@
 {
   "fingerprint": "c820970d885f74f48e5d90e3f9985835135fd01409ff1b5a128e5ca73cad7932",
-  "source_commit": "c62dbd8014df59de9246457b900286469901113a",
+  "source_commit": "355f604de0527ee3f34aa42d776b617a8b49f31c",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -24,7 +24,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-11-23",
+        "updated": "2026-12-11",
         "tags": [
           "agentic-development"
         ]
@@ -2356,6 +2356,48 @@
         "Connections": "connections"
       }
     },
+    "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md": {
+      "path": "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-development",
+        "title": "The bitter lesson for agent memory",
+        "author": [
+          "Arjun Kumar"
+        ],
+        "site": "Hatchery",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "canonical_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "publication_date": "2026-12-02",
+        "publication_date_basis": "Displayed date and article metadata",
+        "accessed": "2026-12-11",
+        "created": "2026-12-11",
+        "updated": "2026-12-11",
+        "status": "reviewed",
+        "source_kind": "technical-blog",
+        "evidence_family": "hatchery-agent-memory-2026",
+        "evidence_basis": [
+          "reported-experiment",
+          "practitioner-argument"
+        ],
+        "contribution": "Query-time retrieval as a memory evaluation baseline",
+        "tags": [
+          "agentic-development",
+          "agentic-development/memory",
+          "agentic-development/verification"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ],
+        "approaches": [
+          "[[Approaches/Evaluate procedural agent memory]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "The bitter lesson for agent memory": "the-bitter-lesson-for-agent-memory"
+      }
+    },
     "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md": {
       "path": "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
       "meta": {
@@ -3865,7 +3907,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-11-23",
+        "updated": "2026-12-11",
         "tags": [
           "agentic-development",
           "agentic-development/verification",
@@ -4367,6 +4409,10 @@
           "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
           ""
         ],
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
         "Themes/Agent harnesses and verification": [
           "Themes/Agent harnesses and verification.md",
           ""
@@ -4404,8 +4450,8 @@
           ""
         ]
       },
-      "source_blob": "7068f8b306c8231f8b7cdb65e836d1108562bbf2",
-      "sha256": "219ad32e16618ea8e79d84b4531a2e052ab27e5f196148e82b55be778277b20c"
+      "source_blob": "1ce217fbe54caab9840363da746817459ea2d02d",
+      "sha256": "3f797b4e351ee0efb63550cc066a037e2ce5937aefed6bdd97a4e32690f52890"
     },
     "Approaches.md": {
       "dependencies": {
@@ -5797,6 +5843,20 @@
       "source_blob": "8744c388e95af3a67145297d20d9a9c6af782898",
       "sha256": "d5bab8410644dc20051c6606139c14509d4750d4e01b9bb56d0700fecf0048ea"
     },
+    "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md": {
+      "dependencies": {
+        "Approaches/Evaluate procedural agent memory": [
+          "Approaches/Evaluate procedural agent memory.md",
+          ""
+        ],
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "5f46cc021cd08a8d63559ed6cf657abff6ff53e4",
+      "sha256": "283a53332c7a1b74a8dc691cca7caef4e89617ff6d7bfb8e5417e0fc82727475"
+    },
     "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md": {
       "dependencies": {
         "Themes/Role and product feedback": [
@@ -6092,7 +6152,7 @@
     },
     "Bases/Agentic sources.md": {
       "dependencies": {
-        "base:Bases/Agentic sources.base": "1303a246b252c18153767d9b0268f97cf02768f797924c8a471103a3c028d5e9",
+        "base:Bases/Agentic sources.base": "6ff236a94e62937dc4267dd886a435ab63698bc0e37ddb676219ff38645ea927",
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
@@ -6124,10 +6184,14 @@
         "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md": [
           "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
           ""
+        ],
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
         ]
       },
       "source_blob": "b3f4258665d082ff63547b2867ca16fab98a4bf0",
-      "sha256": "4d1623b899efb4c1cf092af204782b6ba7a4f03a702985733de47b6ccdb01f62"
+      "sha256": "804e1d3a663b1267d9c03d46df12dd50a5b7e0907d4b9fbb1ada8601431ace64"
     },
     "Bases/Approaches.md": {
       "dependencies": {
@@ -8305,6 +8369,10 @@
     },
     "Themes/Agent harnesses and verification.md": {
       "dependencies": {
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
         "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
           "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
           ""
@@ -8350,8 +8418,8 @@
           ""
         ]
       },
-      "source_blob": "e7f953ba297c0518caee78ae9b02ee64ddc4fc27",
-      "sha256": "bbd1236b12391dd25092a67369e98e883373eedcd5d18bcd4fa12daa4cc1de22"
+      "source_blob": "de18cf4f35f3ab947b6aa3007b0bb6050df13e4f",
+      "sha256": "bed1422a387c9292a1d74fc4a8f3eddd909da1da6ee86fdc1ea3d3a2f5a35b44"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

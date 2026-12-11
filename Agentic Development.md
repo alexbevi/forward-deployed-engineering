@@ -20,6 +20,8 @@ For agent-assisted optimisation, [Goedecke](Articles/2026-10-23%20-%20Sean%20Goe
 
 Procedural memory needs an evaluation for the model and workflow receiving it. [Jayaram et al.](Articles/2026-11-19%20-%20K%20R%20Jayaram%20et%20al%20-%20How%20much%20should%20an%20agent%20remember.md) report gains for different guideline sets across models and a regression from a frequently derived rule. Keep the evidence behind each rule and compare full and selective delivery on the same agent setup before changing the default.
 
+[Kumar](Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md) motivates including raw-log retrieval when evaluating memory. This complements guideline-selection experiments; neither source establishes a universal memory policy.
+
 ## Reading and evidence
 
 Start with [Agent harnesses and verification](Themes/Agent%20harnesses%20and%20verification.md) and [Agent-assisted performance engineering](Themes/Agent-assisted%20performance%20engineering.md). Browse the independent source inventory below; additional themes should follow the material rather than a predetermined taxonomy.
@@ -52,5 +54,5 @@ No local experiments have been recorded for this collection yet. [Catalogue](Cat
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-11-23 |
+| updated | 2026-12-11 |
 | tags | agentic-development |
