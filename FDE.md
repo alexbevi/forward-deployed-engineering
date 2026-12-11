@@ -3,7 +3,7 @@ type: synthesis
 collection: fde
 status: evolving
 created: 2026-10-05
-updated: 2026-12-08
+updated: 2026-12-11
 tags:
   - fde
 ---
@@ -52,6 +52,8 @@ Agent-assisted discovery needs review for omissions and unresolved decisions. [[
 [[Articles/2026-09-24 - Jeremy Canale - The Last Human Gate|Canale's synthetic governance study]] adds another separation: acceptance of a bounded task, dependable execution of its whole route, and reduction in total human work are different claims. High automated coverage does not establish labor reduction when exceptions, verification, correction, and recurring support retain substantial effort.
 
 ## Executing more effectively
+
+For agent delivery, [[Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle|Anthropic's account]] reinforces treating evaluation results and operational readiness as separate release evidence; its reported process has no comparative outcome data.
 
 Choose a procedure for the decision in front of you:
 

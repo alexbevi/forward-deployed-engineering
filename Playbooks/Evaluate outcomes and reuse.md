@@ -2,13 +2,14 @@
 type: playbook
 collection: fde
 created: 2026-10-05
-updated: 2026-11-17
+updated: 2026-12-11
 tags:
   - fde
 status: draft
 practice_status: proposed
 purpose: Review a deployed capability or proposed product improvement
 sources:
+  - "[[Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle]]"
   - "[[Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks]]"
   - "[[Articles/2026-09-21 - Pablo Bermejo - Turning intelligence into lasting value]]"
   - "[[Articles/2026-09-12 - Vinoo Ganesh - The rise of the forward deployed engineer]]"
@@ -48,6 +49,8 @@ The [[Articles/undated - Atlassian - Forward deployed engineering playbook|Atlas
 The proposed cost check adapts [[Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks|George's internal library account]].
 
 ## Artifact to leave
+
+For agent launches, a proposed adaptation of [[Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle|Anthropic's process]] adds held-out evaluation and shadow-operation evidence to the release record, alongside an operational owner and actionable rollback criteria. This extension remains untested locally.
 
 A review with separate behaviour results, operational results, reuse evidence, proposed changes, and decision owners. Include the measurement period and conditions.
 
