@@ -1,6 +1,6 @@
 {
   "fingerprint": "1142397752630e43252d7f3fc5c13e907bce7412d95767e77531d67d1011d4dd",
-  "source_commit": "277ef0e2fa12a53d3403a1d233b227e13178be08",
+  "source_commit": "13243a3bbaac028d26627a9b3c7f403a2ba435f5",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2356,6 +2356,49 @@
         "Connections": "connections"
       }
     },
+    "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md": {
+      "path": "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md",
+      "meta": {
+        "type": "article",
+        "collection": "fde",
+        "title": "How Roboflow's Forward Deployed Engineers Get Vision AI from Pilot to Production",
+        "author": [
+          "Jamie Dalsimer"
+        ],
+        "site": "Roboflow",
+        "url": "https://roboflow.com/blog/forward-deployed-engineers",
+        "canonical_url": "https://roboflow.com/blog/forward-deployed-engineers",
+        "publication_date": "2026-11-30",
+        "publication_date_basis": "Visible byline and article published_time metadata",
+        "source_updated": "2026-12-02",
+        "source_updated_basis": "article modified_time metadata",
+        "accessed": "2026-12-13",
+        "created": "2026-12-13",
+        "updated": "2026-12-13",
+        "status": "reviewed",
+        "source_kind": "company-blog",
+        "evidence_family": "roboflow-vision-fde-program-2026",
+        "evidence_basis": [
+          "vendor-announcement",
+          "reported-experience"
+        ],
+        "contribution": "Industrial deployment dependencies and conditional transition",
+        "tags": [
+          "fde",
+          "fde/execution",
+          "fde/ownership"
+        ],
+        "themes": [
+          "[[Themes/Field discovery and execution]]"
+        ],
+        "models": [
+          "[[Operating models/Customer-owned delivery]]"
+        ]
+      },
+      "headings": {
+        "Roboflow FDE pilot to production": "roboflow-fde-pilot-to-production"
+      }
+    },
     "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md": {
       "path": "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
       "meta": {
@@ -2701,7 +2744,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-12-11",
+        "updated": "2026-12-13",
         "tags": [
           "fde"
         ]
@@ -2767,7 +2810,7 @@
         "type": "operating-model",
         "collection": "fde",
         "created": "2026-10-05",
-        "updated": "2026-11-05",
+        "updated": "2026-12-13",
         "tags": [
           "fde"
         ],
@@ -2778,6 +2821,7 @@
         "ownership": "Customer retains decision authority and receives operational ownership",
         "success_measure": "Working system and demonstrated ability to sustain changes",
         "sources": [
+          "[[Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production]]",
           "[[Articles/2026-10-20 - Milos Mandic - The Move-Out Clause]]",
           "[[Articles/2026-10-28 - Kevin Shatzkamer - Evolution of forward-deployed engineering]]",
           "[[Articles/2026-10-20 - Arushi Jain - Implementation to adoption handoff]]",
@@ -3948,7 +3992,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-12-11",
+        "updated": "2026-12-13",
         "tags": [
           "fde",
           "fde/discovery",
@@ -5843,6 +5887,20 @@
       "source_blob": "8744c388e95af3a67145297d20d9a9c6af782898",
       "sha256": "d5bab8410644dc20051c6606139c14509d4750d4e01b9bb56d0700fecf0048ea"
     },
+    "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md": {
+      "dependencies": {
+        "Operating models/Customer-owned delivery": [
+          "Operating models/Customer-owned delivery.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ]
+      },
+      "source_blob": "3cd9e34e4d6d7108fbffaf41727802d2ebf89c79",
+      "sha256": "54796ee9b77184de5e6989b28cc4129756831644c5361939956712eb6b41aea2"
+    },
     "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md": {
       "dependencies": {
         "Approaches/Evaluate procedural agent memory": [
@@ -6230,7 +6288,7 @@
     },
     "Bases/Operating models.md": {
       "dependencies": {
-        "base:Bases/Operating models.base": "cf1758ac2a6096c3f76d4073067bcbd26944521037c8e6aae59f0663950bf8ec",
+        "base:Bases/Operating models.base": "6b766d1213d7e080c306e524ca0f6c9726490ac578c22ab244c48d2bf4ad3d2b",
         "Operating models/Atlassian co-engineering.md": [
           "Operating models/Atlassian co-engineering.md",
           ""
@@ -6241,6 +6299,10 @@
         ],
         "Operating models/Customer-owned delivery.md": [
           "Operating models/Customer-owned delivery.md",
+          ""
+        ],
+        "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production": [
+          "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md",
           ""
         ],
         "Articles/2026-10-20 - Milos Mandic - The Move-Out Clause": [
@@ -6337,7 +6399,7 @@
         ]
       },
       "source_blob": "cbaf2207d36514483d6477bcd762aac50083ef5b",
-      "sha256": "fe6194e43ec468f0bb83f817ec455fa6cd70bb0c94361e6c9218e479cca58147"
+      "sha256": "262fb9eb7aae0449791354865070b9f5574988019ba743b09ca27fecb377a59a"
     },
     "Bases/People.md": {
       "dependencies": {
@@ -6694,7 +6756,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "9fb481d9905151204bc24c466b61502fac421885981c9d564f954c2c4a242cb8",
+        "base:Bases/Sources.base": "d02afc91084df6427d2a216ecde85ce2ae989099b01f325c2e6ea62f4df8bfa8",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -6923,6 +6985,10 @@
           "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
           ""
         ],
+        "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md": [
+          "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md",
+          ""
+        ],
         "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md": [
           "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
           ""
@@ -6969,7 +7035,7 @@
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "c22355b279e5c187e1d6dcde5fda0c16254b65cd5635037bd820f3dbaa4cde97"
+      "sha256": "4a6fe496fc868b9f61bbe06e8c87c9d82d41924a8f7f71077c4cd3011c2526bd"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -7111,6 +7177,10 @@
           "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
           ""
         ],
+        "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production": [
+          "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md",
+          ""
+        ],
         "Playbooks/Scope an engagement": [
           "Playbooks/Scope an engagement.md",
           ""
@@ -7240,8 +7310,8 @@
           ""
         ]
       },
-      "source_blob": "d44c7449aa267a9a06935faa54ff0e9e38072d81",
-      "sha256": "00b0f053a61870d35b349fbc8198fb6ee30d780e1c256c35d0ef82b223418be6"
+      "source_blob": "f3b532124ad1521cea6bf82842b96648a1725c24",
+      "sha256": "e747a66d8a8de32c33b5bf3a94a5bbfd73b798cfb853a2a3f2a24ba1a80c8c50"
     },
     "Operating models.md": {
       "dependencies": {
@@ -7341,6 +7411,10 @@
           "Articles/2026-10-20 - Milos Mandic - The Move-Out Clause.md",
           ""
         ],
+        "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production": [
+          "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md",
+          ""
+        ],
         "Articles/2026-10-20 - Arushi Jain - Implementation to adoption handoff": [
           "Articles/2026-10-20 - Arushi Jain - Implementation to adoption handoff.md",
           ""
@@ -7362,8 +7436,8 @@
           ""
         ]
       },
-      "source_blob": "aa943772a83277e49b17b6bb72ec1df74cfc7166",
-      "sha256": "0e8074a144f3282154e8d311bb4827470f39917676c12ee30767046dfeebb648"
+      "source_blob": "c749ef70227e59a6b02331aea12cece6fb338176",
+      "sha256": "a343cf65930e93de1d659c24045669f8563180c962a2d44e0dda062ffb63693a"
     },
     "Operating models/Ground-prove-expand-transfer delivery.md": {
       "dependencies": {
@@ -8441,6 +8515,10 @@
     },
     "Themes/Field discovery and execution.md": {
       "dependencies": {
+        "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production": [
+          "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md",
+          ""
+        ],
         "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle": [
           "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
           ""
@@ -8578,8 +8656,8 @@
           ""
         ]
       },
-      "source_blob": "4f0403a48cb1ca02715ec98292ccdd263ca99496",
-      "sha256": "c1c1a96f79f7d0d0d1480d967420cc9d19e813553674f8e5665bfa920667d022"
+      "source_blob": "fe3cc1d7b823890652c7c12fb3c04cf6c15f2b00",
+      "sha256": "b018722ad52e4023633b463e6635a4755363e2dfd23d1a6e89c6fa3ac4ced321"
     },
     "Themes/Ownership and sustainable delivery.md": {
       "dependencies": {

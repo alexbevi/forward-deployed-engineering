@@ -4,6 +4,7 @@ How do FDEs understand a customer's problem and deliver a solution that works in
 
 ## Catalogue
 
+- [Dalsimer, Roboflow, 2026](../Articles/2026-11-30%20-%20Jamie%20Dalsimer%20-%20Roboflow%20FDE%20pilot%20to%20production.md). Industrial access dependencies and operational acceptance.
 - [Sticha, Anthropic, 2026](../Articles/2026-12-07%20-%20Abby%20Sticha%20-%20Anthropic%20agent%20delivery%20lifecycle.md). Evaluation and operational readiness gates.
 - [Gaul, Serval interview, 2026](../Articles/2026-12-06%20-%20Lenny%20Rachitsky%20-%20Jack%20Gaul%20on%20deployment%20at%20Serval.md). Sandbox pilots, customer-led demos and escalation to the owner of a core system.
 - [Lopez, 2026](../Articles/2026-11-22%20-%20Mike%20Lopez%20-%20Prioritising%20technical%20debt%20in%20a%20business-critical%20PHP%20app.md). A PHP maintenance guide with a proposed application to debt from field exceptions.
@@ -53,5 +54,5 @@ Use [Scope an engagement](../Playbooks/Scope%20an%20engagement.md), [Build and r
 | collection | fde |
 | status | evolving |
 | created | 2026-10-05 |
-| updated | 2026-12-11 |
+| updated | 2026-12-13 |
 | tags | fde; fde/discovery; fde/execution |

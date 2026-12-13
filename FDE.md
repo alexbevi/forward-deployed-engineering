@@ -45,6 +45,8 @@ Agent-assisted discovery needs review for omissions and unresolved decisions. [O
 
 For agent delivery, [Anthropic's account](Articles/2026-12-07%20-%20Abby%20Sticha%20-%20Anthropic%20agent%20delivery%20lifecycle.md) reinforces treating evaluation results and operational readiness as separate release evidence; its reported process has no comparative outcome data.
 
+For industrial vision, [Roboflow's account](Articles/2026-11-30%20-%20Jamie%20Dalsimer%20-%20Roboflow%20FDE%20pilot%20to%20production.md) reinforces checking physical access and the downstream action path when scoping delivery. Its schedule is a conditional vendor target.
+
 Choose a procedure for the decision in front of you:
 
 - [Scope an engagement](Playbooks/Scope%20an%20engagement.md) establishes the task, decision owners, access, acceptance, and transition expectations.
@@ -118,5 +120,5 @@ The view below is generated from article frontmatter. Theme notes retain curated
 | collection | fde |
 | status | evolving |
 | created | 2026-10-05 |
-| updated | 2026-12-11 |
+| updated | 2026-12-13 |
 | tags | fde |
