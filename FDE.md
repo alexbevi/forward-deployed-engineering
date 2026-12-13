@@ -3,7 +3,7 @@ type: synthesis
 collection: fde
 status: evolving
 created: 2026-10-05
-updated: 2026-12-11
+updated: 2026-12-13
 tags:
   - fde
 ---
@@ -54,6 +54,8 @@ Agent-assisted discovery needs review for omissions and unresolved decisions. [[
 ## Executing more effectively
 
 For agent delivery, [[Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle|Anthropic's account]] reinforces treating evaluation results and operational readiness as separate release evidence; its reported process has no comparative outcome data.
+
+For industrial vision, [[Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production|Roboflow's account]] reinforces checking physical access and the downstream action path when scoping delivery. Its schedule is a conditional vendor target.
 
 Choose a procedure for the decision in front of you:
 
