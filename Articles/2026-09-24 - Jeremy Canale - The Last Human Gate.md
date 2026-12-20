@@ -1,15 +1,13 @@
 ---
 type: article
-collection: fde
+collection: agentic-development
 status: reviewed
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-12-19
 tags:
-- fde
-- fde/research
-- fde/agentic-ai
-- fde/governance
-- fde/evaluation
+- agentic-development
+- agentic-development/governance
+- agentic-development/evaluation
 title: 'The Last Human Gate: Forward Deployed Engineering for Governance Automation'
 author:
 - Jeremy Canale
@@ -36,6 +34,7 @@ evidence_basis:
 - author-hypothesis
 contribution: Separates accepted task execution, whole-route reliability, and net human-work substitution while specifying a governed task-transfer contract
 themes:
+- '[[Themes/Agent harnesses and verification]]'
 - '[[Themes/Field discovery and execution]]'
 - '[[Themes/Technical and professional development]]'
 approaches:

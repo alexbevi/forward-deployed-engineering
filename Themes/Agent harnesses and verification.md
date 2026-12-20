@@ -3,7 +3,7 @@ type: theme
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-12-11
+updated: 2026-12-19
 tags:
   - agentic-development
   - agentic-development/verification
@@ -21,6 +21,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 - [[Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents|Yao et al., AWS/Airbnb, 2026]]. Evaluation cost versus production usage.
 - [[Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark|Medisetty et al., Uber, 2026]]. Local PR-derived tasks, isolated replay, gated grading, and cost/quality uncertainty.
 - [[Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents|Burnos et al., Netflix, 2026]]. Layered sandboxing, fleet observability, and reported policy-rollout tradeoffs.
+- [[Articles/2026-09-23 - Weihang Ding et al - FDE-Bench|Ding et al., 2026]]. Fresh deployment replay checks whether submitted artifacts reproduce a working system.
+- [[Articles/2026-09-24 - Jeremy Canale - The Last Human Gate|Canale, 2026]]. Synthetic evaluation of bounded review contracts, including evidence requirements, authority, and failure across a sequence of reviews.
 - [[Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost|Jain, 2026]]. Reported harness comparison; feedback cadence remains a research question.
 
 - [[Articles/2026-10-12 - Robert Kimani - Your engineering strategy has a new failure mode|Kimani]]. Practitioner argument connecting verification capacity to investment reassessment.
@@ -28,6 +30,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 - [[Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering|Rensin, 2026]]. Context-rich drafting and fresh-context review; [[Resources/Elephant-Goldfish Model|companion tooling]] shares the same provenance.
 
 ## Connections
+
+Two proposed FDE applications reuse these sources: [[Playbooks/Rehearse a deployment from delivered artifacts|deployment rehearsal]] and [[Playbooks/Stage agent autonomy|staged agent autonomy]]. Both depend on local acceptance criteria and remain untested here.
 
 [[Articles/2026-10-12 - Robert Kimani - Your engineering strategy has a new failure mode|Kimani's article]] also has a qualified application in [[Staff Engineer#Carry engineering context across boundaries]]; it remains a single domain evidence record.
 

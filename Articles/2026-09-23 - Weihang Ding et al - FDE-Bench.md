@@ -1,13 +1,13 @@
 ---
 type: article
-collection: fde
+collection: agentic-development
 status: reviewed
 created: '2026-10-06'
-updated: '2026-10-06'
+updated: '2026-12-19'
 tags:
-- fde
-- fde/research
-- fde/deployment
+- agentic-development
+- agentic-development/evaluation
+- agentic-development/deployment
 title: 'FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration'
 author:
 - Weihang Ding
@@ -35,6 +35,7 @@ evidence_basis:
 - reported-experiment
 contribution: Provides a candidate method for evaluating deployment reproducibility
 themes:
+- '[[Themes/Agent harnesses and verification]]'
 - '[[Themes/Field discovery and execution]]'
 - '[[Themes/Technical and professional development]]'
 approaches:
