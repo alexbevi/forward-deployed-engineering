@@ -7,6 +7,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 - [Kumar, Hatchery, 2026](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md). Raw-log retrieval baseline; vendor-reported evidence.
 - [Jayaram et al., 2026](../Articles/2026-11-19%20-%20K%20R%20Jayaram%20et%20al%20-%20How%20much%20should%20an%20agent%20remember.md). Guideline selection, provenance and regressions in trace-derived memory. See [Evaluate procedural agent memory](../Approaches/Evaluate%20procedural%20agent%20memory.md) and [altk-evolve](../Resources/altk-evolve.md).
 - [Yao et al., AWS/Airbnb, 2026](../Articles/2026-11-18%20-%20Alan%20Yao%20et%20al%20-%20Cost%20per%20task%20for%20coding%20agents.md). Evaluation cost versus production usage.
+- [Medisetty et al., Uber, 2026](../Articles/2026-12-16%20-%20Uday%20Kiran%20Medisetty%20et%20al%20-%20Uber%20SWE%20Benchmark.md). Local PR-derived tasks, isolated replay, gated grading, and cost/quality uncertainty.
+- [Burnos et al., Netflix, 2026](../Articles/2026-12-17%20-%20Alex%20Burnos%20et%20al%20-%20Isolating%20observing%20and%20controlling%20AI%20agents.md). Layered sandboxing, fleet observability, and reported policy-rollout tradeoffs.
 - [Jain, 2026](../Articles/2026-10-13%20-%20Naresh%20Jain%20-%20Are%20Harnesses%20Worth%20the%20Cost.md). Reported harness comparison; feedback cadence remains a research question.
 
 - [Kimani](../Articles/2026-10-12%20-%20Robert%20Kimani%20-%20Your%20engineering%20strategy%20has%20a%20new%20failure%20mode.md). Practitioner argument connecting verification capacity to investment reassessment.

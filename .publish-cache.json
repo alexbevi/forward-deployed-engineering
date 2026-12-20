@@ -1,6 +1,6 @@
 {
   "fingerprint": "1142397752630e43252d7f3fc5c13e907bce7412d95767e77531d67d1011d4dd",
-  "source_commit": "13243a3bbaac028d26627a9b3c7f403a2ba435f5",
+  "source_commit": "5d66725443811f786984c1f0f126fe61e9421fc6",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2541,6 +2541,101 @@
       "headings": {
         "Anthropic agent delivery lifecycle": "anthropic-agent-delivery-lifecycle",
         "Evidence and interpretation": "evidence-and-interpretation"
+      }
+    },
+    "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md": {
+      "path": "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md",
+      "meta": {
+        "type": "article",
+        "title": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+        "author": [
+          "Uday Kiran Medisetty",
+          "Johannes Gehrke",
+          "Qiushen Wang",
+          "Peng Liu",
+          "Zheng Tang",
+          "Daniel Yao"
+        ],
+        "author_type": "individual",
+        "site": "Uber Engineering",
+        "url": "https://www.uber.com/au/en/blog/uber-swe-benchmark",
+        "canonical_url": "https://www.uber.com/au/en/blog/uber-swe-benchmark/",
+        "publication_date": "2026-12-16",
+        "publication_date_basis": "Visible article date",
+        "accessed": "2026-12-19",
+        "created": "2026-12-19",
+        "updated": "2026-12-19",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "tags": [
+          "agentic-development",
+          "agentic-development/evaluation",
+          "agentic-development/coding-agents"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ],
+        "collection": "agentic-development",
+        "evidence_family": "uber-swe-benchmark",
+        "evidence_basis": [
+          "vendor-reported-results",
+          "reported-method"
+        ],
+        "contribution": "Describes a benchmark built from merged pull requests, with sandbox replay, correctness and scope gates, quality review, confidence intervals, and cost-per-task comparisons.",
+        "people": [],
+        "approaches": [],
+        "resources": []
+      },
+      "headings": {
+        "Uber SWE Benchmark": "uber-swe-benchmark",
+        "Summary": "summary"
+      }
+    },
+    "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md": {
+      "path": "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md",
+      "meta": {
+        "type": "article",
+        "title": "Isolating, observing and controlling AI agents",
+        "author": [
+          "Alex Burnos",
+          "Ian Haken",
+          "Josh Leder",
+          "Justice Cassel",
+          "Scott Behrens"
+        ],
+        "author_type": "individual",
+        "site": "Netflix Technology Blog",
+        "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+        "canonical_url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+        "publication_date": null,
+        "publication_date_basis": "Medium page showed relative publication time; exact date not verified",
+        "accessed": "2026-12-19",
+        "created": "2026-12-19",
+        "updated": "2026-12-19",
+        "status": "reviewed",
+        "source_kind": "company-engineering-blog",
+        "tags": [
+          "agentic-development",
+          "agentic-development/security",
+          "agentic-development/operations"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ],
+        "collection": "agentic-development",
+        "evidence_family": "netflix-agent-sandbox",
+        "evidence_basis": [
+          "reported-experience",
+          "reported-implementation"
+        ],
+        "contribution": "Reports a harness-agnostic, layered agent sandbox and a rollout that shifted policy ownership toward a central platform after team-managed approvals created friction and weak controls.",
+        "people": [],
+        "approaches": [],
+        "resources": []
+      },
+      "headings": {
+        "Isolating, observing and controlling AI agents": "isolating-observing-and-controlling-ai-agents",
+        "Summary": "summary"
       }
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
@@ -5955,6 +6050,26 @@
       "source_blob": "b4d87b0f4e186fa6f689626871d730e7dfff9ac3",
       "sha256": "7263ee4d50b9f7d602df85ddb0b6964f715c92f3d772f822e3e2c3584e731446"
     },
+    "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md": {
+      "dependencies": {
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "61ebf3e094f01158441344ef534479983b2138c9",
+      "sha256": "12f976840988db7f3d5b1543baccddbe6a716e109a9e9459bc46671cf444eda7"
+    },
+    "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md": {
+      "dependencies": {
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "d8ea859b472d3d48a344d9ba35b1904f2041e259",
+      "sha256": "f5d2d3c53f560cdde2555ba13a6dfcc8fea9b9a281db8b5f19a73a43ea0f4e35"
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
         "Attachments/atlassian-fde-playbook-c9cd5956a217.pdf": [
@@ -6210,7 +6325,7 @@
     },
     "Bases/Agentic sources.md": {
       "dependencies": {
-        "base:Bases/Agentic sources.base": "6ff236a94e62937dc4267dd886a435ab63698bc0e37ddb676219ff38645ea927",
+        "base:Bases/Agentic sources.base": "335a6da69655490e1646fe38fb7ce9de931109d99e6d5cc30a2699388764ab4d",
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
@@ -6246,10 +6361,18 @@
         "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md": [
           "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
           ""
+        ],
+        "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md": [
+          "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md",
+          ""
+        ],
+        "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md": [
+          "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md",
+          ""
         ]
       },
       "source_blob": "b3f4258665d082ff63547b2867ca16fab98a4bf0",
-      "sha256": "804e1d3a663b1267d9c03d46df12dd50a5b7e0907d4b9fbb1ada8601431ace64"
+      "sha256": "9d9012bdd2bd5475fd9924649f327482bdae92541bf5e7a72529ad725d3e3b18"
     },
     "Bases/Approaches.md": {
       "dependencies": {
@@ -8463,6 +8586,14 @@
           "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents.md",
           ""
         ],
+        "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark": [
+          "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md",
+          ""
+        ],
+        "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents": [
+          "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md",
+          ""
+        ],
         "Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost": [
           "Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost.md",
           ""
@@ -8492,8 +8623,8 @@
           ""
         ]
       },
-      "source_blob": "de18cf4f35f3ab947b6aa3007b0bb6050df13e4f",
-      "sha256": "bed1422a387c9292a1d74fc4a8f3eddd909da1da6ee86fdc1ea3d3a2f5a35b44"
+      "source_blob": "226517a2fc6d300b9abe63d3a911322e2687ff0c",
+      "sha256": "14a87c43601128f7e1cbf24019c1e901bb86c0b3dfc986920a987746f44fa96c"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
