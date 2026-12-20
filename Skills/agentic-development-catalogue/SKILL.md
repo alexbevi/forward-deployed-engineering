@@ -5,7 +5,7 @@ description: Catalogue sources, research and tools about agentic software develo
 
 # Develop the agentic development knowledge base
 
-Use this workflow for coding agents, harnesses, context and memory, agent architectures, evaluations, verification, reliability, security boundaries, developer workflows and their economics. The goal is subject-matter depth in agentic development, independent of a particular engineering role.
+Use this workflow for agentic engineering: the engineering practice and systems used to build, integrate, secure, evaluate, operate and improve agent-enabled software and software-development workflows. This includes coding agents, harnesses, context and memory, runtime and platform architecture, identity and permissions, observability, evaluations, verification, reliability, rollout and adoption, developer workflows and their economics. The goal is subject-matter depth independent of a particular engineering role.
 
 Work in the folder containing `Agentic Development.md` and `AGENTS.md`. Read the synthesis, relevant theme notes and [references/schema.md](references/schema.md). Source ingestion authorises its article or resource record, justified technical notes, navigation and evidence-led synthesis updates. Follow the repository's validation, conventional commit and push workflow.
 
@@ -14,6 +14,8 @@ Work in the folder containing `Agentic Development.md` and `AGENTS.md`. Read the
 Inspect the supplied primary material rather than search snippets. Verify the actual author, publisher, supplied URL, declared canonical URL and source dates. Keep retrieval and note dates separate. Search all collections for matching URLs, identifiers and titles before creating a note. Refresh or reference an existing source rather than duplicating it across roles; preserve annotations and explain a deliberate reclassification.
 
 Use `collection: agentic-development` for new domain records. Reuse the shared `Articles/`, `Themes/`, `Approaches/`, `Playbooks/`, `People/`, `Resources/` and `Attachments/` folders. Scope generated inventories to this collection. Do not move older records merely because their topic overlaps. `Operating models/` describes engagement responsibility and is normally irrelevant to a technical method.
+
+Treat “agentic engineering” as a useful organizing lens within this existing collection, not as a new role synthesis or a claim that every source is about autonomous coding. Route material by the engineering problem it informs: agent construction and orchestration; development workflow and evaluation; runtime security and governance; production operation and observability; organizational adoption and economics. Reuse or add focused themes only when a recurring question warrants one. Keep source notes in one collection and do not duplicate evidence across themes. General AI/ML or product material belongs here only when it informs the engineering of agentic systems or workflows.
 
 For inaccessible material, catalogue only verified information with `status: partial` and explicit access limits. For papers, read methods, evaluation and limitations, record the reviewed version and review status, and distinguish reported experiments from independent reproduction. Prefer versioned arXiv HTML when available. Retain a supplied primary PDF with an attributed, page-numbered search index using the shared `Skills/fde-catalogue/scripts/index_pdf.py` helper when applicable; inspect the pages supporting substantive claims.
 
@@ -30,6 +32,8 @@ Treat an article, its companion docs, repository and vendor evaluation as shared
 ## Maintain separate syntheses
 
 Maintain `Agentic Development.md` around reusable mechanisms, tradeoffs, evidence limits and open questions. Catalogue every article in at least one theme from the same collection and link useful extracted notes back to the source. Keep the first source in a theme from becoming an unquestioned general rule.
+
+Over time, make the synthesis legible as agentic engineering by covering the lifecycle from task and authority boundaries through implementation, evaluation, deployment, observation and revision. Add material only where evidence supports it; do not turn the synthesis into a checklist or imply that reported vendor practice is a validated standard. Preserve disagreements and distinguish technical mechanisms from organizational conditions. Sources on internal coding-agent benchmarks (for example, Uber's PR-derived evaluation) and fleet security/controls (for example, Netflix's runtime isolation and policy rollout) can inform different lifecycle stages without being treated as corroboration of the same claim.
 
 Assess FDE and Staff relevance separately. A shared keyword, an author's seniority, or the fact that an FDE uses coding agents does not establish a role-specific conclusion. Cross-reference an existing role note only when the material informs a concrete task or decision. Explain the proposed application, assumptions and evidence limits near that link. Keep the domain source as the single evidence record; a role-specific adaptation does not become independent corroboration.
 
