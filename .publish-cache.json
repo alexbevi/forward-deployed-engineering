@@ -1,6 +1,6 @@
 {
   "fingerprint": "1142397752630e43252d7f3fc5c13e907bce7412d95767e77531d67d1011d4dd",
-  "source_commit": "5d66725443811f786984c1f0f126fe61e9421fc6",
+  "source_commit": "9c97d14e2d2cfb4fe2684683d5a11edcffb2345d",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -905,14 +905,14 @@
       "path": "Articles/2026-09-23 - Weihang Ding et al - FDE-Bench.md",
       "meta": {
         "type": "article",
-        "collection": "fde",
+        "collection": "agentic-development",
         "status": "reviewed",
         "created": "2026-10-06",
-        "updated": "2026-10-06",
+        "updated": "2026-12-19",
         "tags": [
-          "fde",
-          "fde/research",
-          "fde/deployment"
+          "agentic-development",
+          "agentic-development/evaluation",
+          "agentic-development/deployment"
         ],
         "title": "FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration",
         "author": [
@@ -942,6 +942,7 @@
         ],
         "contribution": "Provides a candidate method for evaluating deployment reproducibility",
         "themes": [
+          "[[Themes/Agent harnesses and verification]]",
           "[[Themes/Field discovery and execution]]",
           "[[Themes/Technical and professional development]]"
         ],
@@ -970,16 +971,14 @@
       "path": "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md",
       "meta": {
         "type": "article",
-        "collection": "fde",
+        "collection": "agentic-development",
         "status": "reviewed",
         "created": "2026-10-07",
-        "updated": "2026-10-07",
+        "updated": "2026-12-19",
         "tags": [
-          "fde",
-          "fde/research",
-          "fde/agentic-ai",
-          "fde/governance",
-          "fde/evaluation"
+          "agentic-development",
+          "agentic-development/governance",
+          "agentic-development/evaluation"
         ],
         "title": "The Last Human Gate: Forward Deployed Engineering for Governance Automation",
         "author": [
@@ -1009,6 +1008,7 @@
         ],
         "contribution": "Separates accepted task execution, whole-route reliability, and net human-work substitution while specifying a governed task-transfer contract",
         "themes": [
+          "[[Themes/Agent harnesses and verification]]",
           "[[Themes/Field discovery and execution]]",
           "[[Themes/Technical and professional development]]"
         ],
@@ -4046,7 +4046,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-12-11",
+        "updated": "2026-12-19",
         "tags": [
           "agentic-development",
           "agentic-development/verification",
@@ -5262,6 +5262,10 @@
           "Resources/FDE-Bench development repository.md",
           ""
         ],
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ],
         "Themes/Field discovery and execution": [
           "Themes/Field discovery and execution.md",
           ""
@@ -5271,8 +5275,8 @@
           ""
         ]
       },
-      "source_blob": "5d1fdc4edba86da8ce32a63dd1c48c6f549de3b1",
-      "sha256": "882af155c69ab0bea1e470b31dd0ea730a80461f2deff3d031630e1d8d3530a5"
+      "source_blob": "53ab0847463e990bc4fe5965d4783a25e2e4e99c",
+      "sha256": "b3609e114c9cb28c1a3795cfcb9479d31674cde8389abe582f7225b7bfba720f"
     },
     "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md": {
       "dependencies": {
@@ -5292,6 +5296,10 @@
           "Playbooks/Evaluate outcomes and reuse.md",
           ""
         ],
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ],
         "Themes/Field discovery and execution": [
           "Themes/Field discovery and execution.md",
           ""
@@ -5305,8 +5313,8 @@
           ""
         ]
       },
-      "source_blob": "26e9df8f4b2bcdae3dd0f9ce59890b9d72a868fd",
-      "sha256": "13fc7d4051faaa841c897fb4f9f1988bea190d8b1471fad6cb9dd3f32c0ee5e5"
+      "source_blob": "a21980e322013531da30f791397efb1141b95ded",
+      "sha256": "b0993b916803816eae42b2ddad3cfb12ed9dc7b70dfe3cf3f6c1dbf33cefb0da"
     },
     "Articles/2026-09-28 - Pavan Belagatti - How to become a forward deployed engineer.md": {
       "dependencies": {
@@ -6325,13 +6333,29 @@
     },
     "Bases/Agentic sources.md": {
       "dependencies": {
-        "base:Bases/Agentic sources.base": "335a6da69655490e1646fe38fb7ce9de931109d99e6d5cc30a2699388764ab4d",
+        "base:Bases/Agentic sources.base": "3e726215d400e1c7276855a096b47d9991d3d3766eb388528fd3a58b3dec2f75",
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
         ],
         "Themes/Agent harnesses and verification": [
           "Themes/Agent harnesses and verification.md",
+          ""
+        ],
+        "Articles/2026-09-23 - Weihang Ding et al - FDE-Bench.md": [
+          "Articles/2026-09-23 - Weihang Ding et al - FDE-Bench.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ],
+        "Themes/Technical and professional development": [
+          "Themes/Technical and professional development.md",
+          ""
+        ],
+        "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md": [
+          "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md",
           ""
         ],
         "Articles/2026-10-12 - Robert Kimani - Your engineering strategy has a new failure mode.md": [
@@ -6372,7 +6396,7 @@
         ]
       },
       "source_blob": "b3f4258665d082ff63547b2867ca16fab98a4bf0",
-      "sha256": "9d9012bdd2bd5475fd9924649f327482bdae92541bf5e7a72529ad725d3e3b18"
+      "sha256": "04f4a1e00d521d720bd65dd0c9f9b2caa9460f67778c77baf0b9d919ed22e2b5"
     },
     "Bases/Approaches.md": {
       "dependencies": {
@@ -6879,7 +6903,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "d02afc91084df6427d2a216ecde85ce2ae989099b01f325c2e6ea62f4df8bfa8",
+        "base:Bases/Sources.base": "c0401c27058d18614d249e98f24bec769fac3e991b1c73c8719ed3c89705a0b1",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -6978,26 +7002,6 @@
         ],
         "People/Pablo Bermejo": [
           "People/Pablo Bermejo.md",
-          ""
-        ],
-        "Articles/2026-09-23 - Weihang Ding et al - FDE-Bench.md": [
-          "Articles/2026-09-23 - Weihang Ding et al - FDE-Bench.md",
-          ""
-        ],
-        "Approaches/Deployment verification through fresh replay": [
-          "Approaches/Deployment verification through fresh replay.md",
-          ""
-        ],
-        "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md": [
-          "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md",
-          ""
-        ],
-        "People/Jeremy Canale": [
-          "People/Jeremy Canale.md",
-          ""
-        ],
-        "Approaches/Contract-based governed task transfer": [
-          "Approaches/Contract-based governed task transfer.md",
           ""
         ],
         "Articles/2026-09-28 - Pavan Belagatti - How to become a forward deployed engineer.md": [
@@ -7140,25 +7144,13 @@
           "Articles/undated - Kusum Motiani - What 133 companies reveal about FDE.md",
           ""
         ],
-        "Playbooks/Rehearse a deployment from delivered artifacts": [
-          "Playbooks/Rehearse a deployment from delivered artifacts.md",
-          ""
-        ],
-        "Playbooks/Stage agent autonomy": [
-          "Playbooks/Stage agent autonomy.md",
-          ""
-        ],
-        "Playbooks/Evaluate outcomes and reuse": [
-          "Playbooks/Evaluate outcomes and reuse.md",
-          ""
-        ],
         "Playbooks/Scope an engagement": [
           "Playbooks/Scope an engagement.md",
           ""
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "4a6fe496fc868b9f61bbe06e8c87c9d82d41924a8f7f71077c4cd3011c2526bd"
+      "sha256": "43a10a864db6539ef373da9914db4c76c9b83277f97cd0e6815a6da73f27b9d4"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -8594,6 +8586,14 @@
           "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md",
           ""
         ],
+        "Articles/2026-09-23 - Weihang Ding et al - FDE-Bench": [
+          "Articles/2026-09-23 - Weihang Ding et al - FDE-Bench.md",
+          ""
+        ],
+        "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate": [
+          "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md",
+          ""
+        ],
         "Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost": [
           "Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost.md",
           ""
@@ -8610,6 +8610,14 @@
           "Resources/Elephant-Goldfish Model.md",
           ""
         ],
+        "Playbooks/Rehearse a deployment from delivered artifacts": [
+          "Playbooks/Rehearse a deployment from delivered artifacts.md",
+          ""
+        ],
+        "Playbooks/Stage agent autonomy": [
+          "Playbooks/Stage agent autonomy.md",
+          ""
+        ],
         "Staff Engineer#Carry engineering context across boundaries": [
           "Staff Engineer.md",
           "carry-engineering-context-across-boundaries"
@@ -8623,8 +8631,8 @@
           ""
         ]
       },
-      "source_blob": "226517a2fc6d300b9abe63d3a911322e2687ff0c",
-      "sha256": "14a87c43601128f7e1cbf24019c1e901bb86c0b3dfc986920a987746f44fa96c"
+      "source_blob": "82b5ed6ee8fa7941b42cd412a71e98239d67bba5",
+      "sha256": "cf109ea5dcd12355ed6dbb6e41398b93f9f8e4aeb33dc35009001b71c926b2c5"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

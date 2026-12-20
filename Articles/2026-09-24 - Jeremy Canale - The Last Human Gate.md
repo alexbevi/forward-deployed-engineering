@@ -37,11 +37,11 @@ Use [Contract-based governed task transfer](../Approaches/Contract-based%20gover
 | Property | Value |
 | --- | --- |
 | type | article |
-| collection | fde |
+| collection | agentic-development |
 | status | reviewed |
 | created | 2026-10-07 |
-| updated | 2026-10-07 |
-| tags | fde; fde/research; fde/agentic-ai; fde/governance; fde/evaluation |
+| updated | 2026-12-19 |
+| tags | agentic-development; agentic-development/governance; agentic-development/evaluation |
 | title | The Last Human Gate: Forward Deployed Engineering for Governance Automation |
 | author | Jeremy Canale |
 | site | arXiv |
@@ -63,7 +63,7 @@ Use [Contract-based governed task transfer](../Approaches/Contract-based%20gover
 | evidence_family | arxiv-2609-29345 |
 | evidence_basis | synthetic-benchmark; formal-accounting-framework; author-hypothesis |
 | contribution | Separates accepted task execution, whole-route reliability, and net human-work substitution while specifying a governed task-transfer contract |
-| themes | [Field discovery and execution](../Themes/Field%20discovery%20and%20execution.md); [Technical and professional development](../Themes/Technical%20and%20professional%20development.md) |
+| themes | [Agent harnesses and verification](../Themes/Agent%20harnesses%20and%20verification.md); [Field discovery and execution](../Themes/Field%20discovery%20and%20execution.md); [Technical and professional development](../Themes/Technical%20and%20professional%20development.md) |
 | approaches | [Contract-based governed task transfer](../Approaches/Contract-based%20governed%20task%20transfer.md) |
 | playbooks | [Stage agent autonomy](../Playbooks/Stage%20agent%20autonomy.md); [Evaluate outcomes and reuse](../Playbooks/Evaluate%20outcomes%20and%20reuse.md) |
 | resources | [DGF-Bench repository](../Resources/DGF-Bench%20repository.md) |

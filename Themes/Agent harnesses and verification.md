@@ -9,6 +9,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 - [Yao et al., AWS/Airbnb, 2026](../Articles/2026-11-18%20-%20Alan%20Yao%20et%20al%20-%20Cost%20per%20task%20for%20coding%20agents.md). Evaluation cost versus production usage.
 - [Medisetty et al., Uber, 2026](../Articles/2026-12-16%20-%20Uday%20Kiran%20Medisetty%20et%20al%20-%20Uber%20SWE%20Benchmark.md). Local PR-derived tasks, isolated replay, gated grading, and cost/quality uncertainty.
 - [Burnos et al., Netflix, 2026](../Articles/2026-12-17%20-%20Alex%20Burnos%20et%20al%20-%20Isolating%20observing%20and%20controlling%20AI%20agents.md). Layered sandboxing, fleet observability, and reported policy-rollout tradeoffs.
+- [Ding et al., 2026](../Articles/2026-09-23%20-%20Weihang%20Ding%20et%20al%20-%20FDE-Bench.md). Fresh deployment replay checks whether submitted artifacts reproduce a working system.
+- [Canale, 2026](../Articles/2026-09-24%20-%20Jeremy%20Canale%20-%20The%20Last%20Human%20Gate.md). Synthetic evaluation of bounded review contracts, including evidence requirements, authority, and failure across a sequence of reviews.
 - [Jain, 2026](../Articles/2026-10-13%20-%20Naresh%20Jain%20-%20Are%20Harnesses%20Worth%20the%20Cost.md). Reported harness comparison; feedback cadence remains a research question.
 
 - [Kimani](../Articles/2026-10-12%20-%20Robert%20Kimani%20-%20Your%20engineering%20strategy%20has%20a%20new%20failure%20mode.md). Practitioner argument connecting verification capacity to investment reassessment.
@@ -16,6 +18,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 - [Rensin, 2026](../Articles/2026-04-27%20-%20Dave%20Rensin%20-%20Elephants%20Goldfish%20and%20software%20engineering.md). Context-rich drafting and fresh-context review; [companion tooling](../Resources/Elephant-Goldfish%20Model.md) shares the same provenance.
 
 ## Connections
+
+Two proposed FDE applications reuse these sources: [deployment rehearsal](../Playbooks/Rehearse%20a%20deployment%20from%20delivered%20artifacts.md) and [staged agent autonomy](../Playbooks/Stage%20agent%20autonomy.md). Both depend on local acceptance criteria and remain untested here.
 
 [Kimani's article](../Articles/2026-10-12%20-%20Robert%20Kimani%20-%20Your%20engineering%20strategy%20has%20a%20new%20failure%20mode.md) also has a qualified application in [Staff Engineer](../Staff%20Engineer.md#carry-engineering-context-across-boundaries); it remains a single domain evidence record.
 
@@ -38,5 +42,5 @@ Return to [Agentic Development](../Agentic%20Development.md).
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-11 |
+| updated | 2026-12-19 |
 | tags | agentic-development; agentic-development/verification; agentic-development/harnesses |

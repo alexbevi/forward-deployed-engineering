@@ -23,11 +23,11 @@ The reviewed arXiv version is v1; its benchmark revision is v1.1. These are sepa
 | Property | Value |
 | --- | --- |
 | type | article |
-| collection | fde |
+| collection | agentic-development |
 | status | reviewed |
 | created | 2026-10-06 |
-| updated | 2026-10-06 |
-| tags | fde; fde/research; fde/deployment |
+| updated | 2026-12-19 |
+| tags | agentic-development; agentic-development/evaluation; agentic-development/deployment |
 | title | FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration |
 | author | Weihang Ding; Junfei Zhan; Yueting Li; Qirong Guo |
 | site | arXiv |
@@ -48,7 +48,7 @@ The reviewed arXiv version is v1; its benchmark revision is v1.1. These are sepa
 | evidence_family | arxiv-2609-27571 |
 | evidence_basis | reported-experiment |
 | contribution | Provides a candidate method for evaluating deployment reproducibility |
-| themes | [Field discovery and execution](../Themes/Field%20discovery%20and%20execution.md); [Technical and professional development](../Themes/Technical%20and%20professional%20development.md) |
+| themes | [Agent harnesses and verification](../Themes/Agent%20harnesses%20and%20verification.md); [Field discovery and execution](../Themes/Field%20discovery%20and%20execution.md); [Technical and professional development](../Themes/Technical%20and%20professional%20development.md) |
 | approaches | [Deployment verification through fresh replay](../Approaches/Deployment%20verification%20through%20fresh%20replay.md) |
 | playbooks | [Rehearse a deployment from delivered artifacts](../Playbooks/Rehearse%20a%20deployment%20from%20delivered%20artifacts.md) |
 | resources | [FDE-Bench development repository](../Resources/FDE-Bench%20development%20repository.md) |
