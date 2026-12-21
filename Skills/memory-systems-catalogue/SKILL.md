@@ -43,6 +43,10 @@ When a vendor or article reveals a differentiator or gap, look for backlogged wo
 
 Source records for this collection use `collection: agentic-memory` and the article schema in `references/schema.md`. A vendor announcement, benchmark page or pricing page is `evidence_basis: [vendor-announcement]`: it records what the vendor claims, not what is true. Use `reported-experiment` only when you read methods and results. For arXiv papers, read the versioned HTML for methods, evaluation and limitations before creating an article. An abstract does not support an article record.
 
+## Keep the FDE path current
+
+This collection serves the FDE path. When a capture changes a matrix cell or a comparison that `Playbooks/Choose and prove agent memory.md` depends on, update that playbook and, only if the guidance changes, the memory paragraph in `FDE.md`.
+
 ## Maintain the dashboard
 
 `Memory Systems.md` holds what is moving, new entries, open questions and MongoDB positioning gaps. After each ingest, update the dated "Recent changes" list, reconcile the gaps section with the matrix, and move closed questions out. Add a theme only when a recurring question needs one.

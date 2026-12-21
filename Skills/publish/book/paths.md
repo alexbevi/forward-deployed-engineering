@@ -17,8 +17,9 @@ Choose the question closest to your work. Each path ends with something you can 
 2. [Evaluate outcomes and reuse](Playbooks/Evaluate%20outcomes%20and%20reuse.md). Compare total work with the baseline, including exceptions.
 3. [Rehearse deployment](Playbooks/Rehearse%20a%20deployment%20from%20delivered%20artifacts.md) from what the customer will actually receive.
 4. [Prove the handover](Playbooks/Prove%20a%20handover.md). Observe the receiving team recovering from a failure and making a change.
+5. If the agent must remember across sessions, [choose and prove its memory](Playbooks/Choose%20and%20prove%20agent%20memory.md) using the [product comparison](Memory%20Systems.md).
 
-**Bring to review** the release decision, the rehearsal result and any dependency that still needs an owner.
+**Bring to review** the release decision, the rehearsal result, the memory test result if one applies, and any dependency that still needs an owner.
 
 ## Staff engineer · What should change across teams?
 

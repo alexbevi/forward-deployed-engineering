@@ -20,7 +20,7 @@
     - page: Playbooks.md
       title: Choose a playbook
       folder: Playbooks
-      order: [Scope an engagement, Build and review safely, Stage agent autonomy, Evaluate outcomes and reuse, Rehearse a deployment from delivered artifacts, Prove a handover]
+      order: [Scope an engagement, Build and review safely, Stage agent autonomy, Evaluate outcomes and reuse, Rehearse a deployment from delivered artifacts, Prove a handover, Choose and prove agent memory]
 
 - part: IV · Technical approaches
   chapters:
@@ -28,6 +28,14 @@
       title: Methods for field work
       folder: Approaches
       collection: fde
+    - page: Memory Systems.md
+      title: Choosing agent memory
+      folder: Themes
+      collection: agentic-memory
+    - page: Bases/Memory vendors.md
+      title: Memory product matrix
+      folder: Resources
+      collection: agentic-memory
 
 - part: V · Staff engineering
   chapters:
@@ -50,18 +58,7 @@
       folder: Resources
       collection: agentic-development
 
-- part: VII · Agentic memory
-  chapters:
-    - page: Memory Systems.md
-      title: Memory products and MongoDB positioning
-      folder: Themes
-      collection: agentic-memory
-    - page: Bases/Memory vendors.md
-      title: Competitive matrix
-      folder: Resources
-      collection: agentic-memory
-
-- part: VIII · Research and reference
+- part: VII · Research and reference
   chapters:
     - page: sources.md
       title: Explore the sources

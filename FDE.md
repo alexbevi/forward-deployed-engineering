@@ -65,6 +65,7 @@ Choose a procedure for the decision in front of you:
 - [[Playbooks/Prove a handover]] checks whether the receiving team can recover and change the system.
 - [[Playbooks/Rehearse a deployment from delivered artifacts]] tests the delivery package in an agreed disposable environment.
 - [[Playbooks/Stage agent autonomy]] makes permissions, action boundaries, and review conditions explicit.
+- [[Playbooks/Choose and prove agent memory]] compares memory products on scope, deletion and write path, then tests them on the customer's own tasks.
 
 [[Articles/undated - Atlassian - Forward deployed engineering playbook|Atlassian's PDF]] adds sustained adoption and workflow economics to delivery review. Measure cost alongside the work displaced, and treat launch activity as distinct from enduring usefulness.
 
@@ -73,6 +74,8 @@ Choose a procedure for the decision in front of you:
 [[Articles/2026-10-06 - Jove Zhong - Building a world-class FDE team|Cresta]] adds a different execution pattern: concentrate short customer visits around discovery and acceptance, use remote time for building and evaluation, and continue measurement in live operation. It also recommends presenting alternatives with explicit effort and payoff, including a smaller change or no change. [[Playbooks/Scope an engagement]] adapts that option menu. Cresta's one-to-three-month delivery range and claimed acceleration across deployments are company-reported, not comparative evidence for a general schedule.
 
 For governed automation, define what is actually transferring before selecting an agent architecture. [[Approaches/Contract-based governed task transfer]] names the input population, evidence, output, policy, authority, exceptions, and stopping criteria, then tests task acceptance and route reliability separately from human-work reduction. The supporting experiment is synthetic; this is a candidate engineering method with no local outcome evidence.
+
+When an engagement needs an agent that remembers across sessions, treat memory as a data-handling and evaluation decision. [[Memory Systems]] compares memory products from their documentation and repositories, with benchmark numbers kept as vendor claims, and MongoDB's own service is one row for comparison. Its sources are vendor material and have not been tested in an FDE engagement. [[Playbooks/Choose and prove agent memory]] is the proposed procedure.
 
 For technical methods, browse [[Approaches]]. Research findings can suggest an exercise without establishing its effectiveness in a customer engagement.
 
@@ -112,7 +115,7 @@ Compare changes in responsibilities, staffing and capabilities rather than publi
 
 ## Reading map
 
-Browse [[Catalogue]], compare [[Operating models]], or use [[Playbooks]]. [[Staff Engineer]] develops the parallel Staff-level synthesis. [[People]] maps documented contributors and [[Resources]] records tools and learning leads without treating mentions as endorsements.
+Browse [[Catalogue]], compare [[Operating models]], use [[Playbooks]], or compare agent memory products in [[Memory Systems]]. [[Staff Engineer]] develops the parallel Staff-level synthesis. [[People]] maps documented contributors and [[Resources]] records tools and learning leads without treating mentions as endorsements.
 
 The reading themes are [[Themes/Role and product feedback]], [[Themes/Field discovery and execution]], [[Themes/Ownership and sustainable delivery]], [[Themes/Technical and professional development]], and [[Themes/Staff engineering and influence]].
 

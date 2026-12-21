@@ -1,0 +1,40 @@
+---
+type: playbook
+collection: fde
+created: 2026-12-21
+updated: 2026-12-21
+tags:
+  - fde
+  - agentic-memory
+status: draft
+practice_status: proposed
+purpose: Decide whether and how to give a customer's agent persistent memory, and show on the customer's own tasks that it helps
+sources:
+  - "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]"
+  - "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
+  - "[[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember]]"
+local_observations: []
+---
+
+# Choose and prove agent memory
+
+An agent that remembers across sessions stores customer data and changes later answers. An FDE who adds it owns questions about scope, deletion and evidence, and a product's benchmark score answers none of them. This procedure is our proposal, built from three sources that disagree about method and share no independent verification. No engagement has tried it.
+
+## Procedure
+
+1. **State the memory job.** Write what the agent must remember, for whom, and what must be forgotten. Name the customer's retention duty and who may see another user's memory. Do this before looking at products.
+2. **Shortlist on constraints.** Use the [[Bases/Memory vendors.base|memory product matrix]] to compare where data lives, how access is scoped, what deletion and expiry exist, who writes memory and when, and how contradictions are handled. Treat a blank cell as a question for the vendor, not as a missing feature.
+3. **Set vendor scores aside.** The matrix records benchmark claims, and they use different reader models, judges and budgets. [[Memory Systems]] shows two vendors reporting very different results for the same product. Do not rank on them.
+4. **Build a small test from the customer's real sessions.** [[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent|Databricks]] reports mining past sessions for memory-worthy signals, writing follow-up tasks with scoring rubrics, filtering them adversarially and reviewing by hand, ending with 114 cases. That is a vendor's reported method on its own data. A smaller version is enough to start.
+5. **Run the arms.** Compare no memory, the full history when it fits, a raw-log retrieval baseline ([[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory|Kumar]]), each candidate, and where you can build it, gold memories injected by hand as a ceiling. Keep the model, tools and acceptance checks fixed. [[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember|Jayaram et al.]] report that selective delivery and a single derived rule can each change results, so test your own delivery settings.
+6. **Score outcomes, cost and failures.** Record accepted tasks, tokens, latency and reviewer time. Read the failures for stale or contradicted facts and for another user's data appearing.
+7. **Test governance before go-live.** Delete one user's memory and check it no longer affects answers. Confirm one user cannot read another's. Check expiry against the customer's policy. A feature the docs do not describe counts as untested.
+8. **Plan the handover.** Name who runs extraction and consolidation, how a person inspects and corrects a memory, and what to do when memory is wrong. Pair this with [[Playbooks/Prove a handover]] and [[Playbooks/Stage agent autonomy]].
+
+## Stop and revisit
+
+Stop if the memory arm does not beat the simpler baseline on accepted tasks, if deletion does not change behaviour, or if scoping cannot be shown. Revisit when the product, model or customer policy changes.
+
+## Limits
+
+The sources are a vendor blog post, a vendor-run experiment and a research preprint. None tested this procedure in an engagement. Product details in the matrix come from documentation and repositories we read, and change quickly. Add local results to `local_observations` after a trial.

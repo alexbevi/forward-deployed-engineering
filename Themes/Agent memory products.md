@@ -26,6 +26,9 @@ Source records, all vendor claims:
 
 ## Connections
 
+For field use, see [[Playbooks/Choose and prove agent memory]] and [[FDE]].
+
+
 [[Agentic Development]] holds the general memory evaluation work: [[Approaches/Evaluate procedural agent memory]], [[Resources/altk-evolve]] and [[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory|Kumar's raw-log baseline]]. Those sources belong to a different collection. They bear on how to test any product in this matrix, and they do not corroborate any vendor claim here.
 
 ## Questions to investigate

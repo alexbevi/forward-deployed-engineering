@@ -12,7 +12,7 @@ tags:
 
 A dashboard for agent memory products and the evidence behind them, kept for comparison with MongoDB's Agent Engine memory. The matrix below has one row per product. Empty cells mean we did not find the fact. Every filled cell traces to a source named in that product's record. Maintenance follows `Skills/memory-systems-catalogue/SKILL.md`.
 
-[[Agentic Development]] covers how to evaluate memory on your own tasks. This collection covers who sells what. A vendor's benchmark number is a claim, and it is not corroborated by other sources in the vault.
+This dashboard supports the FDE path: [[FDE]] links it from execution guidance, and [[Playbooks/Choose and prove agent memory]] turns the matrix into a procedure for a customer engagement. [[Agentic Development]] covers how to evaluate memory on your own tasks. This collection covers who sells what. A vendor's benchmark number is a claim, and it is not corroborated by other sources in the vault.
 
 ![[Bases/Memory vendors.base]]
 
