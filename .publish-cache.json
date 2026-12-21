@@ -1,6 +1,6 @@
 {
   "fingerprint": "a9f27d121191f58d717ef1b0e4213717cb884380680bcad1962e1e7ed3534857",
-  "source_commit": "d6b04a3bc38fad58c9ac4c4e29d156d9bc392ad7",
+  "source_commit": "47d0ba18048a1eb786a8b2cffaccb706caf6f736",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2685,6 +2685,58 @@
         "Summary": "summary"
       }
     },
+    "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md": {
+      "path": "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md",
+      "meta": {
+        "type": "article",
+        "title": "The Forward-Deployed Engineering Model, Explained: The Delivery Model Behind Production AI",
+        "author": [
+          "Gautham B"
+        ],
+        "author_type": "individual",
+        "site": "Mactores",
+        "url": "https://mactores.com/pov/forward-deployed-engineering-model",
+        "canonical_url": "https://mactores.com/pov/forward-deployed-engineering-model",
+        "publication_date": null,
+        "publication_date_basis": null,
+        "source_updated": "2026-12-17",
+        "source_updated_basis": "Visible last-updated date",
+        "accessed": "2026-12-19",
+        "created": "2026-12-19",
+        "updated": "2026-12-19",
+        "status": "reviewed",
+        "source_kind": "vendor-point-of-view",
+        "tags": [
+          "fde",
+          "fde/execution",
+          "fde/ownership",
+          "fde/agentic-ai"
+        ],
+        "themes": [
+          "[[Themes/Ownership and sustainable delivery]]",
+          "[[Themes/Field discovery and execution]]"
+        ],
+        "collection": "fde",
+        "evidence_family": "mactores-fde-delivery-model",
+        "evidence_basis": [
+          "source-reported-model",
+          "vendor-reported-metrics",
+          "analyst-advice",
+          "forecast"
+        ],
+        "contribution": "Describes a provider model combining a small senior pod, automation, outcome-based commercial terms, gated delivery, and explicit customer exit.",
+        "models": [
+          "[[Operating models/Customer-owned delivery]]"
+        ],
+        "playbooks": [],
+        "people": []
+      },
+      "headings": {
+        "The Forward-Deployed Engineering Model, Explained": "the-forward-deployed-engineering-model-explained",
+        "Summary": "summary",
+        "Evidence and limits": "evidence-and-limits"
+      }
+    },
     "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": {
       "path": "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
       "meta": {
@@ -3143,6 +3195,7 @@
         "ownership": "Customer retains decision authority and receives operational ownership",
         "success_measure": "Working system and demonstrated ability to sustain changes",
         "sources": [
+          "[[Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained]]",
           "[[Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production]]",
           "[[Articles/2026-10-20 - Milos Mandic - The Move-Out Clause]]",
           "[[Articles/2026-10-28 - Kevin Shatzkamer - Evolution of forward-deployed engineering]]",
@@ -7513,6 +7566,24 @@
       "source_blob": "d8ea859b472d3d48a344d9ba35b1904f2041e259",
       "sha256": "f5d2d3c53f560cdde2555ba13a6dfcc8fea9b9a281db8b5f19a73a43ea0f4e35"
     },
+    "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md": {
+      "dependencies": {
+        "Operating models/Customer-owned delivery": [
+          "Operating models/Customer-owned delivery.md",
+          ""
+        ],
+        "Themes/Ownership and sustainable delivery": [
+          "Themes/Ownership and sustainable delivery.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ]
+      },
+      "source_blob": "de53e44e7ef2f0f5369fecd1f5fa01676fd67aa8",
+      "sha256": "44498e71813d3924b4c9705f84636b65aaa3843020057b51cf4d4bf17dbdf605"
+    },
     "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": {
       "dependencies": {
         "Themes/Agent harnesses and verification": [
@@ -8016,7 +8087,7 @@
     },
     "Bases/Operating models.md": {
       "dependencies": {
-        "base:Bases/Operating models.base": "6b766d1213d7e080c306e524ca0f6c9726490ac578c22ab244c48d2bf4ad3d2b",
+        "base:Bases/Operating models.base": "5550c3a1eaeab0e80c552f769bd51cb353cd7154094e5e1cbbcd48f7d4db9749",
         "Operating models/Atlassian co-engineering.md": [
           "Operating models/Atlassian co-engineering.md",
           ""
@@ -8027,6 +8098,10 @@
         ],
         "Operating models/Customer-owned delivery.md": [
           "Operating models/Customer-owned delivery.md",
+          ""
+        ],
+        "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained": [
+          "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md",
           ""
         ],
         "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production": [
@@ -8127,7 +8202,7 @@
         ]
       },
       "source_blob": "cbaf2207d36514483d6477bcd762aac50083ef5b",
-      "sha256": "262fb9eb7aae0449791354865070b9f5574988019ba743b09ca27fecb377a59a"
+      "sha256": "939e2d2fdfaad9142063659c86b9d463fd3c9903fd5f2d00cb6721c523676ef3"
     },
     "Bases/People.md": {
       "dependencies": {
@@ -8500,7 +8575,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "c0401c27058d18614d249e98f24bec769fac3e991b1c73c8719ed3c89705a0b1",
+        "base:Bases/Sources.base": "e229eabf1390e02f1f8b173cfdfe19add1db650464f2b462be19d02d81585d8b",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -8725,6 +8800,10 @@
           "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
           ""
         ],
+        "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md": [
+          "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md",
+          ""
+        ],
         "Articles/undated - Atlassian - Forward deployed engineering playbook.md": [
           "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
           ""
@@ -8747,7 +8826,7 @@
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "43a10a864db6539ef373da9914db4c76c9b83277f97cd0e6815a6da73f27b9d4"
+      "sha256": "5c04eaccf16e68e37971d39e797f2b2894700e02f53c13ae01a137a700b9e65e"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -9245,13 +9324,17 @@
           "Operating models.md",
           ""
         ],
+        "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained": [
+          "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md",
+          ""
+        ],
         "Articles/2026-10-28 - Kevin Shatzkamer - Evolution of forward-deployed engineering": [
           "Articles/2026-10-28 - Kevin Shatzkamer - Evolution of forward-deployed engineering.md",
           ""
         ]
       },
-      "source_blob": "c749ef70227e59a6b02331aea12cece6fb338176",
-      "sha256": "a343cf65930e93de1d659c24045669f8563180c962a2d44e0dda062ffb63693a"
+      "source_blob": "9baf5d1d0975ae5d3440da3aae659a0fcdd3192e",
+      "sha256": "8740b6d484f76c602be87e8a9d7ac85a59e6bbd41551c8c1e87c18802ad43ca5"
     },
     "Operating models/Ground-prove-expand-transfer delivery.md": {
       "dependencies": {
@@ -10645,6 +10728,10 @@
     },
     "Themes/Field discovery and execution.md": {
       "dependencies": {
+        "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained": [
+          "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md",
+          ""
+        ],
         "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production": [
           "Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production.md",
           ""
@@ -10786,11 +10873,15 @@
           ""
         ]
       },
-      "source_blob": "fe3cc1d7b823890652c7c12fb3c04cf6c15f2b00",
-      "sha256": "b018722ad52e4023633b463e6635a4755363e2dfd23d1a6e89c6fa3ac4ced321"
+      "source_blob": "4abcf7913fa63ad463a074e08a03d81c293a79f5",
+      "sha256": "fa47ebf6a28ecf0e52dd746f4b8311297abfa60b65ce7b7120c30010b59deefb"
     },
     "Themes/Ownership and sustainable delivery.md": {
       "dependencies": {
+        "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained": [
+          "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md",
+          ""
+        ],
         "Articles/2026-10-20 - Milos Mandic - The Move-Out Clause": [
           "Articles/2026-10-20 - Milos Mandic - The Move-Out Clause.md",
           ""
@@ -10876,8 +10967,8 @@
           ""
         ]
       },
-      "source_blob": "fecb80db71043677a7800c423389a5b3475853d3",
-      "sha256": "efa0ca67264e340d882edded2191da8dd5c265078fabf30166ee5965db4be09a"
+      "source_blob": "554bdfa6af534234b9d53ac06b0581804ae909a4",
+      "sha256": "9117ce02b2f188685a555194960f2bf8fdbcfdc3995b64e910b6c7ac4b5244f6"
     },
     "Themes/Role and product feedback.md": {
       "dependencies": {

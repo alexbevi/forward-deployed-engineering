@@ -4,6 +4,7 @@ How do FDEs understand a customer's problem and deliver a solution that works in
 
 ## Catalogue
 
+- [Gautham B, Mactores, 2026](../Articles/2026-12-17%20-%20Gautham%20B%20-%20The%20Forward-Deployed%20Engineering%20Model%20Explained.md). Vendor-described phase gates, riskiest-assumption proof first and rehearsed cutover.
 - [Dalsimer, Roboflow, 2026](../Articles/2026-11-30%20-%20Jamie%20Dalsimer%20-%20Roboflow%20FDE%20pilot%20to%20production.md). Industrial access dependencies and operational acceptance.
 - [Sticha, Anthropic, 2026](../Articles/2026-12-07%20-%20Abby%20Sticha%20-%20Anthropic%20agent%20delivery%20lifecycle.md). Evaluation and operational readiness gates.
 - [Gaul, Serval interview, 2026](../Articles/2026-12-06%20-%20Lenny%20Rachitsky%20-%20Jack%20Gaul%20on%20deployment%20at%20Serval.md). Sandbox pilots, customer-led demos and escalation to the owner of a core system.

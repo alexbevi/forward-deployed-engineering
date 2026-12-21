@@ -4,6 +4,7 @@ What should remain usable and maintainable after an FDE engagement ends?
 
 ## Catalogue
 
+- [Gautham B, Mactores, 2026](../Articles/2026-12-17%20-%20Gautham%20B%20-%20The%20Forward-Deployed%20Engineering%20Model%20Explained.md). Vendor-described exit: production system, runbooks, ADRs and warranty transferred to the customer.
 - [Mandic, 2026](../Articles/2026-10-20%20-%20Milos%20Mandic%20-%20The%20Move-Out%20Clause.md). Process-owner rule editing.
 - [Shatzkamer, Microsoft, 2026](../Articles/2026-10-28%20-%20Kevin%20Shatzkamer%20-%20Evolution%20of%20forward-deployed%20engineering.md). Transfer during final sprints.
 - [Arushi Jain, Quivly, 2026](../Articles/2026-10-20%20-%20Arushi%20Jain%20-%20Implementation%20to%20adoption%20handoff.md). Adoption ownership and bounded support after cutover.
