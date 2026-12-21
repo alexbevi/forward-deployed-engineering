@@ -3,7 +3,7 @@ type: theme
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-12-19
+updated: 2026-12-21
 tags:
   - agentic-development
   - agentic-development/verification
@@ -15,6 +15,8 @@ tags:
 Which feedback and acceptance mechanisms improve agent-produced software, under which task conditions and costs?
 
 ## Catalogue
+
+- [[Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale|Sapunov, Fora Soft, 2026]]. Reported review and QA returns, false failures, and the cost of adding separate gates.
 
 - [[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory|Kumar, Hatchery, 2026]]. Raw-log retrieval baseline; vendor-reported evidence.
 - [[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember|Jayaram et al., 2026]]. Guideline selection, provenance and regressions in trace-derived memory. See [[Approaches/Evaluate procedural agent memory]] and [[Resources/altk-evolve]].

@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-12-11
+updated: 2026-12-21
 tags:
   - agentic-development
 ---
@@ -19,6 +19,8 @@ This collection develops subject-matter knowledge about building software with a
 Separate feedback used while an agent builds from the independent checks used to accept its output. [[Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost|Jain's experiment]] motivates investigating feedback cadence against task outcomes and total cost; it does not establish a universal model-selection rule.
 
 Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. These are questions for investigation, not a locally validated procedure.
+
+When adding a review or QA gate, measure the consequential misses it catches beyond the current workflow, along with false returns and rework. [[Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale|Fora Soft]] reports returns during testing after review and a generated test that rejected a correct solution. The two observations motivate measuring both sides of the decision. They come from different settings and give no estimate of the net benefit of adding the gate.
 
 For model economics, keep estimated token cost per attempt, cost per accepted delivery and spend per user distinct. [[Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents|Airbnb's case]] motivates checking task mix and acceptance after rollout.
 
