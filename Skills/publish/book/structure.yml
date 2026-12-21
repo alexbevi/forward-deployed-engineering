@@ -76,6 +76,10 @@
       title: Agentic memory sources
       folder: Articles
       collection: agentic-memory
+    - page: Bases/Memory scans.md
+      title: Agentic memory scan logs
+      folder: Memory scans
+      collection: agentic-memory
     - page: People.md
       folder: People
     - page: Resources.md
@@ -84,7 +88,7 @@
     - page: inventories.md
       title: Comparison tables
       folder: Bases
-      except: [Sources, Agentic sources, Agentic approaches, Agentic resources, Memory vendors, Memory sources]
+      except: [Sources, Agentic sources, Agentic approaches, Agentic resources, Memory vendors, Memory sources, Memory scans]
     - page: documents.md
       title: Primary documents
       folder: Attachments

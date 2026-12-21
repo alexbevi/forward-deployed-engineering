@@ -49,7 +49,7 @@ def validate(root: Path) -> int:
         text = path.read_text()
         match = re.match(r"^---\n(.*?)\n---\n", text, re.S)
         if not match:
-            if rel.parts[0] in {"Articles", "Themes", "Operating models", "Playbooks", "People", "Resources", "Attachments", "Approaches"}:
+            if rel.parts[0] in {"Articles", "Themes", "Operating models", "Playbooks", "People", "Resources", "Attachments", "Approaches", "Memory scans"}:
                 errors.append(f"{rel}: missing frontmatter")
             continue
         try:

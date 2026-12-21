@@ -24,6 +24,7 @@ CONTENT = {
     "People",
     "Resources",
     "Attachments",
+    "Memory scans",
 }
 
 

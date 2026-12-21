@@ -1,0 +1,14 @@
+filters:
+  and:
+  - file.ext == "md"
+  - note.collection == "agentic-memory"
+  - note.type == "index"
+views:
+- type: table
+  name: Scan logs
+  order:
+  - file.name
+  - note.scan_kind
+  - note.scan_date
+  - note.status
+  - note.updated

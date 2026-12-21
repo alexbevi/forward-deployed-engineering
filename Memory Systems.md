@@ -18,6 +18,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 
 ## Recent changes
 
+2026-12-21: captured the scan from 2026-12-18 onward ([[Memory scans/Daily/2026-12-21 scan]]). Six source records added: the Mem0 incident postmortem, the Graphiti 1.0 release post, Memgraph's keep-history post, IMPRINT, the versioned-memory A/B paper and the Eggshell and MemROI repositories (see [[Themes/Agent memory products]]). [[Resources/Mem0]] governance cell updated for the incident. Scan logs and a watched-sources list now live in `Memory scans/`. No matrix class changed. Memgraph has no vendor record because only its blog post was read.
+
 2026-12-21: added [[Resources/Databricks Agent Bricks Memory]] from the MemCurrent post ([[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]). Its Mem0 result (43.9% on an internal enterprise benchmark) conflicts with Mem0's own headline scores, and Mem0's record now carries it as a competitor-run claim.
 
 2026-12-21: MongoDB row filled from the published Agent Engine docs (store, models, TTL, reconciliation, MCP, deletion). Vendor implications rechecked against it: Mem0, Graphiti, Semvec and Supermemory rationales updated, no class changed.
@@ -34,10 +36,17 @@ These are observations from the pages read. They show direction in the vendor ma
 - LoCoMo and LongMemEval appear in the material of Mem0, Supermemory, Memori, Hindsight and Semvec (LoCoMo only for Semvec), with BEAM added by Mem0, Cognee and Hindsight. The sources differ in model, judge and retrieval budget, so the numbers do not line up.
 - Cognee says its production Postgres graph store is a licensed product, with the open-source version a demo. See [[Resources/Cognee]].
 - MongoDB appears as a documented store for [[Resources/Mem0]] and [[Resources/Memori]], and as a backend for [[Resources/Semvec]].
+- Mem0 disclosed a December 2026 breach of its managed dashboard through a forged-cookie flaw, with 721 accounts accessed and memories read in a few. The vendor infers the attacker was after secrets stored in memories. This is its own account. See [[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]].
+- Two sources argue that memory should keep history instead of overwriting or summarizing it. A production A/B reports stale-as-current replies falling from 11.4% to 2.3% with versioned memory, confounded with a wider memory upgrade ([[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support]]). Memgraph argues for raw history with extracted memories as entry points ([[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]).
+- A rare-token lexical index is reported to beat dense retrieval on LoCoMo and LongMemEval retrieval metrics ([[Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory]]). It is a preprint, and retrieval metrics are not task accuracy.
+- Zep's Graphiti reached 1.0 with a stable API. Its named backends are graph databases and MongoDB is not among them ([[Articles/2026-12-17 - Zep - Graphiti 1.0 stable API]]).
+- Open benchmarks and tools frame memory by cost against raw history and by staleness: [[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]] and [[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]. A tail of small local memory-over-MCP projects on Hacker News is lead-only, with repositories unread (see the scan log).
 
 ## New entries
 
 [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]], [[Resources/Databricks Agent Bricks Memory]], [[Resources/MongoDB Agent Engine memory]].
+
+Added 2026-12-21: no new product rows. Source records from that scan are listed in [[Themes/Agent memory products]].
 
 Vendor-claim articles: [[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]], [[Articles/undated - Memori Labs - LoCoMo benchmark]], [[Articles/undated - Semvec - Comparisons and benchmark claims]], [[Articles/undated - Hindsight AI - Homepage benchmark claims]]. See [[Themes/Agent memory products]] for the reading catalogue.
 
@@ -52,13 +61,18 @@ Vendor-claim articles: [[Articles/2026-10-20 - The Databricks AI Research Team -
 - What do the vendors' deletion and audit claims amount to when tested? Semvec's signed deletion certificates are one example.
 - Does Hindsight's claim of independent reproduction by Virginia Tech and The Washington Post stand up when the reproduction is read?
 - Mem0, Memori and Semvec work with MongoDB. Is that a route to MongoDB consumption, or a sign that the memory layer will be owned elsewhere?
+- Does a lexical leg help? The IMPRINT preprint reports it does on retrieval metrics. Nobody has tested whether it matters for a product like [[Resources/MongoDB Agent Engine memory]], whose docs list vector retrieval and require a keyword index without saying how it is used.
+- Does supersession with kept history reduce stale answers in a trial of our own? Only one preprint reports it, and it is confounded.
 
 ## MongoDB positioning observations
 
-All three are our interpretation of the matrix. The MongoDB row comes from published Agent Engine docs that describe a Public Preview.
+All four are our interpretation of the matrix. The MongoDB row comes from published Agent Engine docs that describe a Public Preview.
 
 1. Gap: no published evaluation. The docs report no benchmark, while [[Resources/Mem0]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]] and [[Resources/Databricks Agent Bricks Memory]] make LoCoMo, LongMemEval, BEAM or ConvoMem claims and [[Resources/Zep]]'s authors published DMR and LongMemEval results. All of those are vendor- or author-reported, so the gap is in reporting, not necessarily in quality. Support: [[Resources/MongoDB Agent Engine memory]].
 2. Differentiator: reconciliation and storage built in. Every extraction handler applies ADD, UPDATE (new version, old one marked superseded) or REINFORCE, and memories live in an Atlas cluster with Search and Vector Search indexes. [[Resources/Mem0]]'s April 2026 algorithm only adds, [[Resources/LangMem]] leaves storage to the integrator, and Mem0, [[Resources/Memori]] and [[Resources/Semvec]] reach MongoDB through adapters. This holds only while the supersession history is queryable, and [[Resources/Graphiti]] documents as-of queries that MongoDB's docs do not.
 3. Gap and threat: retention and adoption friction. The docs define no long-term TTL and show deletion only as a `DeleteResult` type and `delete_procedural`. [[Resources/Semvec]] sells signed erasure certificates and [[Resources/Supermemory]] documents auto-expiry of dated facts. Setup needs an Atlas cluster, a Voyage key, an LLM key and a service account, against a one-command local binary for Supermemory and account sign-up and an API key for Memori and Mem0.
+4. Gap: security and governance as a comparison axis. [[Resources/Mem0]]'s disclosed breach and [[Resources/Zep]]'s SOC 2 and security messaging put access control and secrets handling in front of buyers. The MongoDB row's governance cell says the pages read mention no audit log, certification or SSO, so the public record is thin on exactly this axis. This reflects the docs read, not necessarily the product.
+
+Observation 2 gains one more point: the versioned-memory preprint is production-scale evidence that supersession with kept history reduces stale answers, which supports the design and does not show MongoDB's reconciliation performs equivalently.
 
 Next evidence step: the owner can check these against Agent Engine's own backlog and evaluation data before anything is published from internal sources.

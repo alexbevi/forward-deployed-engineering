@@ -15,7 +15,7 @@ last_verified: '2026-12-21'
 reviewed_revision: 01e71093f862b7a76d83384433f7be3a955da06e
 reviewed_version: 2.2.1
 license: Apache-2.0
-review_scope: Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. Ran nothing.
+review_scope: Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. On 2026-12-21 also read the December 2026 incident postmortem. Ran nothing.
 vendor: Mem0
 offering:
 - library
@@ -56,7 +56,7 @@ benchmarks_reported:
 benchmark_basis: vendor-reported
 scoping: user_id, agent_id, run_id and metadata filters
 ttl: null
-governance: Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page.
+governance: Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page. The vendor disclosed a December 2026 managed-dashboard breach (721 accounts accessed, forged session cookies) and says it redacts secrets from extracted memories (postmortem, vendor-reported).
 backing_store:
 - SQL database (facts and metadata)
 - vector database (embeddings)
@@ -89,6 +89,10 @@ Mem0 is a memory layer for assistants and agents. It ships as a Python and npm l
 ## Interpretation: MongoDB implication
 
 Marked `threat`. This is our reading. Mem0 already treats MongoDB as one of many swappable vector stores, and its memory logic sits above the database. An Atlas-backed Mem0 deployment helps MongoDB's storage story but gives it no part of the memory behaviour.
+
+## Update 2026-12-21: security incident
+
+Mem0 published a postmortem for a December 2026 breach of its managed dashboard: [[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]]. The `governance` cell now carries it. The classification is unchanged. The postmortem is vendor-reported, and the redaction claim is untested here.
 
 ## Limits
 

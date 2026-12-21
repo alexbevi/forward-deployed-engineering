@@ -23,6 +23,18 @@ Source records, all vendor claims:
 - [[Articles/undated - Memori Labs - LoCoMo benchmark|Memori Labs, LoCoMo benchmark]]. Reported accuracy and token use against three named competitors. Partial read.
 - [[Articles/undated - Semvec - Comparisons and benchmark claims|Semvec, comparisons and benchmark claims]]. A quality gap against mem0 conceded in exchange for a cost claim. Partial read.
 - [[Articles/undated - Hindsight AI - Homepage benchmark claims|Hindsight AI, homepage benchmark claims]]. The longest benchmark list in the set, with comparators unnamed.
+- [[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident|Mem0 incident postmortem]]. Vendor account of a forged-session breach of a managed memory service.
+- [[Articles/2026-12-17 - Zep - Graphiti 1.0 stable API|Zep, Graphiti 1.0]]. Release note: stable API, group IDs, named graph backends.
+- [[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history|Memgraph, keep agent history]]. Graph-vendor argument for raw history plus an index, one unexplained benchmark figure. Partial read.
+
+Research and open projects, read as reported experiments:
+
+- [[Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory|IMPRINT]]. Rare-token lexical retrieval against dense baselines. Partial read.
+- [[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support|Versioned memory for advertiser support]]. Two-week production A/B of supersession with kept history.
+- [[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository|MemROI]]. Open benchmark of memory cost against raw history. Partial read, results not read.
+- [[Articles/2026-12-20 - momonpya - Eggshell agent work cache|Eggshell]]. Coding-agent work cache with a freshness check and a reported token saving.
+
+Scan logs and the watched-sources list live in [[Memory scans/Sources and influencers|Memory scans]].
 
 ## Connections
 

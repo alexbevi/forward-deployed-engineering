@@ -43,6 +43,16 @@ When a vendor or article reveals a differentiator or gap, look for backlogged wo
 
 Source records for this collection use `collection: agentic-memory` and the article schema in `references/schema.md`. A vendor announcement, benchmark page or pricing page is `evidence_basis: [vendor-announcement]`: it records what the vendor claims, not what is true. Use `reported-experiment` only when you read methods and results. For arXiv papers, read the versioned HTML for methods, evaluation and limitations before creating an article. An abstract does not support an article record.
 
+## Scan artifacts
+
+Recurring scan outputs live in the vault under `Memory scans/`, not in any tool's private folder. All use `type: index`, `collection: agentic-memory` and the `agentic-memory/scan` tag. The scan is lead generation only: a log line never supports a claim until a source record cites the primary page.
+
+- Daily log: `Memory scans/Daily/YYYY-MM-DD scan.md`, with `scan_kind: daily` and `scan_date`. Append a second pass to the same file.
+- Friday roll-up: `Memory scans/Weekly/YYYY-MM-DD roll-up.md`, dated the Friday, with `scan_kind: weekly`.
+- Watched sources and influencers: `Memory scans/Sources and influencers.md`, one table, `scan_kind: sources`.
+
+Link each read item to its article record and mark unread items as leads. Keep Jira refs, customer names and internal notes out of these files. `Bases/Memory scans.base` lists them.
+
 ## Keep the FDE path current
 
 This collection serves the FDE path. When a capture changes a matrix cell or a comparison that `Playbooks/Choose and prove agent memory.md` depends on, update that playbook and, only if the guidance changes, the memory paragraph in `FDE.md`.

@@ -80,6 +80,10 @@ Graphiti builds temporal context graphs from episodes. Facts have validity windo
 
 Marked `gap`. This is our reading. Temporal fact validity is the capability MongoDB's public page is silent on. It matters for questions such as "what did the user prefer in March". Graphiti's supported stores are all graph databases, which leaves document-model memory unaddressed.
 
+## Update 2026-12-21: 1.0 announcement
+
+Zep's release post describes the 1.0 API, group ID rules and named backends (Neo4j, Neptune, FalkorDB, an embedded driver), with no MongoDB mention: [[Articles/2026-12-17 - Zep - Graphiti 1.0 stable API]]. No cell changed, because the pinned README already shows 1.0.1 and the post adds no store or benchmark.
+
 ## Limits
 
 The README's own comparison table sets Graphiti against GraphRAG, and its claims were not tested. Extraction cost and latency figures were not read.
