@@ -16,6 +16,7 @@ How do FDEs understand a customer's problem and deliver a solution that works in
 
 ## Catalogue
 
+- [[Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained|Gautham B, Mactores, 2026]]. Vendor-described phase gates, riskiest-assumption proof first and rehearsed cutover.
 - [[Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production|Dalsimer, Roboflow, 2026]]. Industrial access dependencies and operational acceptance.
 - [[Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle|Sticha, Anthropic, 2026]]. Evaluation and operational readiness gates.
 - [[Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval|Gaul, Serval interview, 2026]]. Sandbox pilots, customer-led demos and escalation to the owner of a core system.

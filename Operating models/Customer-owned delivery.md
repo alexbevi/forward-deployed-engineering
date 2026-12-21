@@ -12,6 +12,7 @@ engagement_type: Embedded delivery with explicit transition
 ownership: Customer retains decision authority and receives operational ownership
 success_measure: Working system and demonstrated ability to sustain changes
 sources:
+  - "[[Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained]]"
   - "[[Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production]]"
   - "[[Articles/2026-10-20 - Milos Mandic - The Move-Out Clause]]"
   - "[[Articles/2026-10-28 - Kevin Shatzkamer - Evolution of forward-deployed engineering]]"
