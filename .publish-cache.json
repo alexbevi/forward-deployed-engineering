@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "68cef6d61594915f582d7acebc103a8e9bcc2361",
+  "source_commit": "1f20645652dc154461298eeed1db28f0ed275917",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2106,6 +2106,51 @@
       "headings": {
         "FDE as a delivery capability": "fde-as-a-delivery-capability",
         "Connections and verification": "connections-and-verification"
+      }
+    },
+    "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md": {
+      "path": "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Remembering the correction: Ontology and agent memory in Pivot AI",
+        "author": [
+          "Jon Aiken"
+        ],
+        "site": "SurrealDB",
+        "url": "https://surrealdb.com/blog/remembering-the-correction-ontology-and-agent-memory-in-pivot-ai",
+        "canonical_url": "https://surrealdb.com/blog/remembering-the-correction-ontology-and-agent-memory-in-pivot-ai",
+        "publication_date": "2026-10-29",
+        "publication_date_basis": "Date in the post's front matter as retrieved on 2026-12-21",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "surrealdb-pivot-correction-memory-2026-10",
+        "evidence_basis": [
+          "vendor-announcement",
+          "hypothetical-example"
+        ],
+        "contribution": "Walkthrough of an attributed-assertion ontology in SurrealDB plus SurrealDB Agent Memory for resuming legal disclosure work, keeping source statements, model inferences and reviewer decisions apart and saving memory only by explicit request",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/SurrealDB Agent Memory]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Remembering the correction": "remembering-the-correction",
+        "What the post says": "what-the-post-says",
+        "Evidence status": "evidence-status",
+        "Relation to other records": "relation-to-other-records",
+        "Interpretation": "interpretation"
       }
     },
     "Articles/2026-11-02 - Marianne Menglin Liu et al - FDE agent requirement discovery and delivery.md": {
@@ -6284,6 +6329,96 @@
         "Limits": "limits"
       }
     },
+    "Resources/SurrealDB Agent Memory.md": {
+      "path": "Resources/SurrealDB Agent Memory.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare SurrealDB Agent Memory, a managed memory service from a multi-model database vendor that extracts facts into a SurrealDB graph with provenance, supersession history and scoped grants.",
+        "url": "https://surrealdb.com/docs/agent-memory",
+        "availability": "Managed on SurrealDB Cloud; single-tenant on the Enterprise plan; self-hosted described as \"in development\". The docs read carry no preview, beta or GA label.",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": null,
+        "reviewed_version": "Docs metadata surrealdb_version \"4.x\" (overview last modified 2026-12-17), retrieved 2026-12-21",
+        "license": null,
+        "review_scope": "No public service repository found; the docs name only github.com/surrealdb/agent-skills (not read). The product was formerly called Spectron. Pinned to the SurrealDB docs retrieved on 2026-12-21: Agent Memory overview, storing memories (/facts), recall (/query, /context), contexts and scope, memory lifecycle, Cloud operations, the Vulcan showcase page and surrealdb.com/pricing. Integration, SDK, MCP install, two-layer architecture and REST reference pages were seen only as navigation links. Ran nothing.",
+        "vendor": "SurrealDB",
+        "offering": [
+          "managed-service",
+          "cli",
+          "plugin",
+          "platform-feature"
+        ],
+        "mem_working": null,
+        "mem_episodic": "episodic turns grouped into sessions; the full episodic transcript stays reachable through sessions and provenance",
+        "mem_semantic": "extracted entities, attributes and relations (facts), each with source, known time and the facts it replaced",
+        "mem_procedural": null,
+        "mem_shared": "scope paths with co-ownership by multiple clauses; org-level facts visible in user-level reads",
+        "memory_types_note": "No working, semantic or procedural taxonomy. Facts carry a memory_category of context, knowledge or identity, which drives decay and expiry. Instructions are promoted into durable memory and supersede like preferences. Documents have a separate \"authoritative\" ingest path and share the extraction contract with chat.",
+        "write_extraction": "POST /facts with infer full (LLM extracts entities, attributes, relations, instructions and uncertainties), triples (raw triples, upsert), none (literal text chunked with embeddings) or preview. /facts/batch takes a transcript with whole_conversation (default, one pass) or per_message extraction. Optional observed_at sets the known time. Documents upload separately.",
+        "write_consolidation": "Every write passes a reconciler: a newer value from the same kind of source supersedes the old one, which is \"closed in time, not erased\"; conflicts across provenances become uncertainty instead of a replacement. Background consolidation turns repeated observations into durable beliefs (source.kind consolidation), run between interactions.",
+        "write_forgetting": "Daily category decay of importance (context 0.95, knowledge 0.995, identity 1) that never ends a fact. context facts expire 7 days after their known time (hourly check), setting valid_until with history kept. POST /forget expires matches with audit history by default; purge true or scoped forget hard-deletes. Forget does not stop re-extraction.",
+        "retrieval": [
+          "vector",
+          "keyword",
+          "graph",
+          "temporal",
+          "hybrid"
+        ],
+        "retrieval_note": "Tiered. Tier 1 structured attribute and relation lookups seed tier 3. Tier 2 response cache on /chat only (cosine >= 0.92, cited facts still current). Tier 3 fuses vector, BM25 and graph over 256 candidates; escalates when fewer than k/2 hits, or top fused score < 0.40 and best cosine < 0.80. Tier 4 adds a HyDE rewrite, 512 candidates and a rerank. asOf known-time reads, labels, lens and scopeView filters. k defaults to 10, capped at 50. /context returns a pre-formatted LLM block.",
+        "deployment": [
+          "managed"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "MCP server registered as agent-memory (npx install-mcp) for Cursor, VS Code, Windsurf, Zed and OpenCode; a SurrealDB plugin for Claude and Codex",
+          "SDKs for TypeScript (@surrealdb/memory), Python (surrealdb[memory]), Go, Kotlin and Swift, plus REST and the surreal memory CLI",
+          "Framework guides for LangChain, LlamaIndex, CrewAI, Pydantic AI, Mastra and Google ADK; Vercel AI SDK and TanStack AI; LiveKit, ElevenLabs and Gradium voice",
+          "Migration guides from Mem0, Zep, LangMem and a vector store"
+        ],
+        "benchmarks_reported": [
+          "Vulcan, Alberta showcase: 19 questions on a Wikipedia article's 428-edit history, 3 Claude models x 3 access methods. Claim: Claude Haiku 4.5 with Agent Memory \"answers as accurately as Claude Opus 5.5 reading the history, for less than half the cost\". The page calls it \"a single demo on one article\" and \"not a benchmark\"; scores are on a results page not read."
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": "Context = isolation unit, one SurrealDB (namespace, database) per context, nothing crosses it. Inside, hierarchical scope paths (org, user, team, project, region, env; no agent dimension listed) stored as OR of AND clauses, registered before first write. Reads fail closed. Org facts are visible to user reads, not the reverse.",
+        "ttl": "context-category facts expire 7 days after known time (hourly check); fixed for all plans, not configurable per context or scope. The word TTL is not used.",
+        "governance": "API keys per context, Bearer auth, each key bound to one principal and only narrowing its grants (key -> principal -> grants -> scope). Verbs include memory:read, memory:write, memory:forget, grant:manage, scope:create. Delegated access by header, one level, off by default. Provenance records the principal on every fact; retrieval traces. POST /scopes/forget erases a subtree for compliance. Cloud roles Owner, Admin, Member. No compliance certification on the pages read.",
+        "backing_store": [
+          "SurrealDB (records, graph edges, vectors and documents written in transactions)"
+        ],
+        "mongodb_backend": "no (the docs name only SurrealDB as the store)",
+        "pricing": "Not published on the pages read (2026-12-21). surrealdb.com/pricing shows an unexpanded Agent Memory tab and says committed spend draws down across Earth, Cloud and Agent Memory. Single-tenant and self-hosted via the Enterprise plan and sales.",
+        "model_providers": null,
+        "backlog_refs": null,
+        "backlog_checked": "2026-12-21",
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "A third database vendor sells managed memory on its own store, and its public docs show as-of reads, fail-closed hierarchical grants, per-fact provenance and documented decay and expiry that MongoDB's public docs do not.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [
+          "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]"
+        ],
+        "local_observations": []
+      },
+      "headings": {
+        "SurrealDB Agent Memory": "surrealdb-agent-memory",
+        "How it works": "how-it-works",
+        "Source map": "source-map",
+        "Benchmarks": "benchmarks",
+        "Field example": "field-example",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
     "Resources/Zep.md": {
       "path": "Resources/Zep.md",
       "meta": {
@@ -8443,6 +8578,40 @@
       "source_blob": "63a00d86c8857a20d7e66cb1afd2352e99ce53e3",
       "sha256": "7e250373b28ac40f06d8b63b605e179f308142ea660f8dd130528cd9a18a32ae"
     },
+    "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md": {
+      "dependencies": {
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "e961cad5e818fa62b20e6d46293f2f8a1d8997bb",
+      "sha256": "898d141c8e094903908132d93b3288946b528d42dcf254a39efb00e062bf1478"
+    },
     "Articles/2026-11-02 - Marianne Menglin Liu et al - FDE agent requirement discovery and delivery.md": {
       "dependencies": {
         "Playbooks/Scope an engagement": [
@@ -9491,7 +9660,7 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "68717ab20a61d89824399ae729731d2fb815ae83cd98a1e2fafc38db8f6f1946",
+        "base:Bases/Memory sources.base": "b56c5dd89fbd54c0514d77aea40748d9a0376a7ba0aedf47c2c8d26bdf59a9e4",
         "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": [
           "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
           ""
@@ -9510,6 +9679,10 @@
         ],
         "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
           "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
           ""
         ],
         "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md": [
@@ -9594,11 +9767,11 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "fbbe753035f55df42087c36d486c5bf2369f825696230e445a87d2bd68e3039a"
+      "sha256": "69c9a68029499ecd368c628f8bbf19d2a0547b9be63b6220d229339ea33f317a"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "edb8a877e74072ad8610134d93366fee32da7c968404341ea69f395638037d38",
+        "base:Bases/Memory vendors.base": "f97d39d205e9c3df588da713f4c283bd38f3b7ed83dbd7bd01f5ab19aac354b0",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -9647,6 +9820,10 @@
           "Resources/Supermemory.md",
           ""
         ],
+        "Resources/SurrealDB Agent Memory.md": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
         "Resources/Zep.md": [
           "Resources/Zep.md",
           ""
@@ -9661,7 +9838,7 @@
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "4012fc3c8d752478021c02cf31ea70a8f28ff82b0bdcc198edc8422977711133"
+      "sha256": "f71decd199871d0730877c12816df7c903af165c1c14df7befe408a7b702bc68"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -10724,6 +10901,14 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
         "Memory scans/Daily/2026-12-21 scan": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -10845,8 +11030,8 @@
           ""
         ]
       },
-      "source_blob": "b6283cc1b30b46931e57c770d21c92d77b95a251",
-      "sha256": "06125d6223e8fe76d81db6849413f1fe75e22eb23018d3025a90b4c711129a71"
+      "source_blob": "cd389d5dcff5b55a1e6c18958d3f4783a8c54d6f",
+      "sha256": "0a7f2b031d8212d97526be1a2ce2ac3e3ff1aac1871cfecea04e897a6a44c8fc"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -10932,8 +11117,8 @@
     },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "54b0098e02a1818f6095322e43f7ffb4a33f92a7",
-      "sha256": "69644c86456da042938945d610d0f6688508a0158c9822efb287d0e13b195203"
+      "source_blob": "5ee35dd4bf1a76fbe140f68b9fe3bc3804987248",
+      "sha256": "6df37bc635769777921b6bef62b63862319391b2626c487e6ec0af7c772331df"
     },
     "Operating models.md": {
       "dependencies": {
@@ -12217,6 +12402,28 @@
       "source_blob": "dd10276e91a29030074f743459c38c88ec5efe63",
       "sha256": "8c9507b1871d38a297ffb306713cdfdd9e5796f25894c1b3a893356d6211adc7"
     },
+    "Resources/SurrealDB Agent Memory.md": {
+      "dependencies": {
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "61584591edece1827344d2e1d261e6184ed62262",
+      "sha256": "00eab8be14061db25187ae4f63ce1da5346cb875fc13f87a65f3aa66aea2b59d"
+    },
     "Resources/Zep.md": {
       "dependencies": {
         "Resources/Graphiti": [
@@ -12451,6 +12658,10 @@
           "Resources/Redis Iris Agent Memory.md",
           ""
         ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
         "Resources/MongoDB Agent Engine memory": [
           "Resources/MongoDB Agent Engine memory.md",
           ""
@@ -12497,6 +12708,10 @@
         ],
         "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
           "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
           ""
         ],
         "Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents": [
@@ -12580,8 +12795,8 @@
           ""
         ]
       },
-      "source_blob": "4793b15404cd5f47b4d3a71bcdd8a97871703ecd",
-      "sha256": "3f06ee1a88a4285697525a6e2dc164c6c3c753e1486aa23844d79fd1582761f9"
+      "source_blob": "63dfbfb05da5eafdff364ba81a2ba7c5c53cf019",
+      "sha256": "3e560ac882e9cda30e143b77452b9936b08fb8083361a34e0dae7aee8feaf1ec"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
