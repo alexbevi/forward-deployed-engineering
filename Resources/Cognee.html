@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-5c59bfce.js";
+            window.path_to_searchindex_js = "../searchindex-67a2bb81.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-56af6981.js"></script>
+        <script src="../toc-bfe38348.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -180,10 +180,13 @@
 <ul>
 <li>Operations, how it works, MCP, plugins, Postgres warning, BEAM table: <a href="https://github.com/topoteretes/cognee/blob/b5036bdf3873f182bfbb19baadd50cc7b30c78c8/README.md">pinned README</a>. Version <code>1.6.17</code> is from <code>pyproject.toml</code> at that commit.</li>
 <li>Plans and enterprise terms: <a href="https://www.cognee.ai/pricing">cognee.ai/pricing</a>.</li>
+<li>Ontology grounding in <code>write_extraction</code> and <code>retrieval_note</code>: <a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">2026-03-17 - David Myriel - Grounding AI memory with ontologies</a>, checked against <code>cognee/modules/ontology/matching_strategies.py</code>, <code>construct_data_points_and_edges_with_ontology.py</code>, <code>ontology_env_config.py</code> and <code>query_grounding.py</code> at the pinned commit.</li>
 <li>No path containing “mongo” appears in the pinned tree (filename scan only).</li>
 </ul>
 <h2 id="interpretation-mongodb-implication"><a class="header" href="#interpretation-mongodb-implication">Interpretation: MongoDB implication</a></h2>
-<p>Marked <code>gap</code>. This is our reading. The improve operation and the ontology editor address memory quality over time, and the README’s honest BEAM caveats make it a useful model for how MongoDB might report its own evaluations.</p>
+<p>Marked <code>gap</code>. This is our reading. The improve operation and ontology grounding address memory quality over time. Ontology grounding lets a customer bring an existing vocabulary such as SNOMED CT or FIBO, which MongoDB’s published docs do not offer. The README’s candid BEAM caveats are a useful model for how MongoDB might report its own evaluations. The 2026-12-21 refresh added the ontology cells and kept the class at <code>gap</code>.</p>
+<h2 id="backlog"><a class="header" href="#backlog">Backlog</a></h2>
+<p>Checked 2026-12-21. Results are in <code>Internal/Memory backlog.md</code> on the owner’s device, which is not published.</p>
 <h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
 <p>The licence applies to the open-source repository. The README says the production Postgres graph store is a separate licensed product. The BEAM report and paper were not read.</p>
 <details>
@@ -208,7 +211,7 @@
 <tr><td>reviewed_revision</td><td>b5036bdf3873f182bfbb19baadd50cc7b30c78c8</td></tr>
 <tr><td>reviewed_version</td><td>1.6.17</td></tr>
 <tr><td>license</td><td>Apache-2.0</td></tr>
-<tr><td>review_scope</td><td>Read the README at the pinned commit, the manifest version and the pricing page. Searched the tree for MongoDB paths. Did not open the BEAM report. Ran nothing.</td></tr>
+<tr><td>review_scope</td><td>Read the README at the pinned commit, the manifest version and the pricing page. Searched the tree for MongoDB paths. On 2026-12-21 also read the ontology grounding blog post and the ontology module files it names at the same commit. Did not open the BEAM report. Ran nothing.</td></tr>
 <tr><td>vendor</td><td>Cognee (topoteretes)</td></tr>
 <tr><td>offering</td><td>library; self-hosted-server; managed-service; byoc; plugin; cli</td></tr>
 <tr><td>mem_working</td><td>session memory (fast cache that syncs to the graph)</td></tr>
@@ -217,11 +220,11 @@
 <tr><td>mem_procedural</td><td></td></tr>
 <tr><td>mem_shared</td><td>one permanent memory per dataset</td></tr>
 <tr><td>memory_types_note</td><td>README separates session memory from permanent memory per dataset. It does not use the episodic, semantic or procedural taxonomy.</td></tr>
-<tr><td>write_extraction</td><td>remember ingests documents, conversations and code into entities, relationships and chunks. With a session_id the write goes to session memory first.</td></tr>
+<tr><td>write_extraction</td><td>remember ingests documents, conversations and code into entities, relationships and chunks. With a session_id the write goes to session memory first. An optional RDF/OWL ontology canonicalises extracted types and names (fuzzy match, default cutoff 0.8), injects ontology edges and flags each node ontology_valid; a strict mode drops unmatched nodes.</td></tr>
 <tr><td>write_consolidation</td><td>improve distils a finished session’s questions, answers and corrections into permanent memory and applies feedback.</td></tr>
 <tr><td>write_forgetting</td><td>forget removes an item or a dataset.</td></tr>
 <tr><td>retrieval</td><td>vector; graph; hybrid</td></tr>
-<tr><td>retrieval_note</td><td>recall picks a retrieval strategy per question across graph, vector or code context. The README also cites a graph-modified embedding method (arXiv 2610.18410, not read).</td></tr>
+<tr><td>retrieval_note</td><td>recall picks a retrieval strategy per question across graph, vector or code context. With an ontology configured, query terms are matched to ontology nodes without an LLM call and used as graph traversal seeds (query_grounding.py). The README also cites a graph-modified embedding method (arXiv 2610.18410, not read).</td></tr>
 <tr><td>deployment</td><td>library; self-hosted; managed; byoc; on-prem</td></tr>
 <tr><td>mcp</td><td>yes</td></tr>
 <tr><td>integrations</td><td>MCP server (default port 8001); Claude Code plugin; Codex plugin; OpenClaw plugin; migration import from Mem0, Letta, Zep and Graphiti</td></tr>
@@ -235,20 +238,22 @@
 <tr><td>mongodb_backend</td><td></td></tr>
 <tr><td>pricing</td><td>Standard: $0 with $10 starting credit, then $0.10 per 1M tokens. Premium: $99 a month. Business: $499 a month with $250 monthly usage. Enterprise: BYOC, custom. Pricing page read 2026-12-21.</td></tr>
 <tr><td>backlog_refs</td><td></td></tr>
-<tr><td>backlog_checked</td><td></td></tr>
+<tr><td>backlog_checked</td><td>2026-12-21</td></tr>
 <tr><td>mongodb_implication</td><td>gap</td></tr>
-<tr><td>mongodb_implication_why</td><td>Ontology-driven shaping and an improve step that learns from session feedback are documented here; MongoDB’s page has a taxonomic type but no feedback loop.</td></tr>
+<tr><td>mongodb_implication_why</td><td>Cognee grounds extraction and queries in a customer-supplied ontology and learns from session feedback; MongoDB’s docs describe an LLM-extracted taxonomic type with no vocabulary import and no feedback loop.</td></tr>
 <tr><td>themes</td><td><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></td></tr>
-<tr><td>sources</td><td></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">2026-03-17 - David Myriel - Grounding AI memory with ontologies</a></td></tr>
 <tr><td>local_observations</td><td></td></tr>
 </tbody>
 </table>
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (2)</summary>
+<summary>Referenced by (4)</summary>
 <ul>
+<li><a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">David Myriel - Grounding AI memory with ontologies</a></li>
 <li><a href="../Memory%20Systems.html">Memory systems</a></li>
+<li><a href="../Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a></li>
 <li><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></li>
 </ul>
 </details>
