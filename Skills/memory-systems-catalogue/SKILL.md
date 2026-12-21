@@ -1,0 +1,46 @@
+---
+name: memory-systems-catalogue
+description: Catalogue agent memory products, papers and benchmarks as a competitive matrix with MongoDB implications. Maintain Memory Systems.md and the agentic-memory collection.
+---
+
+# Maintain the agent memory systems collection
+
+Use this workflow for products and research about memory for AI agents: libraries, managed services, graph and vector memory engines, memory benchmarks and the evidence behind their claims. The goal is a matrix a MongoDB engineer can trust, so every filled cell traces to something we read, and every gap stays visibly empty.
+
+General agent-engineering material, including how to evaluate a memory method on your own tasks, stays with [../agentic-development-catalogue/SKILL.md](../agentic-development-catalogue/SKILL.md). Material about the FDE or Staff role uses the role skills. A source can be linked across collections, but keep one record per source.
+
+Work in the folder containing `Memory Systems.md` and `AGENTS.md`. Read `Memory Systems.md`, [references/schema.md](references/schema.md) and the shared validator before editing.
+
+## Add or refresh a vendor
+
+1. Search `Resources/` for the product's URL, repository and name. Refresh an existing record instead of adding a second one.
+2. Read primary material only: documentation, the repository at a pinned commit, the package manifest, the pricing page and any paper. A search snippet or a third-party comparison is a lead, not a source.
+3. Pin `reviewed_revision` (commit SHA) and `reviewed_version` (from the manifest at that commit). When a product has no public repository, pin the package version or the docs retrieval date and say so in `review_scope`.
+4. Fill each matrix field only from what you read. Write `null` when you did not find it, and write the finding when a page says the thing is absent. Do not infer a memory type from a feature name. Do not copy a competitor's description.
+5. Add a source map in the body that ties each non-null cell to a URL, a file path at the pinned commit, or a package field. A cell with no entry in the map is a defect.
+6. Record benchmark numbers exactly as reported, with the benchmark name, the metric, the reader or judge model when stated and who ran it. Set `benchmark_basis` to `vendor-reported`, `author-reported` or `independently-reproduced`. A reproduction claim made by the vendor is still vendor-reported until you read the reproduction.
+7. Set `mongodb_implication` to `differentiator`, `gap` or `threat`, with a one-line `mongodb_implication_why`. This is our interpretation. Keep it out of the factual sections and label it in the body. Use `null` for the MongoDB reference row and for any product you cannot yet judge.
+
+Update `last_verified` and the dashboard when a refresh changes a cell. Keep the prior value in the body as a dated change note when it moved a classification.
+
+## Compare with MongoDB Agent Engine memory
+
+The reference row is `Resources/MongoDB Agent Engine memory.md`. Source it from public MongoDB documentation only. This repository is published, so do not copy details from internal source, specs or tickets into it, even when you can read them locally. When the public docs are silent, leave the cell `null` and say so. If an internal fact would change a differentiation claim, tell the owner and let them decide what to publish.
+
+## Articles and evidence
+
+Source records for this collection use `collection: agentic-memory` and the article schema in `references/schema.md`. A vendor announcement, benchmark page or pricing page is `evidence_basis: [vendor-announcement]`: it records what the vendor claims, not what is true. Use `reported-experiment` only when you read methods and results. For arXiv papers, read the versioned HTML for methods, evaluation and limitations before creating an article. An abstract does not support an article record.
+
+## Maintain the dashboard
+
+`Memory Systems.md` holds what is moving, new entries, open questions and MongoDB positioning gaps. After each ingest, update the dated "Recent changes" list, reconcile the gaps section with the matrix, and move closed questions out. Add a theme only when a recurring question needs one.
+
+## Validate and publish
+
+Run the shared validator and compare against the pre-edit baseline:
+
+```sh
+uv run --with pyyaml python Skills/fde-catalogue/scripts/validate_vault.py
+```
+
+Check that `Bases/Memory vendors.base` selects every memory-product record. Commit to `main` with a Conventional Commit such as `docs(memory): add Mem0 vendor record`, and run `git push origin main`. Check the publication run afterwards, as `AGENTS.md` describes. Never claim local trials, rendered Base output or verification you did not perform.

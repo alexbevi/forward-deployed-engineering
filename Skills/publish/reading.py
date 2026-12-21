@@ -50,6 +50,7 @@ def catalogue(records, book_path):
     groups = {
         "fde": "FDE and Staff engineering",
         "agentic-development": "Agentic development",
+        "agentic-memory": "Agentic memory",
     }
     lines = [
         "# Explore the sources",

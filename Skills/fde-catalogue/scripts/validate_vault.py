@@ -11,7 +11,7 @@ import re
 import yaml
 
 
-COLLECTIONS = {"fde", "agentic-development"}
+COLLECTIONS = {"fde", "agentic-development", "agentic-memory"}
 
 
 def validate_bases(root: Path, records: dict, errors: list[str]) -> None:

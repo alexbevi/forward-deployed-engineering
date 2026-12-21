@@ -50,7 +50,18 @@
       folder: Resources
       collection: agentic-development
 
-- part: VII · Research and reference
+- part: VII · Agentic memory
+  chapters:
+    - page: Memory Systems.md
+      title: Memory products and MongoDB positioning
+      folder: Themes
+      collection: agentic-memory
+    - page: Bases/Memory vendors.md
+      title: Competitive matrix
+      folder: Resources
+      collection: agentic-memory
+
+- part: VIII · Research and reference
   chapters:
     - page: sources.md
       title: Explore the sources
@@ -64,6 +75,10 @@
       title: Agentic development sources
       folder: Articles
       collection: agentic-development
+    - page: Bases/Memory sources.md
+      title: Agentic memory sources
+      folder: Articles
+      collection: agentic-memory
     - page: People.md
       folder: People
     - page: Resources.md
@@ -72,7 +87,7 @@
     - page: inventories.md
       title: Comparison tables
       folder: Bases
-      except: [Sources, Agentic sources, Agentic approaches, Agentic resources]
+      except: [Sources, Agentic sources, Agentic approaches, Agentic resources, Memory vendors, Memory sources]
     - page: documents.md
       title: Primary documents
       folder: Attachments

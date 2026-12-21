@@ -1,0 +1,59 @@
+filters:
+  and:
+  - file.ext == "md"
+  - note.collection == "agentic-memory"
+  - note.type == "resource"
+views:
+- type: table
+  name: Overview
+  order:
+  - file.name
+  - note.vendor
+  - note.offering
+  - note.deployment
+  - note.license
+  - note.reviewed_version
+  - note.mcp
+  - note.mongodb_backend
+  - note.mongodb_implication
+  - note.last_verified
+- type: table
+  name: Memory types and write path
+  order:
+  - file.name
+  - note.mem_working
+  - note.mem_episodic
+  - note.mem_semantic
+  - note.mem_procedural
+  - note.mem_shared
+  - note.write_extraction
+  - note.write_consolidation
+  - note.write_forgetting
+  - note.retrieval
+- type: table
+  name: Scoping, governance and stores
+  order:
+  - file.name
+  - note.scoping
+  - note.ttl
+  - note.governance
+  - note.backing_store
+  - note.mongodb_backend
+  - note.pricing
+- type: table
+  name: Evaluation claims
+  order:
+  - file.name
+  - note.benchmarks_reported
+  - note.benchmark_basis
+  - note.reviewed_revision
+  - note.review_scope
+- type: table
+  name: MongoDB implications
+  order:
+  - file.name
+  - note.mongodb_implication
+  - note.mongodb_implication_why
+  groupBy:
+    property: note.mongodb_implication
+    direction: ASC

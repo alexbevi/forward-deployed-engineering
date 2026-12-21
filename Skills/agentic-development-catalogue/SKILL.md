@@ -7,6 +7,8 @@ description: Catalogue sources, research and tools about agentic software develo
 
 Use this workflow for agentic engineering: the engineering practice and systems used to build, integrate, secure, evaluate, operate and improve agent-enabled software and software-development workflows. This includes coding agents, harnesses, context and memory, runtime and platform architecture, identity and permissions, observability, evaluations, verification, reliability, rollout and adoption, developer workflows and their economics. The goal is subject-matter depth independent of a particular engineering role.
 
+Agent memory products, vendor comparisons and memory benchmarks route to [../memory-systems-catalogue/SKILL.md](../memory-systems-catalogue/SKILL.md) and the `agentic-memory` collection.
+
 Work in the folder containing `Agentic Development.md` and `AGENTS.md`. Read the synthesis, relevant theme notes and [references/schema.md](references/schema.md). Source ingestion authorises its article or resource record, justified technical notes, navigation and evidence-led synthesis updates. Follow the repository's validation, conventional commit and push workflow.
 
 ## Identify and read
