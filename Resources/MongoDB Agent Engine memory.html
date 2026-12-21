@@ -35,7 +35,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-54bf0304.js";
+            window.path_to_searchindex_js = "../searchindex-36bdaf7c.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="../toc-c3b34da6.js"></script>
@@ -175,16 +175,22 @@
                 <div id="mdbook-content" class="content">
                     <main>
                         <h1 id="mongodb-agent-engine-memory"><a class="header" href="#mongodb-agent-engine-memory">MongoDB Agent Engine memory</a></h1>
-<p>This is the reference row for the matrix. It records what the public documentation page states and nothing else. Cells that are <code>null</code> mean the page is silent: TTL and retention, backing store, embedding and LLM models, snapshot thresholds and benchmarks.</p>
+<p>This is the reference row for the matrix. It records what the published Agent Engine documentation states. Cells that are <code>null</code> mean the pages read are silent: pricing and benchmarks. The row is Public Preview, which the pages describe as for evaluation and prototyping.</p>
 <h2 id="source-map"><a class="header" href="#source-map">Source map</a></h2>
+<p>All paths are under <code>content/agentengine/source/</code> in the Agent Engine docs checkout at revision <code>050e16bf13c19f42689e75e92d4da213cfc04429</code>. The page URLs are under <code>https://www.mongodb.com/docs/agentengine/</code>.</p>
 <ul>
-<li>Every cell: <a href="https://www.mongodb.com/docs/agentengine/add-features/memory-types">Agent memory docs page</a>, read 2026-12-21. The page’s code examples were not in the extracted text.</li>
-<li>The Agent Engine learn workflow was followed to locate source. Internal source and specs were not used for any cell, because this vault is public.</li>
+<li>Memory types, scopes, defaults, direct writes, <code>build_context</code>: <code>add-features/memory-types.txt</code> (<a href="https://www.mongodb.com/docs/agentengine/add-features/memory-types">live page</a>).</li>
+<li>Pipeline stages, snapshots, handlers, ADD, UPDATE and REINFORCE, enabled-types config, provider requirement: <code>add-features/memory-extraction.txt</code> (<a href="https://www.mongodb.com/docs/agentengine/add-features/memory-extraction">live page</a>).</li>
+<li>Cluster tiers, Search and Vector Search requirement, <code>MONGOMEM_DB_NAME</code> default <code>mdb_memory_&lt;project-id&gt;</code>, <code>voyage-4-large</code> at 1024, extraction providers, snapshot parameters including <code>ttl_days</code> and <code>delete_promoted</code>, replicas with no autoscaling: <code>add-features/memory.txt</code> (<a href="https://www.mongodb.com/docs/agentengine/add-features/memory">live page</a>).</li>
+<li>MCP URL, three tools, Streamable HTTP, service account role, one-hour token: <code>add-features/memory-mcp.txt</code>.</li>
+<li>Standalone service prerequisites: <code>add-features/memory-only.txt</code>.</li>
+<li>Delete support: <code>sdk/python/packages/agent-engine-sdk-memory/docs/api/models.txt</code> (<code>DeleteResult</code>) and <code>release-notes/v0.7.0.txt</code> (<code>delete_procedural</code>).</li>
+<li>The Agent Engine learn workflow located these sources. The memory-server code, specs and ADRs were not used for any cell, because this vault is public. Their contents could confirm or correct the <code>null</code> and “not documented” cells, and the owner decides what may be published.</li>
 </ul>
 <h2 id="interpretation"><a class="header" href="#interpretation">Interpretation</a></h2>
 <p>Observations about where this row differs from the others are on <a href="../Memory%20Systems.html">Memory Systems</a>. They are our interpretation and carry that label there.</p>
 <h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
-<p>Public Preview: the page says production use is not recommended. The page lists no per-agent scope and no tenant concept beyond project and org visibility. Whether <code>null</code> cells are absent in the product or only undocumented is unknown from this page.</p>
+<p>The config sample’s <code>ttl_days</code> and <code>delete_promoted</code> have no prose definition in the pages read. The type lists in the pages disagree (four types versus six names in a config comment). Delete coverage beyond procedural memory is not established. The documentation does not say how Atlas Search and Vector Search results are combined. No benchmark or pricing appears in the pages read.</p>
 <details>
 <summary>Record details</summary>
 <div class="table-wrapper">
@@ -200,38 +206,41 @@
 <tr><td>updated</td><td>2026-12-21</td></tr>
 <tr><td>tags</td><td>agentic-memory; agentic-memory/product</td></tr>
 <tr><td>resource_kind</td><td>memory-product</td></tr>
-<tr><td>purpose</td><td>Reference row for comparison: MongoDB Atlas Agent Engine memory as described in public documentation.</td></tr>
+<tr><td>purpose</td><td>Reference row for comparison: MongoDB Atlas Agent Engine memory as described in the published Agent Engine documentation.</td></tr>
 <tr><td>url</td><td>https://www.mongodb.com/docs/agentengine/add-features/memory-types</td></tr>
 <tr><td>availability</td><td>Public Preview documentation</td></tr>
 <tr><td>last_verified</td><td>2026-12-21</td></tr>
-<tr><td>reviewed_revision</td><td></td></tr>
+<tr><td>reviewed_revision</td><td>050e16bf13c19f42689e75e92d4da213cfc04429</td></tr>
 <tr><td>reviewed_version</td><td></td></tr>
 <tr><td>license</td><td></td></tr>
-<tr><td>review_scope</td><td>Read the public memory-types docs page on 2026-12-21. Public documentation only, because this repository is published. Page status: Public Preview, evaluation and prototyping only, breaking changes expected. Linked pages for the MCP client, standalone SDK and setup were not read.</td></tr>
+<tr><td>review_scope</td><td>Read the Agent Engine docs source at content/agentengine/source (revision of the docs checkout pinned above, last changed 2026-12-18): add-features memory, memory-types, memory-extraction, memory-mcp and memory-only pages, the CLI memory pages and the Python memory SDK API and release notes. Live pages for memory-types, memory-extraction and memory are confirmed published. Public documentation only, because this repository is published; platform source, specs and ADRs were not used. Page status: Public Preview, evaluation and prototyping only. Ran nothing.</td></tr>
 <tr><td>vendor</td><td>MongoDB</td></tr>
 <tr><td>offering</td><td>managed-service; library</td></tr>
-<tr><td>mem_working</td><td>short-term memory: raw conversation history, turn by turn</td></tr>
-<tr><td>mem_episodic</td><td>episodic: summarized past conversations with decisions and outcomes (user scope)</td></tr>
+<tr><td>mem_working</td><td>short-term memory (STM): raw conversation history, turn by turn</td></tr>
+<tr><td>mem_episodic</td><td>episodic: events and their participants with a summarized account (user scope)</td></tr>
 <tr><td>mem_semantic</td><td>semantic: labeled facts (user scope)</td></tr>
 <tr><td>mem_procedural</td><td>procedural: reusable step-by-step workflows (user scope)</td></tr>
 <tr><td>mem_shared</td><td>taxonomic: domain terms and definitions, project-wide, org visibility</td></tr>
-<tr><td>memory_types_note</td><td>Short-term plus long-term, with four long-term types: semantic, episodic, procedural, taxonomic.</td></tr>
-<tr><td>write_extraction</td><td>Turn recording, then snapshot generation at a message count or idle threshold, then asynchronous LLM extraction into the enabled long-term types. Direct writes through the SDK or the memory MCP.</td></tr>
-<tr><td>write_consolidation</td><td>Page states only that semantic background extraction consolidates duplicate or updated information over time.</td></tr>
-<tr><td>write_forgetting</td><td></td></tr>
-<tr><td>retrieval</td><td></td></tr>
-<tr><td>retrieval_note</td><td>build_context ranks, de-duplicates and trims to a token budget. Semantic and episodic are included by default. Per-type search exists, described as search by meaning. The mechanism is not stated.</td></tr>
+<tr><td>memory_types_note</td><td>Short-term plus four long-term types. The config sample comment lists valid extraction types as semantic, episodic, taxonomic, entity, preferences and procedural, while the type pages describe four. Custom memory types with their own collection are also configurable (memory.txt).</td></tr>
+<tr><td>write_extraction</td><td>Turns are recorded to the configured MongoDB cluster. A platform process bundles them into snapshots at a message count (sample default 20) or idle period (sample default 3 minutes). Each enabled handler prompts an LLM over the snapshot, asynchronously. Direct writes through the SDK.</td></tr>
+<tr><td>write_consolidation</td><td>Every handler reconciles against existing records: ADD creates a document, UPDATE writes a new version and marks the previous one superseded, REINFORCE strengthens an existing record without a duplicate.</td></tr>
+<tr><td>write_forgetting</td><td>No automatic expiry of long-term memory is documented. The SDK docs show a DeleteResult model and delete_procedural (release notes v0.7.0). Delete methods for other types were not found in the pages read.</td></tr>
+<tr><td>retrieval</td><td>vector</td></tr>
+<tr><td>retrieval_note</td><td>Memories get an embedding at extraction time for semantic search. The pages say memory requires Atlas Search and Vector Search indexes. How the keyword index is used in retrieval is not stated. build_context ranks, de-duplicates and trims to a token budget.</td></tr>
 <tr><td>deployment</td><td>managed; library</td></tr>
 <tr><td>mcp</td><td>yes</td></tr>
-<tr><td>integrations</td><td>memory MCP (direct long-term writes); Python and JavaScript SDKs; platform-deployed agents get a pre-wired app.memory client</td></tr>
+<tr><td>integrations</td><td>MCP over Streamable HTTP at /api/v1/projects/&lt;project_id&gt;/mcp with tools record_turn, build_context and search_memories; Python and TypeScript SDKs; Claude Code and Codex connection examples; platform-deployed agents get app.memory</td></tr>
 <tr><td>benchmarks_reported</td><td></td></tr>
 <tr><td>benchmark_basis</td><td></td></tr>
-<tr><td>scoping</td><td>project isolation; private or org visibility; identity set by the runtime for platform-deployed agents, bound by user_id and session_id for standalone apps</td></tr>
-<tr><td>ttl</td><td></td></tr>
-<tr><td>governance</td><td>All records isolated to the project. Reads and searches restricted to the caller’s project and user scope.</td></tr>
-<tr><td>backing_store</td><td></td></tr>
-<tr><td>mongodb_backend</td><td></td></tr>
+<tr><td>scoping</td><td>Project isolation. Private (owner only, default for semantic, episodic, procedural) and org (any user in the project, default for taxonomic) visibility. Reads restricted to the caller’s project and user scope. Default database name mdb_memory_<project-id>.</project-id></td></tr>
+<tr><td>ttl</td><td>No long-term memory TTL is documented. The config sample lists background_extraction.snapshot.ttl_days: 30 and delete_promoted: false without defining them in the prose, so what expires after 30 days is unverified.</td></tr>
+<tr><td>governance</td><td>MCP access uses a project service account with the PROJECT_OWNER role and an OAuth client-credentials bearer token that expires after one hour. Provider keys are uploaded as project secrets. No audit log, compliance certification or SSO is mentioned on the pages read.</td></tr>
+<tr><td>backing_store</td><td>MongoDB Atlas cluster you provision (Flex is the minimum, M10 or higher recommended) with Atlas Search and Vector Search indexes</td></tr>
+<tr><td>model_providers</td><td>Embeddings: Voyage AI voyage-4-large at 1024 dimensions (sample defaults). Extraction LLM: openai, anthropic, gemini or cerebras, with optional model override and gateway base_url.</td></tr>
+<tr><td>mongodb_backend</td><td>yes (the product’s own store)</td></tr>
 <tr><td>pricing</td><td></td></tr>
+<tr><td>backlog_refs</td><td></td></tr>
+<tr><td>backlog_checked</td><td>2026-12-21</td></tr>
 <tr><td>mongodb_implication</td><td></td></tr>
 <tr><td>mongodb_implication_why</td><td>Reference row. Leave unclassified.</td></tr>
 <tr><td>themes</td><td><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></td></tr>

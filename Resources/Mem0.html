@@ -35,7 +35,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-54bf0304.js";
+            window.path_to_searchindex_js = "../searchindex-36bdaf7c.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="../toc-c3b34da6.js"></script>
@@ -233,10 +233,13 @@
 <tr><td>ttl</td><td></td></tr>
 <tr><td>governance</td><td>Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page.</td></tr>
 <tr><td>backing_store</td><td>SQL database (facts and metadata); vector database (embeddings); entity store</td></tr>
+<tr><td>model_providers</td><td></td></tr>
 <tr><td>mongodb_backend</td><td>yes (MongoDB listed as a vector store: docs/components/vectordbs/dbs/mongodb.mdx and mem0-ts/src/oss/src/vector_stores/mongodb.ts at the pinned commit)</td></tr>
 <tr><td>pricing</td><td>Free: unlimited end users, 10,000 adds and 1,000 retrievals a month for the first 30 days, 50,000 adds and 10,000 retrievals with your own LLM key. Custom: no figure. Pricing page read 2026-12-21; its meta description mentions a Pro plan the body does not list.</td></tr>
+<tr><td>backlog_refs</td><td></td></tr>
+<tr><td>backlog_checked</td><td></td></tr>
 <tr><td>mongodb_implication</td><td>threat</td></tr>
-<tr><td>mongodb_implication_why</td><td>Category-default API with a documented MongoDB vector-store adapter, so MongoDB can be the storage under Mem0 rather than the memory product.</td></tr>
+<tr><td>mongodb_implication_why</td><td>Category-default API with a documented MongoDB vector-store adapter, so MongoDB can be the storage under Mem0. Its April 2026 algorithm only adds memories, while MongoDB documents ADD, UPDATE and REINFORCE reconciliation.</td></tr>
 <tr><td>themes</td><td><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></td></tr>
 <tr><td>sources</td><td></td></tr>
 <tr><td>local_observations</td><td></td></tr>

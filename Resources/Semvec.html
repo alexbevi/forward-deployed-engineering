@@ -35,7 +35,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-54bf0304.js";
+            window.path_to_searchindex_js = "../searchindex-36bdaf7c.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="../toc-c3b34da6.js"></script>
@@ -234,10 +234,13 @@
 <tr><td>ttl</td><td></td></tr>
 <tr><td>governance</td><td>GDPR erasure with signed deletion certificates, append-only audit store, no telemetry, licence keys verified locally (vendor claims).</td></tr>
 <tr><td>backing_store</td><td>Redis, Mongo or SQL persistence (PyPI); MongoDB Atlas via a separate backend package</td></tr>
+<tr><td>model_providers</td><td></td></tr>
 <tr><td>mongodb_backend</td><td>yes (PyPI lists Mongo persistence; the separate alexbevi/semvec-atlas package, status alpha, targets Atlas)</td></tr>
 <tr><td>pricing</td><td>Three tiers from free evaluation to enterprise SLA with no prices listed. PyPI: Community needs no key and is limited to 5 QPS sustained; Pro 200 QPS; Enterprise unthrottled.</td></tr>
+<tr><td>backlog_refs</td><td></td></tr>
+<tr><td>backlog_checked</td><td></td></tr>
 <tr><td>mongodb_implication</td><td>gap</td></tr>
-<tr><td>mongodb_implication_why</td><td>Erasure certificates and an audit store are explicit in its pitch, while the MongoDB page we read is silent on deletion and retention.</td></tr>
+<tr><td>mongodb_implication_why</td><td>Erasure certificates and an audit store are explicit in its pitch. MongoDB docs show a delete result type and delete_procedural but no documented long-term retention or erasure workflow.</td></tr>
 <tr><td>themes</td><td><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></td></tr>
 <tr><td>sources</td><td></td></tr>
 <tr><td>local_observations</td><td></td></tr>
