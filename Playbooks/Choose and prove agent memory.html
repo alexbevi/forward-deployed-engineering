@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-20573e77.js";
+            window.path_to_searchindex_js = "../searchindex-f866e52d.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-433f72dc.js"></script>
+        <script src="../toc-044f54c8.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -188,7 +188,7 @@
 <li><strong>Build a small test from the customer’s real sessions.</strong> <a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">Databricks</a> reports mining past sessions for memory-worthy signals, writing follow-up tasks with scoring rubrics, filtering them adversarially and reviewing by hand, ending with 114 cases. That is a vendor’s reported method on its own data. A smaller version is enough to start.</li>
 <li><strong>Run the arms.</strong> Compare no memory, the full history when it fits, a raw-log retrieval baseline (<a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">Kumar</a>), each candidate, and where you can build it, gold memories injected by hand as a ceiling. Keep the model, tools and acceptance checks fixed. <a href="../Articles/2026-11-19%20-%20K%20R%20Jayaram%20et%20al%20-%20How%20much%20should%20an%20agent%20remember.html">Jayaram et al.</a> report that selective delivery and a single derived rule can each change results, so test your own delivery settings.</li>
 <li><strong>Score outcomes, cost and failures.</strong> Record accepted tasks, tokens, latency and reviewer time. Count how often a replaced fact is used as current: a <a href="../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.html">reported production A/B</a> used that rate, and an open benchmark, <a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">MemROI</a>, scores current-state accuracy and cost against the raw history. Read the failures for stale or contradicted facts and for another user’s data appearing.</li>
-<li><strong>Test governance before go-live.</strong> Put a dummy credential in a test conversation and check whether it is stored, returned or visible to another user, since one vendor’s <a href="../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">disclosed breach</a> concerned secrets held in memories. Delete one user’s memory and check it no longer affects answers. Confirm one user cannot read another’s. Check expiry against the customer’s policy. A feature the docs do not describe counts as untested.</li>
+<li><strong>Test governance before go-live.</strong> Put a dummy credential in a test conversation and check whether it is stored, returned or visible to another user, since one vendor’s <a href="../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">disclosed breach</a> concerned secrets held in memories. Where a product screens sensitive data, find out which screens are deterministic and which only steer the extraction model. <a href="../Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a> documents both kinds and calls its prompt-based exclusions advisory, so test them separately. Delete one user’s memory and check it no longer affects answers. Confirm one user cannot read another’s. Check expiry against the customer’s policy. A feature the docs do not describe counts as untested.</li>
 <li><strong>Plan the handover.</strong> Name who runs extraction and consolidation, how a person inspects and corrects a memory, and what to do when memory is wrong. Pair this with <a href="Prove%20a%20handover.html">Prove a handover</a> and <a href="Stage%20agent%20autonomy.html">Stage agent autonomy</a>.</li>
 </ol>
 <h2 id="stop-and-revisit"><a class="header" href="#stop-and-revisit">Stop and revisit</a></h2>

@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-20573e77.js";
+            window.path_to_searchindex_js = "../searchindex-f866e52d.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-433f72dc.js"></script>
+        <script src="../toc-044f54c8.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -177,7 +177,7 @@
                         <h1 id="agent-memory-products"><a class="header" href="#agent-memory-products">Agent memory products</a></h1>
 <p>How do memory products for agents differ in what they store, how memories are written and removed, how they scope access and what evidence supports their claims?</p>
 <h2 id="catalogue"><a class="header" href="#catalogue">Catalogue</a></h2>
-<p>Product records live in the matrix at <a href="../Bases/Memory%20vendors.html">Memory vendors</a>. The seed set is <a href="../Resources/Mem0.html">Mem0</a>, <a href="../Resources/Zep.html">Zep</a>, <a href="../Resources/Graphiti.html">Graphiti</a>, <a href="../Resources/Letta.html">Letta</a>, <a href="../Resources/LangMem.html">LangMem</a>, <a href="../Resources/Cognee.html">Cognee</a>, <a href="../Resources/Supermemory.html">Supermemory</a>, <a href="../Resources/Memori.html">Memori</a>, <a href="../Resources/Semvec.html">Semvec</a>, <a href="../Resources/Hindsight.html">Hindsight</a>, <a href="../Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a> and the reference row <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a>.</p>
+<p>Product records live in the matrix at <a href="../Bases/Memory%20vendors.html">Memory vendors</a>. The seed set is <a href="../Resources/Mem0.html">Mem0</a>, <a href="../Resources/Zep.html">Zep</a>, <a href="../Resources/Graphiti.html">Graphiti</a>, <a href="../Resources/Letta.html">Letta</a>, <a href="../Resources/LangMem.html">LangMem</a>, <a href="../Resources/Cognee.html">Cognee</a>, <a href="../Resources/Supermemory.html">Supermemory</a>, <a href="../Resources/Memori.html">Memori</a>, <a href="../Resources/Semvec.html">Semvec</a>, <a href="../Resources/Hindsight.html">Hindsight</a>, <a href="../Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a>, <a href="../Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a> (added 2026-12-21) and the reference row <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a>.</p>
 <p>Source records, all vendor claims:</p>
 <ul>
 <li><a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">Databricks AI Research Team, MemCurrent</a>. Platform vendor’s memory design and benchmarks, including a Mem0 comparison. Full page read, figures not inspected.</li>
@@ -189,6 +189,8 @@
 <li><a href="../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">Memgraph, keep agent history</a>. Graph-vendor argument for raw history plus an index, one unexplained benchmark figure. Partial read.</li>
 <li><a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">Cognee, grounding AI memory with ontologies</a>. Canonicalising extracted graph entities against a customer-supplied RDF/OWL ontology. No measurements; code paths checked.</li>
 <li><a href="../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">Partenit, what is ontological memory</a>. Conceptual essay from a robot-safety vendor for typed entities, constraints and graph stores alongside vectors. No citations or measurements.</li>
+<li><a href="../Articles/2026-05-18%20-%20Rowan%20Trollope%20-%20Context%20is%20all%20you%20need.html">Redis, introducing Redis Iris</a>. Launch of a database vendor’s “context engine” with Agent Memory in preview. No memory measurements.</li>
+<li><a href="../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.html">Redis, the next chapter of Iris</a>. Agent Memory goes GA with MemoryETL, hierarchies, provenance and PII exclusion. Shares provenance with the press release and the CEO’s post. No measurements.</li>
 </ul>
 <p>Research and open projects, read as reported experiments:</p>
 <ul>
@@ -227,11 +229,13 @@
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (26)</summary>
+<summary>Referenced by (29)</summary>
 <ul>
 <li><a href="../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">Iuliia Gorshkova - What is ontological memory in AI systems</a></li>
 <li><a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">David Myriel - Grounding AI memory with ontologies</a></li>
+<li><a href="../Articles/2026-05-18%20-%20Rowan%20Trollope%20-%20Context%20is%20all%20you%20need.html">Rowan Trollope - Context is all you need</a></li>
 <li><a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">The Databricks AI Research Team - MemCurrent</a></li>
+<li><a href="../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.html">Simba Khadder - The next chapter of Redis Iris</a></li>
 <li><a href="../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">Sara Tilly - Why AI memory should keep agent history</a></li>
 <li><a href="../Articles/2026-12-17%20-%20Zep%20-%20Graphiti%201.0%20stable%20API.html">Zep - Graphiti 1.0 stable API</a></li>
 <li><a href="../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident</a></li>
@@ -252,6 +256,7 @@
 <li><a href="../Resources/Mem0.html">Mem0</a></li>
 <li><a href="../Resources/Memori.html">Memori</a></li>
 <li><a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a></li>
+<li><a href="../Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a></li>
 <li><a href="../Resources/Semvec.html">Semvec</a></li>
 <li><a href="../Resources/Supermemory.html">Supermemory</a></li>
 <li><a href="../Resources/Zep.html">Zep</a></li>
