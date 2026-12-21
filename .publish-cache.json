@@ -1,6 +1,6 @@
 {
   "fingerprint": "a9f27d121191f58d717ef1b0e4213717cb884380680bcad1962e1e7ed3534857",
-  "source_commit": "21cfdeaada36813e2b2c7553dde2c7daf749d4d8",
+  "source_commit": "920e7560e04e87c71249541d75e692bd735289ec",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -1779,6 +1779,53 @@
       "headings": {
         "The move-out clause": "the-move-out-clause",
         "Connections and verification": "connections-and-verification"
+      }
+    },
+    "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": {
+      "path": "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "MemCurrent: Designing Persistent Memory for Production Agents",
+        "author": [
+          "The Databricks AI Research Team"
+        ],
+        "site": "Databricks",
+        "url": "https://www.databricks.com/blog/memcurrent-designing-persistent-memory-production-agents",
+        "canonical_url": "https://www.databricks.com/blog/memcurrent-designing-persistent-memory-production-agents",
+        "publication_date": "2026-10-20",
+        "publication_date_basis": "Page metadata article:published_time and JSON-LD datePublished (2026-10-20T18:15:47Z)",
+        "source_updated": "2026-11-17",
+        "source_updated_basis": "Page metadata article:modified_time",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-research-blog",
+        "evidence_family": "databricks-memcurrent-2026",
+        "evidence_basis": [
+          "vendor-announcement",
+          "reported-experiment"
+        ],
+        "contribution": "Platform vendor's memory design with episodic and derived memory, an offline consolidation pipeline, and benchmark results that include a Mem0 comparison",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Databricks Agent Bricks Memory]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "MemCurrent: Designing Persistent Memory for Production Agents": "memcurrent-designing-persistent-memory-for-production-agents",
+        "What the authors claim and report": "what-the-authors-claim-and-report",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
       }
     },
     "Articles/2026-10-22 - Colin Jarvis - What FDE means at OpenAI.md": {
@@ -4060,6 +4107,81 @@
         "DGF-Bench repository": "dgf-bench-repository"
       }
     },
+    "Resources/Databricks Agent Bricks Memory.md": {
+      "path": "Resources/Databricks Agent Bricks Memory.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare a platform vendor's in-platform memory offering described with a published design and benchmarks.",
+        "url": "https://www.databricks.com/blog/memcurrent-designing-persistent-memory-production-agents",
+        "availability": "Described in a vendor blog post; product docs not read",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": null,
+        "reviewed_version": null,
+        "license": null,
+        "review_scope": "Read only the MemCurrent blog post (page text; figures not inspected). Product documentation, pricing, repository and any paper were not read. No source revision or version is published in the post.",
+        "vendor": "Databricks",
+        "offering": [
+          "platform-feature",
+          "cli"
+        ],
+        "mem_working": null,
+        "mem_episodic": "episodic: raw session traces, append-only (session store)",
+        "mem_semantic": null,
+        "mem_procedural": "workflow files saved in derived memory (post example)",
+        "mem_shared": null,
+        "memory_types_note": "Post describes episodic and derived memory. Derived memory holds distilled learnings as files. The benchmark covers profile, preferences, domain knowledge, projects and workflows. Shared organizational knowledge is described only as a direction being explored.",
+        "write_extraction": "A plugin logs each step to episodic memory. Agent tools handle explicit requests. An offline dreaming pipeline distills implicit learnings from new sessions.",
+        "write_consolidation": "Dreaming splits oversized files, merges duplicates and resolves conflicts.",
+        "write_forgetting": "delete_memory tool exists. No TTL or decay is described.",
+        "retrieval": null,
+        "retrieval_note": "A plugin injects the generated memory index at session start. search_memory returns top matches and fetch_memory returns an entry by session ID or file path. The retrieval mechanism is not stated.",
+        "deployment": null,
+        "mcp": null,
+        "integrations": [
+          "CLI with a sample agent",
+          "Genie",
+          "LangGraph and OpenAI Agents SDK (benchmark harnesses only)"
+        ],
+        "benchmarks_reported": [
+          "Open-source: average 88.1% vs 87.8% full context, 8.4K vs 103K input tokens per question (LoCoMo, LongMemEval, ConvoMem; GPT 5.6 luna; 3 repeats)",
+          "Internal benchmark, 114 cases: 68.4% vs 22.3% no memory, 43.9% Mem0, 78.6% gold injection (Claude Opus 4.6 agent, GPT 5.6 sol memory model)"
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": null,
+        "ttl": null,
+        "governance": null,
+        "backing_store": [
+          "Lakebase (named as powering the Memory offering)"
+        ],
+        "model_providers": "Benchmark models only: GPT 5.6 luna, Claude Opus 4.6 and GPT 5.6 sol. The product's own models are not stated.",
+        "mongodb_backend": null,
+        "pricing": null,
+        "backlog_refs": null,
+        "backlog_checked": null,
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "A platform vendor ships agent memory built into its own agent platform and database, with published benchmarks that include a Mem0 comparison.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Databricks Agent Bricks Memory": "databricks-agent-bricks-memory",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
     "Resources/Elephant-Goldfish Model.md": {
       "path": "Resources/Elephant-Goldfish Model.md",
       "meta": {
@@ -4598,7 +4720,8 @@
         ],
         "benchmarks_reported": [
           "LoCoMo 92.5, LongMemEval 94.4, BEAM 1M 64.1, BEAM 10M 48.6 (README table, April 2026 algorithm, managed platform, top_200 retrieval budget)",
-          "README states open-source users should expect directionally similar but not identical numbers"
+          "README states open-source users should expect directionally similar but not identical numbers",
+          "Competitor-run: Databricks reports Mem0 at 43.9% pass rate versus 68.4% for its own MemCurrent on an internal enterprise benchmark of 114 cases (see [[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]). Not reproduced."
         ],
         "benchmark_basis": "vendor-reported",
         "scoping": "user_id, agent_id, run_id and metadata filters",
@@ -5769,8 +5892,8 @@
         "markdown:Skills/agentic-development-catalogue/SKILL.md": "https://github.com/alexbevi/forward-deployed-engineering/blob/main/Skills/agentic-development-catalogue/SKILL.md",
         "markdown:Skills/staff-engineer-catalogue/SKILL.md": "https://github.com/alexbevi/forward-deployed-engineering/blob/main/Skills/staff-engineer-catalogue/SKILL.md"
       },
-      "source_blob": "cef6b7246938c8fbabe9f1e43e58796bd08b71f0",
-      "sha256": "9f93addb8f725b941335dfab9f22bafe6ce7d124948c64a352cccf9f814bc160"
+      "source_blob": "d77ddb3a6c51fbb30ca226cb5c95baa9ca8b55b6",
+      "sha256": "b5fa5f05b0e956d54e2c6cfbe60350e8e5a4b352697e28cdacf4a957b335f016"
     },
     "Agentic Development.md": {
       "dependencies": {
@@ -7010,6 +7133,24 @@
       "source_blob": "4dca17717b4b25fa470563022d163e21c9c950bb",
       "sha256": "77b59a74235b1a19963745f74903b36026af2e516189ccbffbda1a5e89098626"
     },
+    "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": {
+      "dependencies": {
+        "Resources/Databricks Agent Bricks Memory": [
+          "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "31ffe9a26c41292e00e707ffe232fec74dce2430",
+      "sha256": "f604b87cb4d1b4cbb7fd27209d720fa7f0ee00fbb003115ad6b9517d416a995a"
+    },
     "Articles/2026-10-22 - Colin Jarvis - What FDE means at OpenAI.md": {
       "dependencies": {
         "Operating models/Product-oriented FDE": [
@@ -7757,13 +7898,17 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "1abdc20d0cabf9c293920696e9c289829c8d1ffbc5050e0ccfaea5b5686d989b",
-        "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
-          "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
+        "base:Bases/Memory sources.base": "82073d9c183a858553b6a54dae5e908fc0621afb634bb138ea57beefb2b81209",
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
           ""
         ],
         "Themes/Agent memory products": [
           "Themes/Agent memory products.md",
+          ""
+        ],
+        "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
+          "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
           ""
         ],
         "Articles/undated - Memori Labs - LoCoMo benchmark.md": [
@@ -7776,13 +7921,17 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "f047779fbbb04122a998b7ca6a5379e0c4af2ab7c9106f0762ad9351e5923f7a"
+      "sha256": "ebd6344762b42a1df195ad8c16d24fd26517bdb5e20a0f53be26e5141f7f3bd1"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "66b3c13f170a69c7a4d55a5913f8990998c04cd480b40fad7b011e6b14bcbb8d",
+        "base:Bases/Memory vendors.base": "1f74b6b739164f3e667f24024f5028adb984f269bc33122a4bd62fff10e7d108",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
+          ""
+        ],
+        "Resources/Databricks Agent Bricks Memory.md": [
+          "Resources/Databricks Agent Bricks Memory.md",
           ""
         ],
         "Resources/Graphiti.md": [
@@ -7828,10 +7977,14 @@
         "Resources/Zep": [
           "Resources/Zep.md",
           ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "e5c432d31750df42570b50a318e059be4f48fb8a2fe445a26e8b260233e1c3be"
+      "sha256": "319335093b399fd69dc2032a701329d6b448cb26d1edcde505b6e9b2640c7824"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -8838,6 +8991,14 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Resources/Databricks Agent Bricks Memory": [
+          "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
         "Resources/Letta": [
           "Resources/Letta.md",
           ""
@@ -8899,8 +9060,8 @@
           ""
         ]
       },
-      "source_blob": "64fc0862c482ffb69af8182466fabbdd9e41072f",
-      "sha256": "2cf9db00f46d810c2944377c0156a166f2040a6facd44c114df651129022d9f9"
+      "source_blob": "134e3b85652107b6fadede31603b61b18c23cb93",
+      "sha256": "1e726d4572f785a46557d4b31392b3b9e3c8a0a845cbbd12cb759c33988a8f3d"
     },
     "Operating models.md": {
       "dependencies": {
@@ -9836,6 +9997,20 @@
       "source_blob": "ad8d1b5294af30562b0bc788f79b91eda1d7a834",
       "sha256": "ce39a424044b65a51dbb8f9307cb9bdd529a5d7e19e4a722c26c4883dae71704"
     },
+    "Resources/Databricks Agent Bricks Memory.md": {
+      "dependencies": {
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "c50caab855904ad5d35211d262e86d952e942a3a",
+      "sha256": "b608eab7867987a69c07398943c7b40474874c721c4266f44a059ce09210d023"
+    },
     "Resources/Elephant-Goldfish Model.md": {
       "dependencies": {
         "Approaches/Elephant-Goldfish design and review": [
@@ -9974,13 +10149,17 @@
     },
     "Resources/Mem0.md": {
       "dependencies": {
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
         "Themes/Agent memory products": [
           "Themes/Agent memory products.md",
           ""
         ]
       },
-      "source_blob": "a85e9cf55046bb03fe233a67f5fbe00717370eb7",
-      "sha256": "c56cb89eac40ba32b821d623d30853856b04acac4984eb8f4bc8adc01d4a76d3"
+      "source_blob": "d9eb85fafc7791eed7e07c8bb4dd8088a985573f",
+      "sha256": "7091fa8a4886621d51b6d11a50fd4087cc21a7ffd4dd1e2ac1ec1d41050ce82b"
     },
     "Resources/Memori.md": {
       "dependencies": {
@@ -10292,8 +10471,16 @@
           "Resources/Hindsight.md",
           ""
         ],
+        "Resources/Databricks Agent Bricks Memory": [
+          "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
         "Resources/MongoDB Agent Engine memory": [
           "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
           ""
         ],
         "Articles/undated - Memori Labs - LoCoMo benchmark": [
@@ -10325,8 +10512,8 @@
           ""
         ]
       },
-      "source_blob": "eca97d983760c13279ecd1b6578eca42bb399f0f",
-      "sha256": "2ca971def6854133189aabb19ab6ad8a66ffa0c0828d7b25181ca2e896ff509c"
+      "source_blob": "ea9d12a908bad7959b0a92c0b078f76ffc7ac6dc",
+      "sha256": "070c5fb5495d9fb2986ba8f992f04af5d26f8a6ccd3c6cd746ed7f2238898f3b"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

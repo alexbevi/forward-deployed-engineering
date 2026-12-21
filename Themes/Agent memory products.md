@@ -4,10 +4,11 @@ How do memory products for agents differ in what they store, how memories are wr
 
 ## Catalogue
 
-Product records live in the matrix at [Memory vendors](../Bases/Memory%20vendors.md). The seed set is [Mem0](../Resources/Mem0.md), [Zep](../Resources/Zep.md), [Graphiti](../Resources/Graphiti.md), [Letta](../Resources/Letta.md), [LangMem](../Resources/LangMem.md), [Cognee](../Resources/Cognee.md), [Supermemory](../Resources/Supermemory.md), [Memori](../Resources/Memori.md), [Semvec](../Resources/Semvec.md), [Hindsight](../Resources/Hindsight.md) and the reference row [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md).
+Product records live in the matrix at [Memory vendors](../Bases/Memory%20vendors.md). The seed set is [Mem0](../Resources/Mem0.md), [Zep](../Resources/Zep.md), [Graphiti](../Resources/Graphiti.md), [Letta](../Resources/Letta.md), [LangMem](../Resources/LangMem.md), [Cognee](../Resources/Cognee.md), [Supermemory](../Resources/Supermemory.md), [Memori](../Resources/Memori.md), [Semvec](../Resources/Semvec.md), [Hindsight](../Resources/Hindsight.md), [Databricks Agent Bricks Memory](../Resources/Databricks%20Agent%20Bricks%20Memory.md) and the reference row [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md).
 
 Source records, all vendor claims:
 
+- [Databricks AI Research Team, MemCurrent](../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md). Platform vendor's memory design and benchmarks, including a Mem0 comparison. Full page read, figures not inspected.
 - [Memori Labs, LoCoMo benchmark](../Articles/undated%20-%20Memori%20Labs%20-%20LoCoMo%20benchmark.md). Reported accuracy and token use against three named competitors. Partial read.
 - [Semvec, comparisons and benchmark claims](../Articles/undated%20-%20Semvec%20-%20Comparisons%20and%20benchmark%20claims.md). A quality gap against mem0 conceded in exchange for a cost claim. Partial read.
 - [Hindsight AI, homepage benchmark claims](../Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.md). The longest benchmark list in the set, with comparators unnamed.

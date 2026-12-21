@@ -53,7 +53,7 @@ The benchmark figures are the vendor's own. The README links an open evaluation 
 | deployment | library; self-hosted; managed; on-prem |
 | mcp |  |
 | integrations | CLI; agent skills (Claude Code, Codex, Cursor and others); Vercel AI SDK skill |
-| benchmarks_reported | LoCoMo 92.5, LongMemEval 94.4, BEAM 1M 64.1, BEAM 10M 48.6 (README table, April 2026 algorithm, managed platform, top_200 retrieval budget); README states open-source users should expect directionally similar but not identical numbers |
+| benchmarks_reported | LoCoMo 92.5, LongMemEval 94.4, BEAM 1M 64.1, BEAM 10M 48.6 (README table, April 2026 algorithm, managed platform, top_200 retrieval budget); README states open-source users should expect directionally similar but not identical numbers; Competitor-run: Databricks reports Mem0 at 43.9% pass rate versus 68.4% for its own MemCurrent on an internal enterprise benchmark of 114 cases (see [2026-10-20 - The Databricks AI Research Team - MemCurrent](../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md)). Not reproduced. |
 | benchmark_basis | vendor-reported |
 | scoping | user_id, agent_id, run_id and metadata filters |
 | ttl |  |

@@ -8,6 +8,8 @@ A dashboard for agent memory products and the evidence behind them, kept for com
 
 ## Recent changes
 
+2026-12-21: added [Databricks Agent Bricks Memory](Resources/Databricks%20Agent%20Bricks%20Memory.md) from the MemCurrent post ([2026-10-20 - The Databricks AI Research Team - MemCurrent](Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md)). Its Mem0 result (43.9% on an internal enterprise benchmark) conflicts with Mem0's own headline scores, and Mem0's record now carries it as a competitor-run claim.
+
 2026-12-21: MongoDB row filled from the published Agent Engine docs (store, models, TTL, reconciliation, MCP, deletion). Vendor implications rechecked against it: Mem0, Graphiti, Semvec and Supermemory rationales updated, no class changed.
 
 2026-12-21: first seed. Ten products and the MongoDB reference row, reviewed from documentation, pinned repositories and pricing pages. Nothing was run locally.
@@ -25,9 +27,9 @@ These are observations from the pages read. They show direction in the vendor ma
 
 ## New entries
 
-[Mem0](Resources/Mem0.md), [Zep](Resources/Zep.md), [Graphiti](Resources/Graphiti.md), [Letta](Resources/Letta.md), [LangMem](Resources/LangMem.md), [Cognee](Resources/Cognee.md), [Supermemory](Resources/Supermemory.md), [Memori](Resources/Memori.md), [Semvec](Resources/Semvec.md), [Hindsight](Resources/Hindsight.md), [MongoDB Agent Engine memory](Resources/MongoDB%20Agent%20Engine%20memory.md).
+[Mem0](Resources/Mem0.md), [Zep](Resources/Zep.md), [Graphiti](Resources/Graphiti.md), [Letta](Resources/Letta.md), [LangMem](Resources/LangMem.md), [Cognee](Resources/Cognee.md), [Supermemory](Resources/Supermemory.md), [Memori](Resources/Memori.md), [Semvec](Resources/Semvec.md), [Hindsight](Resources/Hindsight.md), [Databricks Agent Bricks Memory](Resources/Databricks%20Agent%20Bricks%20Memory.md), [MongoDB Agent Engine memory](Resources/MongoDB%20Agent%20Engine%20memory.md).
 
-Three vendor-claim articles: [undated - Memori Labs - LoCoMo benchmark](Articles/undated%20-%20Memori%20Labs%20-%20LoCoMo%20benchmark.md), [undated - Semvec - Comparisons and benchmark claims](Articles/undated%20-%20Semvec%20-%20Comparisons%20and%20benchmark%20claims.md), [undated - Hindsight AI - Homepage benchmark claims](Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.md). See [Agent memory products](Themes/Agent%20memory%20products.md) for the reading catalogue.
+Vendor-claim articles: [2026-10-20 - The Databricks AI Research Team - MemCurrent](Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md), [undated - Memori Labs - LoCoMo benchmark](Articles/undated%20-%20Memori%20Labs%20-%20LoCoMo%20benchmark.md), [undated - Semvec - Comparisons and benchmark claims](Articles/undated%20-%20Semvec%20-%20Comparisons%20and%20benchmark%20claims.md), [undated - Hindsight AI - Homepage benchmark claims](Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.md). See [Agent memory products](Themes/Agent%20memory%20products.md) for the reading catalogue.
 
 ## Hard to verify
 
@@ -45,7 +47,7 @@ Three vendor-claim articles: [undated - Memori Labs - LoCoMo benchmark](Articles
 
 All three are our interpretation of the matrix. The MongoDB row comes from published Agent Engine docs that describe a Public Preview.
 
-1. Gap: no published evaluation. The docs report no benchmark, while [Mem0](Resources/Mem0.md), [Cognee](Resources/Cognee.md), [Supermemory](Resources/Supermemory.md), [Memori](Resources/Memori.md), [Semvec](Resources/Semvec.md) and [Hindsight](Resources/Hindsight.md) make LoCoMo, LongMemEval or BEAM claims and [Zep](Resources/Zep.md)'s authors published DMR and LongMemEval results. All of those are vendor- or author-reported, so the gap is in reporting, not necessarily in quality. Support: [MongoDB Agent Engine memory](Resources/MongoDB%20Agent%20Engine%20memory.md).
+1. Gap: no published evaluation. The docs report no benchmark, while [Mem0](Resources/Mem0.md), [Cognee](Resources/Cognee.md), [Supermemory](Resources/Supermemory.md), [Memori](Resources/Memori.md), [Semvec](Resources/Semvec.md), [Hindsight](Resources/Hindsight.md) and [Databricks Agent Bricks Memory](Resources/Databricks%20Agent%20Bricks%20Memory.md) make LoCoMo, LongMemEval, BEAM or ConvoMem claims and [Zep](Resources/Zep.md)'s authors published DMR and LongMemEval results. All of those are vendor- or author-reported, so the gap is in reporting, not necessarily in quality. Support: [MongoDB Agent Engine memory](Resources/MongoDB%20Agent%20Engine%20memory.md).
 2. Differentiator: reconciliation and storage built in. Every extraction handler applies ADD, UPDATE (new version, old one marked superseded) or REINFORCE, and memories live in an Atlas cluster with Search and Vector Search indexes. [Mem0](Resources/Mem0.md)'s April 2026 algorithm only adds, [LangMem](Resources/LangMem.md) leaves storage to the integrator, and Mem0, [Memori](Resources/Memori.md) and [Semvec](Resources/Semvec.md) reach MongoDB through adapters. This holds only while the supersession history is queryable, and [Graphiti](Resources/Graphiti.md) documents as-of queries that MongoDB's docs do not.
 3. Gap and threat: retention and adoption friction. The docs define no long-term TTL and show deletion only as a `DeleteResult` type and `delete_procedural`. [Semvec](Resources/Semvec.md) sells signed erasure certificates and [Supermemory](Resources/Supermemory.md) documents auto-expiry of dated facts. Setup needs an Atlas cluster, a Voyage key, an LLM key and a service account, against a one-command local binary for Supermemory and account sign-up and an API key for Memori and Mem0.
 
