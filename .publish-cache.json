@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "893ba5612c40a8664cbda696dea6985cc96aa762",
+  "source_commit": "f20975eab74db2f0c3d587106c853865f46ff884",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -292,6 +292,53 @@
         "Perspective and limits": "perspective-and-limits",
         "Staff synthesis": "staff-synthesis",
         "FDE transfer": "fde-transfer"
+      }
+    },
+    "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": {
+      "path": "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "AI Memory with Ontologies: Build Structured Knowledge Engine",
+        "author": [
+          "David Myriel"
+        ],
+        "site": "Cognee",
+        "url": "https://www.cognee.ai/grounding-ai-memory",
+        "canonical_url": "https://www.cognee.ai/grounding-ai-memory",
+        "publication_date": "2026-03-17",
+        "publication_date_basis": "Page metadata article:published_time (2026-03-17T00:00:00Z)",
+        "source_updated": "2026-09-03",
+        "source_updated_basis": "Page metadata article:modified_time",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "cognee-ontology-grounding-2026",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Vendor walkthrough of grounding LLM-extracted graph entities in a user-supplied RDF/OWL ontology, with fuzzy matching, canonical names, ontology subgraph injection and a per-node validity flag",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Cognee]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "AI Memory with Ontologies: Build Structured Knowledge Engine": "ai-memory-with-ontologies-build-structured-knowledge-engine",
+        "What the post claims": "what-the-post-claims",
+        "Checked against the code": "checked-against-the-code",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation",
+        "Limits": "limits"
       }
     },
     "Articles/2026-03-18 - Carlos Becker - FDE evolution at HappyRobot.md": {
@@ -4451,7 +4498,7 @@
         "reviewed_revision": "b5036bdf3873f182bfbb19baadd50cc7b30c78c8",
         "reviewed_version": "1.6.17",
         "license": "Apache-2.0",
-        "review_scope": "Read the README at the pinned commit, the manifest version and the pricing page. Searched the tree for MongoDB paths. Did not open the BEAM report. Ran nothing.",
+        "review_scope": "Read the README at the pinned commit, the manifest version and the pricing page. Searched the tree for MongoDB paths. On 2026-12-21 also read the ontology grounding blog post and the ontology module files it names at the same commit. Did not open the BEAM report. Ran nothing.",
         "vendor": "Cognee (topoteretes)",
         "offering": [
           "library",
@@ -4467,7 +4514,7 @@
         "mem_procedural": null,
         "mem_shared": "one permanent memory per dataset",
         "memory_types_note": "README separates session memory from permanent memory per dataset. It does not use the episodic, semantic or procedural taxonomy.",
-        "write_extraction": "remember ingests documents, conversations and code into entities, relationships and chunks. With a session_id the write goes to session memory first.",
+        "write_extraction": "remember ingests documents, conversations and code into entities, relationships and chunks. With a session_id the write goes to session memory first. An optional RDF/OWL ontology canonicalises extracted types and names (fuzzy match, default cutoff 0.8), injects ontology edges and flags each node ontology_valid; a strict mode drops unmatched nodes.",
         "write_consolidation": "improve distils a finished session's questions, answers and corrections into permanent memory and applies feedback.",
         "write_forgetting": "forget removes an item or a dataset.",
         "retrieval": [
@@ -4475,7 +4522,7 @@
           "graph",
           "hybrid"
         ],
-        "retrieval_note": "recall picks a retrieval strategy per question across graph, vector or code context. The README also cites a graph-modified embedding method (arXiv 2610.18410, not read).",
+        "retrieval_note": "recall picks a retrieval strategy per question across graph, vector or code context. With an ontology configured, query terms are matched to ontology nodes without an LLM call and used as graph traversal seeds (query_grounding.py). The README also cites a graph-modified embedding method (arXiv 2610.18410, not read).",
         "deployment": [
           "library",
           "self-hosted",
@@ -4506,19 +4553,22 @@
         "mongodb_backend": null,
         "pricing": "Standard: $0 with $10 starting credit, then $0.10 per 1M tokens. Premium: $99 a month. Business: $499 a month with $250 monthly usage. Enterprise: BYOC, custom. Pricing page read 2026-12-21.",
         "backlog_refs": null,
-        "backlog_checked": null,
+        "backlog_checked": "2026-12-21",
         "mongodb_implication": "gap",
-        "mongodb_implication_why": "Ontology-driven shaping and an improve step that learns from session feedback are documented here; MongoDB's page has a taxonomic type but no feedback loop.",
+        "mongodb_implication_why": "Cognee grounds extraction and queries in a customer-supplied ontology and learns from session feedback; MongoDB's docs describe an LLM-extracted taxonomic type with no vocabulary import and no feedback loop.",
         "themes": [
           "[[Themes/Agent memory products]]"
         ],
-        "sources": [],
+        "sources": [
+          "[[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies]]"
+        ],
         "local_observations": []
       },
       "headings": {
         "Cognee": "cognee",
         "Source map": "source-map",
         "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Backlog": "backlog",
         "Limits": "limits"
       }
     },
@@ -6620,6 +6670,24 @@
       "source_blob": "f907f5d78df5acc483a22b5c67ced8ee1096126f",
       "sha256": "e44c22a90e2250e4b5f78a896fdd3c51ad241389dda3b223c77182ec465f0b45"
     },
+    "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": {
+      "dependencies": {
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "516f855112b9fe1b1dffb227cbf2ecf5a7c550ec",
+      "sha256": "2cbd5be20b83c0a676bf4d7d736a43a847dcb91ae7220a5db8e6eccfe0038350"
+    },
     "Articles/2026-03-18 - Carlos Becker - FDE evolution at HappyRobot.md": {
       "dependencies": {
         "Articles/2026-03-24 - Doug McClure - How FDE was born at PagerDuty": [
@@ -8526,13 +8594,17 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "b226479e75d0ce1e5bafdd66eaf6fd3fbbc061ddd7a3984c8c9727c4277ead8b",
-        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
-          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+        "base:Bases/Memory sources.base": "574d8415d1e713d4d15aafc49515d0559596617620cb147a4d3e22cabb8d24f3",
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
           ""
         ],
         "Themes/Agent memory products": [
           "Themes/Agent memory products.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
           ""
         ],
         "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md": [
@@ -8577,11 +8649,11 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "960ac17cef3ab8d0382b9ae7ec3c81c95836e9331babf829b3de4f2dbe162166"
+      "sha256": "ee75b0d229ab3e1523281606498c708d384d9078cacb7ca38fe8a5b2818f0418"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "dbb1ebef2df50750d5142d3426486926d943afd64c50aeb9ea0fd6d3f3e91466",
+        "base:Bases/Memory vendors.base": "63d8e2ab1cc28865cd9b203ae1bfde1389e2b5546db5a38b48728c06f33fae7c",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -8640,7 +8712,7 @@
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "9ee5c71f21a1e98caa80dbd503ed9452b7d7ea696ce8b43cf9324564a941a0fc"
+      "sha256": "e7ccc4d1918d73adcb9c53b50123fb4fb3554a38fee77b08daeccf44d2cd6228"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -9703,6 +9775,14 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
         "Memory scans/Daily/2026-12-21 scan": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -9729,10 +9809,6 @@
         ],
         "Resources/Zep": [
           "Resources/Zep.md",
-          ""
-        ],
-        "Resources/Cognee": [
-          "Resources/Cognee.md",
           ""
         ],
         "Resources/Memori": [
@@ -9804,8 +9880,8 @@
           ""
         ]
       },
-      "source_blob": "81c08375eff5b5f867ce6b7e6ec194b3f95c3d7d",
-      "sha256": "e949706e4351d1622a051e3ee94f8d3ff6771ea09d028ceeab139f7069628b1d"
+      "source_blob": "2805a002280a9bb854a2f5ef5f45a4aec6bc5cda",
+      "sha256": "b0f2ef5a511d7fda424ea3412b4f3d0f4f7e946ed7c602caf3058321d47f3e6f"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -9819,6 +9895,10 @@
         ],
         "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API": [
           "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md",
+          ""
+        ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
           ""
         ],
         "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
@@ -9842,13 +9922,13 @@
           ""
         ]
       },
-      "source_blob": "b3a0bbdabd25f3d1d752468ecfc63a5f48981ad8",
-      "sha256": "2bc4f2249c874ecebe20f0a10fb397e86e1b3151277d24f1a2aa46ed0000de81"
+      "source_blob": "5732fe15a76f6a0fc991e7b51c30784906efba96",
+      "sha256": "c4b9aaa3f200496116e8e0247aeef8fc4064783d270874e9757126ca5b3a88f5"
     },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "0d3d4d9c1181726daa0f12dfe57307cfc23c4c72",
-      "sha256": "1603968c109d93b18d41a3492d675a8dd2df9a275e819753fc3de764e78f8b49"
+      "source_blob": "b684b28959a0bcae674973d4cf369a9044172018",
+      "sha256": "9312a7cdcf27545d28db91eed24d662d89dcad89e7c98c870355065ea0011c71"
     },
     "Operating models.md": {
       "dependencies": {
@@ -10478,6 +10558,14 @@
     },
     "Playbooks/Choose and prove agent memory.md": {
       "dependencies": {
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
         "Bases/Memory vendors.base": [
           "Bases/Memory vendors.md",
           ""
@@ -10519,8 +10607,8 @@
           ""
         ]
       },
-      "source_blob": "eed8f756d9814d645ec760caecb5d954d5ba32a8",
-      "sha256": "2af8da58e9044f6e28adaff96c1e3f71c9eb77b45fddedb14401052a01b41850"
+      "source_blob": "9fbe5e952a1b8e3b16aad0b6ab725acc9e800a97",
+      "sha256": "f78824b2c4a57f528909c6ea2bbb9b6bc2c4706e38748ec42c6a7f892c65d10e"
     },
     "Playbooks/Evaluate outcomes and reuse.md": {
       "dependencies": {
@@ -10812,13 +10900,17 @@
     },
     "Resources/Cognee.md": {
       "dependencies": {
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
         "Themes/Agent memory products": [
           "Themes/Agent memory products.md",
           ""
         ]
       },
-      "source_blob": "f0202e8642332ed2ac6488eec268c145b2b4fdda",
-      "sha256": "1dd14575bdadc50b0e7ea1825d6147251d396776be617eeb0ba874192d8df7e7"
+      "source_blob": "1f44a5b07a1c69bf8e5c2395e4f549eb1ba4e8c1",
+      "sha256": "e9566ca682140d4e0fd4e2a94eae6588ace837bab6b9a056399d11f07f3d81d3"
     },
     "Resources/DGF-Bench repository.md": {
       "dependencies": {
@@ -11356,6 +11448,10 @@
           "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
           ""
         ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
         "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
           "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
           ""
@@ -11401,8 +11497,8 @@
           ""
         ]
       },
-      "source_blob": "739a50437ba01a08d57d635bd99b373dab41c7f8",
-      "sha256": "59064615401422f3cb3e8bee29c6067a52448fb54ff0031103e83a5bde88e80c"
+      "source_blob": "c047b78dacce188d6c743cf3f47adbf4364a395a",
+      "sha256": "d6a238cb20dcb36204a6f60445f5fd68eaf201127d9c708e6ba9f9ae9bfe9317"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
