@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "fc8f2091125b69593e0194d037ab51b383ce32c9",
+  "source_commit": "0f2c2c14249c9d8fc3db65b73d6d0d9225704a4b",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -639,6 +639,48 @@
         "Context is all you need: Introducing Redis Iris": "context-is-all-you-need-introducing-redis-iris",
         "What the post says": "what-the-post-says",
         "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md": {
+      "path": "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Your Agent Memory Probably Needs an Ontology - Just Not the One You Think",
+        "author": [
+          "Sriram Narasimhan"
+        ],
+        "site": "Towards AI",
+        "url": "https://pub.towardsai.net/your-agent-memory-probably-needs-an-ontology-just-not-the-one-you-think-f7ae28ca8325",
+        "canonical_url": "https://pub.towardsai.net/your-agent-memory-probably-needs-an-ontology-just-not-the-one-you-think-f7ae28ca8325",
+        "publication_date": "2026-06-23",
+        "publication_date_basis": "Date shown on the Towards AI page as retrieved on 2026-12-21",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "practitioner-essay",
+        "evidence_family": "narasimhan-memory-ontology-2026-06",
+        "evidence_basis": [
+          "practitioner-argument",
+          "hypothetical-example"
+        ],
+        "contribution": "Splits \"ontology\" into a lightweight extraction schema every multi-writer memory needs from day one and OWL/SHACL semantic infrastructure reserved for a few contested, load-bearing terms promoted through a human-run gate",
+        "tags": [
+          "agentic-memory"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Your agent memory probably needs an ontology, just not the one you think": "your-agent-memory-probably-needs-an-ontology-just-not-the-one-you-think",
+        "What the author argues": "what-the-author-argues",
+        "Evidence status": "evidence-status",
+        "Where it agrees and disagrees with the other ontology sources": "where-it-agrees-and-disagrees-with-the-other-ontology-sources",
         "Interpretation": "interpretation"
       }
     },
@@ -7719,6 +7761,36 @@
       "source_blob": "b12cb67505e4e9e143231a29e448eedc26262dda",
       "sha256": "5d6d0d36885350deb53275d15bee93501935fa0c9ec4b3d09097580b2b1b6530"
     },
+    "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md": {
+      "dependencies": {
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+          ""
+        ],
+        "Articles/2025-07-25 - Partenit - Ontological memory in AI": [
+          "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "e3f0cad72c92de0783bef72d9d16ba082c6ae424",
+      "sha256": "c0337137528fa0af3a2771ec966b4b54d25c1abbae228cbf1c6a2aa2748c4862"
+    },
     "Articles/2026-08-18 - James Socol - Staff engineers must rebuild team culture.md": {
       "dependencies": {
         "Staff Engineer": [
@@ -9733,7 +9805,7 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "f939c5a24a07ebd547bd9eaf2972caf3ee1cce159704f323ec2d27c28273074a",
+        "base:Bases/Memory sources.base": "172bec50bf0084a7cb71f40dcc3e5abe83a401f185141b484bba3d7cd76c74c4",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -9752,6 +9824,10 @@
         ],
         "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md": [
           "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
+          ""
+        ],
+        "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md": [
+          "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
           ""
         ],
         "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
@@ -9844,7 +9920,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "9aa400e549d68ac94f66f40565a1ed0ae74b34a88f0b92f094e24cde48588c4b"
+      "sha256": "072df53ffc8b42de2d63ea71d8690ffa4bf6de939f50dba9ac2bd72176426e6c"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -10978,6 +11054,10 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology": [
+          "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
+          ""
+        ],
         "Articles/2025-07-25 - Partenit - Ontological memory in AI": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -11111,8 +11191,8 @@
           ""
         ]
       },
-      "source_blob": "69901c5dbdd6b970e94bce5eaa2e9d1257068ec6",
-      "sha256": "e4b86d00e5eab58715298c969a9534e78bb315ef7ef8bd89e99a93f9abe1f5fd"
+      "source_blob": "76d15aa8ed3541953ce6b761a3a22be940ff01cd",
+      "sha256": "7540a94e15b2533f343ce23f6ea9bc5c4c652c1d4666646a4671f327a5f0fd7c"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -11198,8 +11278,8 @@
     },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "4e2c80e8d3b75239dc657f8e16eafb2b9a5fe400",
-      "sha256": "3b22be3315449ecd445670dca87aaff6c370209d982947f06d423c21d2144e5b"
+      "source_blob": "94fafe6104d6b4de3e3076a2315fbb6722712015",
+      "sha256": "4439a120a17e525f682dfcac45794b9ffd1ff03ac1930674f7aaee68a7a3e095"
     },
     "Operating models.md": {
       "dependencies": {
@@ -11837,6 +11917,10 @@
           "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
           ""
         ],
+        "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology": [
+          "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
+          ""
+        ],
         "Bases/Memory vendors.base": [
           "Bases/Memory vendors.md",
           ""
@@ -11882,8 +11966,8 @@
           ""
         ]
       },
-      "source_blob": "b88fa533063a5c2885b40bb405cdca6726e98b4d",
-      "sha256": "c667eb4ba0ca1155a67e34637ef7c9781ec46f7f4e66074cdf80284935197fe3"
+      "source_blob": "c1cbc1b777baee505a7fa86d08f1cca4fc8059b7",
+      "sha256": "3c4cfc52049b67d9fdcf1c352a6f5d965f8d829e61ce0270ba5063d4c0682e14"
     },
     "Playbooks/Evaluate outcomes and reuse.md": {
       "dependencies": {
@@ -12787,6 +12871,14 @@
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
         ],
+        "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology": [
+          "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
+          ""
+        ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
         "Articles/2026-05-18 - Rowan Trollope - Context is all you need": [
           "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
           ""
@@ -12880,8 +12972,8 @@
           ""
         ]
       },
-      "source_blob": "0151a867a02e57398468f27005489561dba8945c",
-      "sha256": "dac2bcf703f160b7410d168b6553fb5e6e102286688e5006c0892ec7fa675c6e"
+      "source_blob": "6454c062ed9df668240f80ccaf76d7c95dce672b",
+      "sha256": "71b90c63f373217a52370146ec364f7190dd29262922901eeadb81c04199cc10"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
