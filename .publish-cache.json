@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "1f20645652dc154461298eeed1db28f0ed275917",
+  "source_commit": "fc8f2091125b69593e0194d037ab51b383ce32c9",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -294,6 +294,48 @@
         "FDE transfer": "fde-transfer"
       }
     },
+    "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": {
+      "path": "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Ontological Memory in AI: How Machines Learn to Remember Right",
+        "author": [
+          "Partenit"
+        ],
+        "site": "Medium",
+        "url": "https://medium.com/@yuliyagorshkova/ontological-memory-in-ai-how-machines-learn-to-remember-right-522a950e2914",
+        "canonical_url": "https://medium.com/@yuliyagorshkova/ontological-memory-in-ai-how-machines-learn-to-remember-right-522a950e2914",
+        "publication_date": "2025-07-25",
+        "publication_date_basis": "Date shown on the Medium page as retrieved on 2026-12-21",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-perspective",
+        "evidence_family": "partenit-ontological-memory-2025",
+        "evidence_basis": [
+          "vendor-argument",
+          "hypothetical-example"
+        ],
+        "contribution": "Partenit's earlier overview of ontological memory as a knowledge graph beside episodic and working memory, with history, vendor landscape, open problems and predictions; no measurements",
+        "tags": [
+          "agentic-memory"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Ontological Memory in AI: How Machines Learn to Remember Right": "ontological-memory-in-ai-how-machines-learn-to-remember-right",
+        "Relation to the Partenit essay": "relation-to-the-partenit-essay",
+        "What the post says": "what-the-post-says",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": {
       "path": "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
       "meta": {
@@ -332,6 +374,7 @@
       },
       "headings": {
         "What Is Ontological Memory in AI Systems?": "what-is-ontological-memory-in-ai-systems",
+        "Related Partenit post": "related-partenit-post",
         "What the author argues": "what-the-author-argues",
         "Evidence status": "evidence-status",
         "Interpretation": "interpretation",
@@ -7458,8 +7501,38 @@
       "source_blob": "f907f5d78df5acc483a22b5c67ced8ee1096126f",
       "sha256": "e44c22a90e2250e4b5f78a896fdd3c51ad241389dda3b223c77182ec465f0b45"
     },
+    "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": {
+      "dependencies": {
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+          ""
+        ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "4ddd1944c11c1f25b2322c335c5aff7848f959cf",
+      "sha256": "1d254eb48fce2504dd71391b7dcc60290f819b6c710d6fb42eceb22a5f013649"
+    },
     "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": {
       "dependencies": {
+        "Articles/2025-07-25 - Partenit - Ontological memory in AI": [
+          "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
+          ""
+        ],
         "Resources/Cognee": [
           "Resources/Cognee.md",
           ""
@@ -7477,8 +7550,8 @@
           ""
         ]
       },
-      "source_blob": "2bc1790beda7b5dff00d69d49b7bd2695feb5afe",
-      "sha256": "218c5abe2d465dec0b3afe6db1913245537d575b7627b1ffa67de024a97096d6"
+      "source_blob": "23d425ef72550c5e9802c712a4cc52b4e9f5ba83",
+      "sha256": "5d029227cb1b60cd9667d4fb95bf475f65c0e2fa2f87b8f2e722b717fcc2e59d"
     },
     "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": {
       "dependencies": {
@@ -9660,13 +9733,17 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "b56c5dd89fbd54c0514d77aea40748d9a0376a7ba0aedf47c2c8d26bdf59a9e4",
-        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": [
-          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+        "base:Bases/Memory sources.base": "f939c5a24a07ebd547bd9eaf2972caf3ee1cce159704f323ec2d27c28273074a",
+        "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
+          "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
         ],
         "Themes/Agent memory products": [
           "Themes/Agent memory products.md",
+          ""
+        ],
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
           ""
         ],
         "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": [
@@ -9767,7 +9844,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "69c9a68029499ecd368c628f8bbf19d2a0547b9be63b6220d229339ea33f317a"
+      "sha256": "9aa400e549d68ac94f66f40565a1ed0ae74b34a88f0b92f094e24cde48588c4b"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -10901,6 +10978,10 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Articles/2025-07-25 - Partenit - Ontological memory in AI": [
+          "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
+          ""
+        ],
         "Resources/SurrealDB Agent Memory": [
           "Resources/SurrealDB Agent Memory.md",
           ""
@@ -11030,8 +11111,8 @@
           ""
         ]
       },
-      "source_blob": "cd389d5dcff5b55a1e6c18958d3f4783a8c54d6f",
-      "sha256": "0a7f2b031d8212d97526be1a2ce2ac3e3ff1aac1871cfecea04e897a6a44c8fc"
+      "source_blob": "69901c5dbdd6b970e94bce5eaa2e9d1257068ec6",
+      "sha256": "e4b86d00e5eab58715298c969a9534e78bb315ef7ef8bd89e99a93f9abe1f5fd"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -11117,8 +11198,8 @@
     },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "5ee35dd4bf1a76fbe140f68b9fe3bc3804987248",
-      "sha256": "6df37bc635769777921b6bef62b63862319391b2626c487e6ec0af7c772331df"
+      "source_blob": "4e2c80e8d3b75239dc657f8e16eafb2b9a5fe400",
+      "sha256": "3b22be3315449ecd445670dca87aaff6c370209d982947f06d423c21d2144e5b"
     },
     "Operating models.md": {
       "dependencies": {
@@ -12702,6 +12783,10 @@
           "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
           ""
         ],
+        "Articles/2025-07-25 - Partenit - Ontological memory in AI": [
+          "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
+          ""
+        ],
         "Articles/2026-05-18 - Rowan Trollope - Context is all you need": [
           "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
           ""
@@ -12795,8 +12880,8 @@
           ""
         ]
       },
-      "source_blob": "63dfbfb05da5eafdff364ba81a2ba7c5c53cf019",
-      "sha256": "3e560ac882e9cda30e143b77452b9936b08fb8083361a34e0dae7aee8feaf1ec"
+      "source_blob": "0151a867a02e57398468f27005489561dba8945c",
+      "sha256": "dac2bcf703f160b7410d168b6553fb5e6e102286688e5006c0892ec7fa675c6e"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

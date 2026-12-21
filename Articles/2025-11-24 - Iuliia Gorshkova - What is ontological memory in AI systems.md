@@ -2,6 +2,10 @@
 
 An essay on the Partenit site by Iuliia Gorshkova, published 2025-11-24 and modified 2026-12-08. The author bio on the page says she is CEO and CTO of GradeBuilder S.L., the Spanish company behind Partenit. Partenit describes itself as a safety and compliance layer that checks robot actions before they run. The essay does not describe a Partenit memory product, and Partenit's public repository README mentions no memory or ontology feature (README at commit `ad61ce5`, read 2026-12-21). So this record has no vendor row.
 
+## Related Partenit post
+
+An earlier Partenit-branded Medium post under the handle `@yuliyagorshkova`, dated 2025-07-25, covers the same subject in a different text: [2025-07-25 - Partenit - Ontological memory in AI](2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.md). It is not a repost. The two share one evidence family and probably one author, so they do not corroborate each other.
+
 ## What the author argues
 
 - Vector stores retrieve by similarity but have no model of what things are. An ontological memory holds typed entities, typed and directed relations, and constraints.

@@ -8,6 +8,8 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 ## Recent changes
 
+2026-12-21: captured Partenit's earlier Medium post on ontological memory ([2025-07-25 - Partenit - Ontological memory in AI](Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.md)). It is a separate text from the partenit.io essay, not a repost, and shares its evidence family, so it adds no independent support. No row or class changed.
+
 2026-12-21: added [SurrealDB Agent Memory](Resources/SurrealDB%20Agent%20Memory.md), a managed memory service on SurrealDB's multi-model engine, from a SurrealDB blog post by an author writing for Pivot, a legal-tech builder ([2026-10-29 - Jon Aiken - Remembering the correction](Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.md)). Classed `threat`. The post is a fictional walkthrough with no results. Positioning observation 6 now covers SurrealDB as well as Redis, and observation 5 cites the post. No other row changed.
 
 2026-12-21: captured scan pass 3 ([2026-12-21 scan](Memory%20scans/Daily/2026-12-21%20scan.md)). Nine source records: four papers (AffectLedger, reranking over conflicting memory, MemRetain, Amnesic Orchestration), LangChain's persistent-agent patterns, Cognee's alternatives post and v1.6.17 notes, Google's self-evolving AI post and the Spanner code-graph launch (see [Agent memory products](Themes/Agent%20memory%20products.md)). No matrix cell or class changed, and Oracle's 26.11 release stays a lead because only a secondary write-up was readable. Cognee blog is now a tracked source.
