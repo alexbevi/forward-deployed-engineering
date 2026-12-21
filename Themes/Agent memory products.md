@@ -27,6 +27,7 @@ Source records, all vendor claims:
 - [[Articles/2026-12-17 - Zep - Graphiti 1.0 stable API|Zep, Graphiti 1.0]]. Release note: stable API, group IDs, named graph backends.
 - [[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history|Memgraph, keep agent history]]. Graph-vendor argument for raw history plus an index, one unexplained benchmark figure. Partial read.
 - [[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies|Cognee, grounding AI memory with ontologies]]. Canonicalising extracted graph entities against a customer-supplied RDF/OWL ontology. No measurements; code paths checked.
+- [[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems|Partenit, what is ontological memory]]. Conceptual essay from a robot-safety vendor for typed entities, constraints and graph stores alongside vectors. No citations or measurements.
 
 Research and open projects, read as reported experiments:
 
