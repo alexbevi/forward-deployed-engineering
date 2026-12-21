@@ -18,6 +18,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 
 ## Recent changes
 
+2026-12-21: captured scan pass 3 ([[Memory scans/Daily/2026-12-21 scan]]). Nine source records: four papers (AffectLedger, reranking over conflicting memory, MemRetain, Amnesic Orchestration), LangChain's persistent-agent patterns, Cognee's alternatives post and v1.6.17 notes, Google's self-evolving AI post and the Spanner code-graph launch (see [[Themes/Agent memory products]]). No matrix cell or class changed, and Oracle's 26.11 release stays a lead because only a secondary write-up was readable. Cognee blog is now a tracked source.
+
 2026-12-21: added [[Resources/Redis Iris Agent Memory]], the memory service in Redis's Iris context engine, which has been GA on Redis Cloud and self-managed on Kubernetes since 2026-11-04. Two announcement records: [[Articles/2026-05-18 - Rowan Trollope - Context is all you need]] and [[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]. Classed `threat`. Redis's older open-source Agent Memory Server is deprecated in favour of it and gets no row. Positioning observation 6 is new, and observations 1 and 3 now cite Redis. No other row changed.
 
 2026-12-21: captured Partenit's essay on ontological memory ([[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems]]). It is an argument with hypothetical examples and no product, so no row was added. It supports observation 5 and adds a positioning point to it.

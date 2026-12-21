@@ -17,7 +17,10 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Name | Where | Why it matters | First seen | Times seen | Status |
 | --- | --- | --- | --- | --- | --- |
 | Zep and Graphiti blog | [getzep.com/blog](https://www.getzep.com/blog) | Posts on context graphs, security and the Graphiti 1.0 release | 2026-12-21 | 1 | candidate |
-| Sara Tilly | [Memgraph blog](https://memgraph.com/blog) | Argues for keeping raw agent history with graph-indexed memory | 2026-12-21 | 1 | candidate |
-| Cognee blog (David Myriel and others) | [cognee.ai/blog](https://www.cognee.ai/blog) | Deep dives on ontology grounding, schema-guided extraction and competitor comparisons | 2026-12-21 | 1 | candidate |
+| Sara Tilly | [Memgraph blog](https://memgraph.com/blog) | Argues for keeping raw agent history with graph-indexed memory. Seen again on 2026-12-19 only as a Hacker News repost of the same article, so it stays a candidate | 2026-12-21 | 2 | candidate |
+| Cognee blog (David Myriel and others) | [cognee.ai/blog](https://www.cognee.ai/blog) | Deep dives on ontology grounding, schema-guided extraction and competitor comparisons, the v1.6.17 release with COGX export and the December 2026 alternatives post. Three relevant items across the scans | 2026-12-21 | 3 | tracked |
 | Iuliia Gorshkova (Partenit) | [partenit.io/news](https://partenit.io/news/) | Robot-safety vendor writing conceptual pieces on ontological memory and AI governance | 2026-12-21 | 1 | candidate |
 | Mem0 blog | [mem0.ai/blog](https://mem0.ai/blog) | Frequent research and product posts, and the December 2026 incident postmortem | 2026-12-21 | 1 | candidate |
+| Anant Nawalgaria (Google) | [Google Developers Blog](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/) | Co-author of the 2026-12-18 post on self-evolving agents that treats memory as part of the harness | 2026-12-21 | 1 | candidate |
+| Nathan Drezner (LangChain) | [LangChain blog](https://www.langchain.com/blog/patterns-for-building-persistent-agents) | Wrote the 2026-12-19 persistent-agent patterns post with a concrete memory buffer and dreaming design. Vendor-affiliated | 2026-12-21 | 1 | candidate |
+| Jinhu Qi and Irwin King (CUHK) | [arXiv 2612.30091](https://arxiv.org/abs/2612.30091) | Authors of the date-swap evaluation of reranking over conflicting conversational memory | 2026-12-21 | 1 | candidate |

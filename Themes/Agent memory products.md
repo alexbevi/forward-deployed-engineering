@@ -30,6 +30,11 @@ Source records, all vendor claims:
 - [[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems|Partenit, what is ontological memory]]. Conceptual essay from a robot-safety vendor for typed entities, constraints and graph stores alongside vectors. No citations or measurements.
 - [[Articles/2026-05-18 - Rowan Trollope - Context is all you need|Redis, introducing Redis Iris]]. Launch of a database vendor's "context engine" with Agent Memory in preview. No memory measurements.
 - [[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris|Redis, the next chapter of Iris]]. Agent Memory goes GA with MemoryETL, hierarchies, provenance and PII exclusion. Shares provenance with the press release and the CEO's post. No measurements.
+- [[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents|LangChain, patterns for persistent agents]]. File-shaped user memory in Managed Agents with a nightly consolidation job ("dreaming"). Backend unnamed, no measurements.
+- [[Articles/2026-12-19 - Xavier Francuski - 8 cognee alternatives|Cognee, 8 alternatives]]. Competitor map and monthly price estimate written by a competitor, from documentation and not tests.
+- [[Articles/2026-12-18 - Cognee - cognee v1.6.17 release|Cognee v1.6.17]]. Release notes introducing COGX 1.0 export and import. Notes only.
+- [[Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice|Google, self-evolving AI in practice]]. Memory as an evolving, revertible part of the agent harness. Cites other work, no product.
+- [[Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents|Google Cloud, Spanner code graphs]]. Database-backed code context over MCP with vendor-reported token savings. Adjacent to memory.
 
 Research and open projects, read as reported experiments:
 
@@ -37,6 +42,10 @@ Research and open projects, read as reported experiments:
 - [[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support|Versioned memory for advertiser support]]. Two-week production A/B of supersession with kept history.
 - [[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository|MemROI]]. Open benchmark of memory cost against raw history. Partial read, results not read.
 - [[Articles/2026-12-20 - momonpya - Eggshell agent work cache|Eggshell]]. Coding-agent work cache with a freshness check and a reported token saving.
+- [[Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger|AffectLedger]]. Append-only evidence ledger plus reconstructed cross-time claims over five memory hosts. Partial read.
+- [[Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory|Reranking and conflicting memory]]. Date-swap tests: rerankers deliver evidence but fail direction-sensitive selection.
+- [[Articles/2026-12-18 - Leikun Liang et al - MemRetain silent forgetting|MemRetain]]. Names silent forgetting after memory merges and trains against it. Partial read.
+- [[Articles/2026-12-17 - TJ Barton - Amnesic Orchestration|Amnesic Orchestration]]. Drops assistant prose at handoffs in favour of deterministic state seeds. Mathematics domain, partial read.
 
 Scan logs and the watched-sources list live in [[Memory scans/Sources and influencers|Memory scans]].
 
