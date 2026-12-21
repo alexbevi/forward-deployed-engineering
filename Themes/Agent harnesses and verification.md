@@ -4,6 +4,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 
 ## Catalogue
 
+- [Sapunov, Fora Soft, 2026](../Articles/2026-12-19%20-%20Nikolay%20Sapunov%20-%20Agentic%20coding%20at%20team%20scale.md). Reported review and QA returns, false failures, and the cost of adding separate gates.
+
 - [Kumar, Hatchery, 2026](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md). Raw-log retrieval baseline; vendor-reported evidence.
 - [Jayaram et al., 2026](../Articles/2026-11-19%20-%20K%20R%20Jayaram%20et%20al%20-%20How%20much%20should%20an%20agent%20remember.md). Guideline selection, provenance and regressions in trace-derived memory. See [Evaluate procedural agent memory](../Approaches/Evaluate%20procedural%20agent%20memory.md) and [altk-evolve](../Resources/altk-evolve.md).
 - [Yao et al., AWS/Airbnb, 2026](../Articles/2026-11-18%20-%20Alan%20Yao%20et%20al%20-%20Cost%20per%20task%20for%20coding%20agents.md). Evaluation cost versus production usage.
@@ -42,5 +44,5 @@ Return to [Agentic Development](../Agentic%20Development.md).
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-19 |
+| updated | 2026-12-21 |
 | tags | agentic-development; agentic-development/verification; agentic-development/harnesses |

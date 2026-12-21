@@ -10,6 +10,8 @@ Separate feedback used while an agent builds from the independent checks used to
 
 Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. These are questions for investigation, not a locally validated procedure.
 
+When adding a review or QA gate, measure the consequential misses it catches beyond the current workflow, along with false returns and rework. [Fora Soft](Articles/2026-12-19%20-%20Nikolay%20Sapunov%20-%20Agentic%20coding%20at%20team%20scale.md) reports returns during testing after review and a generated test that rejected a correct solution. The two observations motivate measuring both sides of the decision. They come from different settings and give no estimate of the net benefit of adding the gate.
+
 For model economics, keep estimated token cost per attempt, cost per accepted delivery and spend per user distinct. [Airbnb's case](Articles/2026-11-18%20-%20Alan%20Yao%20et%20al%20-%20Cost%20per%20task%20for%20coding%20agents.md) motivates checking task mix and acceptance after rollout.
 
 [Kimani](Articles/2026-10-12%20-%20Robert%20Kimani%20-%20Your%20engineering%20strategy%20has%20a%20new%20failure%20mode.md) adds a system-level question: does faster implementation increase accepted delivery, or move the constraint downstream? His assumption register is practitioner guidance, not a validated intervention.
@@ -54,5 +56,5 @@ No local experiments have been recorded for this collection yet. [Catalogue](Cat
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-11 |
+| updated | 2026-12-21 |
 | tags | agentic-development |

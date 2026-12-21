@@ -1,6 +1,6 @@
 {
   "fingerprint": "1142397752630e43252d7f3fc5c13e907bce7412d95767e77531d67d1011d4dd",
-  "source_commit": "a2db8670bd0dde5074f10fc5d916a41835ae507c",
+  "source_commit": "e8ab7eefe67d31a318a0fee6f22c01ecdc061c87",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -24,7 +24,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-12-11",
+        "updated": "2026-12-21",
         "tags": [
           "agentic-development"
         ]
@@ -2638,6 +2638,47 @@
         "Summary": "summary"
       }
     },
+    "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": {
+      "path": "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-development",
+        "title": "Agentic Coding at Team Scale: A Multi-Agent Pipeline",
+        "author": [
+          "Nikolay Sapunov"
+        ],
+        "site": "Fora Soft",
+        "url": "https://www.forasoft.com/blog/article/agentic-coding-multi-agent-pipeline",
+        "canonical_url": null,
+        "publication_date": "2026-12-19",
+        "publication_date_basis": "Visible article date",
+        "source_updated": "2026-12-20",
+        "source_updated_basis": "Visible last-updated date",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "tags": [
+          "agentic-development",
+          "agentic-development/evaluation",
+          "agentic-development/harnesses"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ],
+        "evidence_family": "fora-soft-agentic-coding-pipeline",
+        "evidence_basis": [
+          "reported-experience",
+          "reported-experiment"
+        ],
+        "contribution": "Shows how review and testing can return different work for revision, and why the overhead and error rate of each gate matter."
+      },
+      "headings": {
+        "Agentic coding at team scale": "agentic-coding-at-team-scale",
+        "Decision and application": "decision-and-application"
+      }
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "path": "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
       "meta": {
@@ -4046,7 +4087,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-12-19",
+        "updated": "2026-12-21",
         "tags": [
           "agentic-development",
           "agentic-development/verification",
@@ -4528,6 +4569,10 @@
           "Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost.md",
           ""
         ],
+        "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale": [
+          "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
+          ""
+        ],
         "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents": [
           "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents.md",
           ""
@@ -4589,8 +4634,8 @@
           ""
         ]
       },
-      "source_blob": "1ce217fbe54caab9840363da746817459ea2d02d",
-      "sha256": "3f797b4e351ee0efb63550cc066a037e2ce5937aefed6bdd97a4e32690f52890"
+      "source_blob": "166a2d7aee3e33ea4a78db508046b47f60afbfad",
+      "sha256": "1684a4d93914408a2dfda31d5e952f48ed48d1273d3fbc4360700a8c566d5aae"
     },
     "Approaches.md": {
       "dependencies": {
@@ -6078,6 +6123,16 @@
       "source_blob": "d8ea859b472d3d48a344d9ba35b1904f2041e259",
       "sha256": "f5d2d3c53f560cdde2555ba13a6dfcc8fea9b9a281db8b5f19a73a43ea0f4e35"
     },
+    "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": {
+      "dependencies": {
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "742e73a3fdeb67d74dcd898176ad66bbecfa7f32",
+      "sha256": "5d46737da04fab39f85fb7389bf01a51d7e48f2b239ef34c6a3a9941a3db66b5"
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
         "Attachments/atlassian-fde-playbook-c9cd5956a217.pdf": [
@@ -6333,7 +6388,7 @@
     },
     "Bases/Agentic sources.md": {
       "dependencies": {
-        "base:Bases/Agentic sources.base": "3e726215d400e1c7276855a096b47d9991d3d3766eb388528fd3a58b3dec2f75",
+        "base:Bases/Agentic sources.base": "6418e45681c9758fd02719cd2b35921102233f7598caff13e17b70bba2d0076c",
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
@@ -6393,10 +6448,14 @@
         "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md": [
           "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md",
           ""
+        ],
+        "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": [
+          "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
+          ""
         ]
       },
       "source_blob": "b3f4258665d082ff63547b2867ca16fab98a4bf0",
-      "sha256": "04f4a1e00d521d720bd65dd0c9f9b2caa9460f67778c77baf0b9d919ed22e2b5"
+      "sha256": "e6b2c9cfdf1d78d48642e96a525d92e01cfda63a6cf5b59a1956753641b967aa"
     },
     "Bases/Approaches.md": {
       "dependencies": {
@@ -8558,6 +8617,10 @@
     },
     "Themes/Agent harnesses and verification.md": {
       "dependencies": {
+        "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale": [
+          "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
+          ""
+        ],
         "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
           "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
           ""
@@ -8631,8 +8694,8 @@
           ""
         ]
       },
-      "source_blob": "82b5ed6ee8fa7941b42cd412a71e98239d67bba5",
-      "sha256": "cf109ea5dcd12355ed6dbb6e41398b93f9f8e4aeb33dc35009001b71c926b2c5"
+      "source_blob": "d4bb1f4029dd2e49c3da7ae9c7d23c6355a58df7",
+      "sha256": "f55ced7513116d9d822c73b98a3ba9d9f7a7228e55d0fcbb89b41523c039ea2e"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
