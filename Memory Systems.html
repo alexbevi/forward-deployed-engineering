@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-b9c857e9.js";
+            window.path_to_searchindex_js = "searchindex-5c59bfce.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-b40070bf.js"></script>
+        <script src="toc-56af6981.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -179,6 +179,7 @@
 <p>This dashboard supports the FDE path: <a href="FDE.html">FDE</a> links it from execution guidance, and <a href="Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a> turns the matrix into a procedure for a customer engagement. <a href="Agentic%20Development.html">Agentic Development</a> covers how to evaluate memory on your own tasks. This collection covers who sells what. A vendor’s benchmark number is a claim, and it is not corroborated by other sources in the vault.</p>
 <p><a href="Bases/Memory%20vendors.html">Memory vendors</a></p>
 <h2 id="recent-changes"><a class="header" href="#recent-changes">Recent changes</a></h2>
+<p>2026-12-21: captured the scan from 2026-12-18 onward (<a href="Memory%20scans/Daily/2026-12-21%20scan.html">2026-12-21 scan</a>). Six source records added: the Mem0 incident postmortem, the Graphiti 1.0 release post, Memgraph’s keep-history post, IMPRINT, the versioned-memory A/B paper and the Eggshell and MemROI repositories (see <a href="Themes/Agent%20memory%20products.html">Agent memory products</a>). <a href="Resources/Mem0.html">Mem0</a> governance cell updated for the incident. Scan logs and a watched-sources list now live in <code>Memory scans/</code>. No matrix class changed. Memgraph has no vendor record because only its blog post was read.</p>
 <p>2026-12-21: added <a href="Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a> from the MemCurrent post (<a href="Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">2026-10-20 - The Databricks AI Research Team - MemCurrent</a>). Its Mem0 result (43.9% on an internal enterprise benchmark) conflicts with Mem0’s own headline scores, and Mem0’s record now carries it as a competitor-run claim.</p>
 <p>2026-12-21: MongoDB row filled from the published Agent Engine docs (store, models, TTL, reconciliation, MCP, deletion). Vendor implications rechecked against it: Mem0, Graphiti, Semvec and Supermemory rationales updated, no class changed.</p>
 <p>2026-12-21: first seed. Ten products and the MongoDB reference row, reviewed from documentation, pinned repositories and pricing pages. Nothing was run locally.</p>
@@ -191,9 +192,15 @@
 <li>LoCoMo and LongMemEval appear in the material of Mem0, Supermemory, Memori, Hindsight and Semvec (LoCoMo only for Semvec), with BEAM added by Mem0, Cognee and Hindsight. The sources differ in model, judge and retrieval budget, so the numbers do not line up.</li>
 <li>Cognee says its production Postgres graph store is a licensed product, with the open-source version a demo. See <a href="Resources/Cognee.html">Cognee</a>.</li>
 <li>MongoDB appears as a documented store for <a href="Resources/Mem0.html">Mem0</a> and <a href="Resources/Memori.html">Memori</a>, and as a backend for <a href="Resources/Semvec.html">Semvec</a>.</li>
+<li>Mem0 disclosed a December 2026 breach of its managed dashboard through a forged-cookie flaw, with 721 accounts accessed and memories read in a few. The vendor infers the attacker was after secrets stored in memories. This is its own account. See <a href="Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident</a>.</li>
+<li>Two sources argue that memory should keep history instead of overwriting or summarizing it. A production A/B reports stale-as-current replies falling from 11.4% to 2.3% with versioned memory, confounded with a wider memory upgrade (<a href="Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.html">2026-12-18 - Ming Xu et al - Versioned memory for advertiser support</a>). Memgraph argues for raw history with extracted memories as entry points (<a href="Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">2026-12-04 - Sara Tilly - Why AI memory should keep agent history</a>).</li>
+<li>A rare-token lexical index is reported to beat dense retrieval on LoCoMo and LongMemEval retrieval metrics (<a href="Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.html">2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory</a>). It is a preprint, and retrieval metrics are not task accuracy.</li>
+<li>Zep’s Graphiti reached 1.0 with a stable API. Its named backends are graph databases and MongoDB is not among them (<a href="Articles/2026-12-17%20-%20Zep%20-%20Graphiti%201.0%20stable%20API.html">2026-12-17 - Zep - Graphiti 1.0 stable API</a>).</li>
+<li>Open benchmarks and tools frame memory by cost against raw history and by staleness: <a href="Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">2026-12-18 - sl4m3 - MemROI benchmark repository</a> and <a href="Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">2026-12-20 - momonpya - Eggshell agent work cache</a>. A tail of small local memory-over-MCP projects on Hacker News is lead-only, with repositories unread (see the scan log).</li>
 </ul>
 <h2 id="new-entries"><a class="header" href="#new-entries">New entries</a></h2>
 <p><a href="Resources/Mem0.html">Mem0</a>, <a href="Resources/Zep.html">Zep</a>, <a href="Resources/Graphiti.html">Graphiti</a>, <a href="Resources/Letta.html">Letta</a>, <a href="Resources/LangMem.html">LangMem</a>, <a href="Resources/Cognee.html">Cognee</a>, <a href="Resources/Supermemory.html">Supermemory</a>, <a href="Resources/Memori.html">Memori</a>, <a href="Resources/Semvec.html">Semvec</a>, <a href="Resources/Hindsight.html">Hindsight</a>, <a href="Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a>, <a href="Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a>.</p>
+<p>Added 2026-12-21: no new product rows. Source records from that scan are listed in <a href="Themes/Agent%20memory%20products.html">Agent memory products</a>.</p>
 <p>Vendor-claim articles: <a href="Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">2026-10-20 - The Databricks AI Research Team - MemCurrent</a>, <a href="Articles/undated%20-%20Memori%20Labs%20-%20LoCoMo%20benchmark.html">undated - Memori Labs - LoCoMo benchmark</a>, <a href="Articles/undated%20-%20Semvec%20-%20Comparisons%20and%20benchmark%20claims.html">undated - Semvec - Comparisons and benchmark claims</a>, <a href="Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.html">undated - Hindsight AI - Homepage benchmark claims</a>. See <a href="Themes/Agent%20memory%20products.html">Agent memory products</a> for the reading catalogue.</p>
 <h2 id="hard-to-verify"><a class="header" href="#hard-to-verify">Hard to verify</a></h2>
 <p><a href="Resources/Semvec.html">Semvec</a> is closed source, patent-pending and benchmarked only by its vendor, with conflicting metrics across its own pages. <a href="Resources/Supermemory.html">Supermemory</a> and <a href="Resources/Cognee.html">Cognee</a> have open repositories around closed or licensed engines. <a href="Resources/Zep.html">Zep</a> has no versioned public artifact. <a href="Resources/Letta.html">Letta</a> has moved code and its old docs paths return 404. <a href="Resources/Memori.html">Memori</a> shows different licence labels on GitHub and PyPI. Every benchmark in the matrix is vendor-reported or author-reported, and none is reproduced here.</p>
@@ -204,14 +211,18 @@
 <li>What do the vendors’ deletion and audit claims amount to when tested? Semvec’s signed deletion certificates are one example.</li>
 <li>Does Hindsight’s claim of independent reproduction by Virginia Tech and The Washington Post stand up when the reproduction is read?</li>
 <li>Mem0, Memori and Semvec work with MongoDB. Is that a route to MongoDB consumption, or a sign that the memory layer will be owned elsewhere?</li>
+<li>Does a lexical leg help? The IMPRINT preprint reports it does on retrieval metrics. Nobody has tested whether it matters for a product like <a href="Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a>, whose docs list vector retrieval and require a keyword index without saying how it is used.</li>
+<li>Does supersession with kept history reduce stale answers in a trial of our own? Only one preprint reports it, and it is confounded.</li>
 </ul>
 <h2 id="mongodb-positioning-observations"><a class="header" href="#mongodb-positioning-observations">MongoDB positioning observations</a></h2>
-<p>All three are our interpretation of the matrix. The MongoDB row comes from published Agent Engine docs that describe a Public Preview.</p>
+<p>All four are our interpretation of the matrix. The MongoDB row comes from published Agent Engine docs that describe a Public Preview.</p>
 <ol>
 <li>Gap: no published evaluation. The docs report no benchmark, while <a href="Resources/Mem0.html">Mem0</a>, <a href="Resources/Cognee.html">Cognee</a>, <a href="Resources/Supermemory.html">Supermemory</a>, <a href="Resources/Memori.html">Memori</a>, <a href="Resources/Semvec.html">Semvec</a>, <a href="Resources/Hindsight.html">Hindsight</a> and <a href="Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a> make LoCoMo, LongMemEval, BEAM or ConvoMem claims and <a href="Resources/Zep.html">Zep</a>’s authors published DMR and LongMemEval results. All of those are vendor- or author-reported, so the gap is in reporting, not necessarily in quality. Support: <a href="Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a>.</li>
 <li>Differentiator: reconciliation and storage built in. Every extraction handler applies ADD, UPDATE (new version, old one marked superseded) or REINFORCE, and memories live in an Atlas cluster with Search and Vector Search indexes. <a href="Resources/Mem0.html">Mem0</a>’s April 2026 algorithm only adds, <a href="Resources/LangMem.html">LangMem</a> leaves storage to the integrator, and Mem0, <a href="Resources/Memori.html">Memori</a> and <a href="Resources/Semvec.html">Semvec</a> reach MongoDB through adapters. This holds only while the supersession history is queryable, and <a href="Resources/Graphiti.html">Graphiti</a> documents as-of queries that MongoDB’s docs do not.</li>
 <li>Gap and threat: retention and adoption friction. The docs define no long-term TTL and show deletion only as a <code>DeleteResult</code> type and <code>delete_procedural</code>. <a href="Resources/Semvec.html">Semvec</a> sells signed erasure certificates and <a href="Resources/Supermemory.html">Supermemory</a> documents auto-expiry of dated facts. Setup needs an Atlas cluster, a Voyage key, an LLM key and a service account, against a one-command local binary for Supermemory and account sign-up and an API key for Memori and Mem0.</li>
+<li>Gap: security and governance as a comparison axis. <a href="Resources/Mem0.html">Mem0</a>’s disclosed breach and <a href="Resources/Zep.html">Zep</a>’s SOC 2 and security messaging put access control and secrets handling in front of buyers. The MongoDB row’s governance cell says the pages read mention no audit log, certification or SSO, so the public record is thin on exactly this axis. This reflects the docs read, not necessarily the product.</li>
 </ol>
+<p>Observation 2 gains one more point: the versioned-memory preprint is production-scale evidence that supersession with kept history reduces stale answers, which supports the design and does not show MongoDB’s reconciliation performs equivalently.</p>
 <p>Next evidence step: the owner can check these against Agent Engine’s own backlog and evaluation data before anything is published from internal sources.</p>
 <details>
 <summary>Record details</summary>
@@ -232,9 +243,10 @@
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (5)</summary>
+<summary>Referenced by (6)</summary>
 <ul>
 <li><a href="Agentic%20Development.html">Agentic development</a></li>
+<li><a href="Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident</a></li>
 <li><a href="Catalogue.html">Catalogue</a></li>
 <li><a href="FDE.html">Forward deployed engineering</a></li>
 <li><a href="Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a></li>

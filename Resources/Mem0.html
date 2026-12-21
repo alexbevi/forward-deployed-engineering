@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-b9c857e9.js";
+            window.path_to_searchindex_js = "../searchindex-5c59bfce.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-b40070bf.js"></script>
+        <script src="../toc-56af6981.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -186,6 +186,8 @@
 </ul>
 <h2 id="interpretation-mongodb-implication"><a class="header" href="#interpretation-mongodb-implication">Interpretation: MongoDB implication</a></h2>
 <p>Marked <code>threat</code>. This is our reading. Mem0 already treats MongoDB as one of many swappable vector stores, and its memory logic sits above the database. An Atlas-backed Mem0 deployment helps MongoDB’s storage story but gives it no part of the memory behaviour.</p>
+<h2 id="update-2026-12-21-security-incident"><a class="header" href="#update-2026-12-21-security-incident">Update 2026-12-21: security incident</a></h2>
+<p>Mem0 published a postmortem for a December 2026 breach of its managed dashboard: <a href="../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident</a>. The <code>governance</code> cell now carries it. The classification is unchanged. The postmortem is vendor-reported, and the redaction claim is untested here.</p>
 <h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
 <p>The benchmark figures are the vendor’s own. The README links an open evaluation framework that we did not inspect. MCP, TTL and org-level scoping are <code>null</code> because the pages read were silent, not because the product lacks them.</p>
 <details>
@@ -210,7 +212,7 @@
 <tr><td>reviewed_revision</td><td>01e71093f862b7a76d83384433f7be3a955da06e</td></tr>
 <tr><td>reviewed_version</td><td>2.2.1</td></tr>
 <tr><td>license</td><td>Apache-2.0</td></tr>
-<tr><td>review_scope</td><td>Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. Ran nothing.</td></tr>
+<tr><td>review_scope</td><td>Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. On 2026-12-21 also read the December 2026 incident postmortem. Ran nothing.</td></tr>
 <tr><td>vendor</td><td>Mem0</td></tr>
 <tr><td>offering</td><td>library; self-hosted-server; managed-service; cli; plugin</td></tr>
 <tr><td>mem_working</td><td>session state (README lists user, session and agent levels)</td></tr>
@@ -231,7 +233,7 @@
 <tr><td>benchmark_basis</td><td>vendor-reported</td></tr>
 <tr><td>scoping</td><td>user_id, agent_id, run_id and metadata filters</td></tr>
 <tr><td>ttl</td><td></td></tr>
-<tr><td>governance</td><td>Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page.</td></tr>
+<tr><td>governance</td><td>Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page. The vendor disclosed a December 2026 managed-dashboard breach (721 accounts accessed, forged session cookies) and says it redacts secrets from extracted memories (postmortem, vendor-reported).</td></tr>
 <tr><td>backing_store</td><td>SQL database (facts and metadata); vector database (embeddings); entity store</td></tr>
 <tr><td>model_providers</td><td></td></tr>
 <tr><td>mongodb_backend</td><td>yes (MongoDB listed as a vector store: docs/components/vectordbs/dbs/mongodb.mdx and mem0-ts/src/oss/src/vector_stores/mongodb.ts at the pinned commit)</td></tr>
@@ -248,9 +250,10 @@
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (3)</summary>
+<summary>Referenced by (4)</summary>
 <ul>
 <li><a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">The Databricks AI Research Team - MemCurrent</a></li>
+<li><a href="../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident</a></li>
 <li><a href="../Memory%20Systems.html">Memory systems</a></li>
 <li><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></li>
 </ul>
