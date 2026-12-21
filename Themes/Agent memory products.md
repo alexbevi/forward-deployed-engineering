@@ -15,7 +15,7 @@ How do memory products for agents differ in what they store, how memories are wr
 
 ## Catalogue
 
-Product records live in the matrix at [[Bases/Memory vendors.base|Memory vendors]]. The seed set is [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]], [[Resources/Databricks Agent Bricks Memory]] and the reference row [[Resources/MongoDB Agent Engine memory]].
+Product records live in the matrix at [[Bases/Memory vendors.base|Memory vendors]]. The seed set is [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]], [[Resources/Databricks Agent Bricks Memory]], [[Resources/Redis Iris Agent Memory]] (added 2026-12-21) and the reference row [[Resources/MongoDB Agent Engine memory]].
 
 Source records, all vendor claims:
 
@@ -28,6 +28,8 @@ Source records, all vendor claims:
 - [[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history|Memgraph, keep agent history]]. Graph-vendor argument for raw history plus an index, one unexplained benchmark figure. Partial read.
 - [[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies|Cognee, grounding AI memory with ontologies]]. Canonicalising extracted graph entities against a customer-supplied RDF/OWL ontology. No measurements; code paths checked.
 - [[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems|Partenit, what is ontological memory]]. Conceptual essay from a robot-safety vendor for typed entities, constraints and graph stores alongside vectors. No citations or measurements.
+- [[Articles/2026-05-18 - Rowan Trollope - Context is all you need|Redis, introducing Redis Iris]]. Launch of a database vendor's "context engine" with Agent Memory in preview. No memory measurements.
+- [[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris|Redis, the next chapter of Iris]]. Agent Memory goes GA with MemoryETL, hierarchies, provenance and PII exclusion. Shares provenance with the press release and the CEO's post. No measurements.
 
 Research and open projects, read as reported experiments:
 

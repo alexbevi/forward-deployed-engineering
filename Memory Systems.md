@@ -18,6 +18,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 
 ## Recent changes
 
+2026-12-21: added [[Resources/Redis Iris Agent Memory]], the memory service in Redis's Iris context engine, which has been GA on Redis Cloud and self-managed on Kubernetes since 2026-11-04. Two announcement records: [[Articles/2026-05-18 - Rowan Trollope - Context is all you need]] and [[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]. Classed `threat`. Redis's older open-source Agent Memory Server is deprecated in favour of it and gets no row. Positioning observation 6 is new, and observations 1 and 3 now cite Redis. No other row changed.
+
 2026-12-21: captured Partenit's essay on ontological memory ([[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems]]). It is an argument with hypothetical examples and no product, so no row was added. It supports observation 5 and adds a positioning point to it.
 
 2026-12-21: captured Cognee's ontology grounding post ([[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies]]). [[Resources/Cognee]] extraction and retrieval cells now record ontology canonicalisation, a strict mode and query-time grounding, checked against the pinned code. The implication stays `gap`, and positioning observation 5 is new. The post reports no measurements.
@@ -34,6 +36,7 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 
 These are observations from the pages read. They show direction in the vendor material, not market trends.
 
+- A second database vendor ships managed memory on its own store. Redis Agent Memory is GA in Redis Iris, alongside intent routing, approved answers (Agent Playbooks), an MCP gateway and tracing. It deprecates Redis's open-source Agent Memory Server. Its docs cover separate session and long-term TTLs, PII detectors, ingestion webhooks, provenance and document ingestion (MemoryETL). No benchmark is published. See [[Resources/Redis Iris Agent Memory]].
 - Letta's `letta-ai/letta` repository now points to `letta-code`, an agent harness. Memory is a git-backed file system the agent edits. See [[Resources/Letta]].
 - Zep's repository holds examples only. Its pitch is a governed enterprise context layer, with a plan ladder and compliance claims. See [[Resources/Zep]].
 - Mem0 describes an April 2026 algorithm that only adds memories and never updates or deletes automatically. See [[Resources/Mem0]].
@@ -51,13 +54,15 @@ These are observations from the pages read. They show direction in the vendor ma
 
 [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]], [[Resources/Databricks Agent Bricks Memory]], [[Resources/MongoDB Agent Engine memory]].
 
+Added 2026-12-21: [[Resources/Redis Iris Agent Memory]].
+
 Added 2026-12-21: no new product rows. Source records from that scan are listed in [[Themes/Agent memory products]].
 
 Vendor-claim articles: [[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]], [[Articles/undated - Memori Labs - LoCoMo benchmark]], [[Articles/undated - Semvec - Comparisons and benchmark claims]], [[Articles/undated - Hindsight AI - Homepage benchmark claims]]. See [[Themes/Agent memory products]] for the reading catalogue.
 
 ## Hard to verify
 
-[[Resources/Semvec]] is closed source, patent-pending and benchmarked only by its vendor, with conflicting metrics across its own pages. [[Resources/Supermemory]] and [[Resources/Cognee]] have open repositories around closed or licensed engines. [[Resources/Zep]] has no versioned public artifact. [[Resources/Letta]] has moved code and its old docs paths return 404. [[Resources/Memori]] shows different licence labels on GitHub and PyPI. Every benchmark in the matrix is vendor-reported or author-reported, and none is reproduced here.
+[[Resources/Semvec]] is closed source, patent-pending and benchmarked only by its vendor, with conflicting metrics across its own pages. [[Resources/Supermemory]] and [[Resources/Cognee]] have open repositories around closed or licensed engines. [[Resources/Zep]] has no versioned public artifact. [[Resources/Letta]] has moved code and its old docs paths return 404. [[Resources/Memori]] shows different licence labels on GitHub and PyPI. [[Resources/Redis Iris Agent Memory]] has no public service code: its SDK repository returns 404, so the row rests on documentation alone. Every benchmark in the matrix is vendor-reported or author-reported, and none is reproduced here.
 
 ## Open questions
 
@@ -68,18 +73,21 @@ Vendor-claim articles: [[Articles/2026-10-20 - The Databricks AI Research Team -
 - Mem0, Memori and Semvec work with MongoDB. Is that a route to MongoDB consumption, or a sign that the memory layer will be owned elsewhere?
 - Does a lexical leg help? The IMPRINT preprint reports it does on retrieval metrics. Nobody has tested whether it matters for a product like [[Resources/MongoDB Agent Engine memory]], whose docs list vector retrieval and require a keyword index without saying how it is used.
 - Does supersession with kept history reduce stale answers in a trial of our own? Only one preprint reports it, and it is confounded.
+- Redis's product page says Agent Memory deduplicates by content hashing, while the docs say only that extraction compares against existing memories. What merge rule does it use, and does it keep history when a fact changes?
 - How much does ontology grounding reduce duplicate entities, and does it change answer quality? Cognee's post asserts both and measures neither, and its fuzzy string matcher cannot map synonyms that are spelled differently unless the ontology lists them.
 
 ## MongoDB positioning observations
 
-All five are our interpretation of the matrix. The MongoDB row comes from published Agent Engine docs that describe a Public Preview.
+All six are our interpretation of the matrix. The MongoDB row comes from published Agent Engine docs that describe a Public Preview.
 
-1. Gap: no published evaluation. The docs report no benchmark, while [[Resources/Mem0]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]] and [[Resources/Databricks Agent Bricks Memory]] make LoCoMo, LongMemEval, BEAM or ConvoMem claims and [[Resources/Zep]]'s authors published DMR and LongMemEval results. All of those are vendor- or author-reported, so the gap is in reporting, not necessarily in quality. Support: [[Resources/MongoDB Agent Engine memory]].
+1. Gap: no published evaluation. The docs report no benchmark, while [[Resources/Mem0]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]] and [[Resources/Databricks Agent Bricks Memory]] make LoCoMo, LongMemEval, BEAM or ConvoMem claims and [[Resources/Zep]]'s authors published DMR and LongMemEval results. All of those are vendor- or author-reported, so the gap is in reporting, not necessarily in quality. [[Resources/Redis Iris Agent Memory]], the closest competitor in shape, publishes none either. Support: [[Resources/MongoDB Agent Engine memory]].
 2. Differentiator: reconciliation and storage built in. Every extraction handler applies ADD, UPDATE (new version, old one marked superseded) or REINFORCE, and memories live in an Atlas cluster with Search and Vector Search indexes. [[Resources/Mem0]]'s April 2026 algorithm only adds, [[Resources/LangMem]] leaves storage to the integrator, and Mem0, [[Resources/Memori]] and [[Resources/Semvec]] reach MongoDB through adapters. This holds only while the supersession history is queryable, and [[Resources/Graphiti]] documents as-of queries that MongoDB's docs do not.
-3. Gap and threat: retention and adoption friction. The docs define no long-term TTL and show deletion only as a `DeleteResult` type and `delete_procedural`. [[Resources/Semvec]] sells signed erasure certificates and [[Resources/Supermemory]] documents auto-expiry of dated facts. Setup needs an Atlas cluster, a Voyage key, an LLM key and a service account, against a one-command local binary for Supermemory and account sign-up and an API key for Memori and Mem0.
+3. Gap and threat: retention and adoption friction. The docs define no long-term TTL and show deletion only as a `DeleteResult` type and `delete_procedural`. [[Resources/Semvec]] sells signed erasure certificates and [[Resources/Supermemory]] documents auto-expiry of dated facts. [[Resources/Redis Iris Agent Memory]] documents separate session and long-term TTLs with refresh on read, delete by ID or by owner, and PII detectors that redact or reject before a memory is saved. Setup needs an Atlas cluster, a Voyage key, an LLM key and a service account, against a one-command local binary for Supermemory and account sign-up and an API key for Memori and Mem0.
 4. Gap: security and governance as a comparison axis. [[Resources/Mem0]]'s disclosed breach and [[Resources/Zep]]'s SOC 2 and security messaging put access control and secrets handling in front of buyers. The MongoDB row's governance cell says the pages read mention no audit log, certification or SSO, so the public record is thin on exactly this axis. This reflects the docs read, not necessarily the product.
 
 5. Gap: no way to bring a domain vocabulary. [[Resources/Cognee]] canonicalises extracted entities against a customer's RDF/OWL ontology, such as SNOMED CT or FIBO subsets, and flags each node as matched or not. MongoDB's docs describe a `taxonomic` memory type whose terms an LLM extracts from conversations, with no import of a reference vocabulary and no canonicalisation step. For regulated customers with an existing vocabulary this could become a selection criterion. The Partenit essay frames such semantic memory as belonging in graph databases and triplestores, a framing that leaves MongoDB out, and the docs describe no constraints or validation gate on extracted memories ([[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems]]; argument only). Support: [[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies]], [[Resources/MongoDB Agent Engine memory]].
+
+6. Threat: a database vendor with the same pitch. [[Resources/Redis Iris Agent Memory]] is a GA managed and self-managed memory service on Redis, bundled with routing, approved answers, an MCP gateway and tracing. MongoDB's memory docs describe a Public Preview. On the public docs, Redis is ahead on hybrid retrieval with a stated fusion method, TTLs, PII screening, provenance, document ingestion and a self-managed install. MongoDB is ahead on procedural and taxonomic memory types and on an explicit supersede-or-reinforce rule. Neither publishes a benchmark. Support: [[Resources/Redis Iris Agent Memory]], [[Resources/MongoDB Agent Engine memory]].
 
 Observation 2 gains one more point: the versioned-memory preprint is production-scale evidence that supersession with kept history reduces stale answers, which supports the design and does not show MongoDB's reconciliation performs equivalently.
 
