@@ -1,5 +1,5 @@
 # Publication
 
-Generated from [source commit `f20975eab74d`](https://github.com/alexbevi/forward-deployed-engineering/commit/f20975eab74db2f0c3d587106c853865f46ff884).
+Generated from [source commit `4f8a42d34672`](https://github.com/alexbevi/forward-deployed-engineering/commit/4f8a42d346725fab3785249610a4e2224f4e9ecb).
 
 Edit the [Obsidian source](https://github.com/alexbevi/forward-deployed-engineering/tree/main); this branch is generated.

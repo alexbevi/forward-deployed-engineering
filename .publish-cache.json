@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "f20975eab74db2f0c3d587106c853865f46ff884",
+  "source_commit": "4f8a42d346725fab3785249610a4e2224f4e9ecb",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -292,6 +292,50 @@
         "Perspective and limits": "perspective-and-limits",
         "Staff synthesis": "staff-synthesis",
         "FDE transfer": "fde-transfer"
+      }
+    },
+    "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": {
+      "path": "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "What Is Ontological Memory in AI Systems?",
+        "author": [
+          "Iuliia Gorshkova"
+        ],
+        "site": "Partenit",
+        "url": "https://partenit.io/what-is-ontological-memory-in-ai-systems/",
+        "canonical_url": "https://partenit.io/what-is-ontological-memory-in-ai-systems/",
+        "publication_date": "2025-11-24",
+        "publication_date_basis": "Page metadata article:published_time and JSON-LD datePublished (2025-11-24T18:00:00Z); the visible byline date agrees",
+        "source_updated": "2026-12-08",
+        "source_updated_basis": "Page metadata article:modified_time and JSON-LD dateModified",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-perspective",
+        "evidence_family": "partenit-ontological-memory-2025",
+        "evidence_basis": [
+          "vendor-argument",
+          "hypothetical-example"
+        ],
+        "contribution": "Conceptual essay arguing that agent memory needs a typed ontology with constraints alongside a vector store, with graph databases as the store and validation before writes",
+        "tags": [
+          "agentic-memory"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "What Is Ontological Memory in AI Systems?": "what-is-ontological-memory-in-ai-systems",
+        "What the author argues": "what-the-author-argues",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation",
+        "Limits": "limits"
       }
     },
     "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": {
@@ -6670,6 +6714,28 @@
       "source_blob": "f907f5d78df5acc483a22b5c67ced8ee1096126f",
       "sha256": "e44c22a90e2250e4b5f78a896fdd3c51ad241389dda3b223c77182ec465f0b45"
     },
+    "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": {
+      "dependencies": {
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "2bc1790beda7b5dff00d69d49b7bd2695feb5afe",
+      "sha256": "218c5abe2d465dec0b3afe6db1913245537d575b7627b1ffa67de024a97096d6"
+    },
     "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": {
       "dependencies": {
         "Resources/Cognee": [
@@ -8594,13 +8660,17 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "574d8415d1e713d4d15aafc49515d0559596617620cb147a4d3e22cabb8d24f3",
-        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": [
-          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+        "base:Bases/Memory sources.base": "d7a97d965b7941d2c5cae55173fb4cdbc6ce3df1c88d94d02f2c123580dc065a",
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
           ""
         ],
         "Themes/Agent memory products": [
           "Themes/Agent memory products.md",
+          ""
+        ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
           ""
         ],
         "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
@@ -8649,7 +8719,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "ee75b0d229ab3e1523281606498c708d384d9078cacb7ca38fe8a5b2818f0418"
+      "sha256": "eab1f96c1665ab9fc6df7e047662fc2a152c12e3259f3982c74075cfd377c80e"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -9775,6 +9845,10 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+          ""
+        ],
         "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
           "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
           ""
@@ -9880,8 +9954,8 @@
           ""
         ]
       },
-      "source_blob": "2805a002280a9bb854a2f5ef5f45a4aec6bc5cda",
-      "sha256": "b0f2ef5a511d7fda424ea3412b4f3d0f4f7e946ed7c602caf3058321d47f3e6f"
+      "source_blob": "8b4e638d321e918e6774ce56110dca83c6bcf4c4",
+      "sha256": "7a9e7088efd8ffca90a4a1c78c7f3835fd34fb9dee6144bd24dc3bfdc41e2352"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -9899,6 +9973,10 @@
         ],
         "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
           "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
           ""
         ],
         "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
@@ -9922,13 +10000,13 @@
           ""
         ]
       },
-      "source_blob": "5732fe15a76f6a0fc991e7b51c30784906efba96",
-      "sha256": "c4b9aaa3f200496116e8e0247aeef8fc4064783d270874e9757126ca5b3a88f5"
+      "source_blob": "06cb72c3e987606ac5857c118111eb379878e239",
+      "sha256": "3ff852a11635942642a42e5aa0da76fef8db935a819521680f2ff5182352be7e"
     },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "b684b28959a0bcae674973d4cf369a9044172018",
-      "sha256": "9312a7cdcf27545d28db91eed24d662d89dcad89e7c98c870355065ea0011c71"
+      "source_blob": "e9faddf6cd96c82d38927560e67d2d864d09e899",
+      "sha256": "4727368ece6799984f5d34314c179029f5854be9bf2f3bde3c7251cf3c5a8238"
     },
     "Operating models.md": {
       "dependencies": {
@@ -11452,6 +11530,10 @@
           "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
           ""
         ],
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+          ""
+        ],
         "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
           "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
           ""
@@ -11497,8 +11579,8 @@
           ""
         ]
       },
-      "source_blob": "c047b78dacce188d6c743cf3f47adbf4364a395a",
-      "sha256": "d6a238cb20dcb36204a6f60445f5fd68eaf201127d9c708e6ba9f9ae9bfe9317"
+      "source_blob": "b7f40131a724dcd4615afb90523ef046410f0ed8",
+      "sha256": "74054b82900d0cd808bbd30a9f33ae66c0d7dc88c4d797875c6225b06b2320e5"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
