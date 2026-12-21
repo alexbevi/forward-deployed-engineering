@@ -1,6 +1,6 @@
 {
   "fingerprint": "a9f27d121191f58d717ef1b0e4213717cb884380680bcad1962e1e7ed3534857",
-  "source_commit": "920e7560e04e87c71249541d75e692bd735289ec",
+  "source_commit": "d6b04a3bc38fad58c9ac4c4e29d156d9bc392ad7",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -3746,6 +3746,34 @@
         "Evidence": "evidence"
       }
     },
+    "Playbooks/Choose and prove agent memory.md": {
+      "path": "Playbooks/Choose and prove agent memory.md",
+      "meta": {
+        "type": "playbook",
+        "collection": "fde",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "fde",
+          "agentic-memory"
+        ],
+        "status": "draft",
+        "practice_status": "proposed",
+        "purpose": "Decide whether and how to give a customer's agent persistent memory, and show on the customer's own tasks that it helps",
+        "sources": [
+          "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
+          "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
+          "[[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember]]"
+        ],
+        "local_observations": []
+      },
+      "headings": {
+        "Choose and prove agent memory": "choose-and-prove-agent-memory",
+        "Procedure": "procedure",
+        "Stop and revisit": "stop-and-revisit",
+        "Limits": "limits"
+      }
+    },
     "Playbooks/Evaluate outcomes and reuse.md": {
       "path": "Playbooks/Evaluate outcomes and reuse.md",
       "meta": {
@@ -5892,8 +5920,8 @@
         "markdown:Skills/agentic-development-catalogue/SKILL.md": "https://github.com/alexbevi/forward-deployed-engineering/blob/main/Skills/agentic-development-catalogue/SKILL.md",
         "markdown:Skills/staff-engineer-catalogue/SKILL.md": "https://github.com/alexbevi/forward-deployed-engineering/blob/main/Skills/staff-engineer-catalogue/SKILL.md"
       },
-      "source_blob": "d77ddb3a6c51fbb30ca226cb5c95baa9ca8b55b6",
-      "sha256": "b5fa5f05b0e956d54e2c6cfbe60350e8e5a4b352697e28cdacf4a957b335f016"
+      "source_blob": "2b0e971b8b26ab9ea33c77a43e058b4b376cb3a8",
+      "sha256": "2424433d2f8af9ce63e064b3abc174b3c475ebd536276e43a4be6aab6adbfc14"
     },
     "Agentic Development.md": {
       "dependencies": {
@@ -8254,7 +8282,7 @@
     },
     "Bases/Playbooks.md": {
       "dependencies": {
-        "base:Bases/Playbooks.base": "d33b7c12c3e2b17a6f530031082a2db5e0098e8e446b098d3309e692a9f554bf",
+        "base:Bases/Playbooks.base": "45383a5619d13b824ddd3da0739296681460e395447910cbbea0da8884754e96",
         "Playbooks/Build and review safely.md": [
           "Playbooks/Build and review safely.md",
           ""
@@ -8273,6 +8301,22 @@
         ],
         "Articles/2026-03-24 - Doug McClure - How FDE was born at PagerDuty": [
           "Articles/2026-03-24 - Doug McClure - How FDE was born at PagerDuty.md",
+          ""
+        ],
+        "Playbooks/Choose and prove agent memory.md": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
           ""
         ],
         "Playbooks/Evaluate outcomes and reuse.md": [
@@ -8381,7 +8425,7 @@
         ]
       },
       "source_blob": "68cc8706522ff3e1ad8660172d56d7053ee8b215",
-      "sha256": "83c62b515076bfa3233644300352c466e86f1df9cd2ddb9d8463f8296194be54"
+      "sha256": "4d10723ffaa2bb7d057e66f255fa00be72c5813016590b963a4c467eeb344ff8"
     },
     "Bases/Resources.md": {
       "dependencies": {
@@ -8727,6 +8771,10 @@
           "Agentic Development.md",
           ""
         ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
         "Bases/Sources.base": [
           "Bases/Sources.md",
           ""
@@ -8756,8 +8804,8 @@
           ""
         ]
       },
-      "source_blob": "c5903b2a3a951b433e467121550d25fe5407efd7",
-      "sha256": "dbc43c1dcfced581fd03de966b8b88442c8a56ae04a9f7348a68462638c863d8"
+      "source_blob": "9c600774256b16caf637339270c16f3d60bd8bcc",
+      "sha256": "a2565416f0f95c9595ec4be5e55c746d4ea2db735ba9a9a36b7058e583af9b8b"
     },
     "FDE.md": {
       "dependencies": {
@@ -8869,6 +8917,10 @@
           "Playbooks/Stage agent autonomy.md",
           ""
         ],
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
         "Articles/undated - Atlassian - Forward deployed engineering playbook": [
           "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
           ""
@@ -8883,6 +8935,10 @@
         ],
         "Approaches/Contract-based governed task transfer": [
           "Approaches/Contract-based governed task transfer.md",
+          ""
+        ],
+        "Memory Systems": [
+          "Memory Systems.md",
           ""
         ],
         "Approaches": [
@@ -8978,11 +9034,19 @@
           ""
         ]
       },
-      "source_blob": "f3b532124ad1521cea6bf82842b96648a1725c24",
-      "sha256": "e747a66d8a8de32c33b5bf3a94a5bbfd73b798cfb853a2a3f2a24ba1a80c8c50"
+      "source_blob": "99e8dbeaaa5c25e609e725ca31e7942ed8e0ef2d",
+      "sha256": "675249045837bcf972949a66773f2cc035c15f742edc7ebc1089718cd5517638"
     },
     "Memory Systems.md": {
       "dependencies": {
+        "FDE": [
+          "FDE.md",
+          ""
+        ],
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
         "Agentic Development": [
           "Agentic Development.md",
           ""
@@ -9060,8 +9124,8 @@
           ""
         ]
       },
-      "source_blob": "134e3b85652107b6fadede31603b61b18c23cb93",
-      "sha256": "1e726d4572f785a46557d4b31392b3b9e3c8a0a845cbbd12cb759c33988a8f3d"
+      "source_blob": "e451dd2c07110aa653c3e9382392399068157beb",
+      "sha256": "bcde46bcf9bcbb31f6c60a8d3f7d8bf956277db9f44732bc6142d21b65c4a264"
     },
     "Operating models.md": {
       "dependencies": {
@@ -9635,6 +9699,10 @@
           "Playbooks/Stage agent autonomy.md",
           ""
         ],
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
         "Playbooks/Rehearse a deployment from delivered artifacts": [
           "Playbooks/Rehearse a deployment from delivered artifacts.md",
           ""
@@ -9648,8 +9716,8 @@
           ""
         ]
       },
-      "source_blob": "78efadff3ea72139f6a21725f968b0906884af16",
-      "sha256": "a394d51450bc0f47cadee23635c59619eac1bf45efab8bdeeae1a866d6351397"
+      "source_blob": "95fb3e225f1c6715a6ae91463f6c47553098d9bc",
+      "sha256": "18fab8b1f617e58501027dd19bcacbd2b9414a16ac9765b4f52f6d11651fbafe"
     },
     "Playbooks/Build and review safely.md": {
       "dependencies": {
@@ -9680,6 +9748,40 @@
       },
       "source_blob": "363ec3209f8b246bbd57c783db6c65994fc72fa7",
       "sha256": "e2211d56fe54c5999f1da9b77fd25b6ecb85be0312ebd61a099dea32265e8921"
+    },
+    "Playbooks/Choose and prove agent memory.md": {
+      "dependencies": {
+        "Bases/Memory vendors.base": [
+          "Bases/Memory vendors.md",
+          ""
+        ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
+        "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
+          "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
+        ],
+        "Playbooks/Prove a handover": [
+          "Playbooks/Prove a handover.md",
+          ""
+        ],
+        "Playbooks/Stage agent autonomy": [
+          "Playbooks/Stage agent autonomy.md",
+          ""
+        ]
+      },
+      "source_blob": "78b3b4fbfdda31b3209163a4b7a15aabb31c8746",
+      "sha256": "52dc791f08e8dac419559b80f4b87cf138745b96eead8868da1f5da5a3cc6be6"
     },
     "Playbooks/Evaluate outcomes and reuse.md": {
       "dependencies": {
@@ -10495,6 +10597,14 @@
           "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
           ""
         ],
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
+        "FDE": [
+          "FDE.md",
+          ""
+        ],
         "Agentic Development": [
           "Agentic Development.md",
           ""
@@ -10512,8 +10622,8 @@
           ""
         ]
       },
-      "source_blob": "ea9d12a908bad7959b0a92c0b078f76ffc7ac6dc",
-      "sha256": "070c5fb5495d9fb2986ba8f992f04af5d26f8a6ccd3c6cd746ed7f2238898f3b"
+      "source_blob": "008589f623a099375ca31f15edb92d248942fee4",
+      "sha256": "e97f2733de2549eefa980d8e36016afc34e07d69b65ae17ffc0e6ba12de7478b"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

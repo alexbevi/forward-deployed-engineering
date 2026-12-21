@@ -55,6 +55,7 @@ Choose a procedure for the decision in front of you:
 - [Prove a handover](Playbooks/Prove%20a%20handover.md) checks whether the receiving team can recover and change the system.
 - [Rehearse a deployment from delivered artifacts](Playbooks/Rehearse%20a%20deployment%20from%20delivered%20artifacts.md) tests the delivery package in an agreed disposable environment.
 - [Stage agent autonomy](Playbooks/Stage%20agent%20autonomy.md) makes permissions, action boundaries, and review conditions explicit.
+- [Choose and prove agent memory](Playbooks/Choose%20and%20prove%20agent%20memory.md) compares memory products on scope, deletion and write path, then tests them on the customer's own tasks.
 
 [Atlassian's PDF](Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.md) adds sustained adoption and workflow economics to delivery review. Measure cost alongside the work displaced, and treat launch activity as distinct from enduring usefulness.
 
@@ -63,6 +64,8 @@ Choose a procedure for the decision in front of you:
 [Cresta](Articles/2026-10-06%20-%20Jove%20Zhong%20-%20Building%20a%20world-class%20FDE%20team.md) adds a different execution pattern: concentrate short customer visits around discovery and acceptance, use remote time for building and evaluation, and continue measurement in live operation. It also recommends presenting alternatives with explicit effort and payoff, including a smaller change or no change. [Scope an engagement](Playbooks/Scope%20an%20engagement.md) adapts that option menu. Cresta's one-to-three-month delivery range and claimed acceleration across deployments are company-reported, not comparative evidence for a general schedule.
 
 For governed automation, define what is actually transferring before selecting an agent architecture. [Contract-based governed task transfer](Approaches/Contract-based%20governed%20task%20transfer.md) names the input population, evidence, output, policy, authority, exceptions, and stopping criteria, then tests task acceptance and route reliability separately from human-work reduction. The supporting experiment is synthetic; this is a candidate engineering method with no local outcome evidence.
+
+When an engagement needs an agent that remembers across sessions, treat memory as a data-handling and evaluation decision. [Memory Systems](Memory%20Systems.md) compares memory products from their documentation and repositories, with benchmark numbers kept as vendor claims, and MongoDB's own service is one row for comparison. Its sources are vendor material and have not been tested in an FDE engagement. [Choose and prove agent memory](Playbooks/Choose%20and%20prove%20agent%20memory.md) is the proposed procedure.
 
 For technical methods, browse [Approaches](Approaches.md). Research findings can suggest an exercise without establishing its effectiveness in a customer engagement.
 
@@ -102,7 +105,7 @@ Compare changes in responsibilities, staffing and capabilities rather than publi
 
 ## Reading map
 
-Browse [Catalogue](Catalogue.md), compare [Operating models](Operating%20models.md), or use [Playbooks](Playbooks.md). [Staff Engineer](Staff%20Engineer.md) develops the parallel Staff-level synthesis. [People](People.md) maps documented contributors and [Resources](Resources.md) records tools and learning leads without treating mentions as endorsements.
+Browse [Catalogue](Catalogue.md), compare [Operating models](Operating%20models.md), use [Playbooks](Playbooks.md), or compare agent memory products in [Memory Systems](Memory%20Systems.md). [Staff Engineer](Staff%20Engineer.md) develops the parallel Staff-level synthesis. [People](People.md) maps documented contributors and [Resources](Resources.md) records tools and learning leads without treating mentions as endorsements.
 
 The reading themes are [Role and product feedback](Themes/Role%20and%20product%20feedback.md), [Field discovery and execution](Themes/Field%20discovery%20and%20execution.md), [Ownership and sustainable delivery](Themes/Ownership%20and%20sustainable%20delivery.md), [Technical and professional development](Themes/Technical%20and%20professional%20development.md), and [Staff engineering and influence](Themes/Staff%20engineering%20and%20influence.md).
 

@@ -15,6 +15,9 @@ Source records, all vendor claims:
 
 ## Connections
 
+For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20prove%20agent%20memory.md) and [FDE](../FDE.md).
+
+
 [Agentic Development](../Agentic%20Development.md) holds the general memory evaluation work: [Evaluate procedural agent memory](../Approaches/Evaluate%20procedural%20agent%20memory.md), [altk-evolve](../Resources/altk-evolve.md) and [Kumar's raw-log baseline](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md). Those sources belong to a different collection. They bear on how to test any product in this matrix, and they do not corroborate any vendor claim here.
 
 ## Questions to investigate

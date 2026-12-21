@@ -2,7 +2,7 @@
 
 Browse source notes and provenance. The field-engineering argument lives in [FDE](FDE.md) and the parallel senior-IC synthesis in [Staff Engineer](Staff%20Engineer.md). [Role and product feedback](Themes/Role%20and%20product%20feedback.md), [Staff engineering and influence](Themes/Staff%20engineering%20and%20influence.md), and the other themes provide curated reading paths.
 
-[Agentic Development](Agentic%20Development.md) maintains an independent technical collection with its own source inventory. The views below keep its records separate from the existing FDE/Staff sources.
+[Agentic Development](Agentic%20Development.md) maintains an independent technical collection with its own source inventory. [Memory Systems](Memory%20Systems.md) compares agent memory products for FDE engagements. The views below keep its records separate from the existing FDE/Staff sources.
 
 [Sources](Bases/Sources.md)
 
