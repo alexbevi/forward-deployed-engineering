@@ -44,8 +44,11 @@ ttl: null
 governance: null
 backing_store:
 - LangGraph BaseStore (InMemoryStore for tests; the README points to a Postgres store for production)
+model_providers: null
 mongodb_backend: null
 pricing: Free open-source library
+backlog_refs: null
+backlog_checked: null
 mongodb_implication: differentiator
 mongodb_implication_why: LangMem leaves tenancy, isolation and operation to the integrator, which a managed memory service with project isolation can offer instead.
 themes:

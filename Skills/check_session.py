@@ -27,6 +27,7 @@ REQUIRED = (
     "scripts/index_pdf.py",
 )
 AGENTIC_REQUIRED = ("SKILL.md", "references/schema.md")
+MEMORY_REQUIRED = ("SKILL.md", "references/schema.md")
 
 
 def install_local(root: Path) -> None:
@@ -146,6 +147,8 @@ def check_workspace(root: Path) -> dict:
                if not (root / "Skills" / "fde-catalogue" / name).is_file()]
     missing.extend(f"Skills/agentic-development-catalogue/{name}" for name in AGENTIC_REQUIRED
                    if not (root / "Skills" / "agentic-development-catalogue" / name).is_file())
+    missing.extend(f"Skills/memory-systems-catalogue/{name}" for name in MEMORY_REQUIRED
+                   if not (root / "Skills" / "memory-systems-catalogue" / name).is_file())
     warnings = [f"Required skill file is missing: {name}" for name in missing]
     if not (root / "Skills" / "staff-engineer-catalogue" / "SKILL.md").is_file():
         warnings.append("Staff catalogue skill is missing; restore it before Staff-specific ingestion")

@@ -52,10 +52,13 @@ governance: Scale plan lists per-tag access, SOC 2, HIPAA BAA and a self-hosted 
 backing_store:
 - embedded Supermemory graph engine (local binary)
 - local embeddings by default
+model_providers: null
 mongodb_backend: null
 pricing: 'Free $0 with $5 credits. Pro $19, Max $100, Scale $399 a month, Enterprise custom. Usage rates: memory $5 per million tokens for text. ''Supermemory local'' is free for up to 10,000 documents and is not open source. Pricing page read 2026-12-21.'
+backlog_refs: null
+backlog_checked: null
 mongodb_implication: threat
-mongodb_implication_why: Leads with benchmark rankings, ships MCP and coding-agent plugins, and offers a local binary, which sets the developer-adoption bar for MongoDB's preview.
+mongodb_implication_why: Leads with benchmark rankings and offers a one-command local binary, while MongoDB memory needs an Atlas cluster, a Voyage key, an LLM key and a service account.
 themes:
 - '[[Themes/Agent memory products]]'
 sources: []

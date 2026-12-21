@@ -27,6 +27,16 @@ Update `last_verified` and the dashboard when a refresh changes a cell. Keep the
 
 The reference row is `Resources/MongoDB Agent Engine memory.md`. Source it from public MongoDB documentation only. This repository is published, so do not copy details from internal source, specs or tickets into it, even when you can read them locally. When the public docs are silent, leave the cell `null` and say so. If an internal fact would change a differentiation claim, tell the owner and let them decide what to publish.
 
+## Check the Agent Engine backlog
+
+When a vendor or article reveals a differentiator or gap, look for backlogged work in Jira project AP through the Glean MCP.
+
+- Run `search` with `app=jira` and 2 to 4 discriminative keywords, such as `AP memory ttl`. The engine matches keywords, so skip sentences.
+- Call `read_document` on the top hits only when you need status or priority.
+- Record `AP-xxxx | status | one-line scope` in `backlog_refs` on the MongoDB memory record, and on the affected vendor record's `mongodb_implication_why` when relevant. Set `backlog_checked` to the search date.
+- Record `backlog_refs: []` only after a search that found nothing. Never guess an ID or status. If the Glean tools are unavailable, leave both fields `null` and say so.
+- This repository is public. Record only refs the owner has cleared for publication. Otherwise keep `backlog_refs: null`, set `backlog_checked` and share the refs privately.
+
 ## Articles and evidence
 
 Source records for this collection use `collection: agentic-memory` and the article schema in `references/schema.md`. A vendor announcement, benchmark page or pricing page is `evidence_basis: [vendor-announcement]`: it records what the vendor claims, not what is true. Use `reported-experiment` only when you read methods and results. For arXiv papers, read the versioned HTML for methods, evaluation and limitations before creating an article. An abstract does not support an article record.

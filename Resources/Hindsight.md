@@ -62,8 +62,11 @@ governance: 'Enterprise: single-tenant isolation, SSO, audit logs, SIEM, SLAs up
 backing_store:
 - PostgreSQL
 - Memlake (Rust engine on object storage, Enterprise, homepage)
+model_providers: null
 mongodb_backend: null
 pricing: 'Memory-bank pricing not stated on the homepage. Knowledge bank: $0.002 per search, $0.25 per million tokens ingested. Homepage read 2026-12-21.'
+backlog_refs: null
+backlog_checked: null
 mongodb_implication: threat
 mongodb_implication_why: Open source on Postgres with a consolidation layer (observations, mental models) and the strongest published numbers, so buyers will ask MongoDB for the same.
 themes:

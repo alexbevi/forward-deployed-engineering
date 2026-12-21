@@ -54,10 +54,13 @@ backing_store:
 - FalkorDB 1.1.2
 - Amazon Neptune plus OpenSearch
 - Relate (embedded)
+model_providers: null
 mongodb_backend: null
 pricing: Free open-source framework. Hosted equivalent is [[Resources/Zep]].
+backlog_refs: null
+backlog_checked: null
 mongodb_implication: gap
-mongodb_implication_why: Bi-temporal fact validity and automatic invalidation are documented here; the MongoDB memory page only says semantic extraction consolidates duplicate or updated information.
+mongodb_implication_why: Bi-temporal fact validity and as-of queries are documented here. MongoDB marks superseded versions but its docs describe no as-of query.
 themes:
 - '[[Themes/Agent memory products]]'
 sources: []

@@ -38,6 +38,7 @@ views:
   - note.ttl
   - note.governance
   - note.backing_store
+  - note.model_providers
   - note.mongodb_backend
   - note.pricing
 - type: table
@@ -54,6 +55,8 @@ views:
   - file.name
   - note.mongodb_implication
   - note.mongodb_implication_why
+  - note.backlog_refs
+  - note.backlog_checked
   groupBy:
     property: note.mongodb_implication
     direction: ASC

@@ -51,8 +51,11 @@ ttl: null
 governance: Team access, policy-based access to context, source traceability, audit logs and API logs. Pricing page lists SOC 2 Type II, HIPAA BAA and DPA under Enterprise, plus SSO and SCIM.
 backing_store:
 - Konig (Zep's own graph database service)
+model_providers: null
 mongodb_backend: null
 pricing: 'Free: 10,000 credits a month. Flex: $125 a month, 50,000 credits. Flex Plus: $375 a month, 200,000 credits. Enterprise: custom. Episodes cost 1 credit per 350 bytes. Retrieval and storage cost 0 credits. Pricing page read 2026-12-21.'
+backlog_refs: null
+backlog_checked: null
 mongodb_implication: threat
 mongodb_implication_why: Governed per-project and per-user context graphs with SOC 2, BYOC and MCP are the enterprise pitch MongoDB's memory service will be compared against.
 themes:

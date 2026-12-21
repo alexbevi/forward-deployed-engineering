@@ -58,10 +58,13 @@ governance: GDPR erasure with signed deletion certificates, append-only audit st
 backing_store:
 - Redis, Mongo or SQL persistence (PyPI)
 - MongoDB Atlas via a separate backend package
+model_providers: null
 mongodb_backend: yes (PyPI lists Mongo persistence; the separate alexbevi/semvec-atlas package, status alpha, targets Atlas)
 pricing: 'Three tiers from free evaluation to enterprise SLA with no prices listed. PyPI: Community needs no key and is limited to 5 QPS sustained; Pro 200 QPS; Enterprise unthrottled.'
+backlog_refs: null
+backlog_checked: null
 mongodb_implication: gap
-mongodb_implication_why: Erasure certificates and an audit store are explicit in its pitch, while the MongoDB page we read is silent on deletion and retention.
+mongodb_implication_why: Erasure certificates and an audit store are explicit in its pitch. MongoDB docs show a delete result type and delete_procedural but no documented long-term retention or erasure workflow.
 themes:
 - '[[Themes/Agent memory products]]'
 sources: []

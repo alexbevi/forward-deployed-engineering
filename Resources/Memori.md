@@ -55,8 +55,11 @@ governance: null
 backing_store:
 - managed storage (Cloud)
 - 'BYODB: CockroachDB, MongoDB, MySQL, Oracle, Postgres, SQLite, TiDB (docs file list)'
+model_providers: null
 mongodb_backend: yes (docs/memori-byodb/databases/mongodb.mdx and examples/mongodb at the pinned commit)
 pricing: null
+backlog_refs: null
+backlog_checked: null
 mongodb_implication: threat
 mongodb_implication_why: Documented MongoDB bring-your-own-database support puts Memori on top of a customer's MongoDB, so memory behaviour lives in Memori rather than in MongoDB's service.
 themes:
