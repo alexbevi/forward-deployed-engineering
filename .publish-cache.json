@@ -1,6 +1,6 @@
 {
   "fingerprint": "a9f27d121191f58d717ef1b0e4213717cb884380680bcad1962e1e7ed3534857",
-  "source_commit": "0b17495d68a4b4584d3388e584740344724dd936",
+  "source_commit": "21cfdeaada36813e2b2c7553dde2c7daf749d4d8",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4789,6 +4789,7 @@
       "headings": {
         "MongoDB Agent Engine memory": "mongodb-agent-engine-memory",
         "Source map": "source-map",
+        "Backlog": "backlog",
         "Interpretation": "interpretation",
         "Limits": "limits"
       }
@@ -10006,8 +10007,8 @@
           ""
         ]
       },
-      "source_blob": "ed1df0a6126f12370d601554f8d929fc79d9f478",
-      "sha256": "21085d26aa3ae7ca9bd90e182d3aa5afef0b980c5ece3534783bffeedcd4113f"
+      "source_blob": "9ccf8dc1589ed59a9408f6fe1ddccc702b89eb5d",
+      "sha256": "433efb20ab8e4d65d7db2f0e9e85de3cf471bdf78d7c8a6bf101e593dece3fb3"
     },
     "Resources/Obsidian Bases syntax.md": {
       "dependencies": {
