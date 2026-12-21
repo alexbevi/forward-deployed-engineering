@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "4f8a42d346725fab3785249610a4e2224f4e9ecb",
+  "source_commit": "32b36ff95ccfbefd8e9d9a61dc72a2b55909ba0d",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -554,6 +554,49 @@
         "Elephants, Goldfish and software engineering": "elephants-goldfish-and-software-engineering",
         "Contribution and evidence": "contribution-and-evidence",
         "Placement and verification": "placement-and-verification"
+      }
+    },
+    "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md": {
+      "path": "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Context is all you need: Introducing Redis Iris",
+        "author": [
+          "Rowan Trollope"
+        ],
+        "site": "Redis",
+        "url": "https://redis.io/blog/context-is-all-you-need/",
+        "canonical_url": "https://redis.io/blog/context-is-all-you-need/",
+        "publication_date": "2026-05-18",
+        "publication_date_basis": "Date printed on the post.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "redis-iris-launch-2026-05",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Launch post by Redis's CEO that defines Iris as a context engine of five tools and puts Agent Memory in preview",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Redis Iris Agent Memory]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Context is all you need: Introducing Redis Iris": "context-is-all-you-need-introducing-redis-iris",
+        "What the post says": "what-the-post-says",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
       }
     },
     "Articles/2026-08-18 - James Socol - Staff engineers must rebuild team culture.md": {
@@ -2125,6 +2168,49 @@
       },
       "headings": {
         "FDE agent requirement discovery and delivery": "fde-agent-requirement-discovery-and-delivery"
+      }
+    },
+    "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md": {
+      "path": "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "The next chapter of Redis Iris: what agents need to work in the real world",
+        "author": [
+          "Simba Khadder"
+        ],
+        "site": "Redis",
+        "url": "https://redis.io/blog/the-next-chapter-of-redis-iris-what-agents-need-to-work-in-the-real-world/",
+        "canonical_url": "https://redis.io/blog/the-next-chapter-of-redis-iris-what-agents-need-to-work-in-the-real-world/",
+        "publication_date": "2026-11-04",
+        "publication_date_basis": "Date printed on the post. The press release and the CEO's companion post carry the same date.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "redis-iris-next-chapter-2026-11",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Release post that makes Agent Memory GA within six Iris capabilities and claims MemoryETL, hierarchies, provenance and PII forgetting",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Redis Iris Agent Memory]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "The next chapter of Redis Iris": "the-next-chapter-of-redis-iris",
+        "What the post says": "what-the-post-says",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
       }
     },
     "Articles/2026-11-05 - Mat Kupczyk - Three roles in one engineer.md": {
@@ -5503,6 +5589,95 @@
         "PagerDuty AI Delivery Workbench": "pagerduty-ai-delivery-workbench"
       }
     },
+    "Resources/Redis Iris Agent Memory.md": {
+      "path": "Resources/Redis Iris Agent Memory.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare Redis Agent Memory, the memory service in Redis's Iris context engine, which is GA on Redis Cloud and self-managed on Kubernetes and runs on a Redis database.",
+        "url": "https://redis.io/docs/latest/develop/ai/context-engine/agent-memory/",
+        "availability": "Generally available on Redis Cloud since 2026-11-04 (preview from 2026-05-18). Self-managed through the redis-iris Helm chart with a commercial suite licence.",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": null,
+        "reviewed_version": "redis-iris 1.6.0 (PyPI SDK and CLI); self-managed chart redis-iris 1.0.0, docs name Redis Iris 1.0.1",
+        "license": "Proprietary service (self-managed needs a Redis Iris suite licence). SDKs on PyPI are Apache-2.0 (redis-iris) and MIT (redis-agent-memory).",
+        "review_scope": "No public service repository: the SDK repository named on PyPI (redis/iris-sdks) returned 404. Pinned to the Redis docs retrieved as Markdown on 2026-12-21 (Agent Memory overview, long-term memory, MemoryETL, namespaces, MCP, developer guide, Cloud create-service, model configuration, self-managed Agent Memory and suite install pages), the PyPI JSON for redis-iris 1.6.0 and redis-agent-memory 1.6.0 (both uploaded 2026-12-10), the Iris and Agent Memory product pages, the May and November 2026 announcements and the redis.io pricing page. Ran nothing.",
+        "vendor": "Redis",
+        "offering": [
+          "managed-service",
+          "self-hosted-server",
+          "library",
+          "cli",
+          "platform-feature"
+        ],
+        "mem_working": "session memory: ordered events of the current conversation, with automatic summarization of older events",
+        "mem_episodic": "long-term memory, episodic type: a snapshot from one session",
+        "mem_semantic": "long-term memory, semantic type (the default): durable, cross-session facts and preferences",
+        "mem_procedural": null,
+        "mem_shared": "SHARED-scope namespaces: memories several users or agents recall (the namespace grants no access by itself)",
+        "memory_types_note": "The overview maps working, episodic and semantic memory onto session memory and two long-term types. Built-in long-term type names are semantic, episodic and message. Up to 3 custom types on Redis Cloud, each with typed fields and an extraction prompt. Searchable session recaps and Summary Views (materialized summaries of selected long-term memories) sit alongside. Procedures belong to a separate Iris product, Agent Playbooks, which the docs do not call memory.",
+        "write_extraction": "Background extraction from session events on a cadence (default 5 minutes, 60 to 600 seconds), one strategy per enabled type. Direct writes through API, SDK or MCP. MemoryETL extracts memories from text or Markdown documents through admin-defined extractors. Optional ingestion webhooks review inputs and generated changes before they are saved.",
+        "write_consolidation": "Built-in extraction compares new information with existing memories to avoid duplicates. MemoryETL stages candidates per chunk, then a reconciliation step merges duplicates and continued observations before publishing. Session summarization condenses older events (default after 20 messages, keeping the newest 10). Updates use revisions with conditional writes; no version history of a changed memory is described.",
+        "write_forgetting": "Separate TTLs for session memory (default 24 hours) and long-term memory (default 365 days), each up to 365 days on Redis Cloud. Retrieval can refresh a memory's TTL. Delete by ID, and delete everything a user owns. Built-in and custom detectors redact or reject sensitive content at extraction and direct write; semantic exclusions steer extraction only and are advisory. The self-managed worker runs \"background promotion, summarization, and forgetting work\".",
+        "retrieval": [
+          "vector",
+          "keyword",
+          "hybrid"
+        ],
+        "retrieval_note": "Semantic search with filters on owner, session, namespace, topic, memory type and custom attributes. hybrid=true fuses keyword and vector rankings with reciprocal rank fusion through Redis FT.HYBRID (returns 501 where the command is unavailable). Filter-only queries sort by createdAt or updatedAt. No reranker is described.",
+        "deployment": [
+          "managed",
+          "self-hosted"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "MCP over Streamable HTTP per store at /iris/data/v1/agent-memory/stores/{storeId}/mcp, covering long-term memory, document ingestion and provenance (not session memory)",
+          "Python and TypeScript SDKs, REST API and the iris CLI",
+          "LangGraph integration (redis-iris[langgraph]) and generic before/after memory hooks",
+          "Vercel AI SDK package (redis/vercel-ai-sdk, repository description only)"
+        ],
+        "benchmarks_reported": [],
+        "benchmark_basis": null,
+        "scoping": "Store (logical isolation boundary), ownerId per memory, sessionId, optional hierarchical namespaces (PERSONAL or SHARED), topics and memory type. Self-managed adds tenants per identity provider claim; Iris 1.0.1 runs one tenant per release.",
+        "ttl": "Session TTL default 24 hours and long-term TTL default 365 days, both configurable up to 365 days on Redis Cloud. refreshTtl on retrieval or search extends expiry to now plus the store TTL. Namespace-only moves keep the TTL; other updates restart it.",
+        "governance": "Self-managed: agent keys with per-store grants from an Identity Service, OIDC for operators, optional server-side ownership enforcement. Redis Cloud: service API keys, and the database must use the default user. Built-in PII detectors (card, email, IP, phone, US SSN), up to 32 custom RE2 detectors, ingestion webhooks, provenance from memory to source events or document chunks. Shared namespaces leave access checks to the application. No compliance certification named on the pages read.",
+        "backing_store": [
+          "Redis (Redis Cloud Essentials or Pro database, Redis 7.2 to 8.8, with vector search; self-managed uses customer-provided store, job and metadata Redis databases)"
+        ],
+        "model_providers": "Redis-managed model keys by default, or bring your own provider key for one LLM and one embedding model (provider and embedding model fixed at creation). The provider list is console-only and not named in the pages read. The self-managed Intent Router needs an OpenAI-compatible endpoint.",
+        "mongodb_backend": "no (the docs name only Redis databases as stores)",
+        "pricing": "Not published as a price list on the pages read (2026-12-21). The Iris pages link to \"Redis Iris pricing\" and \"Talk to sales\". The November 2026 blog offers 5,000 free messages. redis.io/pricing has a Redis Iris tab, but the retrieved text did not separate Iris prices from the Redis Cloud database plans. Self-managed needs a suite licence from Redis.",
+        "backlog_refs": null,
+        "backlog_checked": "2026-12-21",
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "A database vendor ships GA managed and self-managed agent memory on its own store, with hybrid search, TTLs, PII detectors and provenance that MongoDB's public docs do not yet show.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [
+          "[[Articles/2026-05-18 - Rowan Trollope - Context is all you need]]",
+          "[[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]"
+        ],
+        "local_observations": []
+      },
+      "headings": {
+        "Redis Iris Agent Memory": "redis-iris-agent-memory",
+        "What the name covers": "what-the-name-covers",
+        "How it works": "how-it-works",
+        "Source map": "source-map",
+        "Benchmarks": "benchmarks",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
     "Resources/Semvec.md": {
       "path": "Resources/Semvec.md",
       "meta": {
@@ -6884,6 +7059,24 @@
       "source_blob": "3b5b1663f4fa9a9ca5f60766bfd6410c291e672a",
       "sha256": "588500d8b97b52c2476ee553df658a177929dbfb25c6a708d4632569216af76f"
     },
+    "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md": {
+      "dependencies": {
+        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
+          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
+          ""
+        ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "b12cb67505e4e9e143231a29e448eedc26262dda",
+      "sha256": "5d6d0d36885350deb53275d15bee93501935fa0c9ec4b3d09097580b2b1b6530"
+    },
     "Articles/2026-08-18 - James Socol - Staff engineers must rebuild team culture.md": {
       "dependencies": {
         "Staff Engineer": [
@@ -7834,6 +8027,20 @@
       "source_blob": "24ade6f452bf0aa3fd5b2bc4986174dd55dbbbe5",
       "sha256": "9cfe182f2a5a11ce9e49f73a9d3070cb4933633f4fd6a8bbd1026aab6306078f"
     },
+    "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md": {
+      "dependencies": {
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "5e53b04c5ba52af8874f23e73f1e1b24867c8780",
+      "sha256": "ea634ba48047fe552abe1e5bfe2c3d475b8d02b860035e448d8c3ad0156deef9"
+    },
     "Articles/2026-11-05 - Mat Kupczyk - Three roles in one engineer.md": {
       "dependencies": {
         "FDE#How the function evolves": [
@@ -8660,7 +8867,7 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "d7a97d965b7941d2c5cae55173fb4cdbc6ce3df1c88d94d02f2c123580dc065a",
+        "base:Bases/Memory sources.base": "2a06a3a8a95c3cb42ffd00c49ce924d209981bbf6a9bd0ec7fe5dfbf2cb0eaad",
         "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md": [
           "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
           ""
@@ -8673,8 +8880,16 @@
           "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
           ""
         ],
+        "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md": [
+          "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
+          ""
+        ],
         "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
           "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
+        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md": [
+          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
           ""
         ],
         "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md": [
@@ -8719,11 +8934,11 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "eab1f96c1665ab9fc6df7e047662fc2a152c12e3259f3982c74075cfd377c80e"
+      "sha256": "e88a61de876e6c072f7c57ba2ce39d4d616864cc3711ffb718e1ffcb2b45c5c0"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "63d8e2ab1cc28865cd9b203ae1bfde1389e2b5546db5a38b48728c06f33fae7c",
+        "base:Bases/Memory vendors.base": "edb8a877e74072ad8610134d93366fee32da7c968404341ea69f395638037d38",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -8760,6 +8975,10 @@
           "Resources/MongoDB Agent Engine memory.md",
           ""
         ],
+        "Resources/Redis Iris Agent Memory.md": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
         "Resources/Semvec.md": [
           "Resources/Semvec.md",
           ""
@@ -8782,7 +9001,7 @@
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "e7ccc4d1918d73adcb9c53b50123fb4fb3554a38fee77b08daeccf44d2cd6228"
+      "sha256": "4012fc3c8d752478021c02cf31ea70a8f28ff82b0bdcc198edc8422977711133"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -9845,6 +10064,18 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-05-18 - Rowan Trollope - Context is all you need": [
+          "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
+          ""
+        ],
+        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
+          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
+          ""
+        ],
         "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
           "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
           ""
@@ -9954,8 +10185,8 @@
           ""
         ]
       },
-      "source_blob": "8b4e638d321e918e6774ce56110dca83c6bcf4c4",
-      "sha256": "7a9e7088efd8ffca90a4a1c78c7f3835fd34fb9dee6144bd24dc3bfdc41e2352"
+      "source_blob": "2669a674dd317ecf6745e33c244b12eba54a752b",
+      "sha256": "7e4b3a019146e45fc7bf6ea4dfe09aa4f2005f6fe0f9da277bc2a51caaa58687"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -10676,6 +10907,10 @@
           "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
           ""
         ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
         "Playbooks/Prove a handover": [
           "Playbooks/Prove a handover.md",
           ""
@@ -10685,8 +10920,8 @@
           ""
         ]
       },
-      "source_blob": "9fbe5e952a1b8e3b16aad0b6ab725acc9e800a97",
-      "sha256": "f78824b2c4a57f528909c6ea2bbb9b6bc2c4706e38748ec42c6a7f892c65d10e"
+      "source_blob": "b88fa533063a5c2885b40bb405cdca6726e98b4d",
+      "sha256": "c667eb4ba0ca1155a67e34637ef7c9781ec46f7f4e66074cdf80284935197fe3"
     },
     "Playbooks/Evaluate outcomes and reuse.md": {
       "dependencies": {
@@ -11240,6 +11475,28 @@
       "source_blob": "818e8c3b233b07bd301a8765e17079af247926a4",
       "sha256": "ca3bd12877e2edac12943f4bf1eda4d60b39a91b1f1d36d5331d7794c5a47117"
     },
+    "Resources/Redis Iris Agent Memory.md": {
+      "dependencies": {
+        "Articles/2026-05-18 - Rowan Trollope - Context is all you need": [
+          "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
+          ""
+        ],
+        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
+          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "6975b22877163c60898e7bc5e0e3a021e80fa5e9",
+      "sha256": "e58fccbf240972c74e5eea1ecb0afeea09ecf36e3b8b4beffeb38fd3dcad0e17"
+    },
     "Resources/Semvec.md": {
       "dependencies": {
         "Articles/undated - Semvec - Comparisons and benchmark claims": [
@@ -11494,6 +11751,10 @@
           "Resources/Databricks Agent Bricks Memory.md",
           ""
         ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
         "Resources/MongoDB Agent Engine memory": [
           "Resources/MongoDB Agent Engine memory.md",
           ""
@@ -11532,6 +11793,14 @@
         ],
         "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
           "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+          ""
+        ],
+        "Articles/2026-05-18 - Rowan Trollope - Context is all you need": [
+          "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
+          ""
+        ],
+        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
+          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
           ""
         ],
         "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
@@ -11579,8 +11848,8 @@
           ""
         ]
       },
-      "source_blob": "b7f40131a724dcd4615afb90523ef046410f0ed8",
-      "sha256": "74054b82900d0cd808bbd30a9f33ae66c0d7dc88c4d797875c6225b06b2320e5"
+      "source_blob": "50cddd0d4d1e03b7e703eca4f49c7ce0697a459b",
+      "sha256": "069e6844a9a0c8292510d98d268a468ef1a7647cb69d02161846f360e199932f"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

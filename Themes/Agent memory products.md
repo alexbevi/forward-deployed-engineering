@@ -4,7 +4,7 @@ How do memory products for agents differ in what they store, how memories are wr
 
 ## Catalogue
 
-Product records live in the matrix at [Memory vendors](../Bases/Memory%20vendors.md). The seed set is [Mem0](../Resources/Mem0.md), [Zep](../Resources/Zep.md), [Graphiti](../Resources/Graphiti.md), [Letta](../Resources/Letta.md), [LangMem](../Resources/LangMem.md), [Cognee](../Resources/Cognee.md), [Supermemory](../Resources/Supermemory.md), [Memori](../Resources/Memori.md), [Semvec](../Resources/Semvec.md), [Hindsight](../Resources/Hindsight.md), [Databricks Agent Bricks Memory](../Resources/Databricks%20Agent%20Bricks%20Memory.md) and the reference row [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md).
+Product records live in the matrix at [Memory vendors](../Bases/Memory%20vendors.md). The seed set is [Mem0](../Resources/Mem0.md), [Zep](../Resources/Zep.md), [Graphiti](../Resources/Graphiti.md), [Letta](../Resources/Letta.md), [LangMem](../Resources/LangMem.md), [Cognee](../Resources/Cognee.md), [Supermemory](../Resources/Supermemory.md), [Memori](../Resources/Memori.md), [Semvec](../Resources/Semvec.md), [Hindsight](../Resources/Hindsight.md), [Databricks Agent Bricks Memory](../Resources/Databricks%20Agent%20Bricks%20Memory.md), [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md) (added 2026-12-21) and the reference row [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md).
 
 Source records, all vendor claims:
 
@@ -17,6 +17,8 @@ Source records, all vendor claims:
 - [Memgraph, keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md). Graph-vendor argument for raw history plus an index, one unexplained benchmark figure. Partial read.
 - [Cognee, grounding AI memory with ontologies](../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.md). Canonicalising extracted graph entities against a customer-supplied RDF/OWL ontology. No measurements; code paths checked.
 - [Partenit, what is ontological memory](../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.md). Conceptual essay from a robot-safety vendor for typed entities, constraints and graph stores alongside vectors. No citations or measurements.
+- [Redis, introducing Redis Iris](../Articles/2026-05-18%20-%20Rowan%20Trollope%20-%20Context%20is%20all%20you%20need.md). Launch of a database vendor's "context engine" with Agent Memory in preview. No memory measurements.
+- [Redis, the next chapter of Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md). Agent Memory goes GA with MemoryETL, hierarchies, provenance and PII exclusion. Shares provenance with the press release and the CEO's post. No measurements.
 
 Research and open projects, read as reported experiments:
 
