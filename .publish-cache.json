@@ -1,6 +1,6 @@
 {
-  "fingerprint": "a9f27d121191f58d717ef1b0e4213717cb884380680bcad1962e1e7ed3534857",
-  "source_commit": "47d0ba18048a1eb786a8b2cffaccb706caf6f736",
+  "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
+  "source_commit": "893ba5612c40a8664cbda696dea6985cc96aa762",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2488,6 +2488,48 @@
         "The bitter lesson for agent memory": "the-bitter-lesson-for-agent-memory"
       }
     },
+    "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md": {
+      "path": "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Why AI Memory Should Keep Agent History Instead of Summarizing It Away",
+        "author": [
+          "Sara Tilly"
+        ],
+        "site": "Memgraph",
+        "url": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
+        "canonical_url": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
+        "publication_date": "2026-12-04",
+        "publication_date_basis": "Date given in the scan finding that surfaced the post. The page text read did not show a date, so this is unverified.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "partial",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "memgraph-context-graph-2026-12",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "A graph-database vendor's argument for storing raw agent history with extracted memories as entry points, backed by one token-count and accuracy claim",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Why AI Memory Should Keep Agent History Instead of Summarizing It Away": "why-ai-memory-should-keep-agent-history-instead-of-summarizing-it-away",
+        "Product claims": "product-claims",
+        "Reported number": "reported-number",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md": {
       "path": "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md",
       "meta": {
@@ -2737,6 +2779,240 @@
         "Evidence and limits": "evidence-and-limits"
       }
     },
+    "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md": {
+      "path": "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Graphiti 1.0: a stable API for temporal knowledge graphs",
+        "author": [
+          "Zep"
+        ],
+        "site": "Zep",
+        "url": "https://www.getzep.com/blog/graphiti-release-announcement/",
+        "canonical_url": "https://www.getzep.com/blog/graphiti-release-announcement/",
+        "publication_date": "2026-12-17",
+        "publication_date_basis": "Date given in the scan finding that surfaced the post. The page text read did not show a date, so this is unverified.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "zep-graphiti-1-0-2026-12",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Release note for the open-source engine under Zep, with the API consolidation, breaking changes, support policy and backends named",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Graphiti]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Graphiti 1.0: a stable API for temporal knowledge graphs": "graphiti-10-a-stable-api-for-temporal-knowledge-graphs",
+        "What the post says": "what-the-post-says",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md": {
+      "path": "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Postmortem: Unauthorized access to Mem0 accounts in December 2026",
+        "author": [
+          "Deshraj Yadav"
+        ],
+        "site": "Mem0",
+        "url": "https://mem0.ai/blog/postmortem-december-2026-security-incident",
+        "canonical_url": "https://mem0.ai/blog/postmortem-december-2026-security-incident",
+        "publication_date": "2026-12-18",
+        "publication_date_basis": "Byline date on the page. Page metadata shows 2026-12-17 21:46 UTC.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "mem0-postmortem-2026-12",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "A memory vendor's own account of a forged-session breach of its managed dashboard, with scope numbers and an inference that the attacker was hunting secrets stored in memories",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/governance"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Mem0]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Postmortem: Unauthorized access to Mem0 accounts in December 2026": "postmortem-unauthorized-access-to-mem0-accounts-in-december-2026",
+        "What the vendor reports": "what-the-vendor-reports",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md": {
+      "path": "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+        "author": [
+          "Ming Xu",
+          "et al."
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Tencent",
+        "url": "https://arxiv.org/html/2612.30884v1",
+        "canonical_url": "https://arxiv.org/abs/2612.30884v1",
+        "publication_date": "2026-12-18",
+        "publication_date_basis": "arXiv v1 submission date shown on the versioned HTML page.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.30884",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.30884v1",
+        "evidence_family": "arxiv-2612-30884",
+        "evidence_basis": [
+          "reported-experiment",
+          "reported-experience"
+        ],
+        "contribution": "A two-week production A/B of a memory that versions facts instead of appending them, with stale-answer, satisfaction and latency figures and the authors' own caveats",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/staleness",
+          "agentic-memory/benchmarks"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support": "remembering-what-still-holds-deploying-versioned-memory-for-advertiser-support",
+        "Method as described": "method-as-described",
+        "Reported evaluation": "reported-evaluation",
+        "Stated limitations": "stated-limitations",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md": {
+      "path": "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory",
+        "author": [
+          "Zhang",
+          "Wei",
+          "Chen"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Renmin University of China",
+        "url": "https://arxiv.org/html/2612.30095v1",
+        "canonical_url": "https://arxiv.org/abs/2612.30095v1",
+        "publication_date": "2026-12-18",
+        "publication_date_basis": "arXiv v1 date shown on the versioned HTML page.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "partial",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.30095",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.30095v1",
+        "evidence_family": "arxiv-2612-30095",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A training-free, rare-token inverted index that the authors report beats dense and structured-memory baselines on LoCoMo and LongMemEval retrieval, with the limits they state",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/retrieval",
+          "agentic-memory/benchmarks"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory": "imprint-rethinking-retrieval-for-long-term-conversational-agent-memory",
+        "Method as described": "method-as-described",
+        "Reported evaluation": "reported-evaluation",
+        "Stated limitations": "stated-limitations",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md": {
+      "path": "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "MemROI: an open benchmark for agent memory cost against raw history",
+        "author": [
+          "sl4m3"
+        ],
+        "site": "GitHub",
+        "url": "https://github.com/sl4m3/memroi",
+        "canonical_url": "https://github.com/sl4m3/memroi",
+        "publication_date": "2026-12-18",
+        "publication_date_basis": "Date given in the scan finding that surfaced the repository. Last push seen was 2026-12-19, and the commit history was not read.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "partial",
+        "source_kind": "practitioner-article",
+        "evidence_family": "memroi-benchmark-2026-12",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "An open benchmark and leaderboard that scores agent memory on whether it holds the current state of work and whether it costs less than the raw history, with a harness anyone can rerun",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "MemROI: an open benchmark for agent memory cost against raw history": "memroi-an-open-benchmark-for-agent-memory-cost-against-raw-history",
+        "What the README describes": "what-the-readme-describes",
+        "Stated limitations": "stated-limitations",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": {
       "path": "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
       "meta": {
@@ -2776,6 +3052,50 @@
       "headings": {
         "Agentic coding at team scale": "agentic-coding-at-team-scale",
         "Decision and application": "decision-and-application"
+      }
+    },
+    "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md": {
+      "path": "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Eggshell: agent memory as an incremental work cache",
+        "author": [
+          "momonpya"
+        ],
+        "site": "GitHub",
+        "url": "https://github.com/momonpya/eggshell",
+        "canonical_url": "https://github.com/momonpya/eggshell",
+        "publication_date": "2026-12-20",
+        "publication_date_basis": "Date given in the scan finding that surfaced the repository on Hacker News. The commit history was not read.",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "practitioner-article",
+        "evidence_family": "eggshell-2026-12",
+        "evidence_basis": [
+          "vendor-announcement",
+          "reported-experiment"
+        ],
+        "contribution": "A coding-agent memory that caches verified originals with file hashes and makes no generative model calls, reporting token savings on matched Codex runs, including where answer quality fell",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product",
+          "agentic-memory/staleness"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Eggshell: agent memory as an incremental work cache": "eggshell-agent-memory-as-an-incremental-work-cache",
+        "What the README describes": "what-the-readme-describes",
+        "Reported results": "reported-results",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
       }
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
@@ -3133,6 +3453,47 @@
         "Hard to verify": "hard-to-verify",
         "Open questions": "open-questions",
         "MongoDB positioning observations": "mongodb-positioning-observations"
+      }
+    },
+    "Memory scans/Daily/2026-12-21 scan.md": {
+      "path": "Memory scans/Daily/2026-12-21 scan.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "daily",
+        "scan_date": "2026-12-21",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory scan 2026-12-21": "memory-scan-2026-12-21",
+        "Vendors and blogs": "vendors-and-blogs",
+        "Papers": "papers",
+        "Practitioner and community": "practitioner-and-community",
+        "Sources and influencers": "sources-and-influencers"
+      }
+    },
+    "Memory scans/Sources and influencers.md": {
+      "path": "Memory scans/Sources and influencers.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "sources",
+        "status": "evolving",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory sources and influencers": "memory-sources-and-influencers"
       }
     },
     "Operating models.md": {
@@ -3816,7 +4177,10 @@
         "sources": [
           "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
           "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
-          "[[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember]]"
+          "[[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember]]",
+          "[[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support]]",
+          "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]",
+          "[[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]]"
         ],
         "local_observations": []
       },
@@ -4491,6 +4855,7 @@
         "Graphiti": "graphiti",
         "Source map": "source-map",
         "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Update 2026-12-21: 1.0 announcement": "update-2026-12-21-10-announcement",
         "Limits": "limits"
       }
     },
@@ -4761,7 +5126,7 @@
         "reviewed_revision": "01e71093f862b7a76d83384433f7be3a955da06e",
         "reviewed_version": "2.2.1",
         "license": "Apache-2.0",
-        "review_scope": "Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. Ran nothing.",
+        "review_scope": "Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. On 2026-12-21 also read the December 2026 incident postmortem. Ran nothing.",
         "vendor": "Mem0",
         "offering": [
           "library",
@@ -4807,7 +5172,7 @@
         "benchmark_basis": "vendor-reported",
         "scoping": "user_id, agent_id, run_id and metadata filters",
         "ttl": null,
-        "governance": "Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page.",
+        "governance": "Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page. The vendor disclosed a December 2026 managed-dashboard breach (721 accounts accessed, forged session cookies) and says it redacts secrets from extracted memories (postmortem, vendor-reported).",
         "backing_store": [
           "SQL database (facts and metadata)",
           "vector database (embeddings)",
@@ -4830,6 +5195,7 @@
         "Mem0": "mem0",
         "Source map": "source-map",
         "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Update 2026-12-21: security incident": "update-2026-12-21-security-incident",
         "Limits": "limits"
       }
     },
@@ -5633,6 +5999,28 @@
             "application_status",
             "sources",
             "playbooks"
+          ]
+        }
+      ]
+    },
+    "Bases/Memory scans.base": {
+      "filters": {
+        "and": [
+          "file.ext == \"md\"",
+          "note.collection == \"agentic-memory\"",
+          "note.type == \"index\""
+        ]
+      },
+      "views": [
+        {
+          "type": "table",
+          "name": "Scan logs",
+          "order": [
+            "file.name",
+            "note.scan_kind",
+            "note.scan_date",
+            "note.status",
+            "note.updated"
           ]
         }
       ]
@@ -7506,6 +7894,28 @@
       "source_blob": "5f46cc021cd08a8d63559ed6cf657abff6ff53e4",
       "sha256": "283a53332c7a1b74a8dc691cca7caef4e89617ff6d7bfb8e5417e0fc82727475"
     },
+    "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md": {
+      "dependencies": {
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "fe8ac68a631d554552e02256cdbc9cf7a2ac246a",
+      "sha256": "dc766d03866f133133735c2917e29bed86112305f6de3ba9b81f7e3b8e79b262"
+    },
     "Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval.md": {
       "dependencies": {
         "Themes/Role and product feedback": [
@@ -7584,6 +7994,96 @@
       "source_blob": "de53e44e7ef2f0f5369fecd1f5fa01676fd67aa8",
       "sha256": "44498e71813d3924b4c9705f84636b65aaa3843020057b51cf4d4bf17dbdf605"
     },
+    "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md": {
+      "dependencies": {
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "0b07c2a7e3f2636dc334056ed3d23b5e5ec45405",
+      "sha256": "cc9ea3002a7123776a73e6735badc4b6bddf46fd8982608612f94b2b5772dc08"
+    },
+    "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md": {
+      "dependencies": {
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "e22280aa69c97a0040bf9f64ad42ae62e6dbd08c",
+      "sha256": "84c76b3fd13b22bcf25136ef5ad9b05157ceeb7a8e5563519ecd2cdf11cb387f"
+    },
+    "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md": {
+      "dependencies": {
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "bd0c0347cf21c7b9e1dfe0bd9f34464cb4d51622",
+      "sha256": "b0f0fe394616839c8ac1273ac8060f9662870b0c1ac6dd06d78d493ca0b76718"
+    },
+    "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md": {
+      "dependencies": {
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "b988ec2ed233940a3ff0ad40dc8f1799b2e0419c",
+      "sha256": "49ad7577aefb034e28ec0d5da6857f29720c6c8672d031056535c8f8fa80a0c2"
+    },
+    "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md": {
+      "dependencies": {
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "531fee4f10abaeed0387df27083e3b298819fc2c",
+      "sha256": "f40c011246e1f48060c03aad12c5f76aedd189fe8d7f1c2d620c047fb2a5be85"
+    },
     "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": {
       "dependencies": {
         "Themes/Agent harnesses and verification": [
@@ -7593,6 +8093,20 @@
       },
       "source_blob": "742e73a3fdeb67d74dcd898176ad66bbecfa7f32",
       "sha256": "5d46737da04fab39f85fb7389bf01a51d7e48f2b239ef34c6a3a9941a3db66b5"
+    },
+    "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md": {
+      "dependencies": {
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "3717000d36b9b12a3731a6de2fbdac4a66a9334f",
+      "sha256": "99691cb1d77835df8d65e51f32d5901208f1187ec4dfe04eceb7af7600f129c1"
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
@@ -7995,15 +8509,58 @@
       "source_blob": "e49ab111303689be560123511ad646fbccc1339c",
       "sha256": "8336122ed64d0fce306c254e7c86f938760cb596ef13dd96325ce8504632f758"
     },
+    "Bases/Memory scans.md": {
+      "dependencies": {
+        "base:Bases/Memory scans.base": "e1979a01c55d2020e3c0226a858bafc1ca64020be3204712f2f198c33a916dc2",
+        "Memory scans/Daily/2026-12-21 scan.md": [
+          "Memory scans/Daily/2026-12-21 scan.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers.md": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
+      "sha256": "4bf17fbde9d3b8e252b0debc879ffdec8b97363daa30ed5720ca9695913164b8"
+    },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "82073d9c183a858553b6a54dae5e908fc0621afb634bb138ea57beefb2b81209",
+        "base:Bases/Memory sources.base": "b226479e75d0ce1e5bafdd66eaf6fd3fbbc061ddd7a3984c8c9727c4277ead8b",
         "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
           "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
           ""
         ],
         "Themes/Agent memory products": [
           "Themes/Agent memory products.md",
+          ""
+        ],
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
+        "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md": [
+          "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md": [
+          "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md": [
+          "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md": [
+          "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
           ""
         ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
@@ -8020,11 +8577,11 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "ebd6344762b42a1df195ad8c16d24fd26517bdb5e20a0f53be26e5141f7f3bd1"
+      "sha256": "960ac17cef3ab8d0382b9ae7ec3c81c95836e9331babf829b3de4f2dbe162166"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "1f74b6b739164f3e667f24024f5028adb984f269bc33122a4bd62fff10e7d108",
+        "base:Bases/Memory vendors.base": "dbb1ebef2df50750d5142d3426486926d943afd64c50aeb9ea0fd6d3f3e91466",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -8083,7 +8640,7 @@
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "319335093b399fd69dc2032a701329d6b448cb26d1edcde505b6e9b2640c7824"
+      "sha256": "9ee5c71f21a1e98caa80dbd503ed9452b7d7ea696ce8b43cf9324564a941a0fc"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -8357,7 +8914,7 @@
     },
     "Bases/Playbooks.md": {
       "dependencies": {
-        "base:Bases/Playbooks.base": "45383a5619d13b824ddd3da0739296681460e395447910cbbea0da8884754e96",
+        "base:Bases/Playbooks.base": "287702fafada7667b005baa48b773bd00875fa8a04fd014ce07981e8200293f3",
         "Playbooks/Build and review safely.md": [
           "Playbooks/Build and review safely.md",
           ""
@@ -8392,6 +8949,18 @@
         ],
         "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember": [
           "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident": [
+          "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
           ""
         ],
         "Playbooks/Evaluate outcomes and reuse.md": [
@@ -8500,7 +9069,7 @@
         ]
       },
       "source_blob": "68cc8706522ff3e1ad8660172d56d7053ee8b215",
-      "sha256": "4d10723ffaa2bb7d057e66f255fa00be72c5813016590b963a4c467eeb344ff8"
+      "sha256": "9b3c2de59e1833ca7026a72c6f50ca667bc753a56fe231fe735a104ef09a3298"
     },
     "Bases/Resources.md": {
       "dependencies": {
@@ -9134,6 +9703,18 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-21 scan": [
+          "Memory scans/Daily/2026-12-21 scan.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
           ""
@@ -9150,10 +9731,6 @@
           "Resources/Zep.md",
           ""
         ],
-        "Resources/Mem0": [
-          "Resources/Mem0.md",
-          ""
-        ],
         "Resources/Cognee": [
           "Resources/Cognee.md",
           ""
@@ -9164,6 +9741,34 @@
         ],
         "Resources/Semvec": [
           "Resources/Semvec.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident": [
+          "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
+          "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API": [
+          "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Articles/2026-12-20 - momonpya - Eggshell agent work cache": [
+          "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
           ""
         ],
         "Resources/Graphiti": [
@@ -9197,14 +9802,53 @@
         "Articles/undated - Hindsight AI - Homepage benchmark claims": [
           "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
           ""
+        ]
+      },
+      "source_blob": "81c08375eff5b5f867ce6b7e6ec194b3f95c3d7d",
+      "sha256": "e949706e4351d1622a051e3ee94f8d3ff6771ea09d028ceeab139f7069628b1d"
+    },
+    "Memory scans/Daily/2026-12-21 scan.md": {
+      "dependencies": {
+        "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident": [
+          "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+          ""
         ],
-        "Themes/Agent memory products": [
-          "Themes/Agent memory products.md",
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
+        "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API": [
+          "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
+          "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Articles/2026-12-20 - momonpya - Eggshell agent work cache": [
+          "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
           ""
         ]
       },
-      "source_blob": "e451dd2c07110aa653c3e9382392399068157beb",
-      "sha256": "bcde46bcf9bcbb31f6c60a8d3f7d8bf956277db9f44732bc6142d21b65c4a264"
+      "source_blob": "b3a0bbdabd25f3d1d752468ecfc63a5f48981ad8",
+      "sha256": "2bc4f2249c874ecebe20f0a10fb397e86e1b3151277d24f1a2aa46ed0000de81"
+    },
+    "Memory scans/Sources and influencers.md": {
+      "dependencies": {},
+      "source_blob": "0d3d4d9c1181726daa0f12dfe57307cfc23c4c72",
+      "sha256": "1603968c109d93b18d41a3492d675a8dd2df9a275e819753fc3de764e78f8b49"
     },
     "Operating models.md": {
       "dependencies": {
@@ -9854,6 +10498,18 @@
           "Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember.md",
           ""
         ],
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident": [
+          "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+          ""
+        ],
         "Playbooks/Prove a handover": [
           "Playbooks/Prove a handover.md",
           ""
@@ -9863,8 +10519,8 @@
           ""
         ]
       },
-      "source_blob": "78b3b4fbfdda31b3209163a4b7a15aabb31c8746",
-      "sha256": "52dc791f08e8dac419559b80f4b87cf138745b96eead8868da1f5da5a3cc6be6"
+      "source_blob": "eed8f756d9814d645ec760caecb5d954d5ba32a8",
+      "sha256": "2af8da58e9044f6e28adaff96c1e3f71c9eb77b45fddedb14401052a01b41850"
     },
     "Playbooks/Evaluate outcomes and reuse.md": {
       "dependencies": {
@@ -10286,6 +10942,10 @@
     },
     "Resources/Graphiti.md": {
       "dependencies": {
+        "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API": [
+          "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md",
+          ""
+        ],
         "Resources/Zep": [
           "Resources/Zep.md",
           ""
@@ -10295,8 +10955,8 @@
           ""
         ]
       },
-      "source_blob": "ada3a9308a4cc29cfdcf67a384c18ecb3ab2c131",
-      "sha256": "2bb5fd2aae55443e5bb40219168ab77264a905fd9f9c281b92639f8023136ebd"
+      "source_blob": "5efa33316077ece51364af7e54bb8b37f42f6897",
+      "sha256": "c8d4afd951b68f6bf28ab2b71cc6e6ab50f2bc7444aa4bf999caa58d59261858"
     },
     "Resources/Hindsight.md": {
       "dependencies": {
@@ -10334,6 +10994,10 @@
     },
     "Resources/Mem0.md": {
       "dependencies": {
+        "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident": [
+          "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+          ""
+        ],
         "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
           "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
           ""
@@ -10343,8 +11007,8 @@
           ""
         ]
       },
-      "source_blob": "d9eb85fafc7791eed7e07c8bb4dd8088a985573f",
-      "sha256": "7091fa8a4886621d51b6d11a50fd4087cc21a7ffd4dd1e2ac1ec1d41050ce82b"
+      "source_blob": "823ea3e1f51702cbcd371128550466d9ae0ac98a",
+      "sha256": "f0662ea0574fe57b4597678130cbe4479e27981ed7b623b30d415a38e092da25"
     },
     "Resources/Memori.md": {
       "dependencies": {
@@ -10680,6 +11344,38 @@
           "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
           ""
         ],
+        "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident": [
+          "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+          ""
+        ],
+        "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API": [
+          "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md",
+          ""
+        ],
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
+          "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Articles/2026-12-20 - momonpya - Eggshell agent work cache": [
+          "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ],
         "Playbooks/Choose and prove agent memory": [
           "Playbooks/Choose and prove agent memory.md",
           ""
@@ -10705,8 +11401,8 @@
           ""
         ]
       },
-      "source_blob": "008589f623a099375ca31f15edb92d248942fee4",
-      "sha256": "e97f2733de2549eefa980d8e36016afc34e07d69b65ae17ffc0e6ba12de7478b"
+      "source_blob": "739a50437ba01a08d57d635bd99b373dab41c7f8",
+      "sha256": "59064615401422f3cb3e8bee29c6067a52448fb54ff0031103e83a5bde88e80c"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

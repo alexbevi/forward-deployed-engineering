@@ -12,6 +12,18 @@ Source records, all vendor claims:
 - [Memori Labs, LoCoMo benchmark](../Articles/undated%20-%20Memori%20Labs%20-%20LoCoMo%20benchmark.md). Reported accuracy and token use against three named competitors. Partial read.
 - [Semvec, comparisons and benchmark claims](../Articles/undated%20-%20Semvec%20-%20Comparisons%20and%20benchmark%20claims.md). A quality gap against mem0 conceded in exchange for a cost claim. Partial read.
 - [Hindsight AI, homepage benchmark claims](../Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.md). The longest benchmark list in the set, with comparators unnamed.
+- [Mem0 incident postmortem](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md). Vendor account of a forged-session breach of a managed memory service.
+- [Zep, Graphiti 1.0](../Articles/2026-12-17%20-%20Zep%20-%20Graphiti%201.0%20stable%20API.md). Release note: stable API, group IDs, named graph backends.
+- [Memgraph, keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md). Graph-vendor argument for raw history plus an index, one unexplained benchmark figure. Partial read.
+
+Research and open projects, read as reported experiments:
+
+- [IMPRINT](../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.md). Rare-token lexical retrieval against dense baselines. Partial read.
+- [Versioned memory for advertiser support](../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.md). Two-week production A/B of supersession with kept history.
+- [MemROI](../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.md). Open benchmark of memory cost against raw history. Partial read, results not read.
+- [Eggshell](../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.md). Coding-agent work cache with a freshness check and a reported token saving.
+
+Scan logs and the watched-sources list live in [Memory scans](../Memory%20scans/Sources%20and%20influencers.md).
 
 ## Connections
 

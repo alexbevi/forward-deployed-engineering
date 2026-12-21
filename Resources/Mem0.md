@@ -14,6 +14,10 @@ Mem0 is a memory layer for assistants and agents. It ships as a Python and npm l
 
 Marked `threat`. This is our reading. Mem0 already treats MongoDB as one of many swappable vector stores, and its memory logic sits above the database. An Atlas-backed Mem0 deployment helps MongoDB's storage story but gives it no part of the memory behaviour.
 
+## Update 2026-12-21: security incident
+
+Mem0 published a postmortem for a December 2026 breach of its managed dashboard: [2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md). The `governance` cell now carries it. The classification is unchanged. The postmortem is vendor-reported, and the redaction claim is untested here.
+
 ## Limits
 
 The benchmark figures are the vendor's own. The README links an open evaluation framework that we did not inspect. MCP, TTL and org-level scoping are `null` because the pages read were silent, not because the product lacks them.
@@ -36,7 +40,7 @@ The benchmark figures are the vendor's own. The README links an open evaluation 
 | reviewed_revision | 01e71093f862b7a76d83384433f7be3a955da06e |
 | reviewed_version | 2.2.1 |
 | license | Apache-2.0 |
-| review_scope | Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. Ran nothing. |
+| review_scope | Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. On 2026-12-21 also read the December 2026 incident postmortem. Ran nothing. |
 | vendor | Mem0 |
 | offering | library; self-hosted-server; managed-service; cli; plugin |
 | mem_working | session state (README lists user, session and agent levels) |
@@ -57,7 +61,7 @@ The benchmark figures are the vendor's own. The README links an open evaluation 
 | benchmark_basis | vendor-reported |
 | scoping | user_id, agent_id, run_id and metadata filters |
 | ttl |  |
-| governance | Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page. |
+| governance | Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page. The vendor disclosed a December 2026 managed-dashboard breach (721 accounts accessed, forged session cookies) and says it redacts secrets from extracted memories (postmortem, vendor-reported). |
 | backing_store | SQL database (facts and metadata); vector database (embeddings); entity store |
 | model_providers |  |
 | mongodb_backend | yes (MongoDB listed as a vector store: docs/components/vectordbs/dbs/mongodb.mdx and mem0-ts/src/oss/src/vector_stores/mongodb.ts at the pinned commit) |
