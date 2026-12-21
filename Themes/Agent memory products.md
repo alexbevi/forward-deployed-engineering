@@ -19,6 +19,11 @@ Source records, all vendor claims:
 - [Partenit, what is ontological memory](../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.md). Conceptual essay from a robot-safety vendor for typed entities, constraints and graph stores alongside vectors. No citations or measurements.
 - [Redis, introducing Redis Iris](../Articles/2026-05-18%20-%20Rowan%20Trollope%20-%20Context%20is%20all%20you%20need.md). Launch of a database vendor's "context engine" with Agent Memory in preview. No memory measurements.
 - [Redis, the next chapter of Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md). Agent Memory goes GA with MemoryETL, hierarchies, provenance and PII exclusion. Shares provenance with the press release and the CEO's post. No measurements.
+- [LangChain, patterns for persistent agents](../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.md). File-shaped user memory in Managed Agents with a nightly consolidation job ("dreaming"). Backend unnamed, no measurements.
+- [Cognee, 8 alternatives](../Articles/2026-12-19%20-%20Xavier%20Francuski%20-%208%20cognee%20alternatives.md). Competitor map and monthly price estimate written by a competitor, from documentation and not tests.
+- [Cognee v1.6.17](../Articles/2026-12-18%20-%20Cognee%20-%20cognee%20v1.6.17%20release.md). Release notes introducing COGX 1.0 export and import. Notes only.
+- [Google, self-evolving AI in practice](../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.md). Memory as an evolving, revertible part of the agent harness. Cites other work, no product.
+- [Google Cloud, Spanner code graphs](../Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.md). Database-backed code context over MCP with vendor-reported token savings. Adjacent to memory.
 
 Research and open projects, read as reported experiments:
 
@@ -26,6 +31,10 @@ Research and open projects, read as reported experiments:
 - [Versioned memory for advertiser support](../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.md). Two-week production A/B of supersession with kept history.
 - [MemROI](../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.md). Open benchmark of memory cost against raw history. Partial read, results not read.
 - [Eggshell](../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.md). Coding-agent work cache with a freshness check and a reported token saving.
+- [AffectLedger](../Articles/2026-12-18%20-%20Rui%20Zhang%20-%20AffectLedger%20longitudinal%20evidence%20ledger.md). Append-only evidence ledger plus reconstructed cross-time claims over five memory hosts. Partial read.
+- [Reranking and conflicting memory](../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.md). Date-swap tests: rerankers deliver evidence but fail direction-sensitive selection.
+- [MemRetain](../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.md). Names silent forgetting after memory merges and trains against it. Partial read.
+- [Amnesic Orchestration](../Articles/2026-12-17%20-%20TJ%20Barton%20-%20Amnesic%20Orchestration.md). Drops assistant prose at handoffs in favour of deterministic state seeds. Mathematics domain, partial read.
 
 Scan logs and the watched-sources list live in [Memory scans](../Memory%20scans/Sources%20and%20influencers.md).
 
