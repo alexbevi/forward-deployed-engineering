@@ -46,6 +46,8 @@ For design review, see [Elephant-Goldfish design and review](Approaches/Elephant
 - How do context, memory and tool boundaries affect recoverability and human review effort?
 - Which observable changes should trigger reassessment of an AI workflow investment, and who can act on them?
 
+For agent memory products and vendor comparisons, see the separate [Memory Systems](Memory%20Systems.md) dashboard.
+
 No local experiments have been recorded for this collection yet. [Catalogue](Catalogue.md) provides navigation across the knowledge base.
 
 ## Record metadata

@@ -1,6 +1,6 @@
 {
-  "fingerprint": "1142397752630e43252d7f3fc5c13e907bce7412d95767e77531d67d1011d4dd",
-  "source_commit": "e8ab7eefe67d31a318a0fee6f22c01ecdc061c87",
+  "fingerprint": "a9f27d121191f58d717ef1b0e4213717cb884380680bcad1962e1e7ed3534857",
+  "source_commit": "89463e657f749d0dbfc6f8d790ad1d0d9ca526d7",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2748,6 +2748,45 @@
         "Connections": "connections"
       }
     },
+    "Articles/undated - Hindsight AI - Homepage benchmark claims.md": {
+      "path": "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Hindsight homepage benchmark claims",
+        "author": [
+          "Hindsight AI"
+        ],
+        "site": "hindsight.ai",
+        "url": "https://hindsight.ai/",
+        "canonical_url": "https://hindsight.ai/",
+        "publication_date": null,
+        "publication_date_basis": "No date shown in the retrieved page text",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "reviewed",
+        "source_kind": "vendor-homepage",
+        "evidence_family": "hindsight-vendor-2026",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Vendor benchmark list, deployment tiers and knowledge-bank pricing for Hindsight",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Hindsight homepage benchmark claims": "hindsight-homepage-benchmark-claims",
+        "Evidence status": "evidence-status",
+        "What it is useful for": "what-it-is-useful-for"
+      }
+    },
     "Articles/undated - Kusum Motiani - What 133 companies reveal about FDE.md": {
       "path": "Articles/undated - Kusum Motiani - What 133 companies reveal about FDE.md",
       "meta": {
@@ -2802,6 +2841,84 @@
         "Evidence limits": "evidence-limits",
         "Vault interpretation and next evidence": "vault-interpretation-and-next-evidence",
         "Verification": "verification"
+      }
+    },
+    "Articles/undated - Memori Labs - LoCoMo benchmark.md": {
+      "path": "Articles/undated - Memori Labs - LoCoMo benchmark.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Memori LoCoMo benchmark",
+        "author": [
+          "Memori Labs"
+        ],
+        "site": "Memori Labs",
+        "url": "https://memorilabs.ai/benchmark",
+        "canonical_url": "https://memorilabs.ai/benchmark",
+        "publication_date": null,
+        "publication_date_basis": "No date shown in the retrieved page text",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "partial",
+        "source_kind": "vendor-benchmark-page",
+        "evidence_family": "memori-locomo-2026",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Vendor-reported LoCoMo accuracy and token use against Zep, LangMem and Mem0",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Memori LoCoMo benchmark": "memori-locomo-benchmark",
+        "Evidence status": "evidence-status",
+        "What it is useful for": "what-it-is-useful-for"
+      }
+    },
+    "Articles/undated - Semvec - Comparisons and benchmark claims.md": {
+      "path": "Articles/undated - Semvec - Comparisons and benchmark claims.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Semvec comparisons and benchmark claims",
+        "author": [
+          "Versino PsiOmega GmbH"
+        ],
+        "site": "Semvec documentation",
+        "url": "https://semvec-docs.pages.dev/comparisons/",
+        "canonical_url": "https://semvec-docs.pages.dev/comparisons/",
+        "publication_date": null,
+        "publication_date_basis": "No date shown in the retrieved page text",
+        "accessed": "2026-12-21",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "status": "partial",
+        "source_kind": "vendor-documentation",
+        "evidence_family": "semvec-vendor-2026",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Vendor-reported LOCOMO comparison with mem0 and an admitted quality gap",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Semvec comparisons and benchmark claims": "semvec-comparisons-and-benchmark-claims",
+        "Evidence status": "evidence-status",
+        "What it is useful for": "what-it-is-useful-for"
       }
     },
     "Attachments/atlassian-fde-playbook-c9cd5956a217.md": {
@@ -2895,6 +3012,28 @@
         "Questions to investigate": "questions-to-investigate",
         "Reading map": "reading-map",
         "Sources": "sources"
+      }
+    },
+    "Memory Systems.md": {
+      "path": "Memory Systems.md",
+      "meta": {
+        "type": "synthesis",
+        "collection": "agentic-memory",
+        "status": "evolving",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory"
+        ]
+      },
+      "headings": {
+        "Memory systems": "memory-systems",
+        "Recent changes": "recent-changes",
+        "What is moving": "what-is-moving",
+        "New entries": "new-entries",
+        "Hard to verify": "hard-to-verify",
+        "Open questions": "open-questions",
+        "MongoDB positioning gaps and differences": "mongodb-positioning-gaps-and-differences"
       }
     },
     "Operating models.md": {
@@ -3800,6 +3939,94 @@
         "Atlassian FDE playbook": "atlassian-fde-playbook"
       }
     },
+    "Resources/Cognee.md": {
+      "path": "Resources/Cognee.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare an open-source graph-and-vector memory platform with explicit remember, recall, improve and forget operations.",
+        "url": "https://github.com/topoteretes/cognee",
+        "availability": "Public GitHub repository, Cognee Cloud",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "b5036bdf3873f182bfbb19baadd50cc7b30c78c8",
+        "reviewed_version": "1.6.17",
+        "license": "Apache-2.0",
+        "review_scope": "Read the README at the pinned commit, the manifest version and the pricing page. Searched the tree for MongoDB paths. Did not open the BEAM report. Ran nothing.",
+        "vendor": "Cognee (topoteretes)",
+        "offering": [
+          "library",
+          "self-hosted-server",
+          "managed-service",
+          "byoc",
+          "plugin",
+          "cli"
+        ],
+        "mem_working": "session memory (fast cache that syncs to the graph)",
+        "mem_episodic": null,
+        "mem_semantic": null,
+        "mem_procedural": null,
+        "mem_shared": "one permanent memory per dataset",
+        "memory_types_note": "README separates session memory from permanent memory per dataset. It does not use the episodic, semantic or procedural taxonomy.",
+        "write_extraction": "remember ingests documents, conversations and code into entities, relationships and chunks. With a session_id the write goes to session memory first.",
+        "write_consolidation": "improve distils a finished session's questions, answers and corrections into permanent memory and applies feedback.",
+        "write_forgetting": "forget removes an item or a dataset.",
+        "retrieval": [
+          "vector",
+          "graph",
+          "hybrid"
+        ],
+        "retrieval_note": "recall picks a retrieval strategy per question across graph, vector or code context. The README also cites a graph-modified embedding method (arXiv 2610.18410, not read).",
+        "deployment": [
+          "library",
+          "self-hosted",
+          "managed",
+          "byoc",
+          "on-prem"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "MCP server (default port 8001)",
+          "Claude Code plugin",
+          "Codex plugin",
+          "OpenClaw plugin",
+          "migration import from Mem0, Letta, Zep and Graphiti"
+        ],
+        "benchmarks_reported": [
+          "BEAM 100K tokens: 0.79 (20 questions, one held-out conversation, four rounds); BEAM 10M tokens: 0.67 (exploratory, question-type routing scored on the same questions). README notes the two settings differ and the figures are not comparable with other systems."
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": "datasets; multi-tenant mode with per-user authentication by default in the API",
+        "ttl": null,
+        "governance": "Business plan lists granular permissions, SSO, EU data residency and a DPA. Enterprise term options list advanced permissions at 12 months and above.",
+        "backing_store": [
+          "Postgres with PGVector (graph store is a demo feature; production version is a licensed product)",
+          "other graph and vector backends exist, not enumerated in the sections read"
+        ],
+        "mongodb_backend": null,
+        "pricing": "Standard: $0 with $10 starting credit, then $0.10 per 1M tokens. Premium: $99 a month. Business: $499 a month with $250 monthly usage. Enterprise: BYOC, custom. Pricing page read 2026-12-21.",
+        "mongodb_implication": "gap",
+        "mongodb_implication_why": "Ontology-driven shaping and an improve step that learns from session feedback are documented here; MongoDB's page has a taxonomic type but no feedback loop.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Cognee": "cognee",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
     "Resources/DGF-Bench repository.md": {
       "path": "Resources/DGF-Bench repository.md",
       "meta": {
@@ -3976,6 +4203,567 @@
         "Proposed trial": "proposed-trial"
       }
     },
+    "Resources/Graphiti.md": {
+      "path": "Resources/Graphiti.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Inspect the open-source temporal knowledge-graph engine behind Zep.",
+        "url": "https://github.com/getzep/graphiti",
+        "availability": "Public GitHub repository",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "2019b9229f3a7a32ffe1d760da53235dc66ad4f4",
+        "reviewed_version": "1.0.1",
+        "license": "Apache-2.0",
+        "review_scope": "Read the README at the pinned commit and the manifest version. Searched the file tree for MongoDB paths. Ran nothing.",
+        "vendor": "Zep AI",
+        "offering": [
+          "framework",
+          "self-hosted-server"
+        ],
+        "mem_working": null,
+        "mem_episodic": "episodes are the ingested units (README data model)",
+        "mem_semantic": null,
+        "mem_procedural": null,
+        "mem_shared": "group_id namespaces graphs (README example)",
+        "memory_types_note": "README model: episodes, entities (nodes), facts (edges with temporal validity windows) and communities. It does not use the working, semantic or procedural taxonomy.",
+        "write_extraction": "add_episode ingests content; entities and facts are extracted into the graph.",
+        "write_consolidation": "Facts carry validity windows. New information invalidates old facts and keeps temporal history.",
+        "write_forgetting": "Invalidation instead of deletion is described. A separate delete path is not read.",
+        "retrieval": [
+          "vector",
+          "keyword",
+          "graph",
+          "temporal",
+          "hybrid"
+        ],
+        "retrieval_note": "README: semantic embeddings, BM25 keyword and graph traversal combined.",
+        "deployment": [
+          "library",
+          "self-hosted"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "reference MCP server (FalkorDB default, Neo4j)",
+          "reference REST server"
+        ],
+        "benchmarks_reported": [
+          "Links the Zep paper (arXiv 2501.13956); no benchmark numbers in the README sections read"
+        ],
+        "benchmark_basis": "author-reported",
+        "scoping": "group_id",
+        "ttl": null,
+        "governance": "README warns the reference MCP and REST servers do not authenticate callers, so any caller can read, change or delete data in any group_id.",
+        "backing_store": [
+          "Neo4j 5.26",
+          "FalkorDB 1.1.2",
+          "Amazon Neptune plus OpenSearch",
+          "Relate (embedded)"
+        ],
+        "mongodb_backend": null,
+        "pricing": "Free open-source framework. Hosted equivalent is [[Resources/Zep]].",
+        "mongodb_implication": "gap",
+        "mongodb_implication_why": "Bi-temporal fact validity and automatic invalidation are documented here; the MongoDB memory page only says semantic extraction consolidates duplicate or updated information.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Graphiti": "graphiti",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
+    "Resources/Hindsight.md": {
+      "path": "Resources/Hindsight.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare an MIT-licensed Postgres-based memory system with retain, recall and reflect operations and the loudest benchmark claims in the set.",
+        "url": "https://hindsight.ai/",
+        "availability": "Public GitHub repository (MIT), cloud and enterprise offerings",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "7385a8e1a0b978d89ac081deb3d2556cf5520762",
+        "reviewed_version": "1.4.0",
+        "license": "MIT",
+        "review_scope": "Read the README at the pinned commit, the homepage and the arXiv abstract. Version comes from the latest GitHub release tag v1.4.0, not a manifest. The repository URL redirects from vectorize-io/hindsight to the hindsightai organization. Ran nothing.",
+        "vendor": "Hindsight AI (formerly Vectorize)",
+        "offering": [
+          "library",
+          "self-hosted-server",
+          "managed-service",
+          "byoc",
+          "on-prem",
+          "plugin",
+          "cli"
+        ],
+        "mem_working": null,
+        "mem_episodic": "experiences (the agent's own)",
+        "mem_semantic": "world facts",
+        "mem_procedural": null,
+        "mem_shared": null,
+        "memory_types_note": "README names four memory types: world facts, experiences, observations (consolidated beliefs) and mental models. Memories live in banks.",
+        "write_extraction": "retain uses an LLM to extract facts, temporal data, entities and relationships, then normalizes them into canonical entities, time series and indexes.",
+        "write_consolidation": "Observations consolidate many memories into evidence-backed beliefs. Mental models synthesize observations and facts. Reflect reasons over the bank.",
+        "write_forgetting": null,
+        "retrieval": [
+          "vector",
+          "keyword",
+          "graph",
+          "temporal",
+          "hybrid"
+        ],
+        "retrieval_note": "recall runs semantic, BM25, graph and temporal-range retrieval in parallel (README).",
+        "deployment": [
+          "self-hosted",
+          "managed",
+          "byoc",
+          "on-prem"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "MCP endpoint per bank at /mcp/{bank_id}/",
+          "over 20 coding-agent harnesses",
+          "Python, TypeScript and Go SDKs",
+          "LLM wrapper"
+        ],
+        "benchmarks_reported": [
+          "Homepage: LongMemEval-S 94.6% vs 74.0%, LoComo 92.0% vs 80.3%, BEAM 10M 64.1% vs 40.6% against the next best (comparators not named in the text read)",
+          "Paper abstract: LongMemEval 91.4% with larger backbones; LoComo up to 89.61% vs 75.78% for the strongest prior open system"
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": "banks (per-bank MCP endpoint); per-user context on the homepage",
+        "ttl": null,
+        "governance": "Enterprise: single-tenant isolation, SSO, audit logs, SIEM, SLAs up to 99.95%. Homepage shows SOC 2 Type 2 badges.",
+        "backing_store": [
+          "PostgreSQL",
+          "Memlake (Rust engine on object storage, Enterprise, homepage)"
+        ],
+        "mongodb_backend": null,
+        "pricing": "Memory-bank pricing not stated on the homepage. Knowledge bank: $0.002 per search, $0.25 per million tokens ingested. Homepage read 2026-12-21.",
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "Open source on Postgres with a consolidation layer (observations, mental models) and the strongest published numbers, so buyers will ask MongoDB for the same.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Hindsight": "hindsight",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
+    "Resources/LangMem.md": {
+      "path": "Resources/LangMem.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare a storage-agnostic memory toolkit that names semantic, episodic and procedural memory explicitly.",
+        "url": "https://github.com/langchain-ai/langmem",
+        "availability": "Public GitHub repository",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "fe6d15e70d8bb0747683be4ac251f7841d8fafad",
+        "reviewed_version": "0.0.30",
+        "license": "MIT",
+        "review_scope": "Read the README and manifest at the pinned commit and the conceptual guide on the docs site. Ran nothing.",
+        "vendor": "LangChain",
+        "offering": [
+          "library",
+          "framework"
+        ],
+        "mem_working": null,
+        "mem_episodic": "past successful interactions kept as learning examples (observation, thoughts, action, result)",
+        "mem_semantic": "collections of facts, or one profile document",
+        "mem_procedural": "system prompts refined by a prompt optimizer, or rule collections",
+        "mem_shared": null,
+        "memory_types_note": "Conceptual guide names semantic, episodic and procedural types.",
+        "write_extraction": "Hot path: the agent saves memories via tools during the conversation. Background: an LLM reflects on the conversation afterwards or after inactivity.",
+        "write_consolidation": "A memory operation sends conversations plus current memory to an LLM, which can delete, invalidate, update or consolidate. Instructions are customizable.",
+        "write_forgetting": "Memory managers remove outdated memories. No time-based expiry is described.",
+        "retrieval": [
+          "vector"
+        ],
+        "retrieval_note": "Direct access by key, semantic search by similarity and metadata filtering through LangGraph's BaseStore.",
+        "deployment": [
+          "library"
+        ],
+        "mcp": null,
+        "integrations": [
+          "LangGraph long-term memory store"
+        ],
+        "benchmarks_reported": [],
+        "benchmark_basis": null,
+        "scoping": "Multi-level namespaces such as organization, user and context, with template variables like {user_id}",
+        "ttl": null,
+        "governance": null,
+        "backing_store": [
+          "LangGraph BaseStore (InMemoryStore for tests; the README points to a Postgres store for production)"
+        ],
+        "mongodb_backend": null,
+        "pricing": "Free open-source library",
+        "mongodb_implication": "differentiator",
+        "mongodb_implication_why": "LangMem leaves tenancy, isolation and operation to the integrator, which a managed memory service with project isolation can offer instead.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "LangMem": "langmem",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
+    "Resources/Letta.md": {
+      "path": "Resources/Letta.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare a stateful agent harness whose memory is agent-edited files with extraction-based memory services.",
+        "url": "https://github.com/letta-ai/letta-code",
+        "availability": "Public GitHub repository, Letta Cloud",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "b51515f8002e99966936629dd6876b4cb035e18f",
+        "reviewed_version": "0.34.110",
+        "license": "Apache-2.0",
+        "review_scope": "Read the letta-code README and package.json at the pinned commit, the README of letta-ai/letta at 8816d3a8516893bfdc0fa14bfb1235226012e295 (which now points to letta-code), the Letta Code memory docs page and the pricing page. The old memory-block docs path returned 404. Ran nothing.",
+        "vendor": "Letta",
+        "offering": [
+          "framework",
+          "cli",
+          "managed-service",
+          "self-hosted-server"
+        ],
+        "mem_working": null,
+        "mem_episodic": "message search across conversations (README feature list)",
+        "mem_semantic": null,
+        "mem_procedural": "skills, including agent-scoped skills stored in MemFS (README)",
+        "mem_shared": "shared memory repositories exist; details are on a separate page not read",
+        "memory_types_note": "Memory is a git-backed filesystem (MemFS) the agent can inspect and edit, with memory blocks used for system-prompt learning. The docs page read does not use the working, episodic or semantic taxonomy.",
+        "write_extraction": "The agent writes durable lessons itself. Users can teach with /remember. Background dreaming subagents also write.",
+        "write_consolidation": "Dreaming (sleeptime) subagents review recent conversations and consolidate lessons. An optional second-pass review costs more tokens and does not ask for approval.",
+        "write_forgetting": "/doctor audits placement and duplication. Restructuring triggers a repository backup first. No automatic expiry is described.",
+        "retrieval": null,
+        "retrieval_note": "Agents read their memory files and can search messages with /search. The mechanism behind message search is not stated in the pages read.",
+        "deployment": [
+          "managed",
+          "self-hosted",
+          "library"
+        ],
+        "mcp": null,
+        "integrations": [
+          "Slack, Telegram, Discord and custom channels",
+          "chat.letta.com",
+          "Letta Agent SDK",
+          "GitHub Actions action"
+        ],
+        "benchmarks_reported": [],
+        "benchmark_basis": null,
+        "scoping": "Memory is shared across all of one agent's conversations. Storage is per memory repository.",
+        "ttl": null,
+        "governance": "Permission modes and hooks for agent actions. Enterprise plan lists RBAC and SAML/OIDC SSO.",
+        "backing_store": [
+          "git repository (MemFS)",
+          "Letta Cloud agent state"
+        ],
+        "mongodb_backend": null,
+        "pricing": "Free: $0, 3 stateful agents, 5 MiB per memory repository. Pro: $20 a month, 20 agents, 50 MiB. Teams Pro: $20 per seat. Enterprise: custom. Pricing page read 2026-12-21; self-hosting terms are not on it.",
+        "mongodb_implication": "gap",
+        "mongodb_implication_why": "Agent-editable, versioned memory with human review of diffs is a different trust model from background LLM extraction, and the MongoDB page does not describe agent-side editing of stored memory.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Letta": "letta",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
+    "Resources/Mem0.md": {
+      "path": "Resources/Mem0.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare an open-core memory layer with a managed platform and a published benchmark claim set.",
+        "url": "https://github.com/mem0ai/mem0",
+        "availability": "Public GitHub repository, hosted platform at app.mem0.ai",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "01e71093f862b7a76d83384433f7be3a955da06e",
+        "reviewed_version": "2.2.1",
+        "license": "Apache-2.0",
+        "review_scope": "Read the README at the pinned commit, the Python manifest version, the docs page on memory concepts, the pricing page, and the file tree for a MongoDB vector-store adapter. Read the arXiv abstract only. Ran nothing.",
+        "vendor": "Mem0",
+        "offering": [
+          "library",
+          "self-hosted-server",
+          "managed-service",
+          "cli",
+          "plugin"
+        ],
+        "mem_working": "session state (README lists user, session and agent levels)",
+        "mem_episodic": null,
+        "mem_semantic": "extracted durable facts; the docs page does not use this taxonomy",
+        "mem_procedural": null,
+        "mem_shared": null,
+        "memory_types_note": "The memory-concepts page describes stored facts and entities, not working, episodic or procedural types. Org or project scoping is not mentioned on that page.",
+        "write_extraction": "LLM extraction of durable facts, then dedupe, embedding and entity extraction. The April 2026 algorithm is a single pass, ADD-only. infer=False stores content verbatim.",
+        "write_consolidation": "Automatic path is additive, with no silent overwrite. Corrections need an explicit update call. A 'Dream' consolidation feature is listed on the Custom plan.",
+        "write_forgetting": "Explicit delete operation. Expiration is not documented on the page read.",
+        "retrieval": [
+          "vector",
+          "keyword",
+          "entity",
+          "temporal",
+          "hybrid"
+        ],
+        "retrieval_note": "Managed platform fuses semantic, BM25, entity and temporal signals. Open source uses the vector store plus an optional reranker and entity-overlap boost, with no graph memory. Graph memory is listed on the Custom plan only.",
+        "deployment": [
+          "library",
+          "self-hosted",
+          "managed",
+          "on-prem"
+        ],
+        "mcp": null,
+        "integrations": [
+          "CLI",
+          "agent skills (Claude Code, Codex, Cursor and others)",
+          "Vercel AI SDK skill"
+        ],
+        "benchmarks_reported": [
+          "LoCoMo 92.5, LongMemEval 94.4, BEAM 1M 64.1, BEAM 10M 48.6 (README table, April 2026 algorithm, managed platform, top_200 retrieval budget)",
+          "README states open-source users should expect directionally similar but not identical numbers"
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": "user_id, agent_id, run_id and metadata filters",
+        "ttl": null,
+        "governance": "Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page.",
+        "backing_store": [
+          "SQL database (facts and metadata)",
+          "vector database (embeddings)",
+          "entity store"
+        ],
+        "mongodb_backend": "yes (MongoDB listed as a vector store: docs/components/vectordbs/dbs/mongodb.mdx and mem0-ts/src/oss/src/vector_stores/mongodb.ts at the pinned commit)",
+        "pricing": "Free: unlimited end users, 10,000 adds and 1,000 retrievals a month for the first 30 days, 50,000 adds and 10,000 retrievals with your own LLM key. Custom: no figure. Pricing page read 2026-12-21; its meta description mentions a Pro plan the body does not list.",
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "Category-default API with a documented MongoDB vector-store adapter, so MongoDB can be the storage under Mem0 rather than the memory product.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Mem0": "mem0",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
+    "Resources/Memori.md": {
+      "path": "Resources/Memori.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare an attribution-based memory layer that wraps LLM clients, can run on your own database, and lists MongoDB among its supported databases.",
+        "url": "https://github.com/MemoriLabs/Memori",
+        "availability": "Public GitHub repository, hosted cloud and dashboard",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "574b1ea3e876f100ef82c37817d603eb7e258e59",
+        "reviewed_version": "3.3.6",
+        "license": "Apache-2.0",
+        "review_scope": "Read the README and the LICENSE header at the pinned commit, the PyPI metadata for the version, the docs index, a truncated read of the benchmark page, and the BYODB file list. GitHub reports the licence as NOASSERTION, while the LICENSE file begins with the Apache 2.0 text and PyPI says Apache-2.0. Ran nothing.",
+        "vendor": "Memori Labs",
+        "offering": [
+          "library",
+          "managed-service",
+          "plugin",
+          "byoc"
+        ],
+        "mem_working": null,
+        "mem_episodic": null,
+        "mem_semantic": null,
+        "mem_procedural": null,
+        "mem_shared": null,
+        "memory_types_note": "Docs list extracted facts, preferences, rules, events and relationships. Agent traces (tool calls, decisions, outcomes) are turned into structured memory. The working, episodic and procedural taxonomy is not used.",
+        "write_extraction": "Advanced Augmentation extracts structured memory in the background after wrapped LLM calls.",
+        "write_consolidation": null,
+        "write_forgetting": "Older or less relevant facts fade through decay in ranking.",
+        "retrieval": [
+          "hybrid"
+        ],
+        "retrieval_note": "Benchmark page: hybrid retrieval, reranking and redundancy reduction. Ranking by relevance and importance. Manual recall is available.",
+        "deployment": [
+          "managed",
+          "self-hosted",
+          "byoc",
+          "on-prem"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "MCP endpoint api.memorilabs.ai/mcp",
+          "OpenClaw plugin",
+          "Hermes Agent provider",
+          "Python and TypeScript SDKs",
+          "bring-your-own-database"
+        ],
+        "benchmarks_reported": [
+          "LoCoMo: 87% overall, 721 tokens per query (about 2.8% of full-context), answers by GPT-4.1-mini, LLM judge not named. Page says Memori beat Zep, LangMem and Mem0 under the same judge; comparator scores were not in the text read. Benchmark page read only to character 100,000 of 117,206. Paper arXiv 2603.19935 not read."
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": "entity, process and session attribution, plus an optional project id",
+        "ttl": null,
+        "governance": null,
+        "backing_store": [
+          "managed storage (Cloud)",
+          "BYODB: CockroachDB, MongoDB, MySQL, Oracle, Postgres, SQLite, TiDB (docs file list)"
+        ],
+        "mongodb_backend": "yes (docs/memori-byodb/databases/mongodb.mdx and examples/mongodb at the pinned commit)",
+        "pricing": null,
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "Documented MongoDB bring-your-own-database support puts Memori on top of a customer's MongoDB, so memory behaviour lives in Memori rather than in MongoDB's service.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Memori": "memori",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
+    "Resources/MongoDB Agent Engine memory.md": {
+      "path": "Resources/MongoDB Agent Engine memory.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Reference row for comparison: MongoDB Atlas Agent Engine memory as described in public documentation.",
+        "url": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
+        "availability": "Public Preview documentation",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": null,
+        "reviewed_version": null,
+        "license": null,
+        "review_scope": "Read the public memory-types docs page on 2026-12-21. Public documentation only, because this repository is published. Page status: Public Preview, evaluation and prototyping only, breaking changes expected. Linked pages for the MCP client, standalone SDK and setup were not read.",
+        "vendor": "MongoDB",
+        "offering": [
+          "managed-service",
+          "library"
+        ],
+        "mem_working": "short-term memory: raw conversation history, turn by turn",
+        "mem_episodic": "episodic: summarized past conversations with decisions and outcomes (user scope)",
+        "mem_semantic": "semantic: labeled facts (user scope)",
+        "mem_procedural": "procedural: reusable step-by-step workflows (user scope)",
+        "mem_shared": "taxonomic: domain terms and definitions, project-wide, org visibility",
+        "memory_types_note": "Short-term plus long-term, with four long-term types: semantic, episodic, procedural, taxonomic.",
+        "write_extraction": "Turn recording, then snapshot generation at a message count or idle threshold, then asynchronous LLM extraction into the enabled long-term types. Direct writes through the SDK or the memory MCP.",
+        "write_consolidation": "Page states only that semantic background extraction consolidates duplicate or updated information over time.",
+        "write_forgetting": null,
+        "retrieval": null,
+        "retrieval_note": "build_context ranks, de-duplicates and trims to a token budget. Semantic and episodic are included by default. Per-type search exists, described as search by meaning. The mechanism is not stated.",
+        "deployment": [
+          "managed",
+          "library"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "memory MCP (direct long-term writes)",
+          "Python and JavaScript SDKs",
+          "platform-deployed agents get a pre-wired app.memory client"
+        ],
+        "benchmarks_reported": [],
+        "benchmark_basis": null,
+        "scoping": "project isolation; private or org visibility; identity set by the runtime for platform-deployed agents, bound by user_id and session_id for standalone apps",
+        "ttl": null,
+        "governance": "All records isolated to the project. Reads and searches restricted to the caller's project and user scope.",
+        "backing_store": null,
+        "mongodb_backend": null,
+        "pricing": null,
+        "mongodb_implication": null,
+        "mongodb_implication_why": "Reference row. Leave unclassified.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "MongoDB Agent Engine memory": "mongodb-agent-engine-memory",
+        "Source map": "source-map",
+        "Interpretation": "interpretation",
+        "Limits": "limits"
+      }
+    },
     "Resources/Obsidian Bases syntax.md": {
       "path": "Resources/Obsidian Bases syntax.md",
       "meta": {
@@ -4019,6 +4807,251 @@
       },
       "headings": {
         "PagerDuty AI Delivery Workbench": "pagerduty-ai-delivery-workbench"
+      }
+    },
+    "Resources/Semvec.md": {
+      "path": "Resources/Semvec.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Record a closed-source fixed-size memory engine with a MongoDB Atlas backend, and flag how little of it can be verified.",
+        "url": "https://www.semvec.io",
+        "availability": "Proprietary wheels on PyPI, vendor site",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": null,
+        "reviewed_version": "0.9.0",
+        "license": "LicenseRef-Proprietary",
+        "review_scope": "Read the vendor homepage, the vendor comparisons page, the first 100,000 characters of the PyPI JSON for 0.9.0, and the README of a separate Atlas backend repository. The engine source is closed, so no revision is pinned. Ran nothing.",
+        "vendor": "Versino PsiOmega GmbH",
+        "offering": [
+          "library",
+          "self-hosted-server",
+          "managed-service",
+          "on-prem",
+          "plugin"
+        ],
+        "mem_working": null,
+        "mem_episodic": null,
+        "mem_semantic": null,
+        "mem_procedural": null,
+        "mem_shared": "Cortex: specialist agents share one memory with checksum-sealed handovers (vendor homepage)",
+        "memory_types_note": "Vendor describes one fixed-size state plus tiered memory and a verbatim cache for exact values. No other memory taxonomy is given.",
+        "write_extraction": "No LLM call at ingest. Deterministic in-process update, vendor-stated as under a millisecond.",
+        "write_consolidation": "Each exchange is folded into a fixed-size core (vendor description).",
+        "write_forgetting": "Compliance pack deletes a memory or a data subject and issues a signed deletion certificate (vendor claim).",
+        "retrieval": [
+          "keyword",
+          "vector",
+          "hybrid"
+        ],
+        "retrieval_note": "PyPI: BM25-hybrid retrieval with cross-encoder rerank. Users bring their own embedder.",
+        "deployment": [
+          "library",
+          "self-hosted",
+          "managed",
+          "on-prem"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "OpenAI-compatible proxy",
+          "REST server",
+          "MCP server for coding-agent compaction (PyPI); hosted EU MCP is described as planned"
+        ],
+        "benchmarks_reported": [
+          "Homepage, LOCOMO: judge score 0.605 versus mem0 0.669 published and 0.675 measured, about 87% smaller prompts",
+          "PyPI, LOCOMO 10 conversations, 1986 QAs, gpt-4o: F1 0.495 with BM25-hybrid and rerank, 2 of 8 on a leaderboard; about 12 pp above mem0 under mem0's judge prompt",
+          "Sizing repository: input tokens per QA 18,513 to 1,424; LOCOMO quality 0.576 to 0.506 (vendor-run)"
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": "tenant and agent (per the Atlas backend README)",
+        "ttl": null,
+        "governance": "GDPR erasure with signed deletion certificates, append-only audit store, no telemetry, licence keys verified locally (vendor claims).",
+        "backing_store": [
+          "Redis, Mongo or SQL persistence (PyPI)",
+          "MongoDB Atlas via a separate backend package"
+        ],
+        "mongodb_backend": "yes (PyPI lists Mongo persistence; the separate alexbevi/semvec-atlas package, status alpha, targets Atlas)",
+        "pricing": "Three tiers from free evaluation to enterprise SLA with no prices listed. PyPI: Community needs no key and is limited to 5 QPS sustained; Pro 200 QPS; Enterprise unthrottled.",
+        "mongodb_implication": "gap",
+        "mongodb_implication_why": "Erasure certificates and an audit store are explicit in its pitch, while the MongoDB page we read is silent on deletion and retention.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Semvec": "semvec",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
+    "Resources/Supermemory.md": {
+      "path": "Resources/Supermemory.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare a benchmark-led memory and context API that bundles user profiles, connectors, MCP and a closed memory engine.",
+        "url": "https://github.com/supermemoryai/supermemory",
+        "availability": "Public GitHub repository (MIT), hosted API and console, closed memory engine",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "60d66ae892cdb380d3a70aff2a82f391ac29bea8",
+        "reviewed_version": null,
+        "license": "MIT",
+        "review_scope": "Read the README at the pinned commit, the GitHub licence field and the pricing page. The pricing page says the memory engine is not open source, so the MIT licence covers the repository, not the engine. No manifest version was read. Ran nothing.",
+        "vendor": "Supermemory",
+        "offering": [
+          "managed-service",
+          "self-hosted-server",
+          "plugin",
+          "library"
+        ],
+        "mem_working": null,
+        "mem_episodic": null,
+        "mem_semantic": "extracted facts",
+        "mem_procedural": null,
+        "mem_shared": null,
+        "memory_types_note": "README lists memory (extracted facts), user profiles (stable facts plus recent activity), hybrid search and connectors, in one memory structure and ontology. It does not use the working, episodic or procedural taxonomy.",
+        "write_extraction": "Extracts facts from conversations and handles temporal changes and contradictions.",
+        "write_consolidation": "Contradictions are resolved automatically (README).",
+        "write_forgetting": "Automatic forgetting: temporary facts expire after their date passes (README). A memory tool and a forget API call also remove items.",
+        "retrieval": [
+          "hybrid"
+        ],
+        "retrieval_note": "README: RAG plus memory in one query. A user-profile call is described as about 50 ms. Component retrieval methods are not described.",
+        "deployment": [
+          "managed",
+          "self-hosted",
+          "byoc",
+          "on-prem"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "MCP server at mcp.supermemory.ai/mcp (tools: memory, recall, context)",
+          "plugins for Claude Code, Cursor, Codex, OpenCode, OpenClaw and Hermes"
+        ],
+        "benchmarks_reported": [
+          "README: #1 on LongMemEval, LoCoMo and ConvoMem; 95% Recall@15 with 99.4% context reduction (no per-benchmark scores in the README sections read)"
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": "projects (container tags). README warns the legacy /v3, /v4 routes and containerTag shut down on 2026-12-31.",
+        "ttl": "Facts with a date can expire automatically; no configurable TTL is described.",
+        "governance": "Scale plan lists per-tag access, SOC 2, HIPAA BAA and a self-hosted option. Pricing page says all plans have SOC 2, HIPAA and GDPR coverage.",
+        "backing_store": [
+          "embedded Supermemory graph engine (local binary)",
+          "local embeddings by default"
+        ],
+        "mongodb_backend": null,
+        "pricing": "Free $0 with $5 credits. Pro $19, Max $100, Scale $399 a month, Enterprise custom. Usage rates: memory $5 per million tokens for text. 'Supermemory local' is free for up to 10,000 documents and is not open source. Pricing page read 2026-12-21.",
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "Leads with benchmark rankings, ships MCP and coding-agent plugins, and offers a local binary, which sets the developer-adoption bar for MongoDB's preview.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Supermemory": "supermemory",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
+    "Resources/Zep.md": {
+      "path": "Resources/Zep.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare a managed temporal context-graph service aimed at enterprises, including governance and deployment options.",
+        "url": "https://www.getzep.com/",
+        "availability": "Managed service with public docs; example repository public",
+        "last_verified": "2026-12-21",
+        "reviewed_revision": "5e9f35d7c7dcc7eb1d92f180d9296f39a8c64de8",
+        "reviewed_version": null,
+        "license": null,
+        "review_scope": "Read the Context Lake docs page, the pricing page and the README of the getzep/zep repository at the pinned commit. That repository holds examples and integrations, not the service, so no service version or licence is pinned. Read the arXiv abstract only.",
+        "vendor": "Zep AI",
+        "offering": [
+          "managed-service",
+          "byoc",
+          "framework"
+        ],
+        "mem_working": null,
+        "mem_episodic": null,
+        "mem_semantic": null,
+        "mem_procedural": null,
+        "mem_shared": "shared graphs addressed by graph_uuid for customer, account or organization context",
+        "memory_types_note": "Docs describe user graphs and shared graphs, plus three solution categories (enterprise context graphs, agent memory, customer/account context). They do not describe working, episodic, semantic or procedural types. Agent Skills is a separate Zep feature that builds skills from agent tasks.",
+        "write_extraction": "Ingests business data, documents, JSON and conversations into Context Graphs. The mechanism is not detailed on the page.",
+        "write_consolidation": "Observations (patterns Zep identifies in graph data) are available on Flex Plus and Enterprise.",
+        "write_forgetting": "New conflicting information can invalidate an older fact while validity history is kept.",
+        "retrieval": [
+          "graph",
+          "temporal",
+          "hybrid"
+        ],
+        "retrieval_note": "Search a graph or assemble a Context Block for a user and thread. Query current truth or an as-of past time. Source episodes give provenance. Hybrid search is documented for Graphiti, the engine behind Zep.",
+        "deployment": [
+          "managed",
+          "byoc"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "MCP server at help.getzep.com/_mcp/server",
+          "Python, TypeScript and Go SDKs",
+          "PydanticAI, Google ADK, LangGraph, OpenAI Agents SDK examples"
+        ],
+        "benchmarks_reported": [
+          "Paper: DMR 94.8% vs 93.4% for MemGPT; LongMemEval accuracy up to +18.5% and latency -90% versus baseline implementations (arXiv abstract, authors are the vendor)"
+        ],
+        "benchmark_basis": "author-reported",
+        "scoping": "user graph (per application user) and shared graph by graph_uuid, within a project",
+        "ttl": null,
+        "governance": "Team access, policy-based access to context, source traceability, audit logs and API logs. Pricing page lists SOC 2 Type II, HIPAA BAA and DPA under Enterprise, plus SSO and SCIM.",
+        "backing_store": [
+          "Konig (Zep's own graph database service)"
+        ],
+        "mongodb_backend": null,
+        "pricing": "Free: 10,000 credits a month. Flex: $125 a month, 50,000 credits. Flex Plus: $375 a month, 200,000 credits. Enterprise: custom. Episodes cost 1 credit per 350 bytes. Retrieval and storage cost 0 credits. Pricing page read 2026-12-21.",
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "Governed per-project and per-user context graphs with SOC 2, BYOC and MCP are the enterprise pitch MongoDB's memory service will be compared against.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [],
+        "local_observations": []
+      },
+      "headings": {
+        "Zep": "zep",
+        "Source map": "source-map",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
       }
     },
     "Resources/altk-evolve.md": {
@@ -4096,6 +5129,26 @@
       },
       "headings": {
         "Agent harnesses and verification": "agent-harnesses-and-verification",
+        "Catalogue": "catalogue",
+        "Connections": "connections",
+        "Questions to investigate": "questions-to-investigate"
+      }
+    },
+    "Themes/Agent memory products.md": {
+      "path": "Themes/Agent memory products.md",
+      "meta": {
+        "type": "theme",
+        "collection": "agentic-memory",
+        "status": "evolving",
+        "created": "2026-12-21",
+        "updated": "2026-12-21",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ]
+      },
+      "headings": {
+        "Agent memory products": "agent-memory-products",
         "Catalogue": "catalogue",
         "Connections": "connections",
         "Questions to investigate": "questions-to-investigate"
@@ -4341,6 +5394,128 @@
         }
       ]
     },
+    "Bases/Memory sources.base": {
+      "filters": {
+        "and": [
+          "file.ext == \"md\"",
+          "note.collection == \"agentic-memory\"",
+          "note.type == \"article\""
+        ]
+      },
+      "views": [
+        {
+          "type": "table",
+          "name": "Memory sources",
+          "order": [
+            "file.name",
+            "note.author",
+            "note.publication_date",
+            "note.evidence_basis",
+            "note.evidence_family",
+            "note.contribution",
+            "note.status",
+            "note.themes"
+          ]
+        },
+        {
+          "type": "table",
+          "name": "Verification gaps",
+          "order": [
+            "file.name",
+            "note.status",
+            "note.publication_date",
+            "note.canonical_url"
+          ],
+          "filters": {
+            "or": [
+              "note.status == \"partial\"",
+              "note.publication_date == null",
+              "note.canonical_url == null"
+            ]
+          }
+        }
+      ]
+    },
+    "Bases/Memory vendors.base": {
+      "filters": {
+        "and": [
+          "file.ext == \"md\"",
+          "note.collection == \"agentic-memory\"",
+          "note.type == \"resource\""
+        ]
+      },
+      "views": [
+        {
+          "type": "table",
+          "name": "Overview",
+          "order": [
+            "file.name",
+            "note.vendor",
+            "note.offering",
+            "note.deployment",
+            "note.license",
+            "note.reviewed_version",
+            "note.mcp",
+            "note.mongodb_backend",
+            "note.mongodb_implication",
+            "note.last_verified"
+          ]
+        },
+        {
+          "type": "table",
+          "name": "Memory types and write path",
+          "order": [
+            "file.name",
+            "note.mem_working",
+            "note.mem_episodic",
+            "note.mem_semantic",
+            "note.mem_procedural",
+            "note.mem_shared",
+            "note.write_extraction",
+            "note.write_consolidation",
+            "note.write_forgetting",
+            "note.retrieval"
+          ]
+        },
+        {
+          "type": "table",
+          "name": "Scoping, governance and stores",
+          "order": [
+            "file.name",
+            "note.scoping",
+            "note.ttl",
+            "note.governance",
+            "note.backing_store",
+            "note.mongodb_backend",
+            "note.pricing"
+          ]
+        },
+        {
+          "type": "table",
+          "name": "Evaluation claims",
+          "order": [
+            "file.name",
+            "note.benchmarks_reported",
+            "note.benchmark_basis",
+            "note.reviewed_revision",
+            "note.review_scope"
+          ]
+        },
+        {
+          "type": "table",
+          "name": "MongoDB implications",
+          "order": [
+            "file.name",
+            "note.mongodb_implication",
+            "note.mongodb_implication_why"
+          ],
+          "groupBy": {
+            "property": "note.mongodb_implication",
+            "direction": "ASC"
+          }
+        }
+      ]
+    },
     "Bases/Operating models.base": {
       "filters": {
         "and": [
@@ -4552,8 +5727,8 @@
         "markdown:Skills/agentic-development-catalogue/SKILL.md": "https://github.com/alexbevi/forward-deployed-engineering/blob/main/Skills/agentic-development-catalogue/SKILL.md",
         "markdown:Skills/staff-engineer-catalogue/SKILL.md": "https://github.com/alexbevi/forward-deployed-engineering/blob/main/Skills/staff-engineer-catalogue/SKILL.md"
       },
-      "source_blob": "e5dff72f4156a5bd2f6efecd59ee8bc5b6284d13",
-      "sha256": "3f4b7b78084b75a8c343cae37c0989ca1ae0b6732a21b6b91c9d99b1ddaecd4b"
+      "source_blob": "cef6b7246938c8fbabe9f1e43e58796bd08b71f0",
+      "sha256": "9f93addb8f725b941335dfab9f22bafe6ce7d124948c64a352cccf9f814bc160"
     },
     "Agentic Development.md": {
       "dependencies": {
@@ -4629,13 +5804,17 @@
           "Bases/Agentic resources.md",
           ""
         ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
         "Catalogue": [
           "Catalogue.md",
           ""
         ]
       },
-      "source_blob": "166a2d7aee3e33ea4a78db508046b47f60afbfad",
-      "sha256": "1684a4d93914408a2dfda31d5e952f48ed48d1273d3fbc4360700a8c566d5aae"
+      "source_blob": "4fef63fe262b511e634c19f163c80785f86386e6",
+      "sha256": "4132e2eb4474f35e035cc46c235a82e7392a37c47678973d7290dede5c2d2a54"
     },
     "Approaches.md": {
       "dependencies": {
@@ -6211,6 +7390,20 @@
       "source_blob": "a3cd7527feae6f6b483292ace2b4cb146d7f32b2",
       "sha256": "f7e9e2f98f3d71bfa62727e1afb04a5b1ea844880d6f46e51c810bbf8efc9097"
     },
+    "Articles/undated - Hindsight AI - Homepage benchmark claims.md": {
+      "dependencies": {
+        "Resources/Hindsight": [
+          "Resources/Hindsight.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "f2eecb96e0be03c2a5cba64d3712f055fc7480ea",
+      "sha256": "165573106f3f47b955bf432f305280784599687547a755d4f50b1b8e69af10e3"
+    },
     "Articles/undated - Kusum Motiani - What 133 companies reveal about FDE.md": {
       "dependencies": {
         "Operating models/Outcome-scoped missions": [
@@ -6232,6 +7425,34 @@
       },
       "source_blob": "1fb9010d56ac8f42a731dc64dac0106b40a0d042",
       "sha256": "7272dfb4462d72a7b3ef4dc6414250b5065eed6998c361d833bb93c38c9b812e"
+    },
+    "Articles/undated - Memori Labs - LoCoMo benchmark.md": {
+      "dependencies": {
+        "Resources/Memori": [
+          "Resources/Memori.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "5e8c4a79b785df4372e0d9e98f5e4012787bc502",
+      "sha256": "1a344022b0aaa69d2fa97caa95b6cccad3a2c0328ca39934216ee6c202463a87"
+    },
+    "Articles/undated - Semvec - Comparisons and benchmark claims.md": {
+      "dependencies": {
+        "Resources/Semvec": [
+          "Resources/Semvec.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "a3c1a70554fea43df28c1c7d58063edba4b19ccc",
+      "sha256": "bb5f5e4ce480679896f85106148b76125aeed96219697a0c648fe2c01c982e5b"
     },
     "Attachments/atlassian-fde-playbook-c9cd5956a217.md": {
       "dependencies": {
@@ -6491,6 +7712,84 @@
       },
       "source_blob": "e49ab111303689be560123511ad646fbccc1339c",
       "sha256": "8336122ed64d0fce306c254e7c86f938760cb596ef13dd96325ce8504632f758"
+    },
+    "Bases/Memory sources.md": {
+      "dependencies": {
+        "base:Bases/Memory sources.base": "1abdc20d0cabf9c293920696e9c289829c8d1ffbc5050e0ccfaea5b5686d989b",
+        "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
+          "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ],
+        "Articles/undated - Memori Labs - LoCoMo benchmark.md": [
+          "Articles/undated - Memori Labs - LoCoMo benchmark.md",
+          ""
+        ],
+        "Articles/undated - Semvec - Comparisons and benchmark claims.md": [
+          "Articles/undated - Semvec - Comparisons and benchmark claims.md",
+          ""
+        ]
+      },
+      "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
+      "sha256": "f047779fbbb04122a998b7ca6a5379e0c4af2ab7c9106f0762ad9351e5923f7a"
+    },
+    "Bases/Memory vendors.md": {
+      "dependencies": {
+        "base:Bases/Memory vendors.base": "f822a219aead450afc7f72098a06019fe05f21fd79ccc399bf25cb9240092e6d",
+        "Resources/Cognee.md": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Resources/Graphiti.md": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Resources/Hindsight.md": [
+          "Resources/Hindsight.md",
+          ""
+        ],
+        "Resources/LangMem.md": [
+          "Resources/LangMem.md",
+          ""
+        ],
+        "Resources/Letta.md": [
+          "Resources/Letta.md",
+          ""
+        ],
+        "Resources/Mem0.md": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/Memori.md": [
+          "Resources/Memori.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory.md": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Resources/Semvec.md": [
+          "Resources/Semvec.md",
+          ""
+        ],
+        "Resources/Supermemory.md": [
+          "Resources/Supermemory.md",
+          ""
+        ],
+        "Resources/Zep.md": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ]
+      },
+      "source_blob": "2c9c7dee34cd03a2cc62467888e2ba5763ae8205",
+      "sha256": "a242e7651c54f019a793f29f60ce8d40b19f4d0dcfb2b68c6580b26e84532814"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -7487,6 +8786,80 @@
       "source_blob": "f3b532124ad1521cea6bf82842b96648a1725c24",
       "sha256": "e747a66d8a8de32c33b5bf3a94a5bbfd73b798cfb853a2a3f2a24ba1a80c8c50"
     },
+    "Memory Systems.md": {
+      "dependencies": {
+        "Agentic Development": [
+          "Agentic Development.md",
+          ""
+        ],
+        "Bases/Memory vendors.base": [
+          "Bases/Memory vendors.md",
+          ""
+        ],
+        "Resources/Letta": [
+          "Resources/Letta.md",
+          ""
+        ],
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Resources/Memori": [
+          "Resources/Memori.md",
+          ""
+        ],
+        "Resources/Semvec": [
+          "Resources/Semvec.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Resources/LangMem": [
+          "Resources/LangMem.md",
+          ""
+        ],
+        "Resources/Supermemory": [
+          "Resources/Supermemory.md",
+          ""
+        ],
+        "Resources/Hindsight": [
+          "Resources/Hindsight.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Articles/undated - Memori Labs - LoCoMo benchmark": [
+          "Articles/undated - Memori Labs - LoCoMo benchmark.md",
+          ""
+        ],
+        "Articles/undated - Semvec - Comparisons and benchmark claims": [
+          "Articles/undated - Semvec - Comparisons and benchmark claims.md",
+          ""
+        ],
+        "Articles/undated - Hindsight AI - Homepage benchmark claims": [
+          "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "2aa829b168ae5e46aca8cad13997ef6ff5b3ac9f",
+      "sha256": "4c8d6a949da438a7dd1ba212aa08375894d1c247ab6863720eb1ff825740ef7c"
+    },
     "Operating models.md": {
       "dependencies": {
         "Bases/Operating models.base": [
@@ -8393,6 +9766,16 @@
       "source_blob": "cf9e061484070308d0ece530ae899184f56e64b5",
       "sha256": "9dad1836a9a5badaa7839856991e8987ea8903f1e5617ca3328e3e7a8c6787f8"
     },
+    "Resources/Cognee.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "9452c7dc494e1881931bd548df12d2139608307b",
+      "sha256": "257a268310f42fdf853dbcd7f60ef2226d63535fe503ec191ac726d1bc43c265"
+    },
     "Resources/DGF-Bench repository.md": {
       "dependencies": {
         "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate": [
@@ -8499,6 +9882,92 @@
       "source_blob": "8935c9ee816116fd4518ed36e13b17e63dd1be8d",
       "sha256": "91db744f8ea9a28b99889f223542a5501f8867dc3383b18357b27f0b94378e9c"
     },
+    "Resources/Graphiti.md": {
+      "dependencies": {
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "3b828288f90e4826554f4bdc10a45253d76d31db",
+      "sha256": "f8768e5759ea9cf5acd22cd1d6183667802a6f15f7531bec7b188e97a53cb8b7"
+    },
+    "Resources/Hindsight.md": {
+      "dependencies": {
+        "Articles/undated - Hindsight AI - Homepage benchmark claims": [
+          "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "3cfa97d1cf4a498c8067717b9fc499fdf3b5947e",
+      "sha256": "b43786106eab9307fe872d586ef570a4317e1c2e8c4128aa0e88bd453d4a41ee"
+    },
+    "Resources/LangMem.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "86b53543e767a80e9ada7b4cf8beabc30c321a58",
+      "sha256": "8eb1fd71b9a7baf93dcc652ffef82b3ca21c2a8cdb56eba4c4babe5aa9ede3d4"
+    },
+    "Resources/Letta.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "41461c59688d931859310a5ff648d4f7bdb21e3e",
+      "sha256": "00b802756a07a26ba75145935050d57a54842f001536519d140f1e45e9ed47d2"
+    },
+    "Resources/Mem0.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "3733a5e232814d7b7a0cd4e5af274a2238693be2",
+      "sha256": "300b7f813d67b438770af8640191623877ee56519ce408ef333dc1a6bcc4b2c4"
+    },
+    "Resources/Memori.md": {
+      "dependencies": {
+        "Articles/undated - Memori Labs - LoCoMo benchmark": [
+          "Articles/undated - Memori Labs - LoCoMo benchmark.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "78a0fc09c6d8c67387c43ad3a192c1d610f5c9aa",
+      "sha256": "900829225afab0b730b8cf35256b6e4543faa836db0a72868d54405c630d975e"
+    },
+    "Resources/MongoDB Agent Engine memory.md": {
+      "dependencies": {
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "19b2e2740adf2713f697c4ebfd2f768cd38e9711",
+      "sha256": "fa3d57e124476061c4ef59002a51e00a08e94f19027b09836876e70ca640a6d4"
+    },
     "Resources/Obsidian Bases syntax.md": {
       "dependencies": {
         "Resources": [
@@ -8530,6 +9999,44 @@
       },
       "source_blob": "818e8c3b233b07bd301a8765e17079af247926a4",
       "sha256": "ca3bd12877e2edac12943f4bf1eda4d60b39a91b1f1d36d5331d7794c5a47117"
+    },
+    "Resources/Semvec.md": {
+      "dependencies": {
+        "Articles/undated - Semvec - Comparisons and benchmark claims": [
+          "Articles/undated - Semvec - Comparisons and benchmark claims.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "63654514dd6a445188f6a9a1ae9d4250a2ef1f78",
+      "sha256": "a15551164a75596c5602d5a8a99401b1c3a7467957dbaa9526cf533c0eebf84c"
+    },
+    "Resources/Supermemory.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "8d9bb6d420f25e7e2c7f2935a0ac9709a23c9cfd",
+      "sha256": "caf2e7ee0bd85c7c0f603381ee7326b27bd9ed86f918f2e42c5cbcce340081a7"
+    },
+    "Resources/Zep.md": {
+      "dependencies": {
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "18f3e2eb71b455454319fc8978130b8fc8453465",
+      "sha256": "bf005d81b0cb53514e553957c2b157e6e07ce8480453d7d7b27f023583274a16"
     },
     "Resources/altk-evolve.md": {
       "dependencies": {
@@ -8696,6 +10203,88 @@
       },
       "source_blob": "d4bb1f4029dd2e49c3da7ae9c7d23c6355a58df7",
       "sha256": "f55ced7513116d9d822c73b98a3ba9d9f7a7228e55d0fcbb89b41523c039ea2e"
+    },
+    "Themes/Agent memory products.md": {
+      "dependencies": {
+        "Bases/Memory vendors.base": [
+          "Bases/Memory vendors.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Resources/Letta": [
+          "Resources/Letta.md",
+          ""
+        ],
+        "Resources/LangMem": [
+          "Resources/LangMem.md",
+          ""
+        ],
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Resources/Supermemory": [
+          "Resources/Supermemory.md",
+          ""
+        ],
+        "Resources/Memori": [
+          "Resources/Memori.md",
+          ""
+        ],
+        "Resources/Semvec": [
+          "Resources/Semvec.md",
+          ""
+        ],
+        "Resources/Hindsight": [
+          "Resources/Hindsight.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Articles/undated - Memori Labs - LoCoMo benchmark": [
+          "Articles/undated - Memori Labs - LoCoMo benchmark.md",
+          ""
+        ],
+        "Articles/undated - Semvec - Comparisons and benchmark claims": [
+          "Articles/undated - Semvec - Comparisons and benchmark claims.md",
+          ""
+        ],
+        "Articles/undated - Hindsight AI - Homepage benchmark claims": [
+          "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
+          ""
+        ],
+        "Agentic Development": [
+          "Agentic Development.md",
+          ""
+        ],
+        "Approaches/Evaluate procedural agent memory": [
+          "Approaches/Evaluate procedural agent memory.md",
+          ""
+        ],
+        "Resources/altk-evolve": [
+          "Resources/altk-evolve.md",
+          ""
+        ],
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ]
+      },
+      "source_blob": "eca97d983760c13279ecd1b6578eca42bb399f0f",
+      "sha256": "2ca971def6854133189aabb19ab6ad8a66ffa0c0828d7b25181ca2e896ff509c"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
