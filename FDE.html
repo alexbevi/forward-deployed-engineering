@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-aa04c253.js";
+            window.path_to_searchindex_js = "searchindex-e954b768.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-3e9c8372.js"></script>
+        <script src="toc-ed0ed377.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -217,11 +217,13 @@
 <li><a href="Playbooks/Prove%20a%20handover.html">Prove a handover</a> checks whether the receiving team can recover and change the system.</li>
 <li><a href="Playbooks/Rehearse%20a%20deployment%20from%20delivered%20artifacts.html">Rehearse a deployment from delivered artifacts</a> tests the delivery package in an agreed disposable environment.</li>
 <li><a href="Playbooks/Stage%20agent%20autonomy.html">Stage agent autonomy</a> makes permissions, action boundaries, and review conditions explicit.</li>
+<li><a href="Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a> compares memory products on scope, deletion and write path, then tests them on the customer’s own tasks.</li>
 </ul>
 <p><a href="Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.html">Atlassian’s PDF</a> adds sustained adoption and workflow economics to delivery review. Measure cost alongside the work displaced, and treat launch activity as distinct from enduring usefulness.</p>
 <p><a href="Articles/2026-10-06%20-%20CTERA%20-%20Forward%20deployed%20engineering%20for%20enterprise%20AI.html">CTERA’s launch model</a> adds a useful first-to-next-use-case sequence: ground the work in the actual environment, prove one bounded use case in production, test repeatability across another workflow, and transfer ownership. <a href="Operating%20models/Ground-prove-expand-transfer%20delivery.html">Ground-prove-expand-transfer delivery</a> treats this as a candidate model rather than a universal lifecycle. Its strongest proposed exit test is whether the receiving team can add the next use case without relying on the vendor’s private context; the announcement provides no completed-engagement evidence that this has occurred.</p>
 <p><a href="Articles/2026-10-06%20-%20Jove%20Zhong%20-%20Building%20a%20world-class%20FDE%20team.html">Cresta</a> adds a different execution pattern: concentrate short customer visits around discovery and acceptance, use remote time for building and evaluation, and continue measurement in live operation. It also recommends presenting alternatives with explicit effort and payoff, including a smaller change or no change. <a href="Playbooks/Scope%20an%20engagement.html">Scope an engagement</a> adapts that option menu. Cresta’s one-to-three-month delivery range and claimed acceleration across deployments are company-reported, not comparative evidence for a general schedule.</p>
 <p>For governed automation, define what is actually transferring before selecting an agent architecture. <a href="Approaches/Contract-based%20governed%20task%20transfer.html">Contract-based governed task transfer</a> names the input population, evidence, output, policy, authority, exceptions, and stopping criteria, then tests task acceptance and route reliability separately from human-work reduction. The supporting experiment is synthetic; this is a candidate engineering method with no local outcome evidence.</p>
+<p>When an engagement needs an agent that remembers across sessions, treat memory as a data-handling and evaluation decision. <a href="Memory%20Systems.html">Memory Systems</a> compares memory products from their documentation and repositories, with benchmark numbers kept as vendor claims, and MongoDB’s own service is one row for comparison. Its sources are vendor material and have not been tested in an FDE engagement. <a href="Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a> is the proposed procedure.</p>
 <p>For technical methods, browse <a href="Approaches.html">Approaches</a>. Research findings can suggest an exercise without establishing its effectiveness in a customer engagement.</p>
 <p>These are proposed adaptations of the sources. No local results are recorded yet. Use the engagement’s risks and constraints to choose the appropriate depth, and record what helped or failed.</p>
 <p>A handover need not remove every external dependency. <a href="Articles/2026-09-21%20-%20Pablo%20Bermejo%20-%20Turning%20intelligence%20into%20lasting%20value.html">Bermejo</a> distinguishes supportable arrangements from reliance on one engineer’s memory. <a href="Articles/2026-09-29%20-%20Gartner%20-%20Vendor%20FDE%20abandonment%20forecast.html">Gartner’s release</a> motivates attention to independence, but its abandonment figures remain forecasts.</p>
@@ -245,7 +247,7 @@
 <li>Which learning exercises improve technical judgment and customer collaboration?</li>
 </ul>
 <h2 id="reading-map"><a class="header" href="#reading-map">Reading map</a></h2>
-<p>Browse <a href="Catalogue.html">Catalogue</a>, compare <a href="Operating%20models.html">Operating models</a>, or use <a href="Playbooks.html">Playbooks</a>. <a href="Staff%20Engineer.html">Staff Engineer</a> develops the parallel Staff-level synthesis. <a href="People.html">People</a> maps documented contributors and <a href="Resources.html">Resources</a> records tools and learning leads without treating mentions as endorsements.</p>
+<p>Browse <a href="Catalogue.html">Catalogue</a>, compare <a href="Operating%20models.html">Operating models</a>, use <a href="Playbooks.html">Playbooks</a>, or compare agent memory products in <a href="Memory%20Systems.html">Memory Systems</a>. <a href="Staff%20Engineer.html">Staff Engineer</a> develops the parallel Staff-level synthesis. <a href="People.html">People</a> maps documented contributors and <a href="Resources.html">Resources</a> records tools and learning leads without treating mentions as endorsements.</p>
 <p>The reading themes are <a href="Themes/Role%20and%20product%20feedback.html">Role and product feedback</a>, <a href="Themes/Field%20discovery%20and%20execution.html">Field discovery and execution</a>, <a href="Themes/Ownership%20and%20sustainable%20delivery.html">Ownership and sustainable delivery</a>, <a href="Themes/Technical%20and%20professional%20development.html">Technical and professional development</a>, and <a href="Themes/Staff%20engineering%20and%20influence.html">Staff engineering and influence</a>.</p>
 <h2 id="sources"><a class="header" href="#sources">Sources</a></h2>
 <p>The view below is generated from article frontmatter. Theme notes retain curated relevance descriptions.</p>
@@ -269,7 +271,7 @@
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (44)</summary>
+<summary>Referenced by (46)</summary>
 <ul>
 <li><a href="Agentic%20Development.html">Agentic development</a></li>
 <li><a href="Approaches.html">Approaches</a></li>
@@ -300,6 +302,7 @@
 <li><a href="Articles/2026-11-22%20-%20Mike%20Lopez%20-%20Prioritising%20technical%20debt%20in%20a%20business-critical%20PHP%20app.html">Mike Lopez - Prioritising technical debt in a business-critical PHP app</a></li>
 <li><a href="Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.html">Atlassian - Forward deployed engineering playbook</a></li>
 <li><a href="Catalogue.html">Catalogue</a></li>
+<li><a href="Memory%20Systems.html">Memory systems</a></li>
 <li><a href="Operating%20models.html">Operating models</a></li>
 <li><a href="People.html">People</a></li>
 <li><a href="Playbooks.html">Playbooks</a></li>
@@ -310,6 +313,7 @@
 <li><a href="Playbooks/Stage%20agent%20autonomy.html">Stage agent autonomy</a></li>
 <li><a href="Resources.html">Resources</a></li>
 <li><a href="Staff%20Engineer.html">Staff Engineer</a></li>
+<li><a href="Themes/Agent%20memory%20products.html">Agent memory products</a></li>
 <li><a href="Themes/Field%20discovery%20and%20execution.html">Field discovery and execution</a></li>
 <li><a href="Themes/Ownership%20and%20sustainable%20delivery.html">Ownership and sustainable delivery</a></li>
 <li><a href="Themes/Role%20and%20product%20feedback.html">Role and product feedback</a></li>
