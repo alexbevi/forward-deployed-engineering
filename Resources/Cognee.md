@@ -57,8 +57,11 @@ The licence applies to the open-source repository. The README says the productio
 | ttl |  |
 | governance | Business plan lists granular permissions, SSO, EU data residency and a DPA. Enterprise term options list advanced permissions at 12 months and above. |
 | backing_store | Postgres with PGVector (graph store is a demo feature; production version is a licensed product); other graph and vector backends exist, not enumerated in the sections read |
+| model_providers |  |
 | mongodb_backend |  |
 | pricing | Standard: $0 with $10 starting credit, then $0.10 per 1M tokens. Premium: $99 a month. Business: $499 a month with $250 monthly usage. Enterprise: BYOC, custom. Pricing page read 2026-12-21. |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | gap |
 | mongodb_implication_why | Ontology-driven shaping and an improve step that learns from session feedback are documented here; MongoDB's page has a taxonomic type but no feedback loop. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |

@@ -56,10 +56,13 @@ The README's own comparison table sets Graphiti against GraphRAG, and its claims
 | ttl |  |
 | governance | README warns the reference MCP and REST servers do not authenticate callers, so any caller can read, change or delete data in any group_id. |
 | backing_store | Neo4j 5.26; FalkorDB 1.1.2; Amazon Neptune plus OpenSearch; Relate (embedded) |
+| model_providers |  |
 | mongodb_backend |  |
 | pricing | Free open-source framework. Hosted equivalent is [Zep](Zep.md). |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | gap |
-| mongodb_implication_why | Bi-temporal fact validity and automatic invalidation are documented here; the MongoDB memory page only says semantic extraction consolidates duplicate or updated information. |
+| mongodb_implication_why | Bi-temporal fact validity and as-of queries are documented here. MongoDB marks superseded versions but its docs describe no as-of query. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |
 | sources |  |
 | local_observations |  |

@@ -59,8 +59,11 @@ Pricing was not read. The docs page gave no body text on first fetch, so memory-
 | ttl |  |
 | governance |  |
 | backing_store | managed storage (Cloud); BYODB: CockroachDB, MongoDB, MySQL, Oracle, Postgres, SQLite, TiDB (docs file list) |
+| model_providers |  |
 | mongodb_backend | yes (docs/memori-byodb/databases/mongodb.mdx and examples/mongodb at the pinned commit) |
 | pricing |  |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | threat |
 | mongodb_implication_why | Documented MongoDB bring-your-own-database support puts Memori on top of a customer's MongoDB, so memory behaviour lives in Memori rather than in MongoDB's service. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |

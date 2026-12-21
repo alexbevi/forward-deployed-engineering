@@ -57,8 +57,11 @@ No release tag exists; the version comes from the manifest. No benchmark appears
 | ttl |  |
 | governance |  |
 | backing_store | LangGraph BaseStore (InMemoryStore for tests; the README points to a Postgres store for production) |
+| model_providers |  |
 | mongodb_backend |  |
 | pricing | Free open-source library |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | differentiator |
 | mongodb_implication_why | LangMem leaves tenancy, isolation and operation to the integrator, which a managed memory service with project isolation can offer instead. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |

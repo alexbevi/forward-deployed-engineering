@@ -8,6 +8,8 @@ A dashboard for agent memory products and the evidence behind them, kept for com
 
 ## Recent changes
 
+2026-12-21: MongoDB row filled from the published Agent Engine docs (store, models, TTL, reconciliation, MCP, deletion). Vendor implications rechecked against it: Mem0, Graphiti, Semvec and Supermemory rationales updated, no class changed.
+
 2026-12-21: first seed. Ten products and the MongoDB reference row, reviewed from documentation, pinned repositories and pricing pages. Nothing was run locally.
 
 ## What is moving
@@ -33,24 +35,21 @@ Three vendor-claim articles: [undated - Memori Labs - LoCoMo benchmark](Articles
 
 ## Open questions
 
-- Which MongoDB memory cells are empty because the product lacks the capability, and which because the public page is silent? TTL, backing store and models are the main ones.
+- Pricing and benchmarks are still null on the MongoDB row, and the docs do not define the sample `ttl_days` setting. Which of these are absent from the product, and which only undocumented?
 - Do the LoCoMo and LongMemEval claims hold on one reader model, judge and token budget? A proposed local trial would run two or three products and the MongoDB service on the same conversation set with the same acceptance judge. That trial has not been run.
 - What do the vendors' deletion and audit claims amount to when tested? Semvec's signed deletion certificates are one example.
 - Does Hindsight's claim of independent reproduction by Virginia Tech and The Washington Post stand up when the reproduction is read?
 - Mem0, Memori and Semvec work with MongoDB. Is that a route to MongoDB consumption, or a sign that the memory layer will be owned elsewhere?
 
-## MongoDB positioning gaps and differences
+## MongoDB positioning observations
 
-All of this section is our interpretation of the matrix, not source claims. The MongoDB row comes from a Public Preview documentation page only.
+All three are our interpretation of the matrix. The MongoDB row comes from published Agent Engine docs that describe a Public Preview.
 
-1. Public documentation reports no evaluation. Six of the ten other products make LoCoMo, LongMemEval or BEAM claims, and Zep's authors published DMR and LongMemEval results. A buyer comparing them will ask MongoDB for numbers. Whether the service has internal numbers is unknown to us.
-2. The page is silent on forgetting and retention. It does not say how a memory is deleted, whether memories expire, or what the backing store is. [Semvec](Resources/Semvec.md) sells erasure certificates, [Supermemory](Resources/Supermemory.md) documents auto-expiry of dated facts, and [Hindsight](Resources/Hindsight.md) and [Zep](Resources/Zep.md) list audit logs on their enterprise tiers.
-3. The preview is not for production use, per its own page. Zep, Supermemory and Hindsight show SOC 2 claims on their pages.
-4. Differentiator candidate: identity is set by the runtime for platform-deployed agents, while Mem0, Memori and LangMem take identifiers from application code. This is a documented design choice. Its strength as a control depends on enforcement we have not verified.
-5. Differentiator candidate: a project-wide shared type (taxonomic) is first-class. Zep has shared graphs and Cognee has datasets, but neither page describes a dedicated shared-vocabulary type.
-6. Gap candidates against specific products: temporal fact validity ([Graphiti](Resources/Graphiti.md)), observation and mental-model consolidation ([Hindsight](Resources/Hindsight.md)), agent-editable and reviewable memory ([Letta](Resources/Letta.md)), and feedback-driven improvement ([Cognee](Resources/Cognee.md)).
+1. Gap: no published evaluation. The docs report no benchmark, while [Mem0](Resources/Mem0.md), [Cognee](Resources/Cognee.md), [Supermemory](Resources/Supermemory.md), [Memori](Resources/Memori.md), [Semvec](Resources/Semvec.md) and [Hindsight](Resources/Hindsight.md) make LoCoMo, LongMemEval or BEAM claims and [Zep](Resources/Zep.md)'s authors published DMR and LongMemEval results. All of those are vendor- or author-reported, so the gap is in reporting, not necessarily in quality. Support: [MongoDB Agent Engine memory](Resources/MongoDB%20Agent%20Engine%20memory.md).
+2. Differentiator: reconciliation and storage built in. Every extraction handler applies ADD, UPDATE (new version, old one marked superseded) or REINFORCE, and memories live in an Atlas cluster with Search and Vector Search indexes. [Mem0](Resources/Mem0.md)'s April 2026 algorithm only adds, [LangMem](Resources/LangMem.md) leaves storage to the integrator, and Mem0, [Memori](Resources/Memori.md) and [Semvec](Resources/Semvec.md) reach MongoDB through adapters. This holds only while the supersession history is queryable, and [Graphiti](Resources/Graphiti.md) documents as-of queries that MongoDB's docs do not.
+3. Gap and threat: retention and adoption friction. The docs define no long-term TTL and show deletion only as a `DeleteResult` type and `delete_procedural`. [Semvec](Resources/Semvec.md) sells signed erasure certificates and [Supermemory](Resources/Supermemory.md) documents auto-expiry of dated facts. Setup needs an Atlas cluster, a Voyage key, an LLM key and a service account, against a one-command local binary for Supermemory and account sign-up and an API key for Memori and Mem0.
 
-Next evidence step: obtain the MongoDB team's own answers on TTL, store and evaluation, then decide what may be published. This repository is public.
+Next evidence step: the owner can check these against Agent Engine's own backlog and evaluation data before anything is published from internal sources.
 
 ## Record metadata
 

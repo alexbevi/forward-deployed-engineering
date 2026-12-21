@@ -59,8 +59,11 @@ Forgetting and expiry are not described in the sections read. The homepage compa
 | ttl |  |
 | governance | Enterprise: single-tenant isolation, SSO, audit logs, SIEM, SLAs up to 99.95%. Homepage shows SOC 2 Type 2 badges. |
 | backing_store | PostgreSQL; Memlake (Rust engine on object storage, Enterprise, homepage) |
+| model_providers |  |
 | mongodb_backend |  |
 | pricing | Memory-bank pricing not stated on the homepage. Knowledge bank: $0.002 per search, $0.25 per million tokens ingested. Homepage read 2026-12-21. |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | threat |
 | mongodb_implication_why | Open source on Postgres with a consolidation layer (observations, mental models) and the strongest published numbers, so buyers will ask MongoDB for the same. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |

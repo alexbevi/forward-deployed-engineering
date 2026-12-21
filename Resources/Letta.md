@@ -58,8 +58,11 @@ No benchmark is reported in the material read. Memory blocks, archival memory an
 | ttl |  |
 | governance | Permission modes and hooks for agent actions. Enterprise plan lists RBAC and SAML/OIDC SSO. |
 | backing_store | git repository (MemFS); Letta Cloud agent state |
+| model_providers |  |
 | mongodb_backend |  |
 | pricing | Free: $0, 3 stateful agents, 5 MiB per memory repository. Pro: $20 a month, 20 agents, 50 MiB. Teams Pro: $20 per seat. Enterprise: custom. Pricing page read 2026-12-21; self-hosting terms are not on it. |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | gap |
 | mongodb_implication_why | Agent-editable, versioned memory with human review of diffs is a different trust model from background LLM extraction, and the MongoDB page does not describe agent-side editing of stored memory. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |

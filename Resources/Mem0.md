@@ -59,10 +59,13 @@ The benchmark figures are the vendor's own. The README links an open evaluation 
 | ttl |  |
 | governance | Self-hosted auth is on by default. SSO, audit logs and SLA are listed on the Custom plan. SOC 2 is not stated on the pricing page. |
 | backing_store | SQL database (facts and metadata); vector database (embeddings); entity store |
+| model_providers |  |
 | mongodb_backend | yes (MongoDB listed as a vector store: docs/components/vectordbs/dbs/mongodb.mdx and mem0-ts/src/oss/src/vector_stores/mongodb.ts at the pinned commit) |
 | pricing | Free: unlimited end users, 10,000 adds and 1,000 retrievals a month for the first 30 days, 50,000 adds and 10,000 retrievals with your own LLM key. Custom: no figure. Pricing page read 2026-12-21; its meta description mentions a Pro plan the body does not list. |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | threat |
-| mongodb_implication_why | Category-default API with a documented MongoDB vector-store adapter, so MongoDB can be the storage under Mem0 rather than the memory product. |
+| mongodb_implication_why | Category-default API with a documented MongoDB vector-store adapter, so MongoDB can be the storage under Mem0. Its April 2026 algorithm only adds memories, while MongoDB documents ADD, UPDATE and REINFORCE reconciliation. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |
 | sources |  |
 | local_observations |  |

@@ -58,10 +58,13 @@ The README states rankings without scores. We did not open the research page. Ve
 | ttl | Facts with a date can expire automatically; no configurable TTL is described. |
 | governance | Scale plan lists per-tag access, SOC 2, HIPAA BAA and a self-hosted option. Pricing page says all plans have SOC 2, HIPAA and GDPR coverage. |
 | backing_store | embedded Supermemory graph engine (local binary); local embeddings by default |
+| model_providers |  |
 | mongodb_backend |  |
 | pricing | Free $0 with $5 credits. Pro $19, Max $100, Scale $399 a month, Enterprise custom. Usage rates: memory $5 per million tokens for text. 'Supermemory local' is free for up to 10,000 documents and is not open source. Pricing page read 2026-12-21. |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | threat |
-| mongodb_implication_why | Leads with benchmark rankings, ships MCP and coding-agent plugins, and offers a local binary, which sets the developer-adoption bar for MongoDB's preview. |
+| mongodb_implication_why | Leads with benchmark rankings and offers a one-command local binary, while MongoDB memory needs an Atlas cluster, a Voyage key, an LLM key and a service account. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |
 | sources |  |
 | local_observations |  |

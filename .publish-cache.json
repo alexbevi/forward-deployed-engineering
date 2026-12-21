@@ -1,6 +1,6 @@
 {
   "fingerprint": "a9f27d121191f58d717ef1b0e4213717cb884380680bcad1962e1e7ed3534857",
-  "source_commit": "89463e657f749d0dbfc6f8d790ad1d0d9ca526d7",
+  "source_commit": "0b17495d68a4b4584d3388e584740344724dd936",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -3033,7 +3033,7 @@
         "New entries": "new-entries",
         "Hard to verify": "hard-to-verify",
         "Open questions": "open-questions",
-        "MongoDB positioning gaps and differences": "mongodb-positioning-gaps-and-differences"
+        "MongoDB positioning observations": "mongodb-positioning-observations"
       }
     },
     "Operating models.md": {
@@ -4010,8 +4010,11 @@
           "Postgres with PGVector (graph store is a demo feature; production version is a licensed product)",
           "other graph and vector backends exist, not enumerated in the sections read"
         ],
+        "model_providers": null,
         "mongodb_backend": null,
         "pricing": "Standard: $0 with $10 starting credit, then $0.10 per 1M tokens. Premium: $99 a month. Business: $499 a month with $250 monthly usage. Enterprise: BYOC, custom. Pricing page read 2026-12-21.",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "gap",
         "mongodb_implication_why": "Ontology-driven shaping and an improve step that learns from session feedback are documented here; MongoDB's page has a taxonomic type but no feedback loop.",
         "themes": [
@@ -4268,10 +4271,13 @@
           "Amazon Neptune plus OpenSearch",
           "Relate (embedded)"
         ],
+        "model_providers": null,
         "mongodb_backend": null,
         "pricing": "Free open-source framework. Hosted equivalent is [[Resources/Zep]].",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "gap",
-        "mongodb_implication_why": "Bi-temporal fact validity and automatic invalidation are documented here; the MongoDB memory page only says semantic extraction consolidates duplicate or updated information.",
+        "mongodb_implication_why": "Bi-temporal fact validity and as-of queries are documented here. MongoDB marks superseded versions but its docs describe no as-of query.",
         "themes": [
           "[[Themes/Agent memory products]]"
         ],
@@ -4358,8 +4364,11 @@
           "PostgreSQL",
           "Memlake (Rust engine on object storage, Enterprise, homepage)"
         ],
+        "model_providers": null,
         "mongodb_backend": null,
         "pricing": "Memory-bank pricing not stated on the homepage. Knowledge bank: $0.002 per search, $0.25 per million tokens ingested. Homepage read 2026-12-21.",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "threat",
         "mongodb_implication_why": "Open source on Postgres with a consolidation layer (observations, mental models) and the strongest published numbers, so buyers will ask MongoDB for the same.",
         "themes": [
@@ -4429,8 +4438,11 @@
         "backing_store": [
           "LangGraph BaseStore (InMemoryStore for tests; the README points to a Postgres store for production)"
         ],
+        "model_providers": null,
         "mongodb_backend": null,
         "pricing": "Free open-source library",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "differentiator",
         "mongodb_implication_why": "LangMem leaves tenancy, isolation and operation to the integrator, which a managed memory service with project isolation can offer instead.",
         "themes": [
@@ -4506,8 +4518,11 @@
           "git repository (MemFS)",
           "Letta Cloud agent state"
         ],
+        "model_providers": null,
         "mongodb_backend": null,
         "pricing": "Free: $0, 3 stateful agents, 5 MiB per memory repository. Pro: $20 a month, 20 agents, 50 MiB. Teams Pro: $20 per seat. Enterprise: custom. Pricing page read 2026-12-21; self-hosting terms are not on it.",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "gap",
         "mongodb_implication_why": "Agent-editable, versioned memory with human review of diffs is a different trust model from background LLM extraction, and the MongoDB page does not describe agent-side editing of stored memory.",
         "themes": [
@@ -4594,10 +4609,13 @@
           "vector database (embeddings)",
           "entity store"
         ],
+        "model_providers": null,
         "mongodb_backend": "yes (MongoDB listed as a vector store: docs/components/vectordbs/dbs/mongodb.mdx and mem0-ts/src/oss/src/vector_stores/mongodb.ts at the pinned commit)",
         "pricing": "Free: unlimited end users, 10,000 adds and 1,000 retrievals a month for the first 30 days, 50,000 adds and 10,000 retrievals with your own LLM key. Custom: no figure. Pricing page read 2026-12-21; its meta description mentions a Pro plan the body does not list.",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "threat",
-        "mongodb_implication_why": "Category-default API with a documented MongoDB vector-store adapter, so MongoDB can be the storage under Mem0 rather than the memory product.",
+        "mongodb_implication_why": "Category-default API with a documented MongoDB vector-store adapter, so MongoDB can be the storage under Mem0. Its April 2026 algorithm only adds memories, while MongoDB documents ADD, UPDATE and REINFORCE reconciliation.",
         "themes": [
           "[[Themes/Agent memory products]]"
         ],
@@ -4677,8 +4695,11 @@
           "managed storage (Cloud)",
           "BYODB: CockroachDB, MongoDB, MySQL, Oracle, Postgres, SQLite, TiDB (docs file list)"
         ],
+        "model_providers": null,
         "mongodb_backend": "yes (docs/memori-byodb/databases/mongodb.mdx and examples/mongodb at the pinned commit)",
         "pricing": null,
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "threat",
         "mongodb_implication_why": "Documented MongoDB bring-your-own-database support puts Memori on top of a customer's MongoDB, so memory behaviour lives in Memori rather than in MongoDB's service.",
         "themes": [
@@ -4707,48 +4728,56 @@
           "agentic-memory/product"
         ],
         "resource_kind": "memory-product",
-        "purpose": "Reference row for comparison: MongoDB Atlas Agent Engine memory as described in public documentation.",
+        "purpose": "Reference row for comparison: MongoDB Atlas Agent Engine memory as described in the published Agent Engine documentation.",
         "url": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "availability": "Public Preview documentation",
         "last_verified": "2026-12-21",
-        "reviewed_revision": null,
+        "reviewed_revision": "050e16bf13c19f42689e75e92d4da213cfc04429",
         "reviewed_version": null,
         "license": null,
-        "review_scope": "Read the public memory-types docs page on 2026-12-21. Public documentation only, because this repository is published. Page status: Public Preview, evaluation and prototyping only, breaking changes expected. Linked pages for the MCP client, standalone SDK and setup were not read.",
+        "review_scope": "Read the Agent Engine docs source at content/agentengine/source (revision of the docs checkout pinned above, last changed 2026-12-18): add-features memory, memory-types, memory-extraction, memory-mcp and memory-only pages, the CLI memory pages and the Python memory SDK API and release notes. Live pages for memory-types, memory-extraction and memory are confirmed published. Public documentation only, because this repository is published; platform source, specs and ADRs were not used. Page status: Public Preview, evaluation and prototyping only. Ran nothing.",
         "vendor": "MongoDB",
         "offering": [
           "managed-service",
           "library"
         ],
-        "mem_working": "short-term memory: raw conversation history, turn by turn",
-        "mem_episodic": "episodic: summarized past conversations with decisions and outcomes (user scope)",
+        "mem_working": "short-term memory (STM): raw conversation history, turn by turn",
+        "mem_episodic": "episodic: events and their participants with a summarized account (user scope)",
         "mem_semantic": "semantic: labeled facts (user scope)",
         "mem_procedural": "procedural: reusable step-by-step workflows (user scope)",
         "mem_shared": "taxonomic: domain terms and definitions, project-wide, org visibility",
-        "memory_types_note": "Short-term plus long-term, with four long-term types: semantic, episodic, procedural, taxonomic.",
-        "write_extraction": "Turn recording, then snapshot generation at a message count or idle threshold, then asynchronous LLM extraction into the enabled long-term types. Direct writes through the SDK or the memory MCP.",
-        "write_consolidation": "Page states only that semantic background extraction consolidates duplicate or updated information over time.",
-        "write_forgetting": null,
-        "retrieval": null,
-        "retrieval_note": "build_context ranks, de-duplicates and trims to a token budget. Semantic and episodic are included by default. Per-type search exists, described as search by meaning. The mechanism is not stated.",
+        "memory_types_note": "Short-term plus four long-term types. The config sample comment lists valid extraction types as semantic, episodic, taxonomic, entity, preferences and procedural, while the type pages describe four. Custom memory types with their own collection are also configurable (memory.txt).",
+        "write_extraction": "Turns are recorded to the configured MongoDB cluster. A platform process bundles them into snapshots at a message count (sample default 20) or idle period (sample default 3 minutes). Each enabled handler prompts an LLM over the snapshot, asynchronously. Direct writes through the SDK.",
+        "write_consolidation": "Every handler reconciles against existing records: ADD creates a document, UPDATE writes a new version and marks the previous one superseded, REINFORCE strengthens an existing record without a duplicate.",
+        "write_forgetting": "No automatic expiry of long-term memory is documented. The SDK docs show a DeleteResult model and delete_procedural (release notes v0.7.0). Delete methods for other types were not found in the pages read.",
+        "retrieval": [
+          "vector"
+        ],
+        "retrieval_note": "Memories get an embedding at extraction time for semantic search. The pages say memory requires Atlas Search and Vector Search indexes. How the keyword index is used in retrieval is not stated. build_context ranks, de-duplicates and trims to a token budget.",
         "deployment": [
           "managed",
           "library"
         ],
         "mcp": "yes",
         "integrations": [
-          "memory MCP (direct long-term writes)",
-          "Python and JavaScript SDKs",
-          "platform-deployed agents get a pre-wired app.memory client"
+          "MCP over Streamable HTTP at /api/v1/projects/<project_id>/mcp with tools record_turn, build_context and search_memories",
+          "Python and TypeScript SDKs",
+          "Claude Code and Codex connection examples",
+          "platform-deployed agents get app.memory"
         ],
         "benchmarks_reported": [],
         "benchmark_basis": null,
-        "scoping": "project isolation; private or org visibility; identity set by the runtime for platform-deployed agents, bound by user_id and session_id for standalone apps",
-        "ttl": null,
-        "governance": "All records isolated to the project. Reads and searches restricted to the caller's project and user scope.",
-        "backing_store": null,
-        "mongodb_backend": null,
+        "scoping": "Project isolation. Private (owner only, default for semantic, episodic, procedural) and org (any user in the project, default for taxonomic) visibility. Reads restricted to the caller's project and user scope. Default database name mdb_memory_<project-id>.",
+        "ttl": "No long-term memory TTL is documented. The config sample lists background_extraction.snapshot.ttl_days: 30 and delete_promoted: false without defining them in the prose, so what expires after 30 days is unverified.",
+        "governance": "MCP access uses a project service account with the PROJECT_OWNER role and an OAuth client-credentials bearer token that expires after one hour. Provider keys are uploaded as project secrets. No audit log, compliance certification or SSO is mentioned on the pages read.",
+        "backing_store": [
+          "MongoDB Atlas cluster you provision (Flex is the minimum, M10 or higher recommended) with Atlas Search and Vector Search indexes"
+        ],
+        "model_providers": "Embeddings: Voyage AI voyage-4-large at 1024 dimensions (sample defaults). Extraction LLM: openai, anthropic, gemini or cerebras, with optional model override and gateway base_url.",
+        "mongodb_backend": "yes (the product's own store)",
         "pricing": null,
+        "backlog_refs": null,
+        "backlog_checked": "2026-12-21",
         "mongodb_implication": null,
         "mongodb_implication_why": "Reference row. Leave unclassified.",
         "themes": [
@@ -4878,10 +4907,13 @@
           "Redis, Mongo or SQL persistence (PyPI)",
           "MongoDB Atlas via a separate backend package"
         ],
+        "model_providers": null,
         "mongodb_backend": "yes (PyPI lists Mongo persistence; the separate alexbevi/semvec-atlas package, status alpha, targets Atlas)",
         "pricing": "Three tiers from free evaluation to enterprise SLA with no prices listed. PyPI: Community needs no key and is limited to 5 QPS sustained; Pro 200 QPS; Enterprise unthrottled.",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "gap",
-        "mongodb_implication_why": "Erasure certificates and an audit store are explicit in its pitch, while the MongoDB page we read is silent on deletion and retention.",
+        "mongodb_implication_why": "Erasure certificates and an audit store are explicit in its pitch. MongoDB docs show a delete result type and delete_procedural but no documented long-term retention or erasure workflow.",
         "themes": [
           "[[Themes/Agent memory products]]"
         ],
@@ -4958,10 +4990,13 @@
           "embedded Supermemory graph engine (local binary)",
           "local embeddings by default"
         ],
+        "model_providers": null,
         "mongodb_backend": null,
         "pricing": "Free $0 with $5 credits. Pro $19, Max $100, Scale $399 a month, Enterprise custom. Usage rates: memory $5 per million tokens for text. 'Supermemory local' is free for up to 10,000 documents and is not open source. Pricing page read 2026-12-21.",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "threat",
-        "mongodb_implication_why": "Leads with benchmark rankings, ships MCP and coding-agent plugins, and offers a local binary, which sets the developer-adoption bar for MongoDB's preview.",
+        "mongodb_implication_why": "Leads with benchmark rankings and offers a one-command local binary, while MongoDB memory needs an Atlas cluster, a Voyage key, an LLM key and a service account.",
         "themes": [
           "[[Themes/Agent memory products]]"
         ],
@@ -5037,8 +5072,11 @@
         "backing_store": [
           "Konig (Zep's own graph database service)"
         ],
+        "model_providers": null,
         "mongodb_backend": null,
         "pricing": "Free: 10,000 credits a month. Flex: $125 a month, 50,000 credits. Flex Plus: $375 a month, 200,000 credits. Enterprise: custom. Episodes cost 1 credit per 350 bytes. Retrieval and storage cost 0 credits. Pricing page read 2026-12-21.",
+        "backlog_refs": null,
+        "backlog_checked": null,
         "mongodb_implication": "threat",
         "mongodb_implication_why": "Governed per-project and per-user context graphs with SOC 2, BYOC and MCP are the enterprise pitch MongoDB's memory service will be compared against.",
         "themes": [
@@ -5486,6 +5524,7 @@
             "note.ttl",
             "note.governance",
             "note.backing_store",
+            "note.model_providers",
             "note.mongodb_backend",
             "note.pricing"
           ]
@@ -5507,7 +5546,9 @@
           "order": [
             "file.name",
             "note.mongodb_implication",
-            "note.mongodb_implication_why"
+            "note.mongodb_implication_why",
+            "note.backlog_refs",
+            "note.backlog_checked"
           ],
           "groupBy": {
             "property": "note.mongodb_implication",
@@ -7738,7 +7779,7 @@
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "f822a219aead450afc7f72098a06019fe05f21fd79ccc399bf25cb9240092e6d",
+        "base:Bases/Memory vendors.base": "66b3c13f170a69c7a4d55a5913f8990998c04cd480b40fad7b011e6b14bcbb8d",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -7788,8 +7829,8 @@
           ""
         ]
       },
-      "source_blob": "2c9c7dee34cd03a2cc62467888e2ba5763ae8205",
-      "sha256": "a242e7651c54f019a793f29f60ce8d40b19f4d0dcfb2b68c6580b26e84532814"
+      "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
+      "sha256": "e5c432d31750df42570b50a318e059be4f48fb8a2fe445a26e8b260233e1c3be"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -8857,8 +8898,8 @@
           ""
         ]
       },
-      "source_blob": "2aa829b168ae5e46aca8cad13997ef6ff5b3ac9f",
-      "sha256": "4c8d6a949da438a7dd1ba212aa08375894d1c247ab6863720eb1ff825740ef7c"
+      "source_blob": "64fc0862c482ffb69af8182466fabbdd9e41072f",
+      "sha256": "2cf9db00f46d810c2944377c0156a166f2040a6facd44c114df651129022d9f9"
     },
     "Operating models.md": {
       "dependencies": {
@@ -9773,8 +9814,8 @@
           ""
         ]
       },
-      "source_blob": "9452c7dc494e1881931bd548df12d2139608307b",
-      "sha256": "257a268310f42fdf853dbcd7f60ef2226d63535fe503ec191ac726d1bc43c265"
+      "source_blob": "f0202e8642332ed2ac6488eec268c145b2b4fdda",
+      "sha256": "1dd14575bdadc50b0e7ea1825d6147251d396776be617eeb0ba874192d8df7e7"
     },
     "Resources/DGF-Bench repository.md": {
       "dependencies": {
@@ -9893,8 +9934,8 @@
           ""
         ]
       },
-      "source_blob": "3b828288f90e4826554f4bdc10a45253d76d31db",
-      "sha256": "f8768e5759ea9cf5acd22cd1d6183667802a6f15f7531bec7b188e97a53cb8b7"
+      "source_blob": "ada3a9308a4cc29cfdcf67a384c18ecb3ab2c131",
+      "sha256": "2bb5fd2aae55443e5bb40219168ab77264a905fd9f9c281b92639f8023136ebd"
     },
     "Resources/Hindsight.md": {
       "dependencies": {
@@ -9907,8 +9948,8 @@
           ""
         ]
       },
-      "source_blob": "3cfa97d1cf4a498c8067717b9fc499fdf3b5947e",
-      "sha256": "b43786106eab9307fe872d586ef570a4317e1c2e8c4128aa0e88bd453d4a41ee"
+      "source_blob": "7d1ac2f9568b84a2dac5f0acd286a8667d3da72a",
+      "sha256": "86a89a14a7f6c2d0bd6f86fb8321e849299bd5ccd94166c21d8e863f2e91109d"
     },
     "Resources/LangMem.md": {
       "dependencies": {
@@ -9917,8 +9958,8 @@
           ""
         ]
       },
-      "source_blob": "86b53543e767a80e9ada7b4cf8beabc30c321a58",
-      "sha256": "8eb1fd71b9a7baf93dcc652ffef82b3ca21c2a8cdb56eba4c4babe5aa9ede3d4"
+      "source_blob": "dba7464a39198fbcacb977f82398be73fd9a9ed7",
+      "sha256": "54096797709a20021e21cd114f1d08e7ffb47999dfa7bca30012053af36d0641"
     },
     "Resources/Letta.md": {
       "dependencies": {
@@ -9927,8 +9968,8 @@
           ""
         ]
       },
-      "source_blob": "41461c59688d931859310a5ff648d4f7bdb21e3e",
-      "sha256": "00b802756a07a26ba75145935050d57a54842f001536519d140f1e45e9ed47d2"
+      "source_blob": "5e392b8a8a3be69f41cd24083d98402d1b817f87",
+      "sha256": "5aebbaf475034de8cd457f1cf483eff26a7a38fa10970346c284fd49b6a8a3b6"
     },
     "Resources/Mem0.md": {
       "dependencies": {
@@ -9937,8 +9978,8 @@
           ""
         ]
       },
-      "source_blob": "3733a5e232814d7b7a0cd4e5af274a2238693be2",
-      "sha256": "300b7f813d67b438770af8640191623877ee56519ce408ef333dc1a6bcc4b2c4"
+      "source_blob": "a85e9cf55046bb03fe233a67f5fbe00717370eb7",
+      "sha256": "c56cb89eac40ba32b821d623d30853856b04acac4984eb8f4bc8adc01d4a76d3"
     },
     "Resources/Memori.md": {
       "dependencies": {
@@ -9951,8 +9992,8 @@
           ""
         ]
       },
-      "source_blob": "78a0fc09c6d8c67387c43ad3a192c1d610f5c9aa",
-      "sha256": "900829225afab0b730b8cf35256b6e4543faa836db0a72868d54405c630d975e"
+      "source_blob": "e28e600bc3f6f4106e4c5d6e7573695be7d84563",
+      "sha256": "c550a5301e1547185f25d7635942e7dd89bf5dced51f3ab2c0a8297a6400f46f"
     },
     "Resources/MongoDB Agent Engine memory.md": {
       "dependencies": {
@@ -9965,8 +10006,8 @@
           ""
         ]
       },
-      "source_blob": "19b2e2740adf2713f697c4ebfd2f768cd38e9711",
-      "sha256": "fa3d57e124476061c4ef59002a51e00a08e94f19027b09836876e70ca640a6d4"
+      "source_blob": "ed1df0a6126f12370d601554f8d929fc79d9f478",
+      "sha256": "21085d26aa3ae7ca9bd90e182d3aa5afef0b980c5ece3534783bffeedcd4113f"
     },
     "Resources/Obsidian Bases syntax.md": {
       "dependencies": {
@@ -10011,8 +10052,8 @@
           ""
         ]
       },
-      "source_blob": "63654514dd6a445188f6a9a1ae9d4250a2ef1f78",
-      "sha256": "a15551164a75596c5602d5a8a99401b1c3a7467957dbaa9526cf533c0eebf84c"
+      "source_blob": "baace14fa68cc4a359af28a9186a50fb975bd29b",
+      "sha256": "1880f73351fdac4c0ae4d2d59b5856147479a3989324770c6b20104ebd753eff"
     },
     "Resources/Supermemory.md": {
       "dependencies": {
@@ -10021,8 +10062,8 @@
           ""
         ]
       },
-      "source_blob": "8d9bb6d420f25e7e2c7f2935a0ac9709a23c9cfd",
-      "sha256": "caf2e7ee0bd85c7c0f603381ee7326b27bd9ed86f918f2e42c5cbcce340081a7"
+      "source_blob": "dd10276e91a29030074f743459c38c88ec5efe63",
+      "sha256": "8c9507b1871d38a297ffb306713cdfdd9e5796f25894c1b3a893356d6211adc7"
     },
     "Resources/Zep.md": {
       "dependencies": {
@@ -10035,8 +10076,8 @@
           ""
         ]
       },
-      "source_blob": "18f3e2eb71b455454319fc8978130b8fc8453465",
-      "sha256": "bf005d81b0cb53514e553957c2b157e6e07ce8480453d7d7b27f023583274a16"
+      "source_blob": "8352ce6d9b05b6519e5a1d25791539d37c7649e1",
+      "sha256": "78d27da46f97ce7ff2b0ca45a16364eafcb18e49cc448a442b1fb6c2b6f3fa56"
     },
     "Resources/altk-evolve.md": {
       "dependencies": {

@@ -60,10 +60,13 @@ The three sources give different LOCOMO metrics and baselines (a judge score in 
 | ttl |  |
 | governance | GDPR erasure with signed deletion certificates, append-only audit store, no telemetry, licence keys verified locally (vendor claims). |
 | backing_store | Redis, Mongo or SQL persistence (PyPI); MongoDB Atlas via a separate backend package |
+| model_providers |  |
 | mongodb_backend | yes (PyPI lists Mongo persistence; the separate alexbevi/semvec-atlas package, status alpha, targets Atlas) |
 | pricing | Three tiers from free evaluation to enterprise SLA with no prices listed. PyPI: Community needs no key and is limited to 5 QPS sustained; Pro 200 QPS; Enterprise unthrottled. |
+| backlog_refs |  |
+| backlog_checked |  |
 | mongodb_implication | gap |
-| mongodb_implication_why | Erasure certificates and an audit store are explicit in its pitch, while the MongoDB page we read is silent on deletion and retention. |
+| mongodb_implication_why | Erasure certificates and an audit store are explicit in its pitch. MongoDB docs show a delete result type and delete_procedural but no documented long-term retention or erasure workflow. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |
 | sources |  |
 | local_observations |  |
