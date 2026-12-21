@@ -1,9 +1,12 @@
 ---
 name: memory-systems-catalogue
-description: Catalogue agent memory products, papers and benchmarks as a competitive matrix with MongoDB implications. Maintain Memory Systems.md and the agentic-memory collection.
+description: Explicit invocation only. Use when the owner directly asks to capture or catalogue an agent memory source, product or benchmark into this vault. Do not trigger on mentions of memory systems, research or browsing.
+disable-model-invocation: true
 ---
 
 # Maintain the agent memory systems collection
+
+Use this skill only when the owner explicitly asks to capture or catalogue a source. Mentioning memory systems, researching or browsing does not trigger it. Reading and reporting never write to the vault. Only a direct capture or catalogue request authorises writes.
 
 Use this workflow for products and research about memory for AI agents: libraries, managed services, graph and vector memory engines, memory benchmarks and the evidence behind their claims. The goal is a matrix a MongoDB engineer can trust, so every filled cell traces to something we read, and every gap stays visibly empty.
 

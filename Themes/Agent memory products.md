@@ -15,10 +15,11 @@ How do memory products for agents differ in what they store, how memories are wr
 
 ## Catalogue
 
-Product records live in the matrix at [[Bases/Memory vendors.base|Memory vendors]]. The seed set is [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]] and the reference row [[Resources/MongoDB Agent Engine memory]].
+Product records live in the matrix at [[Bases/Memory vendors.base|Memory vendors]]. The seed set is [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]], [[Resources/Databricks Agent Bricks Memory]] and the reference row [[Resources/MongoDB Agent Engine memory]].
 
 Source records, all vendor claims:
 
+- [[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent|Databricks AI Research Team, MemCurrent]]. Platform vendor's memory design and benchmarks, including a Mem0 comparison. Full page read, figures not inspected.
 - [[Articles/undated - Memori Labs - LoCoMo benchmark|Memori Labs, LoCoMo benchmark]]. Reported accuracy and token use against three named competitors. Partial read.
 - [[Articles/undated - Semvec - Comparisons and benchmark claims|Semvec, comparisons and benchmark claims]]. A quality gap against mem0 conceded in exchange for a cost claim. Partial read.
 - [[Articles/undated - Hindsight AI - Homepage benchmark claims|Hindsight AI, homepage benchmark claims]]. The longest benchmark list in the set, with comparators unnamed.

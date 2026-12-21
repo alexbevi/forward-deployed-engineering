@@ -11,7 +11,7 @@ Unknown is `null`. Never guess. A string cell states what the source says, in a 
 | Field | Shape |
 | --- | --- |
 | vendor | Company or project name. |
-| offering | List from `library`, `self-hosted-server`, `managed-service`, `byoc`, `on-prem`, `cli`, `plugin`, `framework`. |
+| offering | List from `library`, `self-hosted-server`, `managed-service`, `byoc`, `on-prem`, `cli`, `plugin`, `framework`, `platform-feature`. |
 | mem_working, mem_episodic, mem_semantic, mem_procedural, mem_shared | One cell per memory type: what the source calls it, or `null`. Do not map a product's own terms onto these columns unless the source does. Put the product's own taxonomy in `memory_types_note`. |
 | write_extraction, write_consolidation, write_forgetting | How memories are written, merged and removed. |
 | retrieval | List from `vector`, `keyword`, `graph`, `temporal`, `entity`, `hybrid`, or `null`. Describe fusion and reranking in `retrieval_note`. |
