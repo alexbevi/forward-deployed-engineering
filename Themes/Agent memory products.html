@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-f866e52d.js";
+            window.path_to_searchindex_js = "../searchindex-b6676309.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-044f54c8.js"></script>
+        <script src="../toc-f7f22bb7.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -191,6 +191,11 @@
 <li><a href="../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">Partenit, what is ontological memory</a>. Conceptual essay from a robot-safety vendor for typed entities, constraints and graph stores alongside vectors. No citations or measurements.</li>
 <li><a href="../Articles/2026-05-18%20-%20Rowan%20Trollope%20-%20Context%20is%20all%20you%20need.html">Redis, introducing Redis Iris</a>. Launch of a database vendor’s “context engine” with Agent Memory in preview. No memory measurements.</li>
 <li><a href="../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.html">Redis, the next chapter of Iris</a>. Agent Memory goes GA with MemoryETL, hierarchies, provenance and PII exclusion. Shares provenance with the press release and the CEO’s post. No measurements.</li>
+<li><a href="../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.html">LangChain, patterns for persistent agents</a>. File-shaped user memory in Managed Agents with a nightly consolidation job (“dreaming”). Backend unnamed, no measurements.</li>
+<li><a href="../Articles/2026-12-19%20-%20Xavier%20Francuski%20-%208%20cognee%20alternatives.html">Cognee, 8 alternatives</a>. Competitor map and monthly price estimate written by a competitor, from documentation and not tests.</li>
+<li><a href="../Articles/2026-12-18%20-%20Cognee%20-%20cognee%20v1.6.17%20release.html">Cognee v1.6.17</a>. Release notes introducing COGX 1.0 export and import. Notes only.</li>
+<li><a href="../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.html">Google, self-evolving AI in practice</a>. Memory as an evolving, revertible part of the agent harness. Cites other work, no product.</li>
+<li><a href="../Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.html">Google Cloud, Spanner code graphs</a>. Database-backed code context over MCP with vendor-reported token savings. Adjacent to memory.</li>
 </ul>
 <p>Research and open projects, read as reported experiments:</p>
 <ul>
@@ -198,6 +203,10 @@
 <li><a href="../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.html">Versioned memory for advertiser support</a>. Two-week production A/B of supersession with kept history.</li>
 <li><a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">MemROI</a>. Open benchmark of memory cost against raw history. Partial read, results not read.</li>
 <li><a href="../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">Eggshell</a>. Coding-agent work cache with a freshness check and a reported token saving.</li>
+<li><a href="../Articles/2026-12-18%20-%20Rui%20Zhang%20-%20AffectLedger%20longitudinal%20evidence%20ledger.html">AffectLedger</a>. Append-only evidence ledger plus reconstructed cross-time claims over five memory hosts. Partial read.</li>
+<li><a href="../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.html">Reranking and conflicting memory</a>. Date-swap tests: rerankers deliver evidence but fail direction-sensitive selection.</li>
+<li><a href="../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.html">MemRetain</a>. Names silent forgetting after memory merges and trains against it. Partial read.</li>
+<li><a href="../Articles/2026-12-17%20-%20TJ%20Barton%20-%20Amnesic%20Orchestration.html">Amnesic Orchestration</a>. Drops assistant prose at handoffs in favour of deterministic state seeds. Mathematics domain, partial read.</li>
 </ul>
 <p>Scan logs and the watched-sources list live in <a href="../Memory%20scans/Sources%20and%20influencers.html">Memory scans</a>.</p>
 <h2 id="connections"><a class="header" href="#connections">Connections</a></h2>
@@ -229,7 +238,7 @@
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (29)</summary>
+<summary>Referenced by (38)</summary>
 <ul>
 <li><a href="../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">Iuliia Gorshkova - What is ontological memory in AI systems</a></li>
 <li><a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">David Myriel - Grounding AI memory with ontologies</a></li>
@@ -237,11 +246,20 @@
 <li><a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">The Databricks AI Research Team - MemCurrent</a></li>
 <li><a href="../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.html">Simba Khadder - The next chapter of Redis Iris</a></li>
 <li><a href="../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">Sara Tilly - Why AI memory should keep agent history</a></li>
+<li><a href="../Articles/2026-12-17%20-%20TJ%20Barton%20-%20Amnesic%20Orchestration.html">TJ Barton - Amnesic Orchestration</a></li>
 <li><a href="../Articles/2026-12-17%20-%20Zep%20-%20Graphiti%201.0%20stable%20API.html">Zep - Graphiti 1.0 stable API</a></li>
+<li><a href="../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.html">Anant Nawalgaria et al - Self evolving AI in practice</a></li>
+<li><a href="../Articles/2026-12-18%20-%20Cognee%20-%20cognee%20v1.6.17%20release.html">Cognee - cognee v1.6.17 release</a></li>
 <li><a href="../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident</a></li>
+<li><a href="../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.html">Jinhu Qi et al - Reranking and conflicting conversational memory</a></li>
+<li><a href="../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.html">Leikun Liang et al - MemRetain silent forgetting</a></li>
 <li><a href="../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.html">Ming Xu et al - Versioned memory for advertiser support</a></li>
+<li><a href="../Articles/2026-12-18%20-%20Rui%20Zhang%20-%20AffectLedger%20longitudinal%20evidence%20ledger.html">Rui Zhang - AffectLedger longitudinal evidence ledger</a></li>
 <li><a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">sl4m3 - MemROI benchmark repository</a></li>
 <li><a href="../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.html">Zhang et al - IMPRINT retrieval for long-term agent memory</a></li>
+<li><a href="../Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.html">Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents</a></li>
+<li><a href="../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.html">Nathan Drezner - Patterns for building persistent agents</a></li>
+<li><a href="../Articles/2026-12-19%20-%20Xavier%20Francuski%20-%208%20cognee%20alternatives.html">Xavier Francuski - 8 cognee alternatives</a></li>
 <li><a href="../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">momonpya - Eggshell agent work cache</a></li>
 <li><a href="../Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.html">Hindsight AI - Homepage benchmark claims</a></li>
 <li><a href="../Articles/undated%20-%20Memori%20Labs%20-%20LoCoMo%20benchmark.html">Memori Labs - LoCoMo benchmark</a></li>
