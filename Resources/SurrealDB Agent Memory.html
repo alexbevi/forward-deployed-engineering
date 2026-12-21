@@ -1,0 +1,336 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>SurrealDB Agent Memory - Forward Deployed Engineering — A Field Guide</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../field-guide-85709174.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-f9427926.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-5f20ca90.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Forward Deployed Engineering — A Field Guide</h1>
+
+                    <div class="right-buttons">
+                        <a href="https://github.com/alexbevi/forward-deployed-engineering" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="surrealdb-agent-memory"><a class="header" href="#surrealdb-agent-memory">SurrealDB Agent Memory</a></h1>
+<p>SurrealDB is a multi-model database (documents, graph edges, vectors in one engine). Agent Memory is its managed service that turns messages and documents into facts with citations. Each fact keeps its source, when it was stated and the facts it replaced. The docs say the product was formerly called Spectron, and <code>SPECTRON_*</code> variables and <code>X-Spectron-*</code> headers still carry that name.</p>
+<h2 id="how-it-works"><a class="header" href="#how-it-works">How it works</a></h2>
+<p>Applications write to a context through <code>/facts</code> or <code>/facts/batch</code>. A language model extracts entities, attributes, relations, instructions and uncertainties, and a reconciler decides whether each one is new, supersedes an earlier value or conflicts with a value from a different kind of source. Reads go through <code>/query</code> (ranked hits), <code>/context</code> (a block for the system prompt) or <code>/chat</code> (an answer with citations). Retrieval escalates from structured lookups through hybrid fusion to a rewritten, reranked search. Facts decay by category, <code>context</code> facts expire after a week, and <code>/forget</code> expires or purges.</p>
+<h2 id="source-map"><a class="header" href="#source-map">Source map</a></h2>
+<p>All pages under <code>https://surrealdb.com/docs/agent-memory</code>, retrieved 2026-12-21.</p>
+<ul>
+<li>What it is, offerings, Enterprise single-tenant, self-hosted in development, SDKs, frameworks, voice, MCP install and clients, migration guides, backing store, Spectron name, <code>surrealdb_version</code> 4.x: the overview page (<code>/docs/agent-memory</code>).</li>
+<li><code>/facts</code> and <code>/facts/batch</code>, infer modes, <code>observed_at</code>, extract modes, reconciler, <code>source.kind</code> values, <code>memory_chunk</code> records, Bearer auth: <code>ingest/experiential/remember</code>.</li>
+<li>Tiers, thresholds, candidate pools, <code>k</code>, <code>lens</code>, <code>asOf</code>, <code>scopeView</code>, <code>/context</code>, <code>/chat</code>: <code>retrieve/recall</code>. The page conflicts on whether the cache is checked first or only on <code>/chat</code>; the cell follows the diagram.</li>
+<li>Contexts, scope dimensions, clause logic, fail-closed visibility, grants and <code>/*</code>, key to principal chain, delegation header, principal in provenance, <code>/scopes/forget</code>: <code>mental-model/contexts-and-scope</code>.</li>
+<li>Supersession, uncertainty, decay rates, 7-day <code>context</code> expiry, <code>/forget</code> and <code>purge</code>, consolidation, categories, instructions: <code>learn/mental-model/memory-lifecycle</code>.</li>
+<li>Managed data plane per context, region choice, Cloud roles, no stated status, plans or prices: <code>operate/cloud</code>.</li>
+<li>Vulcan showcase claim and its caveat: <code>cookbooks/showcase/vulcan</code> (last modified 2026-10-07).</li>
+<li>Pricing tab and commitment credits: <a href="https://surrealdb.com/pricing">surrealdb.com/pricing</a>, read 2026-12-21.</li>
+<li><code>mongodb_backend</code>: every store the docs name is SurrealDB.</li>
+<li><code>offering</code> includes <code>plugin</code> for the Claude and Codex plugin and <code>platform-feature</code> because it is sold as part of the SurrealDB Cloud platform.</li>
+</ul>
+<h2 id="benchmarks"><a class="header" href="#benchmarks">Benchmarks</a></h2>
+<p>One vendor demo, recorded above as reported. SurrealDB ran it and says it is not a benchmark. Scores and costs sit on a results page we did not read. It uses one article and 19 questions, so it says nothing about LoCoMo or LongMemEval comparisons.</p>
+<h2 id="field-example"><a class="header" href="#field-example">Field example</a></h2>
+<p><a href="../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">2026-10-29 - Jon Aiken - Remembering the correction</a> is a post on SurrealDB’s blog by an author writing for Pivot, a legal-tech builder. It uses <code>/facts</code> and <code>/context</code> with firm/matter/user scope paths to carry a solicitor’s correction across sessions, while the domain records (assertions, evidence, reviews) live in ordinary SurrealDB tables. It is a fictional fixture and reports no results.</p>
+<h2 id="interpretation-mongodb-implication"><a class="header" href="#interpretation-mongodb-implication">Interpretation: MongoDB implication</a></h2>
+<p>Marked <code>threat</code>. This is our reading, compared against <a href="MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a> using public docs only.</p>
+<ul>
+<li>Same shape as MongoDB and <a href="Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a>: a database vendor selling managed memory on its own engine, with extraction, MCP and SDKs. SurrealDB’s pitch adds that graph, vector and document data sit in one engine, so domain records and memory can be linked in one query language. MongoDB makes the same “memory next to your operational data” argument without a native graph model.</li>
+<li>Where SurrealDB’s public docs are ahead: as-of reads over superseded facts; uncertainty recorded when sources of different kinds conflict; hierarchical scopes with fail-closed reads, grants and one-level delegation; the principal recorded on every fact; documented decay, a 7-day expiry for context facts and a purge path; a tiered retrieval with stated thresholds; migration guides from Mem0, Zep and LangMem.</li>
+<li>Where MongoDB’s public docs are ahead: a stated release status (Public Preview), named memory types including procedural and taxonomic, and named model providers. SurrealDB’s docs name no models and no status, and self-hosting is not yet available.</li>
+<li>Neither publishes a benchmark. SurrealDB’s one demo is self-described as not a benchmark.</li>
+<li>The Pivot post is a reminder that domain meaning (ontology, review status) lived in the application’s own schema, not in the memory product. That part is store-agnostic.</li>
+</ul>
+<h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
+<p>No service code, licence, model provider list, price or release status was found. The REST reference, MCP install, SDK and two-layer architecture pages were not read, so the integration list comes from the overview. The Vulcan results page was not read. Pivot AI has no public material we could find. Web search was unavailable in this session, so the product’s launch date was not established.</p>
+<details>
+<summary>Record details</summary>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Property</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>type</td><td>resource</td></tr>
+<tr><td>collection</td><td>agentic-memory</td></tr>
+<tr><td>status</td><td>reviewed</td></tr>
+<tr><td>created</td><td>2026-12-21</td></tr>
+<tr><td>updated</td><td>2026-12-21</td></tr>
+<tr><td>tags</td><td>agentic-memory; agentic-memory/product</td></tr>
+<tr><td>resource_kind</td><td>memory-product</td></tr>
+<tr><td>purpose</td><td>Compare SurrealDB Agent Memory, a managed memory service from a multi-model database vendor that extracts facts into a SurrealDB graph with provenance, supersession history and scoped grants.</td></tr>
+<tr><td>url</td><td>https://surrealdb.com/docs/agent-memory</td></tr>
+<tr><td>availability</td><td>Managed on SurrealDB Cloud; single-tenant on the Enterprise plan; self-hosted described as “in development”. The docs read carry no preview, beta or GA label.</td></tr>
+<tr><td>last_verified</td><td>2026-12-21</td></tr>
+<tr><td>reviewed_revision</td><td></td></tr>
+<tr><td>reviewed_version</td><td>Docs metadata surrealdb_version “4.x” (overview last modified 2026-12-17), retrieved 2026-12-21</td></tr>
+<tr><td>license</td><td></td></tr>
+<tr><td>review_scope</td><td>No public service repository found; the docs name only github.com/surrealdb/agent-skills (not read). The product was formerly called Spectron. Pinned to the SurrealDB docs retrieved on 2026-12-21: Agent Memory overview, storing memories (/facts), recall (/query, /context), contexts and scope, memory lifecycle, Cloud operations, the Vulcan showcase page and surrealdb.com/pricing. Integration, SDK, MCP install, two-layer architecture and REST reference pages were seen only as navigation links. Ran nothing.</td></tr>
+<tr><td>vendor</td><td>SurrealDB</td></tr>
+<tr><td>offering</td><td>managed-service; cli; plugin; platform-feature</td></tr>
+<tr><td>mem_working</td><td></td></tr>
+<tr><td>mem_episodic</td><td>episodic turns grouped into sessions; the full episodic transcript stays reachable through sessions and provenance</td></tr>
+<tr><td>mem_semantic</td><td>extracted entities, attributes and relations (facts), each with source, known time and the facts it replaced</td></tr>
+<tr><td>mem_procedural</td><td></td></tr>
+<tr><td>mem_shared</td><td>scope paths with co-ownership by multiple clauses; org-level facts visible in user-level reads</td></tr>
+<tr><td>memory_types_note</td><td>No working, semantic or procedural taxonomy. Facts carry a memory_category of context, knowledge or identity, which drives decay and expiry. Instructions are promoted into durable memory and supersede like preferences. Documents have a separate “authoritative” ingest path and share the extraction contract with chat.</td></tr>
+<tr><td>write_extraction</td><td>POST /facts with infer full (LLM extracts entities, attributes, relations, instructions and uncertainties), triples (raw triples, upsert), none (literal text chunked with embeddings) or preview. /facts/batch takes a transcript with whole_conversation (default, one pass) or per_message extraction. Optional observed_at sets the known time. Documents upload separately.</td></tr>
+<tr><td>write_consolidation</td><td>Every write passes a reconciler: a newer value from the same kind of source supersedes the old one, which is “closed in time, not erased”; conflicts across provenances become uncertainty instead of a replacement. Background consolidation turns repeated observations into durable beliefs (source.kind consolidation), run between interactions.</td></tr>
+<tr><td>write_forgetting</td><td>Daily category decay of importance (context 0.95, knowledge 0.995, identity 1) that never ends a fact. context facts expire 7 days after their known time (hourly check), setting valid_until with history kept. POST /forget expires matches with audit history by default; purge true or scoped forget hard-deletes. Forget does not stop re-extraction.</td></tr>
+<tr><td>retrieval</td><td>vector; keyword; graph; temporal; hybrid</td></tr>
+<tr><td>retrieval_note</td><td>Tiered. Tier 1 structured attribute and relation lookups seed tier 3. Tier 2 response cache on /chat only (cosine &gt;= 0.92, cited facts still current). Tier 3 fuses vector, BM25 and graph over 256 candidates; escalates when fewer than k/2 hits, or top fused score &lt; 0.40 and best cosine &lt; 0.80. Tier 4 adds a HyDE rewrite, 512 candidates and a rerank. asOf known-time reads, labels, lens and scopeView filters. k defaults to 10, capped at 50. /context returns a pre-formatted LLM block.</td></tr>
+<tr><td>deployment</td><td>managed</td></tr>
+<tr><td>mcp</td><td>yes</td></tr>
+<tr><td>integrations</td><td>MCP server registered as agent-memory (npx install-mcp) for Cursor, VS Code, Windsurf, Zed and OpenCode; a SurrealDB plugin for Claude and Codex; SDKs for TypeScript (@surrealdb/memory), Python (surrealdb[memory]), Go, Kotlin and Swift, plus REST and the surreal memory CLI; Framework guides for LangChain, LlamaIndex, CrewAI, Pydantic AI, Mastra and Google ADK; Vercel AI SDK and TanStack AI; LiveKit, ElevenLabs and Gradium voice; Migration guides from Mem0, Zep, LangMem and a vector store</td></tr>
+<tr><td>benchmarks_reported</td><td>Vulcan, Alberta showcase: 19 questions on a Wikipedia article’s 428-edit history, 3 Claude models x 3 access methods. Claim: Claude Haiku 4.5 with Agent Memory “answers as accurately as Claude Opus 5.5 reading the history, for less than half the cost”. The page calls it “a single demo on one article” and “not a benchmark”; scores are on a results page not read.</td></tr>
+<tr><td>benchmark_basis</td><td>vendor-reported</td></tr>
+<tr><td>scoping</td><td>Context = isolation unit, one SurrealDB (namespace, database) per context, nothing crosses it. Inside, hierarchical scope paths (org, user, team, project, region, env; no agent dimension listed) stored as OR of AND clauses, registered before first write. Reads fail closed. Org facts are visible to user reads, not the reverse.</td></tr>
+<tr><td>ttl</td><td>context-category facts expire 7 days after known time (hourly check); fixed for all plans, not configurable per context or scope. The word TTL is not used.</td></tr>
+<tr><td>governance</td><td>API keys per context, Bearer auth, each key bound to one principal and only narrowing its grants (key -&gt; principal -&gt; grants -&gt; scope). Verbs include memory:read, memory:write, memory:forget, grant:manage, scope:create. Delegated access by header, one level, off by default. Provenance records the principal on every fact; retrieval traces. POST /scopes/forget erases a subtree for compliance. Cloud roles Owner, Admin, Member. No compliance certification on the pages read.</td></tr>
+<tr><td>backing_store</td><td>SurrealDB (records, graph edges, vectors and documents written in transactions)</td></tr>
+<tr><td>mongodb_backend</td><td>no (the docs name only SurrealDB as the store)</td></tr>
+<tr><td>pricing</td><td>Not published on the pages read (2026-12-21). surrealdb.com/pricing shows an unexpanded Agent Memory tab and says committed spend draws down across Earth, Cloud and Agent Memory. Single-tenant and self-hosted via the Enterprise plan and sales.</td></tr>
+<tr><td>model_providers</td><td></td></tr>
+<tr><td>backlog_refs</td><td></td></tr>
+<tr><td>backlog_checked</td><td>2026-12-21</td></tr>
+<tr><td>mongodb_implication</td><td>threat</td></tr>
+<tr><td>mongodb_implication_why</td><td>A third database vendor sells managed memory on its own store, and its public docs show as-of reads, fail-closed hierarchical grants, per-fact provenance and documented decay and expiry that MongoDB’s public docs do not.</td></tr>
+<tr><td>themes</td><td><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">2026-10-29 - Jon Aiken - Remembering the correction</a></td></tr>
+<tr><td>local_observations</td><td></td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<details class="backlinks">
+<summary>Referenced by (3)</summary>
+<ul>
+<li><a href="../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">Jon Aiken - Remembering the correction</a></li>
+<li><a href="../Memory%20Systems.html">Memory systems</a></li>
+<li><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></li>
+</ul>
+</details>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../Resources/Supermemory.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../Resources/Zep.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../Resources/Supermemory.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../Resources/Zep.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="../tables-1900080d.js"></script>
+        <script src="../catalogue-a729ec34.js"></script>
+
+
+
+    </div>
+    </body>
+</html>
