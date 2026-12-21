@@ -26,6 +26,7 @@ Source records, all vendor claims:
 - [[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident|Mem0 incident postmortem]]. Vendor account of a forged-session breach of a managed memory service.
 - [[Articles/2026-12-17 - Zep - Graphiti 1.0 stable API|Zep, Graphiti 1.0]]. Release note: stable API, group IDs, named graph backends.
 - [[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history|Memgraph, keep agent history]]. Graph-vendor argument for raw history plus an index, one unexplained benchmark figure. Partial read.
+- [[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies|Cognee, grounding AI memory with ontologies]]. Canonicalising extracted graph entities against a customer-supplied RDF/OWL ontology. No measurements; code paths checked.
 
 Research and open projects, read as reported experiments:
 
