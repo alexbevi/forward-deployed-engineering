@@ -33,9 +33,8 @@ When a vendor or article reveals a differentiator or gap, look for backlogged wo
 
 - Run `search` with `app=jira` and 2 to 4 discriminative keywords, such as `AP memory ttl`. The engine matches keywords, so skip sentences.
 - Call `read_document` on the top hits only when you need status or priority.
-- Record `AP-xxxx | status | one-line scope` in `backlog_refs` on the MongoDB memory record, and on the affected vendor record's `mongodb_implication_why` when relevant. Set `backlog_checked` to the search date.
-- Record `backlog_refs: []` only after a search that found nothing. Never guess an ID or status. If the Glean tools are unavailable, leave both fields `null` and say so.
-- This repository is public. Record only refs the owner has cleared for publication. Otherwise keep `backlog_refs: null`, set `backlog_checked` and share the refs privately.
+- Write `AP-xxxx | status | one-line scope` to `Internal/Memory backlog.md`, never to public records. The folder is gitignored because this repository is public and tickets name customers and unreleased scope.
+- On public records keep `backlog_refs: null`, set `backlog_checked`, and name the file only. Never guess an ID or status. If the Glean tools are unavailable, leave both fields `null` and say so.
 
 ## Articles and evidence
 

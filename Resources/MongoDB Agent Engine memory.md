@@ -77,6 +77,10 @@ All paths are under `content/agentengine/source/` in the Agent Engine docs check
 - Delete support: `sdk/python/packages/agent-engine-sdk-memory/docs/api/models.txt` (`DeleteResult`) and `release-notes/v0.7.0.txt` (`delete_procedural`).
 - The Agent Engine learn workflow located these sources. The memory-server code, specs and ADRs were not used for any cell, because this vault is public. Their contents could confirm or correct the `null` and "not documented" cells, and the owner decides what may be published.
 
+## Backlog
+
+Backlog tracking for this area is in `Internal/Memory backlog.md` on the owner's device. It is not published.
+
 ## Interpretation
 
 Observations about where this row differs from the others are on [[Memory Systems]]. They are our interpretation and carry that label there.

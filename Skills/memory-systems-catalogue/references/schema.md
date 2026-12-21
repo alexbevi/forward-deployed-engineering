@@ -26,7 +26,7 @@ Unknown is `null`. Never guess. A string cell states what the source says, in a 
 | mongodb_backend | Whether the source documents MongoDB as a store: `yes (where)`, `no`, or `null`. A file-path scan that finds nothing is `null`, with the scan noted in the body. |
 | pricing | Published prices and limits with the page's date, or `null`. |
 | model_providers | Embedding and LLM models or providers the source names, or `null`. |
-| backlog_refs | List of `AP-xxxx | status | one-line scope` strings from the Agent Engine Jira backlog. `[]` means searched and nothing found. `null` means not checked, or checked with refs withheld when `backlog_checked` is set. |
+| backlog_refs | Keep `null` in public records. Ticket refs live in the gitignored `Internal/Memory backlog.md`. |
 | backlog_checked | ISO date of the Jira search, or `null`. |
 | mongodb_implication | `differentiator`, `gap`, `threat` or `null`. |
 | mongodb_implication_why | One line. This is interpretation. |

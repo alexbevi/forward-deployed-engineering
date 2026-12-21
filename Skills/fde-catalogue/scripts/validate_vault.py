@@ -44,7 +44,7 @@ def validate(root: Path) -> int:
     records: dict[str, tuple[dict, str]] = {}
     for path in sorted(root.rglob("*.md")):
         rel = path.relative_to(root)
-        if rel.parts[0] == "Skills" or any(part.startswith(".") for part in rel.parts):
+        if rel.parts[0] in {"Skills", "Internal"} or any(part.startswith(".") for part in rel.parts):
             continue
         text = path.read_text()
         match = re.match(r"^---\n(.*?)\n---\n", text, re.S)
