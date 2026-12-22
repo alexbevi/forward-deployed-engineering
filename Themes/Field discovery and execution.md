@@ -3,7 +3,7 @@ type: theme
 collection: fde
 status: evolving
 created: 2026-10-05
-updated: 2026-12-13
+updated: 2026-12-22
 tags:
   - fde
   - fde/discovery
@@ -15,6 +15,8 @@ tags:
 How do FDEs understand a customer's problem and deliver a solution that works in practice?
 
 ## Catalogue
+
+- [[Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing|Dudhara, Aubergine, 2026]]. Requester and frontline decision-maker gaps as an adoption risk and a reason to consider embedded design.
 
 - [[Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained|Gautham B, Mactores, 2026]]. Vendor-described phase gates, riskiest-assumption proof first and rehearsed cutover.
 - [[Articles/2026-11-30 - Jamie Dalsimer - Roboflow FDE pilot to production|Dalsimer, Roboflow, 2026]]. Industrial access dependencies and operational acceptance.

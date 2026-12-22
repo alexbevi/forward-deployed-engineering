@@ -3,7 +3,7 @@ type: synthesis
 collection: fde
 status: evolving
 created: 2026-10-05
-updated: 2026-12-13
+updated: 2026-12-22
 tags:
   - fde
 ---
@@ -67,7 +67,7 @@ Choose a procedure for the decision in front of you:
 - [[Playbooks/Stage agent autonomy]] makes permissions, action boundaries, and review conditions explicit.
 - [[Playbooks/Choose and prove agent memory]] compares memory products on scope, deletion and write path, then tests them on the customer's own tasks.
 
-[[Articles/undated - Atlassian - Forward deployed engineering playbook|Atlassian's PDF]] adds sustained adoption and workflow economics to delivery review. Measure cost alongside the work displaced, and treat launch activity as distinct from enduring usefulness.
+[[Articles/undated - Atlassian - Forward deployed engineering playbook|Atlassian's PDF]] adds sustained adoption and workflow economics to delivery review. Measure cost alongside the work displaced, and treat launch activity as distinct from enduring usefulness. Before building, name the decision the tool should change and observe who makes it today. If the requester and decision-maker differ, check whether the field team has enough design and research capacity to understand the workflow and whether a customer owner can change the rules or incentives that shape it. [[Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing|Aubergine proposes an engineer and designer pair]] for this situation. Its illustrative case leaves the staffing comparison open.
 
 [[Articles/2026-10-06 - CTERA - Forward deployed engineering for enterprise AI|CTERA's launch model]] adds a useful first-to-next-use-case sequence: ground the work in the actual environment, prove one bounded use case in production, test repeatability across another workflow, and transfer ownership. [[Operating models/Ground-prove-expand-transfer delivery]] treats this as a candidate model rather than a universal lifecycle. Its strongest proposed exit test is whether the receiving team can add the next use case without relying on the vendor's private context; the announcement provides no completed-engagement evidence that this has occurred.
 
