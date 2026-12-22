@@ -57,7 +57,7 @@ Choose a procedure for the decision in front of you:
 - [Stage agent autonomy](Playbooks/Stage%20agent%20autonomy.md) makes permissions, action boundaries, and review conditions explicit.
 - [Choose and prove agent memory](Playbooks/Choose%20and%20prove%20agent%20memory.md) compares memory products on scope, deletion and write path, then tests them on the customer's own tasks.
 
-[Atlassian's PDF](Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.md) adds sustained adoption and workflow economics to delivery review. Measure cost alongside the work displaced, and treat launch activity as distinct from enduring usefulness.
+[Atlassian's PDF](Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.md) adds sustained adoption and workflow economics to delivery review. Measure cost alongside the work displaced, and treat launch activity as distinct from enduring usefulness. Before building, name the decision the tool should change and observe who makes it today. If the requester and decision-maker differ, check whether the field team has enough design and research capacity to understand the workflow and whether a customer owner can change the rules or incentives that shape it. [Aubergine proposes an engineer and designer pair](Articles/2026-12-21%20-%20Sarthak%20Dudhara%20-%20Forward%20deployed%20engineer%20and%20designer%20pairing.md) for this situation. Its illustrative case leaves the staffing comparison open.
 
 [CTERA's launch model](Articles/2026-10-06%20-%20CTERA%20-%20Forward%20deployed%20engineering%20for%20enterprise%20AI.md) adds a useful first-to-next-use-case sequence: ground the work in the actual environment, prove one bounded use case in production, test repeatability across another workflow, and transfer ownership. [Ground-prove-expand-transfer delivery](Operating%20models/Ground-prove-expand-transfer%20delivery.md) treats this as a candidate model rather than a universal lifecycle. Its strongest proposed exit test is whether the receiving team can add the next use case without relying on the vendor's private context; the announcement provides no completed-engagement evidence that this has occurred.
 
@@ -123,5 +123,5 @@ The view below is generated from article frontmatter. Theme notes retain curated
 | collection | fde |
 | status | evolving |
 | created | 2026-10-05 |
-| updated | 2026-12-13 |
+| updated | 2026-12-22 |
 | tags | fde |

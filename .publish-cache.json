@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "0f2c2c14249c9d8fc3db65b73d6d0d9225704a4b",
+  "source_commit": "1d47be9376902291a22534575233ee2908460471",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -3836,6 +3836,47 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md": {
+      "path": "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md",
+      "meta": {
+        "type": "article",
+        "collection": "fde",
+        "title": "Forward deployed engineers: Hire the pair, not the engineer",
+        "author": [
+          "Sarthak Dudhara"
+        ],
+        "site": "Aubergine",
+        "url": "https://www.aubergine.co/insights/forward-deployed-engineer-ai-adoption",
+        "canonical_url": "https://www.aubergine.co/insights/forward-deployed-engineer-ai-adoption",
+        "publication_date": "2026-12-21",
+        "publication_date_basis": "Visible publication date",
+        "source_updated": "2026-12-21",
+        "source_updated_basis": "Visible last-updated date",
+        "accessed": "2026-12-22",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "status": "reviewed",
+        "source_kind": "vendor-point-of-view",
+        "tags": [
+          "fde",
+          "fde/discovery",
+          "fde/execution",
+          "fde/ownership"
+        ],
+        "themes": [
+          "[[Themes/Field discovery and execution]]"
+        ],
+        "evidence_family": "aubergine-fde-designer-pairing",
+        "evidence_basis": [
+          "practitioner-argument",
+          "hypothetical-example"
+        ],
+        "contribution": "Makes the decision-maker and requester gap an adoption risk to investigate before staffing an embedded engagement."
+      },
+      "headings": {
+        "Forward deployed engineer and designer pairing": "forward-deployed-engineer-and-designer-pairing"
+      }
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "path": "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
       "meta": {
@@ -4154,7 +4195,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-12-13",
+        "updated": "2026-12-22",
         "tags": [
           "fde"
         ]
@@ -6713,7 +6754,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-12-13",
+        "updated": "2026-12-22",
         "tags": [
           "fde",
           "fde/discovery",
@@ -9387,6 +9428,20 @@
       "source_blob": "3717000d36b9b12a3731a6de2fbdac4a66a9334f",
       "sha256": "99691cb1d77835df8d65e51f32d5901208f1187ec4dfe04eceb7af7600f129c1"
     },
+    "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md": {
+      "dependencies": {
+        "FDE": [
+          "FDE.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ]
+      },
+      "source_blob": "703409178d7e2c5eb32aeca98c3fd83eaf133bc3",
+      "sha256": "764c67206433144a3071e2aad621d6bce7b9c2440c9b400d48937a6b94270ab6"
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
         "Attachments/atlassian-fde-playbook-c9cd5956a217.pdf": [
@@ -10495,7 +10550,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "e229eabf1390e02f1f8b173cfdfe19add1db650464f2b462be19d02d81585d8b",
+        "base:Bases/Sources.base": "a8fe289bc5b2383ca63d5fd330ec883564e8196811545d1e2d80e9a0afa3c730",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -10724,6 +10779,10 @@
           "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md",
           ""
         ],
+        "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md": [
+          "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md",
+          ""
+        ],
         "Articles/undated - Atlassian - Forward deployed engineering playbook.md": [
           "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
           ""
@@ -10746,7 +10805,7 @@
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "5c04eaccf16e68e37971d39e797f2b2894700e02f53c13ae01a137a700b9e65e"
+      "sha256": "467e668914b5caab428e8794c82e02e0c4b99eda718a8385ffd129053149ce91"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -10924,6 +10983,10 @@
           "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
           ""
         ],
+        "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing": [
+          "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md",
+          ""
+        ],
         "Articles/2026-10-06 - CTERA - Forward deployed engineering for enterprise AI": [
           "Articles/2026-10-06 - CTERA - Forward deployed engineering for enterprise AI.md",
           ""
@@ -11033,8 +11096,8 @@
           ""
         ]
       },
-      "source_blob": "99e8dbeaaa5c25e609e725ca31e7942ed8e0ef2d",
-      "sha256": "675249045837bcf972949a66773f2cc035c15f742edc7ebc1089718cd5517638"
+      "source_blob": "c34901bf72493ce0ab3735d5200c74daa9d9753d",
+      "sha256": "dd6fa69ab7e808706e9d80927bd9171a610d01bd28b08484ecc344049e1dfaac"
     },
     "Memory Systems.md": {
       "dependencies": {
@@ -12995,6 +13058,10 @@
     },
     "Themes/Field discovery and execution.md": {
       "dependencies": {
+        "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing": [
+          "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md",
+          ""
+        ],
         "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained": [
           "Articles/2026-12-17 - Gautham B - The Forward-Deployed Engineering Model Explained.md",
           ""
@@ -13140,8 +13207,8 @@
           ""
         ]
       },
-      "source_blob": "4abcf7913fa63ad463a074e08a03d81c293a79f5",
-      "sha256": "fa47ebf6a28ecf0e52dd746f4b8311297abfa60b65ce7b7120c30010b59deefb"
+      "source_blob": "44d5fdca05890e212b12dc0b26b28e02bbb75628",
+      "sha256": "7ab56edd55ed78cf997cf59b5bc32716cd3687523307ad6e5b5ab3822dc2e4ad"
     },
     "Themes/Ownership and sustainable delivery.md": {
       "dependencies": {

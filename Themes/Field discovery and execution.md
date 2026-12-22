@@ -4,6 +4,8 @@ How do FDEs understand a customer's problem and deliver a solution that works in
 
 ## Catalogue
 
+- [Dudhara, Aubergine, 2026](../Articles/2026-12-21%20-%20Sarthak%20Dudhara%20-%20Forward%20deployed%20engineer%20and%20designer%20pairing.md). Requester and frontline decision-maker gaps as an adoption risk and a reason to consider embedded design.
+
 - [Gautham B, Mactores, 2026](../Articles/2026-12-17%20-%20Gautham%20B%20-%20The%20Forward-Deployed%20Engineering%20Model%20Explained.md). Vendor-described phase gates, riskiest-assumption proof first and rehearsed cutover.
 - [Dalsimer, Roboflow, 2026](../Articles/2026-11-30%20-%20Jamie%20Dalsimer%20-%20Roboflow%20FDE%20pilot%20to%20production.md). Industrial access dependencies and operational acceptance.
 - [Sticha, Anthropic, 2026](../Articles/2026-12-07%20-%20Abby%20Sticha%20-%20Anthropic%20agent%20delivery%20lifecycle.md). Evaluation and operational readiness gates.
@@ -55,5 +57,5 @@ Use [Scope an engagement](../Playbooks/Scope%20an%20engagement.md), [Build and r
 | collection | fde |
 | status | evolving |
 | created | 2026-10-05 |
-| updated | 2026-12-13 |
+| updated | 2026-12-22 |
 | tags | fde; fde/discovery; fde/execution |
