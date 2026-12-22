@@ -23,6 +23,8 @@ For inaccessible material, catalogue only verified information with `status: par
 
 ## Extract the contribution
 
+Use the shared [benchmark evidence checklist](references/benchmark-evidence.md) for eval papers and benchmark claims. Catalogue work on judge reliability, harness verification, or end-to-end acceptance here. When a paper primarily informs memory-system comparison, link its single record from the memory collection when that capture is authorised. Cross-link evidence that informs both decisions.
+
 Record the mechanism, task and conditions under which it may help, supporting evidence, failure modes and material unknowns. Distinguish author claims, our interpretation, proposed practices and actual local observations. Preserve contrary results and negative findings. A useful source need not produce a new approach, playbook, person profile or synthesis paragraph.
 
 For experiments, record the task and codebase scope, model/version and settings as reported, repetitions, comparator, acceptance criteria, evaluation independence and uncertainty. Separate task completion, checks passed, human acceptance and customer benefit. For economic claims, distinguish measured resource use, estimated prices and actual billing; identify excluded authoring, review, maintenance, repair and operating costs. Do not infer long-run reliability or general model rankings from a small task sample. An untested proposed condition remains a hypothesis.

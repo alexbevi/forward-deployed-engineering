@@ -43,6 +43,8 @@ When a vendor or article reveals a differentiator or gap, look for backlogged wo
 
 Source records for this collection use `collection: agentic-memory` and the article schema in `references/schema.md`. A vendor announcement, benchmark page or pricing page is `evidence_basis: [vendor-announcement]`: it records what the vendor claims, not what is true. Use `reported-experiment` only when you read methods and results. For arXiv papers, read the versioned HTML for methods, evaluation and limitations before creating an article. An abstract does not support an article record.
 
+Apply the shared [benchmark evidence checklist](../agentic-development-catalogue/references/benchmark-evidence.md). Catalogue evals here when their main contribution is to memory-system comparison. General judge, harness, or task-acceptance methods belong in Agentic Development. Cross-link the same record when it informs both. In particular, distinguish conversational recall from evidence that memory helps an agent perform later work.
+
 ## Scan artifacts
 
 Recurring scan outputs live in the vault under `Memory scans/`, not in any tool's private folder. All use `type: index`, `collection: agentic-memory` and the `agentic-memory/scan` tag. The scan is lead generation only: a log line never supports a claim until a source record cites the primary page.
@@ -52,6 +54,8 @@ Recurring scan outputs live in the vault under `Memory scans/`, not in any tool'
 - Watched sources and influencers: `Memory scans/Sources and influencers.md`, one table, `scan_kind: sources`.
 
 Link each read item to its article record and mark unread items as leads. Keep Jira refs, customer names and internal notes out of these files. `Bases/Memory scans.base` lists them.
+
+Scan two tracks into the same review queue: product changes from public releases and docs, and emerging evals from arXiv and primary benchmark repositories. For each lead, record its primary URL, version or release when known, status, and the decision it might change. Review both tracks in the weekly roll-up and highlight material changes, comparability breaks and unresolved questions. Discovery does not authorize capture.
 
 ## Keep the FDE path current
 

@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 tags:
   - agentic-memory
 ---
@@ -17,6 +17,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 ![[Bases/Memory vendors.base]]
 
 ## Recent changes
+
+2026-12-22: added [[Resources/Honcho]], [[Resources/EverOS]] and [[Resources/MemMachine]] to the matrix. Their public materials describe three different options for shared context, inspectable local memory, and separate storage for episodes and profiles. Added [[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2|LongMemEval-V2]] as evidence about reusing environment experience. Its fixed-reader accuracy does not measure completed work.
 
 2026-12-21: captured Narasimhan's Towards AI essay on two kinds of ontology for agent memory ([[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology]]). The ontology and grounding sources now read as one thread under "What is moving", observation 5 cites the split, and step 1 of [[Playbooks/Choose and prove agent memory]] now separates an extraction schema from a full ontology. No row or class changed.
 
@@ -78,6 +80,8 @@ Vendor-claim articles: [[Articles/2026-10-20 - The Databricks AI Research Team -
 [[Resources/Semvec]] is closed source, patent-pending and benchmarked only by its vendor, with conflicting metrics across its own pages. [[Resources/Supermemory]] and [[Resources/Cognee]] have open repositories around closed or licensed engines. [[Resources/Zep]] has no versioned public artifact. [[Resources/Letta]] has moved code and its old docs paths return 404. [[Resources/Memori]] shows different licence labels on GitHub and PyPI. [[Resources/Redis Iris Agent Memory]] has no public service code: its SDK repository returns 404, so the row rests on documentation alone. [[Resources/SurrealDB Agent Memory]] has no public service code, licence, model list, price or release status in the docs read. Every benchmark in the matrix is vendor-reported or author-reported, and none is reproduced here.
 
 ## Open questions
+
+- Would a memory service improve a later Software Factory task beyond project notes and search? Compare those two arms on the same historical correction with the same model, budget and acceptance criteria. Score whether the agent cites the current rule, applies it correctly, and asks when evidence is missing. Track elapsed time and review effort. This is a proposed trial.
 
 - Pricing and benchmarks are still null on the MongoDB row, and the docs do not define the sample `ttl_days` setting. Which of these are absent from the product, and which only undocumented?
 - Do the LoCoMo and LongMemEval claims hold on one reader model, judge and token budget? A proposed local trial would run two or three products and the MongoDB service on the same conversation set with the same acceptance judge. That trial has not been run.

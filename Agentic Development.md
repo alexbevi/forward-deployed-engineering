@@ -22,6 +22,8 @@ Before adopting a workflow, ask which requirements the checks cover, which failu
 
 When adding a review or QA gate, measure the consequential misses it catches beyond the current workflow, along with false returns and rework. [[Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale|Fora Soft]] reports returns during testing after review and a generated test that rejected a correct solution. The two observations motivate measuring both sides of the decision. They come from different settings and give no estimate of the net benefit of adding the gate.
 
+When choosing an evaluator, separate local judgment from completed work. [[Articles/2026-12-14 - Zifei Shan et al - AS1Bench|AS1Bench]] tests individual decisions and reports difficulty with long-trajectory completion checks. [[Articles/2026-10-15 - Ruiqi Gao - AgentEval|AgentEval]] illustrates how an achieved subgoal can coexist with whole-task failure, and how missing evidence can change the verdict without changing the work. A proposed acceptance report should name the obligation being judged, cite the corroborating state or receipt, and allow an unresolved verdict when evidence is incomplete.
+
 For model economics, keep estimated token cost per attempt, cost per accepted delivery and spend per user distinct. [[Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents|Airbnb's case]] motivates checking task mix and acceptance after rollout.
 
 [[Articles/2026-10-12 - Robert Kimani - Your engineering strategy has a new failure mode|Kimani]] adds a system-level question: does faster implementation increase accepted delivery, or move the constraint downstream? His assumption register is practitioner guidance, not a validated intervention.

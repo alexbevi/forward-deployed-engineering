@@ -2,7 +2,7 @@
 type: playbook
 collection: fde
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 tags:
   - fde
   - agentic-memory
@@ -16,14 +16,17 @@ sources:
   - "[[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support]]"
   - "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]"
   - "[[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]]"
+  - "[[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2]]"
 local_observations: []
 ---
 
 # Choose and prove agent memory
 
-An agent that remembers across sessions stores customer data and changes later answers. An FDE who adds it owns questions about scope, deletion and evidence, and a product's benchmark score answers none of them. This procedure is our proposal, built from three sources that disagree about method and share no independent verification. No engagement has tried it.
+An agent that remembers across sessions stores customer data and changes later answers. An FDE who adds it owns questions about scope, deletion and evidence. This procedure is proposed and no engagement has tried it.
 
 ## Procedure
+
+When testing reuse of a prior decision or correction, record retrieved evidence separately from the result of the later task. [[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2|LongMemEval-V2]] tests retrieval for a fixed reader from prior browser trajectories. The field adaptation is to also check the resulting work with a task-specific acceptance check.
 
 1. **State the memory job.** Write what the agent must remember, for whom, and what must be forgotten. Name the customer's retention duty and who may see another user's memory. Note whether the customer already keeps a controlled vocabulary or ontology, since [[Resources/Cognee]] can ground extracted entities in one and MongoDB's published docs describe no such import ([[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies|vendor post, no measurements]]). Separate two needs: a small extraction schema (entity types, relations, aliases), which any memory with several writers will want, and formal shared semantics, which only terms several systems dispute may justify ([[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology|practitioner argument]]). Check whether each candidate accepts the first. Do this before looking at products.
 2. **Shortlist on constraints.** Use the [[Bases/Memory vendors.base|memory product matrix]] to compare where data lives, how access is scoped, what deletion and expiry exist, who writes memory and when, and how contradictions are handled. Treat a blank cell as a question for the vendor, not as a missing feature.

@@ -3,7 +3,7 @@ type: theme
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 tags:
   - agentic-memory
   - agentic-memory/product
@@ -14,6 +14,10 @@ tags:
 How do memory products for agents differ in what they store, how memories are written and removed, how they scope access and what evidence supports their claims?
 
 ## Catalogue
+
+Additional product records cover [[Resources/Honcho|peer-specific representations]], [[Resources/EverOS|shared local Markdown]] and [[Resources/MemMachine|separate episode and profile stores]].
+
+- [[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2|LongMemEval-V2]]. Measures how prior browser work supplies evidence to a fixed reader. Its scores describe answer accuracy, leaving downstream task execution open.
 
 Product records live in the matrix at [[Bases/Memory vendors.base|Memory vendors]]. The seed set is [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]], [[Resources/Databricks Agent Bricks Memory]], [[Resources/Redis Iris Agent Memory]] and [[Resources/SurrealDB Agent Memory]] (both added 2026-12-21) and the reference row [[Resources/MongoDB Agent Engine memory]].
 
