@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-eab77a21.js";
+            window.path_to_searchindex_js = "searchindex-bf99cae0.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-a8991534.js"></script>
+        <script src="toc-52361fa1.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -178,7 +178,9 @@
 <p>A dashboard for agent memory products and the evidence behind them, kept for comparison with MongoDB’s Agent Engine memory. The matrix below has one row per product. Empty cells mean we did not find the fact. Every filled cell traces to a source named in that product’s record. Maintenance follows <code>Skills/memory-systems-catalogue/SKILL.md</code>.</p>
 <p>This dashboard supports the FDE path: <a href="FDE.html">FDE</a> links it from execution guidance, and <a href="Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a> turns the matrix into a procedure for a customer engagement. <a href="Agentic%20Development.html">Agentic Development</a> covers how to evaluate memory on your own tasks. This collection covers who sells what. A vendor’s benchmark number is a claim, and it is not corroborated by other sources in the vault.</p>
 <p><a href="Bases/Memory%20vendors.html">Memory vendors</a></p>
+<p><a href="Concepts.html">Concepts</a> keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.</p>
 <h2 id="recent-changes"><a class="header" href="#recent-changes">Recent changes</a></h2>
+<p>2026-12-22: added the <a href="Concepts.html">Concepts</a> collection: nine active concepts seeded from existing records, six candidates, a cap of 10 and a 60-day staleness check. No matrix cell or class changed.</p>
 <p>2026-12-22: added <a href="Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a>, the <code>oracleagentmemory</code> Python library that keeps agent memory in an Oracle AI Database schema (26.11.0, Apache-2.0 or UPL-1.0). Three source records from one provenance: <a href="Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.html">the announcement</a>, <a href="Articles/undated%20-%20Oracle%20-%20Oracle%20Agent%20Memory%20product%20page.html">the product page</a> and <a href="Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">Oracle’s technical report</a>. Classed <code>threat</code>. This closes the Oracle 26.11 lead from the 2026-12-21 scan. Positioning observations 1, 3 and 6 now cite Oracle, and “What is moving” now treats the database vendors as a cluster.</p>
 <p>2026-12-22: captured the daily scan (<a href="Memory%20scans/Daily/2026-12-22%20scan.html">2026-12-22 scan</a>). Three source records: <a href="Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.html">Rashomon Recall</a>, which finds that the winning memory flips between LongMemEval and real chat histories, <a href="Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.html">AgentForgetBench</a> on deletion granularity, and <a href="Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.html">T-MEM</a> on version chains. Hindsight v1.4 and ClickHouse Loom are leads in the daily note. No matrix cell or class changed.</p>
 <p>2026-12-22: added <a href="Resources/Honcho.html">Honcho</a>, <a href="Resources/EverOS.html">EverOS</a> and <a href="Resources/MemMachine.html">MemMachine</a> to the matrix. Their public materials describe three different options for shared context, inspectable local memory, and separate storage for episodes and profiles. Added <a href="Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.html">LongMemEval-V2</a> as evidence about reusing environment experience. Its fixed-reader accuracy does not measure completed work.</p>
@@ -316,7 +318,7 @@
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (12)</summary>
+<summary>Referenced by (13)</summary>
 <ul>
 <li><a href="Agentic%20Development.html">Agentic development</a></li>
 <li><a href="Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.html">Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory</a></li>
@@ -325,6 +327,7 @@
 <li><a href="Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.html">Deepesh Sonar - Rashomon Recall</a></li>
 <li><a href="Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.html">Jinying Xiao et al - T-MEM version-aware retrieval</a></li>
 <li><a href="Catalogue.html">Catalogue</a></li>
+<li><a href="Concepts.html">Memory concepts</a></li>
 <li><a href="FDE.html">Forward deployed engineering</a></li>
 <li><a href="Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a></li>
 <li><a href="Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a></li>
