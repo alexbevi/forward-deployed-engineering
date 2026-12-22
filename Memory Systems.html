@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-b7353bf6.js";
+            window.path_to_searchindex_js = "searchindex-2fea6336.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-ef713f63.js"></script>
+        <script src="toc-e6faee27.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -179,6 +179,7 @@
 <p>This dashboard supports the FDE path: <a href="FDE.html">FDE</a> links it from execution guidance, and <a href="Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a> turns the matrix into a procedure for a customer engagement. <a href="Agentic%20Development.html">Agentic Development</a> covers how to evaluate memory on your own tasks. This collection covers who sells what. A vendor’s benchmark number is a claim, and it is not corroborated by other sources in the vault.</p>
 <p><a href="Bases/Memory%20vendors.html">Memory vendors</a></p>
 <h2 id="recent-changes"><a class="header" href="#recent-changes">Recent changes</a></h2>
+<p>2026-12-22: added <a href="Resources/Honcho.html">Honcho</a>, <a href="Resources/EverOS.html">EverOS</a> and <a href="Resources/MemMachine.html">MemMachine</a> to the matrix. Their public materials describe three different options for shared context, inspectable local memory, and separate storage for episodes and profiles. Added <a href="Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.html">LongMemEval-V2</a> as evidence about reusing environment experience. Its fixed-reader accuracy does not measure completed work.</p>
 <p>2026-12-21: captured Narasimhan’s Towards AI essay on two kinds of ontology for agent memory (<a href="Articles/2026-06-23%20-%20Sriram%20Narasimhan%20-%20Your%20agent%20memory%20probably%20needs%20an%20ontology.html">2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology</a>). The ontology and grounding sources now read as one thread under “What is moving”, observation 5 cites the split, and step 1 of <a href="Playbooks/Choose%20and%20prove%20agent%20memory.html">Choose and prove agent memory</a> now separates an extraction schema from a full ontology. No row or class changed.</p>
 <p>2026-12-21: captured Partenit’s earlier Medium post on ontological memory (<a href="Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.html">2025-07-25 - Partenit - Ontological memory in AI</a>). It is a separate text from the partenit.io essay, not a repost, and shares its evidence family, so it adds no independent support. No row or class changed.</p>
 <p>2026-12-21: added <a href="Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a>, a managed memory service on SurrealDB’s multi-model engine, from a SurrealDB blog post by an author writing for Pivot, a legal-tech builder (<a href="Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">2026-10-29 - Jon Aiken - Remembering the correction</a>). Classed <code>threat</code>. The post is a fictional walkthrough with no results. Positioning observation 6 now covers SurrealDB as well as Redis, and observation 5 cites the post. No other row changed.</p>
@@ -224,6 +225,9 @@
 <p><a href="Resources/Semvec.html">Semvec</a> is closed source, patent-pending and benchmarked only by its vendor, with conflicting metrics across its own pages. <a href="Resources/Supermemory.html">Supermemory</a> and <a href="Resources/Cognee.html">Cognee</a> have open repositories around closed or licensed engines. <a href="Resources/Zep.html">Zep</a> has no versioned public artifact. <a href="Resources/Letta.html">Letta</a> has moved code and its old docs paths return 404. <a href="Resources/Memori.html">Memori</a> shows different licence labels on GitHub and PyPI. <a href="Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a> has no public service code: its SDK repository returns 404, so the row rests on documentation alone. <a href="Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a> has no public service code, licence, model list, price or release status in the docs read. Every benchmark in the matrix is vendor-reported or author-reported, and none is reproduced here.</p>
 <h2 id="open-questions"><a class="header" href="#open-questions">Open questions</a></h2>
 <ul>
+<li>
+<p>Would a memory service improve a later Software Factory task beyond project notes and search? Compare those two arms on the same historical correction with the same model, budget and acceptance criteria. Score whether the agent cites the current rule, applies it correctly, and asks when evidence is missing. Track elapsed time and review effort. This is a proposed trial.</p>
+</li>
 <li>
 <p>Pricing and benchmarks are still null on the MongoDB row, and the docs do not define the sample <code>ttl_days</code> setting. Which of these are absent from the product, and which only undocumented?</p>
 </li>
@@ -294,7 +298,7 @@
 <tr><td>collection</td><td>agentic-memory</td></tr>
 <tr><td>status</td><td>evolving</td></tr>
 <tr><td>created</td><td>2026-12-21</td></tr>
-<tr><td>updated</td><td>2026-12-21</td></tr>
+<tr><td>updated</td><td>2026-12-22</td></tr>
 <tr><td>tags</td><td>agentic-memory</td></tr>
 </tbody>
 </table>

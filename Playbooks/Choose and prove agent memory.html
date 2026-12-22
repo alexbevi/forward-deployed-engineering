@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-b7353bf6.js";
+            window.path_to_searchindex_js = "../searchindex-2fea6336.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-ef713f63.js"></script>
+        <script src="../toc-e6faee27.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -179,8 +179,9 @@
 <p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Important</p>
 <p><strong>Proposed practice.</strong> This application awaits a local trial.</p>
 </blockquote>
-<p>An agent that remembers across sessions stores customer data and changes later answers. An FDE who adds it owns questions about scope, deletion and evidence, and a product’s benchmark score answers none of them. This procedure is our proposal, built from three sources that disagree about method and share no independent verification. No engagement has tried it.</p>
+<p>An agent that remembers across sessions stores customer data and changes later answers. An FDE who adds it owns questions about scope, deletion and evidence. This procedure is proposed and no engagement has tried it.</p>
 <h2 id="procedure"><a class="header" href="#procedure">Procedure</a></h2>
+<p>When testing reuse of a prior decision or correction, record retrieved evidence separately from the result of the later task. <a href="../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.html">LongMemEval-V2</a> tests retrieval for a fixed reader from prior browser trajectories. The field adaptation is to also check the resulting work with a task-specific acceptance check.</p>
 <ol>
 <li><strong>State the memory job.</strong> Write what the agent must remember, for whom, and what must be forgotten. Name the customer’s retention duty and who may see another user’s memory. Note whether the customer already keeps a controlled vocabulary or ontology, since <a href="../Resources/Cognee.html">Cognee</a> can ground extracted entities in one and MongoDB’s published docs describe no such import (<a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">vendor post, no measurements</a>). Separate two needs: a small extraction schema (entity types, relations, aliases), which any memory with several writers will want, and formal shared semantics, which only terms several systems dispute may justify (<a href="../Articles/2026-06-23%20-%20Sriram%20Narasimhan%20-%20Your%20agent%20memory%20probably%20needs%20an%20ontology.html">practitioner argument</a>). Check whether each candidate accepts the first. Do this before looking at products.</li>
 <li><strong>Shortlist on constraints.</strong> Use the <a href="../Bases/Memory%20vendors.html">memory product matrix</a> to compare where data lives, how access is scoped, what deletion and expiry exist, who writes memory and when, and how contradictions are handled. Treat a blank cell as a question for the vendor, not as a missing feature.</li>
@@ -206,12 +207,12 @@
 <tr><td>type</td><td>playbook</td></tr>
 <tr><td>collection</td><td>fde</td></tr>
 <tr><td>created</td><td>2026-12-21</td></tr>
-<tr><td>updated</td><td>2026-12-21</td></tr>
+<tr><td>updated</td><td>2026-12-22</td></tr>
 <tr><td>tags</td><td>fde; agentic-memory</td></tr>
 <tr><td>status</td><td>draft</td></tr>
 <tr><td>practice_status</td><td>proposed</td></tr>
 <tr><td>purpose</td><td>Decide whether and how to give a customer’s agent persistent memory, and show on the customer’s own tasks that it helps</td></tr>
-<tr><td>sources</td><td><a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">2026-10-20 - The Databricks AI Research Team - MemCurrent</a>; <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">2026-12-02 - Arjun Kumar - The bitter lesson for agent memory</a>; <a href="../Articles/2026-11-19%20-%20K%20R%20Jayaram%20et%20al%20-%20How%20much%20should%20an%20agent%20remember.html">2026-11-19 - K R Jayaram et al - How much should an agent remember</a>; <a href="../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.html">2026-12-18 - Ming Xu et al - Versioned memory for advertiser support</a>; <a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">2026-12-18 - sl4m3 - MemROI benchmark repository</a>; <a href="../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident</a></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">2026-10-20 - The Databricks AI Research Team - MemCurrent</a>; <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">2026-12-02 - Arjun Kumar - The bitter lesson for agent memory</a>; <a href="../Articles/2026-11-19%20-%20K%20R%20Jayaram%20et%20al%20-%20How%20much%20should%20an%20agent%20remember.html">2026-11-19 - K R Jayaram et al - How much should an agent remember</a>; <a href="../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.html">2026-12-18 - Ming Xu et al - Versioned memory for advertiser support</a>; <a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">2026-12-18 - sl4m3 - MemROI benchmark repository</a>; <a href="../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident</a>; <a href="../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.html">2026-05-12 - Di Wu et al - LongMemEval-V2</a></td></tr>
 <tr><td>local_observations</td><td></td></tr>
 </tbody>
 </table>

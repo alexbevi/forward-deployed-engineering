@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-b7353bf6.js";
+            window.path_to_searchindex_js = "searchindex-2fea6336.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-ef713f63.js"></script>
+        <script src="toc-e6faee27.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -181,6 +181,7 @@
 <p>Separate feedback used while an agent builds from the independent checks used to accept its output. <a href="Articles/2026-10-13%20-%20Naresh%20Jain%20-%20Are%20Harnesses%20Worth%20the%20Cost.html">Jain’s experiment</a> motivates investigating feedback cadence against task outcomes and total cost; it does not establish a universal model-selection rule.</p>
 <p>Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. For a critical generated test, derive the expectation from the approved requirement or an independent reference, then check that it rejects a plausible wrong result and accepts a known-correct one. <a href="Articles/2026-12-21%20-%20Saqib%20Jan%20-%20So%20your%20agent%20is%20testing%20its%20own%20assumptions.html">Jan’s reported coupon example</a> illustrates why a passing test can miss the same rule as the implementation. This proposed check remains untested locally.</p>
 <p>When adding a review or QA gate, measure the consequential misses it catches beyond the current workflow, along with false returns and rework. <a href="Articles/2026-12-19%20-%20Nikolay%20Sapunov%20-%20Agentic%20coding%20at%20team%20scale.html">Fora Soft</a> reports returns during testing after review and a generated test that rejected a correct solution. The two observations motivate measuring both sides of the decision. They come from different settings and give no estimate of the net benefit of adding the gate.</p>
+<p>When choosing an evaluator, separate local judgment from completed work. <a href="Articles/2026-12-14%20-%20Zifei%20Shan%20et%20al%20-%20AS1Bench.html">AS1Bench</a> tests individual decisions and reports difficulty with long-trajectory completion checks. <a href="Articles/2026-10-15%20-%20Ruiqi%20Gao%20-%20AgentEval.html">AgentEval</a> illustrates how an achieved subgoal can coexist with whole-task failure, and how missing evidence can change the verdict without changing the work. A proposed acceptance report should name the obligation being judged, cite the corroborating state or receipt, and allow an unresolved verdict when evidence is incomplete.</p>
 <p>For model economics, keep estimated token cost per attempt, cost per accepted delivery and spend per user distinct. <a href="Articles/2026-11-18%20-%20Alan%20Yao%20et%20al%20-%20Cost%20per%20task%20for%20coding%20agents.html">Airbnb’s case</a> motivates checking task mix and acceptance after rollout.</p>
 <p><a href="Articles/2026-10-12%20-%20Robert%20Kimani%20-%20Your%20engineering%20strategy%20has%20a%20new%20failure%20mode.html">Kimani</a> adds a system-level question: does faster implementation increase accepted delivery, or move the constraint downstream? His assumption register is practitioner guidance, not a validated intervention.</p>
 <p>For agent-assisted optimisation, <a href="Articles/2026-10-23%20-%20Sean%20Goedecke%20-%20Performance%20design%20before%20language%20rewrites.html">Goedecke</a> suggests measuring the workload before choosing a language rewrite. Treat this as a candidate workflow; benefits and correctness remain untested here.</p>
