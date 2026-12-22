@@ -5,4 +5,5 @@
 | file.name | scan_kind | scan_date | status | updated |
 | --- | --- | --- | --- | --- |
 | [2026-12-21 scan](../Memory%20scans/Daily/2026-12-21%20scan.md) | daily | 2026-12-21 | reviewed | 2026-12-21 |
-| [Sources and influencers](../Memory%20scans/Sources%20and%20influencers.md) | sources |  | evolving | 2026-12-21 |
+| [2026-12-22 scan](../Memory%20scans/Daily/2026-12-22%20scan.md) | daily | 2026-12-22 | reviewed | 2026-12-22 |
+| [Sources and influencers](../Memory%20scans/Sources%20and%20influencers.md) | sources |  | evolving | 2026-12-22 |

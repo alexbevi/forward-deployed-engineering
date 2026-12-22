@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "fc01e9a9e55254e64d729cc49102416a8bd360c4",
+  "source_commit": "1bfb07e4bc474429e8662f19ff95b2b11b8072d4",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -3933,6 +3933,58 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md": {
+      "path": "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory",
+        "author": [
+          "Qingchuan Lyu",
+          "Qinyong Wang"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Meta Platforms, Inc. (work done in the authors' personal capacities)",
+        "url": "https://arxiv.org/html/2612.33038v1",
+        "canonical_url": "https://arxiv.org/abs/2612.33038v1",
+        "publication_date": "2026-12-20",
+        "publication_date_basis": "arXiv v1 submission date; announced 2026-12-22.",
+        "accessed": "2026-12-22",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.33038",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.33038v1",
+        "evidence_family": "arxiv-2612-33038",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A benchmark that separates deletion granularity from forgetting policy, with audits of Graphiti, MemMachine and Mem0 editing, and the stated limits",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks",
+          "agentic-memory/forgetting"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory": "agentforgetbench-a-benchmark-for-deletion-granularity-in-agent-memory",
+        "Method as described": "method-as-described",
+        "Reported results": "reported-results",
+        "Stated limitations": "stated-limitations",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md": {
       "path": "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
       "meta": {
@@ -3972,6 +4024,114 @@
       "headings": {
         "Eggshell: agent memory as an incremental work cache": "eggshell-agent-memory-as-an-incremental-work-cache",
         "What the README describes": "what-the-readme-describes",
+        "Reported results": "reported-results",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md": {
+      "path": "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?",
+        "author": [
+          "Deepesh Sonar"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Thakur College of Engineering and Technology, Mumbai",
+        "url": "https://arxiv.org/html/2612.34986v1",
+        "canonical_url": "https://arxiv.org/abs/2612.34986v1",
+        "publication_date": "2026-12-21",
+        "publication_date_basis": "arXiv v1 submission date; announced 2026-12-22.",
+        "accessed": "2026-12-22",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.34986",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.34986v1",
+        "evidence_family": "arxiv-2612-34986",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A pre-registered, single-author comparison showing that which memory wins flips between LongMemEval and real chat histories, mostly because of whose words the questions ask about, with the stated limits",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks",
+          "agentic-memory/retrieval"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?": "rashomon-recall-what-makes-a-memory-system-win-architecture-or-benchmark",
+        "Reported results": "reported-results",
+        "Stated limitations": "stated-limitations",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md": {
+      "path": "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+        "author": [
+          "Jinying Xiao",
+          "Bin Ji",
+          "Jianling Li",
+          "Xiaopeng Li",
+          "Shasha Li",
+          "Xiaodong Liu",
+          "Jun Ma",
+          "Luxiang Guo",
+          "Jie Yu"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "National University of Defense Technology (per the scan; not re-checked on the page)",
+        "url": "https://arxiv.org/html/2612.34037v1",
+        "canonical_url": "https://arxiv.org/abs/2612.34037v1",
+        "publication_date": "2026-12-21",
+        "publication_date_basis": "arXiv v1 submission date; announced 2026-12-22.",
+        "accessed": "2026-12-22",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.34037",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.34037v1",
+        "evidence_family": "arxiv-2612-34037",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A version-chain memory design that retrieves current-state evidence and reports a confidence signal, with LoCoMo and LongMemEval-S results against recent memory baselines",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/retrieval",
+          "agentic-memory/temporal"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory": "t-mem-version-aware-evidence-retrieval-for-long-term-llm-agent-memory",
+        "Method as described": "method-as-described",
         "Reported results": "reported-results",
         "Evidence status": "evidence-status",
         "Interpretation": "interpretation"
@@ -4439,6 +4599,32 @@
         "Community": "community"
       }
     },
+    "Memory scans/Daily/2026-12-22 scan.md": {
+      "path": "Memory scans/Daily/2026-12-22 scan.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "daily",
+        "scan_date": "2026-12-22",
+        "status": "reviewed",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory scan 2026-12-22": "memory-scan-2026-12-22",
+        "Coverage": "coverage",
+        "Papers": "papers",
+        "Vendors and products": "vendors-and-products",
+        "Community": "community",
+        "Repositories": "repositories",
+        "Sources and influencers": "sources-and-influencers",
+        "Dropped as duplicates": "dropped-as-duplicates"
+      }
+    },
     "Memory scans/Sources and influencers.md": {
       "path": "Memory scans/Sources and influencers.md",
       "meta": {
@@ -4447,7 +4633,7 @@
         "scan_kind": "sources",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-21",
+        "updated": "2026-12-22",
         "tags": [
           "agentic-memory",
           "agentic-memory/scan"
@@ -9857,6 +10043,20 @@
       "source_blob": "f875cf002e359b1ce3aae9c5ac52262f9f9e8769",
       "sha256": "053a27cbbc1b33134127c727d68e897c7a86c89e16759c911172a2889604ec52"
     },
+    "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md": {
+      "dependencies": {
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "d5ecc0567cca9f1747bc9546693f9ac2c7eb019b",
+      "sha256": "1ce70f15b953e8d894b11f5d3e8e9ba6f9f939aa47643c0db462e6b89979e913"
+    },
     "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md": {
       "dependencies": {
         "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
@@ -9870,6 +10070,46 @@
       },
       "source_blob": "3717000d36b9b12a3731a6de2fbdac4a66a9334f",
       "sha256": "99691cb1d77835df8d65e51f32d5901208f1187ec4dfe04eceb7af7600f129c1"
+    },
+    "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md": {
+      "dependencies": {
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "becb3d7c378e4b56d06ffbb7f5eae78bf0eff29d",
+      "sha256": "f139f1658aa4c025362a2cd0efad32d958c17e876040bcd58ee9b2b7ca3dae9f"
+    },
+    "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md": {
+      "dependencies": {
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory": [
+          "Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory.md",
+          ""
+        ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "9f4e343cfca8e311ea0c2ce18f9e4be2d7efcafd",
+      "sha256": "81b36c4c977d496700a49491c4c336ba29531514bbb62bed260f9a3410a04d4a"
     },
     "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md": {
       "dependencies": {
@@ -10314,9 +10554,13 @@
     },
     "Bases/Memory scans.md": {
       "dependencies": {
-        "base:Bases/Memory scans.base": "e1979a01c55d2020e3c0226a858bafc1ca64020be3204712f2f198c33a916dc2",
+        "base:Bases/Memory scans.base": "73acf8322d08aaa74a0ba0d1a0edb1098339bb699e353c61d47c9d12fc44ff48",
         "Memory scans/Daily/2026-12-21 scan.md": [
           "Memory scans/Daily/2026-12-21 scan.md",
+          ""
+        ],
+        "Memory scans/Daily/2026-12-22 scan.md": [
+          "Memory scans/Daily/2026-12-22 scan.md",
           ""
         ],
         "Memory scans/Sources and influencers.md": [
@@ -10325,11 +10569,11 @@
         ]
       },
       "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
-      "sha256": "4bf17fbde9d3b8e252b0debc879ffdec8b97363daa30ed5720ca9695913164b8"
+      "sha256": "bbb3a2c5c6d5a05e76d846661df3fca917190ab2bf9e9c72b44cbfb8f6f1cc79"
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "c71fc11daf45a4c8b05a1488c4f5700a8636413eee26df84d2661fd80aebc4fe",
+        "base:Bases/Memory sources.base": "2ff47ec8c0618cc0a926e246bb9dbeedfd761cdf8bccfeb9317edecddb7554c5",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -10434,6 +10678,18 @@
           "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
           ""
         ],
+        "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md": [
+          "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md": [
+          "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md": [
+          "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
+          ""
+        ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
           "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
           ""
@@ -10448,7 +10704,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "c0e0165e9b76b78f6f51e6fd5d4cd98e4c6e3de7b74d4a9f4488dc9c79592f72"
+      "sha256": "ad21890061c5d62af072d07fac96fdf57c71bc9ce969e2aae7549d06dbde3f0c"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -11606,6 +11862,22 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-22 scan": [
+          "Memory scans/Daily/2026-12-22 scan.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall": [
+          "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md",
+          ""
+        ],
+        "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench": [
+          "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval": [
+          "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
+          ""
+        ],
         "Resources/Honcho": [
           "Resources/Honcho.md",
           ""
@@ -11759,8 +12031,8 @@
           ""
         ]
       },
-      "source_blob": "5b629134c972ad4face183e9cceb23a07742c275",
-      "sha256": "28c6c99f89448acb3afa0ef4702662dfb9b67cdd8921755a56f486304f3f0fa8"
+      "source_blob": "1584c264b13a51c5580ba6ff5b8dba0b56bd176a",
+      "sha256": "29a6b9d8778dadb92a759ec08f0d50f7c0fc9ca37c6d4d540ece686210b029ef"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -11844,10 +12116,36 @@
       "source_blob": "295f0cd7910e2ad52a92342f86d5a4bf4a693020",
       "sha256": "b65e41c5a2e92b3332c30f06f0051153f4afd6e650af0eb34eecd3604006cac4"
     },
+    "Memory scans/Daily/2026-12-22 scan.md": {
+      "dependencies": {
+        "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall": [
+          "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md",
+          ""
+        ],
+        "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench": [
+          "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval": [
+          "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
+          ""
+        ],
+        "Resources/Hindsight": [
+          "Resources/Hindsight.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "db1a03e6e26a6b8c65a3806affd9242449b43bdf",
+      "sha256": "3d301d04b135fcf87ec5dfc53503003226fa7dd981e63d195332e8ead38d53d2"
+    },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "94fafe6104d6b4de3e3076a2315fbb6722712015",
-      "sha256": "4439a120a17e525f682dfcac45794b9ffd1ff03ac1930674f7aaee68a7a3e095"
+      "source_blob": "37fd350f34c361b37851cf5dea9ee05ce51fb47b",
+      "sha256": "783562f1ef00f8886d36bca4f0017ef126731cb1acdee7be0e1cbdaeed761718"
     },
     "Operating models.md": {
       "dependencies": {
@@ -13562,6 +13860,18 @@
           "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md",
           ""
         ],
+        "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall": [
+          "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md",
+          ""
+        ],
+        "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench": [
+          "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval": [
+          "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
+          ""
+        ],
         "Memory scans/Sources and influencers": [
           "Memory scans/Sources and influencers.md",
           ""
@@ -13591,8 +13901,8 @@
           ""
         ]
       },
-      "source_blob": "afb832582035e57893929b4717dc1c0b11aa3bf2",
-      "sha256": "62e337beabf79d08e49ca010aabb797cc10612392a7dad2628cc1b51cbf0fea5"
+      "source_blob": "96616f1e1d7d531e1e0c455aca9aaab56336883b",
+      "sha256": "fe2f383d6dbfe2f9774aef353cbd31f4ae57872d060de99a5a702c1461bf0faa"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

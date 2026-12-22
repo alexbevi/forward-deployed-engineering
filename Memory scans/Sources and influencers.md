@@ -14,6 +14,12 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Anant Nawalgaria (Google) | [Google Developers Blog](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/) | Co-author of the 2026-12-18 post on self-evolving agents that treats memory as part of the harness | 2026-12-21 | 1 | candidate |
 | Nathan Drezner (LangChain) | [LangChain blog](https://www.langchain.com/blog/patterns-for-building-persistent-agents) | Wrote the 2026-12-19 persistent-agent patterns post with a concrete memory buffer and dreaming design. Vendor-affiliated | 2026-12-21 | 1 | candidate |
 | Jinhu Qi and Irwin King (CUHK) | [arXiv 2612.30091](https://arxiv.org/abs/2612.30091) | Authors of the date-swap evaluation of reranking over conflicting conversational memory | 2026-12-21 | 1 | candidate |
+| Lareb Zafar (ClickHouse) | [HackerNoon @zlareb1](https://hackernoon.com/u/zlareb1) | Builds ClickHouse Loom and wrote the 2026-12-22 post on revision-aware read receipts for agent memory. Vendor-affiliated | 2026-12-22 | 1 | candidate |
+| Deepesh Sonar | [arXiv 2612.34986](https://arxiv.org/abs/2612.34986) | Independent author of Rashomon Recall, a pre-registered study of why memory rankings flip between benchmarks. Built the memory under test | 2026-12-22 | 1 | candidate |
+| Qingchuan Lyu | [arXiv 2612.33038](https://arxiv.org/abs/2612.33038), [GitHub QCLyu](https://github.com/QCLyu) | Author of AgentForgetBench on deletion granularity, written in a personal capacity | 2026-12-22 | 1 | candidate |
+| Marvin Danig (Achiral Research) | [arXiv 2612.32428](https://arxiv.org/abs/2612.32428) | Author of the Cognoscenti benchmark for trust in shared team memory. Vendor-built benchmark with only the vendor's product tested | 2026-12-22 | 1 | candidate |
+| Jinying Xiao and Bin Ji group (NUDT) | [arXiv 2612.34037](https://arxiv.org/abs/2612.34037) | Two memory papers on 2026-12-21 (T-MEM, Super-Mem). Could become tracked if they keep publishing | 2026-12-22 | 1 | candidate |
+| Hindsight maintainers | [github.com/hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Ship the highest-starred open-source agent memory project; v1.4 added the Sessions API | 2026-12-22 | 1 | candidate |
 
 ## Record metadata
 
@@ -24,5 +30,5 @@ People and publications worth watching for agent memory. An entry is a candidate
 | scan_kind | sources |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-21 |
+| updated | 2026-12-22 |
 | tags | agentic-memory; agentic-memory/scan |

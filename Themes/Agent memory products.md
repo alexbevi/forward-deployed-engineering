@@ -44,6 +44,9 @@ Research and open projects, read as reported experiments:
 - [Reranking and conflicting memory](../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.md). Date-swap tests: rerankers deliver evidence but fail direction-sensitive selection.
 - [MemRetain](../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.md). Names silent forgetting after memory merges and trains against it. Partial read.
 - [Amnesic Orchestration](../Articles/2026-12-17%20-%20TJ%20Barton%20-%20Amnesic%20Orchestration.md). Drops assistant prose at handoffs in favour of deterministic state seeds. Mathematics domain, partial read.
+- [Rashomon Recall](../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.md). Pre-registered comparison where the winning memory flips between LongMemEval and real chat histories, mostly by whose words the questions target.
+- [AgentForgetBench](../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.md). Deletion granularity changes outcomes more than forgetting policy, with audits of Graphiti, MemMachine and Mem0 editing.
+- [T-MEM](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md). Version chains with supersession and a retrieval confidence signal, reported on LoCoMo and LongMemEval-S.
 
 Scan logs and the watched-sources list live in [Memory scans](../Memory%20scans/Sources%20and%20influencers.md).
 
