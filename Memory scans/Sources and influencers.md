@@ -20,6 +20,8 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Marvin Danig (Achiral Research) | [arXiv 2612.32428](https://arxiv.org/abs/2612.32428) | Author of the Cognoscenti benchmark for trust in shared team memory. Vendor-built benchmark with only the vendor's product tested | 2026-12-22 | 1 | candidate |
 | Jinying Xiao and Bin Ji group (NUDT) | [arXiv 2612.34037](https://arxiv.org/abs/2612.34037) | Two memory papers on 2026-12-21 (T-MEM, Super-Mem). Could become tracked if they keep publishing | 2026-12-22 | 1 | candidate |
 | Hindsight maintainers | [github.com/hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Ship the highest-starred open-source agent memory project; v1.4 added the Sessions API | 2026-12-22 | 1 | candidate |
+| Oracle AI Database blog and Agent Memory docs | [blogs.oracle.com/database](https://blogs.oracle.com/database/), [docs](https://docs.oracle.com/en/database/oracle/agent-memory/index.html) | Database vendor shipping a memory library on roughly two-monthly releases (26.4 to 26.11) with a what's-new page per release. The blog returns 403 to scripted clients | 2026-12-21 | 2 | tracked |
+| Richmond Alake (Oracle) | [arXiv 2607.13157](https://arxiv.org/abs/2607.13157) | First author of Oracle's Agent Memory technical report, which argues for memory-centric metrics beyond answer accuracy. Vendor-affiliated | 2026-12-22 | 1 | candidate |
 
 ## Record metadata
 

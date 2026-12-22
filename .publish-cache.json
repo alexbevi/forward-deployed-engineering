@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "1bfb07e4bc474429e8662f19ff95b2b11b8072d4",
+  "source_commit": "8b03b37afc19c079d842ba19d6fb035d8a595dc7",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -488,6 +488,49 @@
         "Connections": "connections"
       }
     },
+    "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md": {
+      "path": "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Introducing Oracle AI Agent Memory: A Unified Memory Core for Enterprise AI Systems",
+        "author": [
+          "Rhicheek Patra",
+          "Sanjay Goil"
+        ],
+        "site": "Oracle Database Blog",
+        "url": "https://blogs.oracle.com/database/introducing-oracle-ai-agent-memory-a-unified-memory-core-for-enterprise-ai-systems",
+        "canonical_url": "https://blogs.oracle.com/database/introducing-oracle-ai-agent-memory-a-unified-memory-core-for-enterprise-ai-systems",
+        "publication_date": "2026-03-23",
+        "publication_date_basis": "Date printed on the post. Read from a Wayback Machine snapshot taken 2026-08-28 because the live blog returned 403.",
+        "accessed": "2026-12-22",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "status": "reviewed",
+        "source_kind": "vendor-announcement",
+        "evidence_family": "oracle-agent-memory-2026",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Launch post that frames Oracle AI Database as the memory core for agents, announces the Python SDK as expected in CY2026 and ties it to Private Agent Factory",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Oracle AI Agent Memory]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Introducing Oracle AI Agent Memory": "introducing-oracle-ai-agent-memory",
+        "What the post says": "what-the-post-says",
+        "Reading": "reading"
+      }
+    },
     "Articles/2026-03-24 - Doug McClure - How FDE was born at PagerDuty.md": {
       "path": "Articles/2026-03-24 - Doug McClure - How FDE was born at PagerDuty.md",
       "meta": {
@@ -731,6 +774,71 @@
         "Evidence status": "evidence-status",
         "Where it agrees and disagrees with the other ontology sources": "where-it-agrees-and-disagrees-with-the-other-ontology-sources",
         "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md": {
+      "path": "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Oracle Agent Memory as an Enterprise Memory Substrate for Long-Horizon AI Agents",
+        "author": [
+          "Richmond Alake",
+          "Cesare Bernardis",
+          "Paul Cayet",
+          "Luca Engel",
+          "Damien Hilloulin",
+          "Sungpack Hong",
+          "Allen Hosler",
+          "Nickolas Kavantzas",
+          "Ingo Kossyk",
+          "Son Le",
+          "Rhicheek Patra",
+          "Kartik Talamadupula",
+          "Valentin Venzin"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Oracle (vendor technical report; the product page links it as the white paper)",
+        "url": "https://arxiv.org/html/2607.13157v1",
+        "canonical_url": "https://arxiv.org/abs/2607.13157v1",
+        "publication_date": "2026-07-14",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2026-12-22",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2607.13157",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2607.13157v1",
+        "evidence_family": "oracle-agent-memory-2026",
+        "evidence_basis": [
+          "reported-experiment",
+          "vendor-announcement"
+        ],
+        "contribution": "Oracle's technical report on Agent Memory's layered architecture and scope model, with vendor-run LongMemEval, BEAM, token and flat-history results and a limitations section that bounds them",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Oracle AI Agent Memory]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Oracle Agent Memory as an enterprise memory substrate": "oracle-agent-memory-as-an-enterprise-memory-substrate",
+        "Claims and design": "claims-and-design",
+        "Evaluation as reported": "evaluation-as-reported",
+        "Limitations stated by the authors": "limitations-stated-by-the-authors",
+        "Reading": "reading"
       }
     },
     "Articles/2026-08-18 - James Socol - Staff engineers must rebuild team culture.md": {
@@ -4419,6 +4527,49 @@
         "What it is useful for": "what-it-is-useful-for"
       }
     },
+    "Articles/undated - Oracle - Oracle Agent Memory product page.md": {
+      "path": "Articles/undated - Oracle - Oracle Agent Memory product page.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Oracle Agent Memory: Enterprise context management, built on Oracle AI Database",
+        "author": [
+          "Oracle"
+        ],
+        "site": "oracle.com",
+        "url": "https://www.oracle.com/ca-en/database/ai-agent-memory/",
+        "canonical_url": "https://www.oracle.com/database/ai-agent-memory/",
+        "publication_date": null,
+        "publication_date_basis": "No date on the page. It advertises 26.8 features, so it was last updated after the 26.8.0 release (2026-09-22) and before or without reflecting 26.11.",
+        "accessed": "2026-12-22",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "status": "reviewed",
+        "source_kind": "vendor-homepage",
+        "evidence_family": "oracle-agent-memory-2026",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Product page that names the offering, lists 26.8 features and headlines a 94.4% LongMemEval score",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product",
+          "agentic-memory/benchmarks"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Oracle AI Agent Memory]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "Oracle Agent Memory product page": "oracle-agent-memory-product-page",
+        "What the page says": "what-the-page-says",
+        "Reading": "reading"
+      }
+    },
     "Articles/undated - Semvec - Comparisons and benchmark claims.md": {
       "path": "Articles/undated - Semvec - Comparisons and benchmark claims.md",
       "meta": {
@@ -6757,6 +6908,102 @@
         "Obsidian Bases syntax": "obsidian-bases-syntax"
       }
     },
+    "Resources/Oracle AI Agent Memory.md": {
+      "path": "Resources/Oracle AI Agent Memory.md",
+      "meta": {
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare Oracle AI Agent Memory, a Python library from a database vendor that keeps threads, extracted memories, profiles and typed memory links in Oracle AI Database tables, with database-enforced per-user isolation.",
+        "url": "https://docs.oracle.com/en/database/oracle/agent-memory/index.html",
+        "availability": "Python package oracleagentmemory on PyPI since 26.4.0 (2026-04-30); current 26.11.0 (2026-12-09), classifier \"Development Status :: 5 - Production/Stable\". Runs against Oracle AI Database 23ai (23.4) or later, which the docs show locally (Free Lite image), on FreeSQL and on Autonomous AI Database. The docs read carry no preview or beta label. The product page at /ca-en/ is a regional copy of /database/ai-agent-memory/ with the same text.",
+        "last_verified": "2026-12-22",
+        "reviewed_revision": null,
+        "reviewed_version": "oracleagentmemory 26.11.0 (PyPI, uploaded 2026-12-09); docs release 26.11, retrieved 2026-12-22",
+        "license": "Apache-2.0 OR UPL-1.0 (PyPI license_expression; dual licence, user's choice)",
+        "review_scope": "No public source repository found: the PyPI metadata has no project URL, the Codex guide cites a repository examples/codex_plugin directory that we could not locate, and a GitHub search found only third-party demos. Pinned to the PyPI release 26.11.0 (metadata and README) and the 26.11 user guide at docs.oracle.com, crawled 2026-12-22 (37 pages: get started, what is new, security, time-to-live, graph memory, extraction, hybrid search, Deep Data Security guide and API, MCP server, LangGraph, WayFlow, Codex, the records, search and models API pages, run locally, Autonomous AI Database and FreeSQL). Also read the product page (global and ca-en), the 2026-03-23 announcement post through a Wayback snapshot because the live blog returned 403, and the arXiv technical report v1 (architecture, evaluation, limitations). The stores and agentmemory API references were fetched but only searched, not read in full. Ran nothing.",
+        "vendor": "Oracle",
+        "offering": [
+          "library",
+          "plugin",
+          "platform-feature"
+        ],
+        "mem_working": "short-term or working memory: thread summaries and context cards (white paper term; the README calls them \"prompt-ready short-term context\")",
+        "mem_episodic": null,
+        "mem_semantic": "long-term factual memory: facts, preferences, profile-like attributes and domain knowledge (white paper term); record types memory, fact and preference",
+        "mem_procedural": "long-term experiential or procedural memory: lessons, strategies and guidelines (white paper term); record type guideline",
+        "mem_shared": "agent-scoped memories shared across users; unscoped (user_id NULL) global memories readable under GlobalMemoriesDeepDataSecurityPolicy; an MCP server shares memory across agents and runtimes",
+        "memory_types_note": "Record types are message, memory, guideline, fact, preference, thread, user_profile, agent_profile and thread_summary, with images on messages. The white paper groups them into working, long-term factual and long-term experiential or procedural memory. Raw messages are kept as evidence alongside derived memories. No record type is named episodic.",
+        "write_extraction": "add_messages() stores messages and, when an LLM is configured and extraction is on, extracts durable memories asynchronously at a configurable frequency. Client- or thread-level custom extraction instructions. add_memory() writes explicit memories with a type. Extraction can be turned off (extract_memories=False) for application-controlled writes.",
+        "write_consolidation": "Typed memory links (supersedes, refines, duplicates, supports, contradicts). Since 26.8 automatic linking runs after extraction (POST_EXTRACTION, one extra LLM call over bounded candidates) or during it. supersedes, refines and duplicates keep the older memory as history and mark it invalid. The white paper (v1, July 2026) lists deduplication and conflict resolution as future work.",
+        "write_forgetting": "Schema default TTL with an optional maximum (values above it are clamped) and per-record ttl_days and anchor (created_at or event timestamp). A managed scheduler job purges expired rows in batches; expired rows stay filtered from reads if the job is missing. Delete by message, memory, thread, user or agent, with cascade to derived memories by default for user and agent. purge_records() (26.11) deletes by type, scope, metadata or time range in one transaction. delete_message() does not remove memories derived from it because per-message provenance is not stored.",
+        "retrieval": [
+          "vector",
+          "keyword",
+          "hybrid",
+          "graph"
+        ],
+        "retrieval_note": "SearchStrategy VECTOR, KEYWORD or HYBRID. HYBRID uses an Oracle-managed hybrid vector index and DBMS_HYBRID_VECTOR.SEARCH and needs database 23.6 or later with an in-database embedding model. Filters by user, agent and thread scope with exact-match flags, record types and SODA query-by-example metadata filters. Graph search follows memory links in both directions for 0 to 5 hops. Optional reranker, including OCI Generative AI. Context cards assemble summary, relevant records, topics and recent messages. Fusion method not stated.",
+        "deployment": [
+          "library",
+          "self-hosted",
+          "managed"
+        ],
+        "mcp": "yes",
+        "integrations": [
+          "MCP: a docs example builds a server exposing get_or_create_thread, add_messages, get_messages, add_memory and search_memory over streamable HTTP; not a packaged server",
+          "Codex plugin (downloadable zip) with a Memory skill, search and add MCP tools, optional prompt-capture hooks and a reference MCP server",
+          "Guides for LangGraph (memory-search tool and StateGraph) and WayFlow, both directly and through MCP",
+          "Oracle AI Database Private Agent Factory can select Agent Memory as an agent's memory store (announcement post)",
+          "LiteLLM for model calls; notes on CrewAI dependency conflicts"
+        ],
+        "benchmarks_reported": [
+          "LongMemEval (full 500 questions): 94.4%, 472/500. Knowledge update 94.0, multi-session 88.0, temporal 98.0, single-session user 97.0, single-session assistant 100.0, preference 93.0. Answer model GPT-5.5 at xhigh reasoning; mean answer tokens 29,042. Source: PyPI README 26.11.0 and product page. Judge not stated.",
+          "LongMemEval (white paper v1, 2026-07-14): 93.8%, 469/500, gpt-5.5 xhigh, nomic-embed-v1.5, HNSW index. Judge not stated.",
+          "BEAM (README 26.11.0): total 68.5% at 100K, 65.6% at 1M, 50.3% at 10M, answering with GPT-5.5 at xhigh. Event ordering 22-25%.",
+          "BEAM 1M (white paper): 0.680 with event-presence scoring against a Mem0-reported 0.641 (not reproduced), 0.630 with order-sensitive scoring; 10M 0.510.",
+          "Token use (white paper): about 1,300 against about 13,900 estimated input tokens at turn 80 of one scripted 80-turn conversation (10.7x), characters/4 estimate, not billed tokens."
+        ],
+        "benchmark_basis": "vendor-reported",
+        "scoping": "Explicit user_id, agent_id and thread_id on records and searches, with exact-match flags. Top-level search requires a user scope and rejects non-exact user matching. Stores are isolated by memory_store_id (table prefix) within an owner schema. The docs say scope filters are a retrieval control, not an authorization boundary.",
+        "ttl": "Yes: MemoryRetentionConfig default_ttl_days and max_ttl_days per schema, per-record ttl_days and ttl_anchor, purge by managed scheduler job.",
+        "governance": "Oracle Deep Data Security (26.8 and later, Autonomous AI Database) enforces per-user isolation in the database: UserOwnRowsDeepDataSecurityPolicy (read and write own rows, column-limited writes) and GlobalMemoriesDeepDataSecurityPolicy, bound to OCI IAM end-user tokens; audit of Deep Sec operations to the audit trail. Separate owner, runtime and security-admin accounts; read-only runtime user supported. Security page warns that stored memory can carry persistent prompt injection. No compliance certification on the pages read.",
+        "backing_store": [
+          "Oracle AI Database 23ai or later (eight managed tables per store, vector, keyword or hybrid vector indexes, a property graph for memory links, PL/SQL package, purge jobs)"
+        ],
+        "mongodb_backend": "no (the docs name only Oracle AI Database; Oracle Database is the persistence layer)",
+        "pricing": "SDK free under Apache-2.0 or UPL-1.0. No Agent Memory price published on the pages read (2026-12-22). Requires an Oracle AI Database; the docs use the free Free Lite image, FreeSQL and Autonomous AI Database. Database pricing not read.",
+        "model_providers": "Any model through LiteLLM; docs name OpenAI, Cohere, Google AI and OCI Generative AI, in-database embedding models (OracleDBEmbedder), and OCI Generative AI reranking. Benchmarks used GPT-5.5 and nomic-embed-v1.5.",
+        "backlog_refs": null,
+        "backlog_checked": "2026-12-22",
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "A fourth database vendor ships memory on its own engine, and its public docs show what MongoDB's do not yet show publicly, namely database-enforced per-user isolation, documented TTL and cascading deletion, typed supersession links and published LongMemEval and BEAM numbers.",
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "sources": [
+          "[[Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory]]",
+          "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]",
+          "[[Articles/undated - Oracle - Oracle Agent Memory product page]]"
+        ],
+        "local_observations": []
+      },
+      "headings": {
+        "Oracle AI Agent Memory": "oracle-ai-agent-memory",
+        "How it works": "how-it-works",
+        "Source map": "source-map",
+        "Benchmarks": "benchmarks",
+        "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
+        "Limits": "limits"
+      }
+    },
     "Resources/PagerDuty AI Delivery Workbench.md": {
       "path": "Resources/PagerDuty AI Delivery Workbench.md",
       "meta": {
@@ -8303,6 +8550,24 @@
       "source_blob": "1d0bda92e5bb7ed467c9503e8c137f50aef3ed90",
       "sha256": "3b4b204a03d6560ce64c8eaebeceef87751fe124f185d37e380bedf6a81ed4b9"
     },
+    "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md": {
+      "dependencies": {
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ]
+      },
+      "source_blob": "115ad975c7da81f5ddd950d813ff69f01a58e7d0",
+      "sha256": "3c544db43cfa33689a80dc2e8dc46127941ef7edf0b2c09b8caf889ea4be74d3"
+    },
     "Articles/2026-03-24 - Doug McClure - How FDE was born at PagerDuty.md": {
       "dependencies": {
         "Articles/2026-09-12 - Vinoo Ganesh - The rise of the forward deployed engineer": [
@@ -8440,6 +8705,28 @@
       },
       "source_blob": "e3f0cad72c92de0783bef72d9d16ba082c6ae424",
       "sha256": "c0337137528fa0af3a2771ec966b4b54d25c1abbae228cbf1c6a2aa2748c4862"
+    },
+    "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md": {
+      "dependencies": {
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ]
+      },
+      "source_blob": "13d693e1f1f5caafe814d3ac68abaf3d1c75fb92",
+      "sha256": "4430219b5502ce7109b01c93165ed1bca6c0128663b4f192c0d648b1c1f9a8dd"
     },
     "Articles/2026-08-18 - James Socol - Staff engineers must rebuild team culture.md": {
       "dependencies": {
@@ -10267,6 +10554,20 @@
       "source_blob": "5e8c4a79b785df4372e0d9e98f5e4012787bc502",
       "sha256": "1a344022b0aaa69d2fa97caa95b6cccad3a2c0328ca39934216ee6c202463a87"
     },
+    "Articles/undated - Oracle - Oracle Agent Memory product page.md": {
+      "dependencies": {
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "fb6992c2e88cd50c4543d12ff7569908013e2584",
+      "sha256": "404f97cc4268aad9b27f2f5677bb98d8fe8fd260482bba9eed74bd06b786bdda"
+    },
     "Articles/undated - Semvec - Comparisons and benchmark claims.md": {
       "dependencies": {
         "Resources/Semvec": [
@@ -10573,7 +10874,7 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "2ff47ec8c0618cc0a926e246bb9dbeedfd761cdf8bccfeb9317edecddb7554c5",
+        "base:Bases/Memory sources.base": "863d28cb3ce8fcfbda8ae9214f726ac75feb59ea0644198aa6088acac41f6b47",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -10590,6 +10891,10 @@
           "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
           ""
         ],
+        "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md": [
+          "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md",
+          ""
+        ],
         "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md": [
           "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
           ""
@@ -10600,6 +10905,10 @@
         ],
         "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md": [
           "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
           ""
         ],
         "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md": [
@@ -10698,17 +11007,21 @@
           "Articles/undated - Memori Labs - LoCoMo benchmark.md",
           ""
         ],
+        "Articles/undated - Oracle - Oracle Agent Memory product page.md": [
+          "Articles/undated - Oracle - Oracle Agent Memory product page.md",
+          ""
+        ],
         "Articles/undated - Semvec - Comparisons and benchmark claims.md": [
           "Articles/undated - Semvec - Comparisons and benchmark claims.md",
           ""
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "ad21890061c5d62af072d07fac96fdf57c71bc9ce969e2aae7549d06dbde3f0c"
+      "sha256": "ab5548bc828fc6b254bc678e3ba3d2d0fc4844889a64ae22e66ec67f7117837f"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "d83b41aeda9c6a80626dd2d3f8b9f40e3993888aebd854af6b815a815713bfdb",
+        "base:Bases/Memory vendors.base": "a2285b099dc35d93d177a5306d8d811794ad2ff7f9fb614e9fc44731fe37ddf8",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -10757,6 +11070,10 @@
           "Resources/MongoDB Agent Engine memory.md",
           ""
         ],
+        "Resources/Oracle AI Agent Memory.md": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
         "Resources/Redis Iris Agent Memory.md": [
           "Resources/Redis Iris Agent Memory.md",
           ""
@@ -10787,7 +11104,7 @@
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "de482aa607f702d43f3c2028f6a14fd8bd8b40557966030b9560ed4dee7374fe"
+      "sha256": "2e3691e0760533d687895f3be2747b78aa6d158bee6fd7e37d50c7ad8b571ddd"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -11862,6 +12179,22 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory": [
+          "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/undated - Oracle - Oracle Agent Memory product page": [
+          "Articles/undated - Oracle - Oracle Agent Memory product page.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
+          ""
+        ],
         "Memory scans/Daily/2026-12-22 scan": [
           "Memory scans/Daily/2026-12-22 scan.md",
           ""
@@ -12031,8 +12364,8 @@
           ""
         ]
       },
-      "source_blob": "1584c264b13a51c5580ba6ff5b8dba0b56bd176a",
-      "sha256": "29a6b9d8778dadb92a759ec08f0d50f7c0fc9ca37c6d4d540ece686210b029ef"
+      "source_blob": "d1a48e587b89964786919d6d202a9878c9d19274",
+      "sha256": "f14ad5d2e038d536c81c3b58193cd99df313f315b733b13f394dc6b5cb3c6d7b"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -12144,8 +12477,8 @@
     },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "37fd350f34c361b37851cf5dea9ee05ce51fb47b",
-      "sha256": "783562f1ef00f8886d36bca4f0017ef126731cb1acdee7be0e1cbdaeed761718"
+      "source_blob": "7d46fdbd419937fc280391c51d6f97bd24816ae1",
+      "sha256": "3a56f6c65f0239037049ddd56a254b956c8f753c959bc9e55c28b1c53b341725"
     },
     "Operating models.md": {
       "dependencies": {
@@ -13388,6 +13721,44 @@
       "source_blob": "e6bc4634f5d37c4c2f6be4a1ee0cc9f1507e1f0e",
       "sha256": "09b382baefb5e2305a875e76b6926d70fae8a9e372de1dd545a13e0c7916b749"
     },
+    "Resources/Oracle AI Agent Memory.md": {
+      "dependencies": {
+        "Articles/undated - Oracle - Oracle Agent Memory product page": [
+          "Articles/undated - Oracle - Oracle Agent Memory product page.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
+          ""
+        ],
+        "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory": [
+          "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "573ca60e72609598a021c2a9652fe7ba4c3f6fa0",
+      "sha256": "2aa032bb57735592533f5e8de45d6292859b72234cfc11c9d79ab4b46de4b71b"
+    },
     "Resources/PagerDuty AI Delivery Workbench.md": {
       "dependencies": {
         "Articles/2026-03-24 - Doug McClure - How FDE was born at PagerDuty": [
@@ -13744,6 +14115,10 @@
           "Resources/SurrealDB Agent Memory.md",
           ""
         ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
         "Resources/MongoDB Agent Engine memory": [
           "Resources/MongoDB Agent Engine memory.md",
           ""
@@ -13806,6 +14181,18 @@
         ],
         "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
           "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
+        "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory": [
+          "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/undated - Oracle - Oracle Agent Memory product page": [
+          "Articles/undated - Oracle - Oracle Agent Memory product page.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
           ""
         ],
         "Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents": [
@@ -13901,8 +14288,8 @@
           ""
         ]
       },
-      "source_blob": "96616f1e1d7d531e1e0c455aca9aaab56336883b",
-      "sha256": "fe2f383d6dbfe2f9774aef353cbd31f4ae57872d060de99a5a702c1461bf0faa"
+      "source_blob": "2446b0a6387a91e4edf1900e95839ec75e5573c0",
+      "sha256": "b60742ca0b3cf706d18abfb3b00850e0060ce01f911971dece5589bd091991dd"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
