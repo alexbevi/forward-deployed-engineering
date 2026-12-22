@@ -19,7 +19,7 @@ Additional product records cover [[Resources/Honcho|peer-specific representation
 
 - [[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2|LongMemEval-V2]]. Measures how prior browser work supplies evidence to a fixed reader. Its scores describe answer accuracy, leaving downstream task execution open.
 
-Product records live in the matrix at [[Bases/Memory vendors.base|Memory vendors]]. The seed set is [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]], [[Resources/Databricks Agent Bricks Memory]], [[Resources/Redis Iris Agent Memory]] and [[Resources/SurrealDB Agent Memory]] (both added 2026-12-21) and the reference row [[Resources/MongoDB Agent Engine memory]].
+Product records live in the matrix at [[Bases/Memory vendors.base|Memory vendors]]. The seed set is [[Resources/Mem0]], [[Resources/Zep]], [[Resources/Graphiti]], [[Resources/Letta]], [[Resources/LangMem]], [[Resources/Cognee]], [[Resources/Supermemory]], [[Resources/Memori]], [[Resources/Semvec]], [[Resources/Hindsight]], [[Resources/Databricks Agent Bricks Memory]], [[Resources/Redis Iris Agent Memory]] and [[Resources/SurrealDB Agent Memory]] (both added 2026-12-21), [[Resources/Oracle AI Agent Memory]] (added 2026-12-22) and the reference row [[Resources/MongoDB Agent Engine memory]].
 
 Source records, all vendor claims:
 
@@ -39,6 +39,9 @@ The ontology and grounding records above (Cognee, Partenit's two pieces, the Piv
 - [[Articles/2026-05-18 - Rowan Trollope - Context is all you need|Redis, introducing Redis Iris]]. Launch of a database vendor's "context engine" with Agent Memory in preview. No memory measurements.
 - [[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris|Redis, the next chapter of Iris]]. Agent Memory goes GA with MemoryETL, hierarchies, provenance and PII exclusion. Shares provenance with the press release and the CEO's post. No measurements.
 - [[Articles/2026-10-29 - Jon Aiken - Remembering the correction|SurrealDB and Pivot, remembering the correction]]. Attributed-assertion ontology in the application schema, with SurrealDB Agent Memory carrying a reviewer's correction across sessions. Fictional fixture, no measurements. Third ontology piece after Cognee and Partenit.
+- [[Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory|Oracle, introducing AI Agent Memory]]. Launch post for the Python SDK on Oracle AI Database, framing memory as "the next system of record". No measurements. Read from an archive snapshot.
+- [[Articles/undated - Oracle - Oracle Agent Memory product page|Oracle Agent Memory product page]]. Names the offering, lists 26.8 features and headlines 94.4% on LongMemEval. Same provenance as the post above.
+- [[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate|Oracle, enterprise memory substrate report]]. Vendor technical report with self-run LongMemEval, BEAM and token results and a limitations section that bounds them. Same provenance as the two Oracle pages.
 - [[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents|LangChain, patterns for persistent agents]]. File-shaped user memory in Managed Agents with a nightly consolidation job ("dreaming"). Backend unnamed, no measurements.
 - [[Articles/2026-12-19 - Xavier Francuski - 8 cognee alternatives|Cognee, 8 alternatives]]. Competitor map and monthly price estimate written by a competitor, from documentation and not tests.
 - [[Articles/2026-12-18 - Cognee - cognee v1.6.17 release|Cognee v1.6.17]]. Release notes introducing COGX 1.0 export and import. Notes only.
