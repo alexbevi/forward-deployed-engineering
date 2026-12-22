@@ -3,14 +3,14 @@ type: concept
 collection: agentic-memory
 slug: hybrid-lexical-retrieval
 status: watching
-mongodb_position: partial
-mongodb_position_source: https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/
+mongodb_position: have
+mongodb_position_source: https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/
 evidence_strength: strong
 independent_sources: 8
 content_types:
   - paper
   - vendor
-product_action: Use Atlas hybrid search ($rankFusion or $scoreFusion over Search and Vector Search) in memory retrieval and document the fusion method.
+product_action: Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool.
 first_seen: 2026-12-11
 last_evidence: 2026-12-22
 last_reviewed: 2026-12-22
@@ -60,13 +60,13 @@ Interpretation. Atlas already has full-text search, vector search and fusion sta
 
 ## MongoDB position
 
-Fact: Atlas documents hybrid search with `$rankFusion` (reciprocal rank fusion, MongoDB 8.0 and later) and `$scoreFusion` (8.3 and later) over `$search` and `$vectorSearch` ([hybrid search page](https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/), read 2026-12-22). The Agent Engine memory pages, as recorded in [[Resources/MongoDB Agent Engine memory]], list vector retrieval and require both Search and Vector Search indexes without saying how the keyword index is used.
+Fact: Atlas documents hybrid search with `$rankFusion` (reciprocal rank fusion, MongoDB 8.0 and later) and `$scoreFusion` (8.3 and later) over `$search` and `$vectorSearch` ([hybrid search page](https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/), read 2026-12-22). The [Python memory SDK reference](https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/), re-checked 2026-12-22, documents `semantic`, `text` and `hybrid` retrieval modes per source in `build_context_from_sources`, with hybrid fusing the two rankings and an optional rerank. It recommends hybrid as the default for text-bearing sources. It does not name the fusion method, and `build_context` still applies semantic retrieval to every source.
 
-Partial: the database has it, and the memory docs do not show memory retrieval using it.
+Have, revised from partial on 2026-12-22 after reading the SDK reference. The remaining gap is documentation and defaults, not capability.
 
 ## Product action implied
 
-Interpretation. Route `search_memories` and `build_context` through a fusion stage and document the method and weights. This is a documentation change if it already happens, and a small engineering change if it does not.
+Interpretation. Document the fusion method and weights, and make hybrid the default in `build_context` and in the MCP `search_memories` tool, which the SDK reference already recommends.
 
 ## Demo idea
 
@@ -75,4 +75,4 @@ Store memories that mention ticket IDs. Query for one ID with vector-only retrie
 ## Open questions
 
 - Does a lexical leg help answer quality, or only retrieval recall? IMPRINT measures retrieval.
-- Does the memory service already use the Search index it requires? The public docs do not say.
+- Which fusion method does memory hybrid retrieval use, and does it match Atlas `$rankFusion`? The SDK reference does not say.

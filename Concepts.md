@@ -42,7 +42,7 @@ As of 2026-12-22: nine active, cap 10. All start as `watching`. No owner decisio
 | [[Concepts/Ontology and controlled vocabulary]] | `ontology-vocabulary` | watching | gap | weak | 2026-12-21 |
 | [[Concepts/Versioned memory and supersession]] | `versioned-supersession` | watching | partial | strong | 2026-12-22 |
 | [[Concepts/Security, tenancy and secrets in memory]] | `memory-security-tenancy` | watching | partial | moderate | 2026-12-22 |
-| [[Concepts/Hybrid and lexical retrieval]] | `hybrid-lexical-retrieval` | watching | partial | strong | 2026-12-22 |
+| [[Concepts/Hybrid and lexical retrieval]] | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-22 |
 | [[Concepts/Provenance and as-of reads]] | `provenance-as-of-reads` | watching | gap | strong | 2026-12-22 |
 | [[Concepts/Benchmark divergence and own-task evaluation]] | `own-task-evaluation` | watching | gap | strong | 2026-12-22 |
 | [[Concepts/Database-native memory]] | `database-native-memory` | watching | have | strong | 2026-12-22 |
@@ -69,6 +69,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 - **Monthly pass.** Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.
 
 ## Change log
+
+2026-12-22: [[Concepts/Hybrid and lexical retrieval]] position moved from partial to have, because the public Python memory SDK reference documents text and hybrid retrieval modes. Found while building [[Database vendor memory comparison]]. Status and strength unchanged.
 
 2026-12-22: merged the candidate `cost-vs-raw-history` into [[Concepts/Benchmark divergence and own-task evaluation]] on the owner's approval. Its Memgraph and Eggshell token results joined that ledger, and MemROI's cost-per-correct-answer framing joined the concept and product action. Status, strength and owner decision unchanged. Five candidates remain.
 

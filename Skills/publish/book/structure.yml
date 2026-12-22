@@ -36,6 +36,8 @@
       title: Memory product matrix
       folder: Resources
       collection: agentic-memory
+    - page: Database vendor memory comparison.md
+      title: Database vendors side by side
     - page: Concepts.md
       title: Memory concepts to lean into
       folder: Concepts
