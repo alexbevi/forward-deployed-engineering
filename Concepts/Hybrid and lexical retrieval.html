@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-7096e3ce.js";
+            window.path_to_searchindex_js = "../searchindex-54bbc26b.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-52361fa1.js"></script>
+        <script src="../toc-266566e7.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -193,16 +193,16 @@
 <li>2026-12-11, measured: <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">Hatchery</a> tests SQL/FTS5 retrieval over raw logs against compressed memory and in-context baselines. Vendor-run.</li>
 </ul>
 <h2 id="mongodb-position"><a class="header" href="#mongodb-position">MongoDB position</a></h2>
-<p>Fact: Atlas documents hybrid search with <code>$rankFusion</code> (reciprocal rank fusion, MongoDB 8.0 and later) and <code>$scoreFusion</code> (8.3 and later) over <code>$search</code> and <code>$vectorSearch</code> (<a href="https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/">hybrid search page</a>, read 2026-12-22). The Agent Engine memory pages, as recorded in <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a>, list vector retrieval and require both Search and Vector Search indexes without saying how the keyword index is used.</p>
-<p>Partial: the database has it, and the memory docs do not show memory retrieval using it.</p>
+<p>Fact: Atlas documents hybrid search with <code>$rankFusion</code> (reciprocal rank fusion, MongoDB 8.0 and later) and <code>$scoreFusion</code> (8.3 and later) over <code>$search</code> and <code>$vectorSearch</code> (<a href="https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/">hybrid search page</a>, read 2026-12-22). The <a href="https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/">Python memory SDK reference</a>, re-checked 2026-12-22, documents <code>semantic</code>, <code>text</code> and <code>hybrid</code> retrieval modes per source in <code>build_context_from_sources</code>, with hybrid fusing the two rankings and an optional rerank. It recommends hybrid as the default for text-bearing sources. It does not name the fusion method, and <code>build_context</code> still applies semantic retrieval to every source.</p>
+<p>Have, revised from partial on 2026-12-22 after reading the SDK reference. The remaining gap is documentation and defaults, not capability.</p>
 <h2 id="product-action-implied"><a class="header" href="#product-action-implied">Product action implied</a></h2>
-<p>Interpretation. Route <code>search_memories</code> and <code>build_context</code> through a fusion stage and document the method and weights. This is a documentation change if it already happens, and a small engineering change if it does not.</p>
+<p>Interpretation. Document the fusion method and weights, and make hybrid the default in <code>build_context</code> and in the MCP <code>search_memories</code> tool, which the SDK reference already recommends.</p>
 <h2 id="demo-idea"><a class="header" href="#demo-idea">Demo idea</a></h2>
 <p>Store memories that mention ticket IDs. Query for one ID with vector-only retrieval and with <code>$rankFusion</code>, and show which one returns the right memory.</p>
 <h2 id="open-questions"><a class="header" href="#open-questions">Open questions</a></h2>
 <ul>
 <li>Does a lexical leg help answer quality, or only retrieval recall? IMPRINT measures retrieval.</li>
-<li>Does the memory service already use the Search index it requires? The public docs do not say.</li>
+<li>Which fusion method does memory hybrid retrieval use, and does it match Atlas <code>$rankFusion</code>? The SDK reference does not say.</li>
 </ul>
 <details>
 <summary>Record details</summary>
@@ -216,12 +216,12 @@
 <tr><td>collection</td><td>agentic-memory</td></tr>
 <tr><td>slug</td><td>hybrid-lexical-retrieval</td></tr>
 <tr><td>status</td><td>watching</td></tr>
-<tr><td>mongodb_position</td><td>partial</td></tr>
-<tr><td>mongodb_position_source</td><td>https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/</td></tr>
+<tr><td>mongodb_position</td><td>have</td></tr>
+<tr><td>mongodb_position_source</td><td>https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/</td></tr>
 <tr><td>evidence_strength</td><td>strong</td></tr>
 <tr><td>independent_sources</td><td>8</td></tr>
 <tr><td>content_types</td><td>paper; vendor</td></tr>
-<tr><td>product_action</td><td>Use Atlas hybrid search ($rankFusion or $scoreFusion over Search and Vector Search) in memory retrieval and document the fusion method.</td></tr>
+<tr><td>product_action</td><td>Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool.</td></tr>
 <tr><td>first_seen</td><td>2026-12-11</td></tr>
 <tr><td>last_evidence</td><td>2026-12-22</td></tr>
 <tr><td>last_reviewed</td><td>2026-12-22</td></tr>

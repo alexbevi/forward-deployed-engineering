@@ -1,0 +1,486 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Database vendors side by side - Forward Deployed Engineering — A Field Guide</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="field-guide-85709174.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-54bbc26b.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-266566e7.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Forward Deployed Engineering — A Field Guide</h1>
+
+                    <div class="right-buttons">
+                        <a href="https://github.com/alexbevi/forward-deployed-engineering" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="database-vendor-memory-comparison"><a class="header" href="#database-vendor-memory-comparison">Database vendor memory comparison</a></h1>
+<p>A capability-by-capability comparison of agent memory from three database vendors against <a href="Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a>: <a href="Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a>, <a href="Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a> and <a href="Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a>. It is built from public documentation only. The ranked gaps and the “where Agent Engine is ahead” section are our interpretation. Everything else reports what the public pages say.</p>
+<p>Context: <a href="Memory%20Systems.html">Memory Systems</a> holds the full product matrix, and <a href="Concepts.html">Concepts</a> tracks the cross-cutting concepts that the gaps below map to. <a href="Concepts/Database-native%20memory.html">Database-native memory</a> explains why “memory in your database” alone no longer separates these four.</p>
+<h2 id="how-to-read-the-cells"><a class="header" href="#how-to-read-the-cells">How to read the cells</a></h2>
+<p>Each cell carries one label:</p>
+<ul>
+<li><strong>doc</strong>: the vendor’s public documentation, SDK reference or package metadata describes it. That records what the vendor documents, not what we tested. We ran nothing.</li>
+<li><strong>claim</strong>: it appears only in a blog post, product page, white paper or benchmark the vendor ran.</li>
+<li><strong>not found</strong>: we did not find it in the public pages read. That is not the same as absent: the product may have it without documenting it.</li>
+</ul>
+<h2 id="what-was-checked-and-when"><a class="header" href="#what-was-checked-and-when">What was checked, and when</a></h2>
+<p>Re-checked on 2026-12-22:</p>
+<ul>
+<li><strong>MongoDB.</strong> The live Agent Engine pages: <a href="https://www.mongodb.com/docs/agentengine/add-features/memory-types">Agent Memory</a>, <a href="https://www.mongodb.com/docs/agentengine/add-features/memory-extraction">Memory Extraction</a>, <a href="https://www.mongodb.com/docs/agentengine/add-features/memory/">Add Memory to Your Agent</a>, <a href="https://www.mongodb.com/docs/agentengine/add-features/memory-only/">Standalone Memory Service</a>, <a href="https://www.mongodb.com/docs/agentengine/add-features/memory-mcp/">Connect an MCP Client to Memory</a> and <a href="https://www.mongodb.com/docs/agentengine/reference/limitations/">Public Preview Limitations</a>. Also the <a href="https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/">Python memory SDK reference</a>, its <a href="https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/docs/capability-matrix/">capability matrix</a>, its API page for <code>Memory</code> and release notes v0.7.0 to v0.10.0. PyPI shows <code>agent-engine-sdk-memory</code> 0.11.19 (2026-12-15).</li>
+<li><strong>Redis.</strong> The <a href="https://redis.io/docs/latest/develop/ai/context-engine/agent-memory/">Agent Memory overview</a> and the <a href="https://redis.io/docs/latest/develop/ai/context-engine/agent-memory/long-term-memory/">long-term memory page</a> were re-read. PyPI still shows <code>redis-iris</code> 1.6.0. Other cells come from the 2026-12-21 review in <a href="Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a>.</li>
+<li><strong>SurrealDB.</strong> The <a href="https://surrealdb.com/docs/agent-memory">Agent Memory overview</a> was re-read and still shows its 2026-12-17 last-modified date. Other cells come from the 2026-12-21 review in <a href="Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a>.</li>
+<li><strong>Oracle.</strong> The <a href="https://docs.oracle.com/en/database/oracle/agent-memory/index.html">docs index</a> still lists 26.11 as current, and PyPI still shows <code>oracleagentmemory</code> 26.11.0. Cells come from the 2026-12-22 review of the 26.11 guide in <a href="Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a>.</li>
+</ul>
+<p>The SDK reference changed several MongoDB cells against our earlier record: it documents text and hybrid retrieval, an optional rerank, custom types and identity enforcement. <a href="Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a> was refreshed to match.</p>
+<h2 id="side-by-side"><a class="header" href="#side-by-side">Side by side</a></h2>
+<h3 id="memory-types"><a class="header" href="#memory-types">Memory types</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>doc: short-term turns plus semantic, episodic, procedural and taxonomic long-term types. Custom types declared in project config (feature-flagged).</td><td>doc: session memory with summarization. Long-term types semantic (default), episodic and message. Up to 3 custom types on Cloud, plus Summary Views. Procedures live in Agent Playbooks, which the docs do not call memory.</td><td>doc: facts (entities, attributes, relations) in categories context, knowledge and identity, plus episodic turns in sessions. No procedural type.</td><td>doc: record types message, memory, fact, preference, guideline, thread, profiles and thread summary. The white paper groups them as working, factual and procedural memory. No episodic type named.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="extraction-and-consolidation"><a class="header" href="#extraction-and-consolidation">Extraction and consolidation</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>doc: turns bundled into snapshots at a message count or idle period; each enabled type has its own LLM handler, run asynchronously. Extraction is off by default (<code>enabled: []</code>). Direct writes through <code>save_*</code>. Offline consolidation pass: not found.</td><td>doc: background extraction on a cadence (default 5 minutes). Direct writes. MemoryETL from documents, with a reconciliation step. Ingestion webhooks can review inputs and generated changes before save.</td><td>doc: <code>/facts</code> with full, triples, none or preview modes, and batch transcripts. Background consolidation turns repeated observations into durable beliefs.</td><td>doc: asynchronous extraction at a configurable frequency, custom extraction instructions, and explicit <code>add_memory</code>. claim: the white paper lists deduplication and conflict resolution as future work.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="updates-supersession-and-provenance"><a class="header" href="#updates-supersession-and-provenance">Updates, supersession and provenance</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>doc: every handler applies ADD, UPDATE (writes a new version and marks the previous one superseded) or REINFORCE (increments a reinforcement count). An <code>is_latest</code> field is reserved. Reading superseded versions, as-of reads and a source reference on each memory: not found.</td><td>doc: opaque <code>revision</code> with conditional writes (412 on a stale revision). Version history of a changed memory: not found. Provenance from memories to source events or document chunks. As-of reads: not found.</td><td>doc: a newer value from the same kind of source supersedes the old one, “closed in time, not erased”. Cross-source conflicts become uncertainty. Every fact keeps its source, time and principal. As-of reads by known time.</td><td>doc: typed links supersedes, refines, duplicates, supports and contradicts. The first three keep the older memory as invalid history. Raw messages kept as evidence, but per-message provenance is not stored. As-of reads: not found.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="retrieval"><a class="header" href="#retrieval">Retrieval</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>doc: <code>semantic</code>, <code>text</code> and <code>hybrid</code> modes per source in <code>build_context_from_sources</code>. Hybrid fuses the two rankings, method not named. Optional rerank, declared metadata filters (up to 10 keys), and a token-budgeted, prompt-ready context. Graph traversal: not found.</td><td>doc: semantic search with filters, and <code>hybrid: true</code> using reciprocal rank fusion through <code>FT.HYBRID</code> (501 where unavailable). Reranker and graph: not found.</td><td>doc: tiered retrieval: structured lookup, a response cache, then vector, BM25 and graph fusion, escalating to a HyDE rewrite and rerank. <code>/context</code> returns a prompt block.</td><td>doc: VECTOR, KEYWORD or HYBRID (hybrid needs database 23.6 or later). Graph search over memory links, 0 to 5 hops. Optional reranker. Fusion method not stated.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="ontology-and-schema-control"><a class="header" href="#ontology-and-schema-control">Ontology and schema control</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>doc: a taxonomic type (domain terms and definitions, project-wide), custom types, and declared metadata partition keys. Importing an external vocabulary or canonicalising against one: not found.</td><td>doc: custom types with typed fields and extraction instructions, topics, namespace hierarchies. Vocabulary import: not found.</td><td>doc: categories and a raw-triples write mode. Vocabulary import: not found. claim: a SurrealDB-hosted post keeps the ontology in the application schema (<a href="Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">2026-10-29 - Jon Aiken - Remembering the correction</a>).</td><td>doc: fixed record types and custom extraction instructions. Vocabulary import: not found.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="tenancy-and-security"><a class="header" href="#tenancy-and-security">Tenancy and security</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>doc: memory is isolated per project. User scope is applied inside the database query, with private or org visibility. Once a project enforces identity, a human credential that names another user gets a 403. Hosted access uses a service account with the <code>PROJECT_OWNER</code> role and a one-hour token. PII or secret screening of memory content, audit log and compliance certifications: not found.</td><td>doc: stores, owners and PERSONAL or SHARED namespaces (shared leaves access checks to the application). Self-managed agent keys carry per-store grants. Built-in PII detectors plus up to 32 custom RE2 detectors redact or reject content. Compliance: not found.</td><td>doc: one isolated database per context and hierarchical scopes registered before writes. Reads fail closed. API keys are bound to one principal and can only narrow its grants. PII screening and compliance: not found.</td><td>doc: scope filters are a retrieval control, not an authorization boundary. Deep Data Security (26.8 and later, Autonomous AI Database) enforces per-user isolation from OCI IAM tokens and audits its operations. The security page warns about persistent prompt injection. PII screening and compliance: not found.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="retention-and-deletion"><a class="header" href="#retention-and-deletion">Retention and deletion</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>Long-term TTL: not found. The config sample lists <code>snapshot.ttl_days: 30</code> and <code>delete_promoted: false</code> without defining them. The public <code>Memory</code> facade lists no delete method. Release notes v0.7.0 mention <code>update_procedural</code> and <code>delete_procedural</code>, and <code>get_procedure</code> takes <code>include_deleted</code>. Delete by user or scope: not found.</td><td>doc: session TTL (default 24 hours) and long-term TTL (default 365 days), both up to 365 days on Cloud, with refresh on read. Delete by ID and delete everything an owner holds. Deleting a conversation does not delete memories derived from it.</td><td>doc: daily importance decay. Context facts expire 7 days after their known time (fixed). <code>/forget</code> expires facts with audit history, or hard-deletes when purging. <code>/scopes/forget</code> erases a subtree. Forgetting does not stop re-extraction.</td><td>doc: schema default and maximum TTL, per-record TTL and a purge job. Delete by message, memory, thread, user or agent, with cascade by default for user and agent. <code>purge_records</code> deletes by type, scope, metadata or time.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="framework-integrations"><a class="header" href="#framework-integrations">Framework integrations</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>doc: Python and TypeScript SDKs, plus LangGraph and Google ADK platform SDKs. MCP with three tools (<code>record_turn</code>, <code>build_context</code>, <code>search_memories</code>); direct long-term writes need the SDK. Claude Code and Codex examples.</td><td>doc: Python and TypeScript SDKs, CLI, REST, and an MCP endpoint per store covering long-term memory, ingestion and provenance. LangGraph integration and a Vercel AI SDK package.</td><td>doc: SDKs for TypeScript, Python, Go, Kotlin and Swift, plus REST, CLI and MCP. Guides for LangChain, LlamaIndex, CrewAI, Pydantic AI, Mastra, Google ADK, Vercel AI SDK, TanStack AI and voice stacks. Migration guides from Mem0, Zep and LangMem.</td><td>doc: Python library only. An MCP server example (not packaged), a Codex plugin, and LangGraph and WayFlow guides. claim: Private Agent Factory can use it as an agent’s memory store.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="deployment-and-availability"><a class="header" href="#deployment-and-availability">Deployment and availability</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>doc: Public Preview, “evaluation and prototyping” only, with no SLA. A managed memory server in Agent Engine (one replica by default, up to 10, no autoscaling) writes to the customer’s Atlas cluster. Local development runs in Docker via <code>agentengine dev up</code>. The two setup pages disagree on the minimum tier: Flex on one, M10 on the other.</td><td>doc: GA on Redis Cloud since 2026-11-04. Self-managed on Kubernetes with a commercial suite licence.</td><td>doc: managed on SurrealDB Cloud, single-tenant on Enterprise. Self-hosting is “in development”. No GA or preview label found.</td><td>doc: a client library against Oracle AI Database 23ai or later (local Free Lite, FreeSQL or Autonomous). PyPI classifier “Production/Stable”, Apache-2.0 or UPL-1.0.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="pricing"><a class="header" href="#pricing">Pricing</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>Not found. The limitations page says only that more replicas increase Atlas costs.</td><td>Price list: not found. claim: 5,000 free messages (<a href="Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.html">2026-11-04 - Simba Khadder - The next chapter of Redis Iris</a>).</td><td>Not found. The pricing page has an unexpanded Agent Memory tab.</td><td>doc: the SDK is free. Database pricing was not read.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="benchmark-claims-as-reported"><a class="header" href="#benchmark-claims-as-reported">Benchmark claims, as reported</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>MongoDB Agent Engine</th><th>Redis Iris Agent Memory</th><th>SurrealDB Agent Memory</th><th>Oracle AI Agent Memory</th></tr>
+</thead>
+<tbody>
+<tr><td>None published.</td><td>None published.</td><td>claim: the Vulcan showcase, 19 questions on one article’s edit history. It says Claude Haiku 4.5 with memory “answers as accurately as” Claude Opus 5.5 reading the history, for less than half the cost. The page calls it “not a benchmark”. Basis: vendor-reported.</td><td>claim: LongMemEval 94.4% (README) and 93.8% (<a href="Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate</a>, the white paper) with a GPT-5.5 reader and no named judge. BEAM 68.5% at 100K, 65.6% at 1M and 50.3% at 10M. Basis: vendor-reported, not reproduced.</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="ranked-gaps-for-agent-engine"><a class="header" href="#ranked-gaps-for-agent-engine">Ranked gaps for Agent Engine</a></h2>
+<p>Our interpretation. The ranking weighs how likely a gap decides a buyer’s evaluation, how many of the three competitors document the capability, and whether the gap is in the product or only in its public docs. Each product action should be demoable.</p>
+<ol>
+<li>
+<p><strong>Retention and deletion.</strong></p>
+<ul>
+<li><em>Why first:</em> all three competitors document TTLs and scoped deletion, and a privacy or security review asks about them before anything else. MongoDB’s public <code>Memory</code> facade has no delete method and no long-term TTL.</li>
+<li><em>Evidence:</em> Redis’s long-term TTL and delete-by-owner, Oracle’s TTL with cascading delete and <code>purge_records</code>, SurrealDB’s <code>/forget</code> and <code>/scopes/forget</code>. Against them, MongoDB has undefined <code>ttl_days</code> and <code>delete_promoted</code> settings and a procedural-only delete in the release notes.</li>
+<li><em>Concept:</em> <code>retention-deletion</code>.</li>
+<li><em>Product action:</em> document a long-term TTL per memory type and a delete by user or scope that cascades to snapshots and derived memories. Define <code>snapshot.ttl_days</code>.</li>
+<li><em>Demo:</em> erase one user and show every type empty for them, while other users are untouched.</li>
+</ul>
+</li>
+<li>
+<p><strong>Production availability.</strong></p>
+<ul>
+<li><em>Why second:</em> Redis is GA and Oracle’s library is marked Production/Stable. Agent Engine is in Public Preview with no SLA, one memory replica by default and no autoscaling. This is a release decision rather than a missing feature, but it ends many evaluations before capabilities are compared.</li>
+<li><em>Evidence:</em> the limitations page, the memory setup page and the vendor records.</li>
+<li><em>Concept:</em> no active slug. <code>database-native-memory</code> is the closest frame.</li>
+<li><em>Product action:</em> publish a GA path with an availability target and a multi-replica default.</li>
+<li><em>Demo:</em> redeploy during a live conversation and show memory reads continuing.</li>
+</ul>
+</li>
+<li>
+<p><strong>Content screening and audit.</strong></p>
+<ul>
+<li><em>Why third:</em> MongoDB’s tenancy is strong (scope applied in the query, identity enforcement), but nothing in the public docs screens secrets or PII before a memory is saved, and nothing records who read which memory.</li>
+<li><em>Evidence:</em> Redis has built-in and custom PII detectors. Oracle has Deep Data Security with an audit trail. SurrealDB records the principal on every fact. MongoDB’s hosted and MCP access also requires the broad <code>PROJECT_OWNER</code> role.</li>
+<li><em>Concept:</em> <code>memory-security-tenancy</code>.</li>
+<li><em>Product action:</em> redact or reject detectors at extraction and direct write, an audit view of memory reads, and a narrower service-account role for memory access.</li>
+<li><em>Demo:</em> paste an API key into a conversation and show it rejected, with the event in an audit view.</li>
+</ul>
+</li>
+<li>
+<p><strong>Provenance and as-of reads.</strong></p>
+<ul>
+<li><em>Why fourth:</em> MongoDB already keeps superseded versions, so the data may exist. What’s missing from the docs is a way to read the history and a link from each memory to its source. SurrealDB documents both, Redis documents provenance, and Oracle keeps raw messages and typed links.</li>
+<li><em>Concepts:</em> <code>provenance-as-of-reads</code> and <code>versioned-supersession</code>.</li>
+<li><em>Product action:</em> return the source turn or snapshot with each memory, and accept <code>as_of</code> on search.</li>
+<li><em>Demo:</em> answer “why did you say that?” with the source turn, then show what memory held a week earlier.</li>
+</ul>
+</li>
+<li>
+<p><strong>Published evaluation.</strong></p>
+<ul>
+<li><em>Why fifth:</em> only Oracle publishes numbers, and they are self-run. Redis publishes none, so the gap is not universal. Buyers still compare headline scores.</li>
+<li><em>Concept:</em> <code>own-task-evaluation</code>.</li>
+<li><em>Product action:</em> publish a harness with a raw-history arm and report accuracy and cost per correct answer.</li>
+<li><em>Demo:</em> run it on one public set and one real-chat-style set.</li>
+</ul>
+</li>
+<li>
+<p><strong>Graph traversal over memories.</strong></p>
+<ul>
+<li><em>Why sixth:</em> SurrealDB and Oracle document graph retrieval, and Redis does not. No measured evidence in the vault shows it improves answers.</li>
+<li><em>Concept:</em> candidate <code>graph-memory</code>.</li>
+<li><em>Product action:</em> expose links between memories (supersedes, refines, contradicts) and a bounded traversal in search.</li>
+<li><em>Demo:</em> follow a chain from a current fact to the facts it replaced.</li>
+</ul>
+</li>
+<li>
+<p><strong>Integration breadth and MCP writes.</strong></p>
+<ul>
+<li><em>Why seventh:</em> it matters for adoption, and it is cheaper to close than the others. SurrealDB documents many framework guides and migration paths from Mem0, Zep and LangMem. MongoDB documents LangGraph and Google ADK, and its MCP server cannot write long-term memory directly.</li>
+<li><em>Concept:</em> no slug.</li>
+<li><em>Product action:</em> add a long-term write tool to MCP and two framework guides.</li>
+<li><em>Demo:</em> a Claude Code session saves a fact through MCP and recalls it in a new session.</li>
+</ul>
+</li>
+</ol>
+<p>Not a gap against these three: importing an external vocabulary. None of them documents it. <a href="Resources/Cognee.html">Cognee</a> does, which keeps <code>ontology-vocabulary</code> relevant as a possible lead.</p>
+<h2 id="where-agent-engine-is-ahead"><a class="header" href="#where-agent-engine-is-ahead">Where Agent Engine is ahead</a></h2>
+<p>Our interpretation of the public docs.</p>
+<ul>
+<li><strong>Built-in procedural and taxonomic memory.</strong> Four typed long-term memories, each with its own extraction handler and direct-write method. Redis keeps procedures outside memory, SurrealDB has no procedural type, and Oracle has a guideline type but no shared vocabulary type.</li>
+<li><strong>Explicit write-time reconciliation.</strong> ADD, UPDATE (new version, old one superseded) and REINFORCE (reinforcement count) are documented for every handler. Redis documents revisions without history. Oracle links memories after extraction and lists conflict resolution as future work. SurrealDB is comparable.</li>
+<li><strong>Configurable context assembly.</strong> One call takes a mode (text, semantic or hybrid), metadata filter and candidate count per source, with optional rerank. It returns a token-budgeted, prompt-formatted block, and an undeclared filter key fails loudly. Redis has hybrid search without a reranker. SurrealDB’s tiers are automatic rather than set per source.</li>
+<li><strong>Identity in the query.</strong> User scope is part of the database query, not a filter applied afterwards, and enforced projects reject a human credential naming another user. Redis leaves shared-namespace checks to the application. Oracle’s scope flags are not an authorization boundary unless Deep Data Security is on, which needs 26.8 and Autonomous AI Database.</li>
+<li><strong>Data in the customer’s own cluster.</strong> Memories land in an Atlas cluster the customer provisions, so ordinary MongoDB queries, backup and access control apply. Redis and SurrealDB run managed stores. Oracle is comparable, writing into the customer’s schema.</li>
+<li><strong>Local development.</strong> <code>agentengine dev up</code> runs memory locally in Docker. Redis self-managed needs Kubernetes and a suite licence, and SurrealDB’s self-hosting is still in development.</li>
+</ul>
+<h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
+<p>We ran none of these products. Vendor documentation records what a vendor describes, not what works. The Redis, SurrealDB and Oracle cells beyond the pages named above rest on reviews from 2026-12-21 and 2026-12-22, and any page changed since then is not reflected. Pricing for all four is mostly unpublished. The MongoDB cells use public documentation only. Where it is silent, a cell says “not found”, which does not mean the product lacks the capability.</p>
+<details>
+<summary>Record details</summary>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Property</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>type</td><td>synthesis</td></tr>
+<tr><td>collection</td><td>agentic-memory</td></tr>
+<tr><td>status</td><td>evolving</td></tr>
+<tr><td>created</td><td>2026-12-22</td></tr>
+<tr><td>updated</td><td>2026-12-22</td></tr>
+<tr><td>tags</td><td>agentic-memory; agentic-memory/comparison</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<details class="backlinks">
+<summary>Referenced by (3)</summary>
+<ul>
+<li><a href="Concepts.html">Memory concepts</a></li>
+<li><a href="Memory%20Systems.html">Memory systems</a></li>
+<li><a href="Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a></li>
+</ul>
+</details>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="Resources/Zep.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="Concepts.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="Resources/Zep.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="Concepts.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-09f2665d.js"></script>
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="tables-1900080d.js"></script>
+        <script src="catalogue-a729ec34.js"></script>
+
+
+
+    </div>
+    </body>
+</html>

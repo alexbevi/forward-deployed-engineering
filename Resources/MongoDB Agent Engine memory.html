@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-7096e3ce.js";
+            window.path_to_searchindex_js = "../searchindex-54bbc26b.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-52361fa1.js"></script>
+        <script src="../toc-266566e7.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -184,15 +184,18 @@
 <li>Cluster tiers, Search and Vector Search requirement, <code>MONGOMEM_DB_NAME</code> default <code>mdb_memory_&lt;project-id&gt;</code>, <code>voyage-4-large</code> at 1024, extraction providers, snapshot parameters including <code>ttl_days</code> and <code>delete_promoted</code>, replicas with no autoscaling: <code>add-features/memory.txt</code> (<a href="https://www.mongodb.com/docs/agentengine/add-features/memory">live page</a>).</li>
 <li>MCP URL, three tools, Streamable HTTP, service account role, one-hour token: <code>add-features/memory-mcp.txt</code>.</li>
 <li>Standalone service prerequisites: <code>add-features/memory-only.txt</code>.</li>
+<li>Retrieval modes, rerank, metadata partition keys, custom types, identity enforcement, visibility rules: <a href="https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/">Python memory SDK reference</a> and its <a href="https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/docs/capability-matrix/">capability matrix</a>, read live on 2026-12-22.</li>
 <li>Delete support: <code>sdk/python/packages/agent-engine-sdk-memory/docs/api/models.txt</code> (<code>DeleteResult</code>) and <code>release-notes/v0.7.0.txt</code> (<code>delete_procedural</code>).</li>
 <li>The Agent Engine learn workflow located these sources. The memory-server code, specs and ADRs were not used for any cell, because this vault is public. Their contents could confirm or correct the <code>null</code> and “not documented” cells, and the owner decides what may be published.</li>
 </ul>
+<h2 id="change-notes"><a class="header" href="#change-notes">Change notes</a></h2>
+<p>2026-12-22: re-checked the live pages and the Python memory SDK reference. <code>retrieval</code> moved from <code>[vector]</code> to <code>[vector, keyword, hybrid]</code> because the SDK documents text and hybrid modes. The governance cell now records identity enforcement, the facade has no public delete method, and custom types are documented. No implication class applies to this row. See <a href="../Database%20vendor%20memory%20comparison.html">Database vendor memory comparison</a>.</p>
 <h2 id="backlog"><a class="header" href="#backlog">Backlog</a></h2>
 <p>Backlog tracking for this area is in <code>Internal/Memory backlog.md</code> on the owner’s device. It is not published.</p>
 <h2 id="interpretation"><a class="header" href="#interpretation">Interpretation</a></h2>
 <p>Observations about where this row differs from the others are on <a href="../Memory%20Systems.html">Memory Systems</a>. They are our interpretation and carry that label there.</p>
 <h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
-<p>The config sample’s <code>ttl_days</code> and <code>delete_promoted</code> have no prose definition in the pages read. The type lists in the pages disagree (four types versus six names in a config comment). Delete coverage beyond procedural memory is not established. The documentation does not say how Atlas Search and Vector Search results are combined. No benchmark or pricing appears in the pages read.</p>
+<p>The config sample’s <code>ttl_days</code> and <code>delete_promoted</code> have no prose definition in the pages read. The type lists in the pages disagree (four types versus six names in a config comment). Delete coverage beyond procedural memory is not established. The SDK reference says hybrid fuses the text and vector rankings but does not name the fusion method. The memory setup page gives Flex as the minimum tier, while the standalone page requires M10 or larger. No benchmark or pricing appears in the pages read.</p>
 <details>
 <summary>Record details</summary>
 <div class="table-wrapper">
@@ -205,13 +208,13 @@
 <tr><td>collection</td><td>agentic-memory</td></tr>
 <tr><td>status</td><td>reviewed</td></tr>
 <tr><td>created</td><td>2026-12-21</td></tr>
-<tr><td>updated</td><td>2026-12-21</td></tr>
+<tr><td>updated</td><td>2026-12-22</td></tr>
 <tr><td>tags</td><td>agentic-memory; agentic-memory/product</td></tr>
 <tr><td>resource_kind</td><td>memory-product</td></tr>
 <tr><td>purpose</td><td>Reference row for comparison: MongoDB Atlas Agent Engine memory as described in the published Agent Engine documentation.</td></tr>
 <tr><td>url</td><td>https://www.mongodb.com/docs/agentengine/add-features/memory-types</td></tr>
 <tr><td>availability</td><td>Public Preview documentation</td></tr>
-<tr><td>last_verified</td><td>2026-12-21</td></tr>
+<tr><td>last_verified</td><td>2026-12-22</td></tr>
 <tr><td>reviewed_revision</td><td>050e16bf13c19f42689e75e92d4da213cfc04429</td></tr>
 <tr><td>reviewed_version</td><td></td></tr>
 <tr><td>license</td><td></td></tr>
@@ -223,20 +226,20 @@
 <tr><td>mem_semantic</td><td>semantic: labeled facts (user scope)</td></tr>
 <tr><td>mem_procedural</td><td>procedural: reusable step-by-step workflows (user scope)</td></tr>
 <tr><td>mem_shared</td><td>taxonomic: domain terms and definitions, project-wide, org visibility</td></tr>
-<tr><td>memory_types_note</td><td>Short-term plus four long-term types. The config sample comment lists valid extraction types as semantic, episodic, taxonomic, entity, preferences and procedural, while the type pages describe four. Custom memory types with their own collection are also configurable (memory.txt).</td></tr>
+<tr><td>memory_types_note</td><td>Short-term plus four long-term types. The SDK reference adds feature-flagged custom types declared in project config (save and retrieve), whose declarations cannot be edited once accepted. The config sample comment lists valid extraction types as semantic, episodic, taxonomic, entity, preferences and procedural, while the type pages describe four. Custom memory types with their own collection are also configurable (memory.txt).</td></tr>
 <tr><td>write_extraction</td><td>Turns are recorded to the configured MongoDB cluster. A platform process bundles them into snapshots at a message count (sample default 20) or idle period (sample default 3 minutes). Each enabled handler prompts an LLM over the snapshot, asynchronously. Direct writes through the SDK.</td></tr>
 <tr><td>write_consolidation</td><td>Every handler reconciles against existing records: ADD creates a document, UPDATE writes a new version and marks the previous one superseded, REINFORCE strengthens an existing record without a duplicate.</td></tr>
-<tr><td>write_forgetting</td><td>No automatic expiry of long-term memory is documented. The SDK docs show a DeleteResult model and delete_procedural (release notes v0.7.0). Delete methods for other types were not found in the pages read.</td></tr>
-<tr><td>retrieval</td><td>vector</td></tr>
-<tr><td>retrieval_note</td><td>Memories get an embedding at extraction time for semantic search. The pages say memory requires Atlas Search and Vector Search indexes. How the keyword index is used in retrieval is not stated. build_context ranks, de-duplicates and trims to a token budget.</td></tr>
+<tr><td>write_forgetting</td><td>No automatic expiry of long-term memory is documented. The public Memory facade (SDK API page, 2026-12-22) lists no delete method; release notes v0.7.0 mention update_procedural and delete_procedural, get_procedure takes include_deleted, and deleted is a reserved field. Delete by user or scope was not found.</td></tr>
+<tr><td>retrieval</td><td>vector; keyword; hybrid</td></tr>
+<tr><td>retrieval_note</td><td>Python SDK reference (re-checked 2026-12-22): build_context_from_sources sets a retrieval mode per source (semantic = vector, text = keyword, hybrid = both legs with fused rankings, fusion method not named), a declared metadata filter (up to 10 partition keys) and top_k, then merges, de-duplicates, optionally reranks and trims to a token budget. build_context applies one mode (semantic) and one filter to every source. Hybrid is recommended as the default. Memories that fail to embed are still found by text and hybrid search.</td></tr>
 <tr><td>deployment</td><td>managed; library</td></tr>
 <tr><td>mcp</td><td>yes</td></tr>
-<tr><td>integrations</td><td>MCP over Streamable HTTP at /api/v1/projects/&lt;project_id&gt;/mcp with tools record_turn, build_context and search_memories; Python and TypeScript SDKs; Claude Code and Codex connection examples; platform-deployed agents get app.memory</td></tr>
+<tr><td>integrations</td><td>MCP over Streamable HTTP at /api/v1/projects/&lt;project_id&gt;/mcp with tools record_turn, build_context and search_memories; Python and TypeScript SDKs (agent-engine-sdk-memory 0.11.19 on PyPI, 2026-12-15; depends only on pydantic and httpx); LangGraph and Google ADK platform SDKs expose app.memory; Claude Code and Codex connection examples; platform-deployed agents get app.memory</td></tr>
 <tr><td>benchmarks_reported</td><td></td></tr>
 <tr><td>benchmark_basis</td><td></td></tr>
 <tr><td>scoping</td><td>Project isolation. Private (owner only, default for semantic, episodic, procedural) and org (any user in the project, default for taxonomic) visibility. Reads restricted to the caller’s project and user scope. Default database name mdb_memory_<project-id>.</project-id></td></tr>
 <tr><td>ttl</td><td>No long-term memory TTL is documented. The config sample lists background_extraction.snapshot.ttl_days: 30 and delete_promoted: false without defining them in the prose, so what expires after 30 days is unverified.</td></tr>
-<tr><td>governance</td><td>MCP access uses a project service account with the PROJECT_OWNER role and an OAuth client-credentials bearer token that expires after one hour. Provider keys are uploaded as project secrets. No audit log, compliance certification or SSO is mentioned on the pages read.</td></tr>
+<tr><td>governance</td><td>MCP and hosted SDK access use a project service account with the PROJECT_OWNER role and an OAuth client-credentials bearer token that expires after one hour. Every read is filtered by identity inside the database query. Once a project enforces identity, a human credential naming another user is rejected with 403 and cannot update or delete another user’s record. Provider keys are uploaded as project secrets, and memory config uploads reject values matching common secret patterns. No PII or secret screening of memory content, audit log, compliance certification or SSO is mentioned on the pages read.</td></tr>
 <tr><td>backing_store</td><td>MongoDB Atlas cluster you provision (Flex is the minimum, M10 or higher recommended) with Atlas Search and Vector Search indexes</td></tr>
 <tr><td>model_providers</td><td>Embeddings: Voyage AI voyage-4-large at 1024 dimensions (sample defaults). Extraction LLM: openai, anthropic, gemini or cerebras, with optional model override and gateway base_url.</td></tr>
 <tr><td>mongodb_backend</td><td>yes (the product’s own store)</td></tr>
@@ -253,7 +256,7 @@
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (26)</summary>
+<summary>Referenced by (27)</summary>
 <ul>
 <li><a href="../Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.html">Partenit - Ontological memory in AI</a></li>
 <li><a href="../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">Iuliia Gorshkova - What is ontological memory in AI systems</a></li>
@@ -276,6 +279,7 @@
 <li><a href="../Concepts/Retention%2C%20expiry%20and%20scoped%20deletion.html">Retention, expiry and scoped deletion</a></li>
 <li><a href="../Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.html">Security, tenancy and secrets in memory</a></li>
 <li><a href="../Concepts/Versioned%20memory%20and%20supersession.html">Versioned memory and supersession</a></li>
+<li><a href="../Database%20vendor%20memory%20comparison.html">Database vendor memory comparison</a></li>
 <li><a href="../Memory%20Systems.html">Memory systems</a></li>
 <li><a href="Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a></li>
 <li><a href="Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a></li>
