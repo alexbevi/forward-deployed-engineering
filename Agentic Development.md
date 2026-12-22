@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-12-21
+updated: 2026-12-22
 tags:
   - agentic-development
 ---
@@ -18,7 +18,7 @@ This collection develops subject-matter knowledge about building software with a
 
 Separate feedback used while an agent builds from the independent checks used to accept its output. [[Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost|Jain's experiment]] motivates investigating feedback cadence against task outcomes and total cost; it does not establish a universal model-selection rule.
 
-Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. These are questions for investigation, not a locally validated procedure.
+Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. For a critical generated test, derive the expectation from the approved requirement or an independent reference, then check that it rejects a plausible wrong result and accepts a known-correct one. [[Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions|Jan's reported coupon example]] illustrates why a passing test can miss the same rule as the implementation. This proposed check remains untested locally.
 
 When adding a review or QA gate, measure the consequential misses it catches beyond the current workflow, along with false returns and rework. [[Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale|Fora Soft]] reports returns during testing after review and a generated test that rejected a correct solution. The two observations motivate measuring both sides of the decision. They come from different settings and give no estimate of the net benefit of adding the gate.
 

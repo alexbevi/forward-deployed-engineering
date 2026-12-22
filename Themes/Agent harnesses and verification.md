@@ -3,7 +3,7 @@ type: theme
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-12-21
+updated: 2026-12-22
 tags:
   - agentic-development
   - agentic-development/verification
@@ -15,6 +15,8 @@ tags:
 Which feedback and acceptance mechanisms improve agent-produced software, under which task conditions and costs?
 
 ## Catalogue
+
+- [[Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions|Jan, Stack Overflow, 2026]]. Reported example of a passing test that repeats an implementation error and a requirement-based check that catches it.
 
 - [[Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale|Sapunov, Fora Soft, 2026]]. Reported review and QA returns, false failures, and the cost of adding separate gates.
 
