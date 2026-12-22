@@ -1,0 +1,345 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Oracle AI Agent Memory - Forward Deployed Engineering — A Field Guide</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../field-guide-85709174.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../searchindex-eab77a21.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-a8991534.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Forward Deployed Engineering — A Field Guide</h1>
+
+                    <div class="right-buttons">
+                        <a href="https://github.com/alexbevi/forward-deployed-engineering" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="oracle-ai-agent-memory"><a class="header" href="#oracle-ai-agent-memory">Oracle AI Agent Memory</a></h1>
+<p>Oracle AI Agent Memory (also written Oracle Agent Memory) is a Python library, <code>oracleagentmemory</code>, that turns an Oracle AI Database schema into an agent memory store. It is not a hosted memory service. The application supplies the database connection, an embedding model and, optionally, an LLM. The library creates managed tables, indexes, a property graph and PL/SQL in the application’s own schema. Oracle announced it on 2026-03-23 and shipped 26.4.0 to PyPI on 2026-04-30. Version 26.8 added graph memory, images and Deep Data Security, and 26.11 (2026-12-09) added SODA metadata filters, vector-index and partitioning options and filtered purge.</p>
+<h2 id="how-it-works"><a class="header" href="#how-it-works">How it works</a></h2>
+<p>A thread holds messages for one conversation or task. Adding messages can trigger LLM extraction of durable memories, and the application can also write memories directly with a type (memory, fact, guideline, preference). Thread summaries and context cards give the agent bounded short-term context. Search runs in vector, keyword or hybrid mode under explicit user, agent and thread scope, with record-type and metadata filters. Since 26.8, memories can be linked by typed relations, and a newer memory that supersedes an older one keeps the older one as invalid history that graph search can still return. Retention is a schema default plus per-record TTL, enforced by a scheduler job. Deletes can cascade by user, agent or thread.</p>
+<h2 id="source-map"><a class="header" href="#source-map">Source map</a></h2>
+<p>Docs pages are under <code>https://docs.oracle.com/en/database/oracle/agent-memory/26.11/guide/</code>, crawled 2026-12-22.</p>
+<ul>
+<li>Name, positioning, “New in 26.8” (graph memory, images, Deep Data Security), 94.4% LongMemEval claim, regional page: <a href="https://www.oracle.com/database/ai-agent-memory/">product page</a> and its <a href="https://www.oracle.com/ca-en/database/ai-agent-memory/">ca-en copy</a>, read 2026-12-22. See <a href="../Articles/undated%20-%20Oracle%20-%20Oracle%20Agent%20Memory%20product%20page.html">undated - Oracle - Oracle Agent Memory product page</a>.</li>
+<li><code>availability</code>, <code>reviewed_version</code>, <code>license</code>, release dates, Python versions, dependencies (LiteLLM, python-oracledb, optional OCI SDK), README benchmarks and their configuration, security and deployment notes, read-only runtime user: <a href="https://pypi.org/project/oracleagentmemory/">PyPI oracleagentmemory 26.11.0</a> JSON metadata and README.</li>
+<li>Database version requirements (23.4, hybrid needs 23.6), managed tables, privileges, property graph, purge jobs, PL/SQL package, <code>memory_store_id</code>: <code>get-started.html</code>.</li>
+<li>26.11 changes (SODA filters, vector indexes, partitioning, <code>purge_records</code>, images, FLOAT32): <code>whats-new.html</code>.</li>
+<li><code>mem_working</code>, <code>mem_semantic</code>, <code>mem_procedural</code> terms and the three-way taxonomy: white paper section 2, see <a href="../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate</a>. Record type list: <code>api/records.html</code>. <code>add_memory</code> types in the MCP example: <code>int-mcp-server.html</code>.</li>
+<li><code>mem_shared</code>: agent-level scope (white paper section 4), <code>GlobalMemoriesDeepDataSecurityPolicy</code> (<code>api/deep_data_security.html</code>), MCP for sharing across agents (<code>int-mcp-server.html</code>).</li>
+<li><code>write_extraction</code>: README, <code>int-customize-memory-extraction.html</code>, <code>security.html</code> (extraction can be disabled).</li>
+<li><code>write_consolidation</code>: <code>int-graph-memory.html</code>; future-work statement from the white paper section 9.</li>
+<li><code>write_forgetting</code>, <code>ttl</code>: <code>int-time-to-live.html</code>, <code>security.html</code> (delete scopes, cascade, no per-message provenance, purge job load), <code>whats-new.html</code> (<code>purge_records</code>), <code>api/agentmemory.html</code> (cascade defaults, searched).</li>
+<li><code>retrieval</code>, <code>retrieval_note</code>: README, <code>get-started.html</code>, <code>int-hybrid-search.html</code>, <code>int-graph-memory.html</code> and <code>api/search.html</code> (hops 0 to 5, both directions), <code>api/models.html</code> (rerankers), <code>int-customize-context-card-content.html</code>.</li>
+<li><code>scoping</code>: <code>security.html</code> (exact matching, required user scope, scope is not an authorization boundary), README.</li>
+<li><code>governance</code>: <code>api/deep_data_security.html</code>, <code>int-deep-data-security.html</code> (OCI IAM two-token flow, Autonomous AI Database), <code>security.html</code>.</li>
+<li><code>mcp</code>, <code>integrations</code>: <code>int-mcp-server.html</code>, <code>int-use-codex.html</code>, <code>int-langgraph.html</code>, <code>use-api-langgraph.html</code>, <code>int-wayflow.html</code>, README troubleshooting (CrewAI). Private Agent Factory: <a href="../Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.html">2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory</a>.</li>
+<li><code>deployment</code>: <code>library</code> from PyPI; <code>self-hosted</code> from <code>run-locally.html</code> (Free Lite container) and the get-started requirement for any 23ai or later database; <code>managed</code> from <code>run-adb.html</code> (Autonomous AI Database) and <code>run-freesql.html</code>. The library is always in the application process; “managed” here means a managed database, not a managed memory service.</li>
+<li><code>offering</code>: <code>library</code> (PyPI), <code>plugin</code> (Codex plugin), <code>platform-feature</code> (a feature of Oracle AI Database and selectable in Private Agent Factory per the announcement).</li>
+<li><code>backing_store</code>, <code>mongodb_backend</code>: <code>get-started.html</code> and the white paper architecture section. Every store named is Oracle AI Database.</li>
+<li><code>pricing</code>: PyPI licence and the absence of any price on the product page and docs read.</li>
+<li><code>model_providers</code>: <code>configure-embeddings.html</code>, <code>api/models.html</code>, white paper section 7.</li>
+<li><code>benchmarks_reported</code>: README 26.11.0 and the white paper section 7.</li>
+</ul>
+<h2 id="benchmarks"><a class="header" href="#benchmarks">Benchmarks</a></h2>
+<p>All numbers come from Oracle and are recorded as reported. The README’s 94.4% and the paper’s 93.8% are different runs of a newer and an older configuration, both with GPT-5.5 at xhigh reasoning as the answer model. Neither names the judge model for LongMemEval. The paper’s BEAM comparison with Mem0 uses Mem0’s published number, which Oracle did not reproduce, and the paper shows the comparison only holds under the looser event-presence scoring. The paper’s own limitations section says the numbers describe one configuration and are comparable only with model, embedding, budget, prompt, judge and scoring held fixed. These are conversational-recall results, not evidence that the memory helps an agent finish later work.</p>
+<h2 id="interpretation-mongodb-implication"><a class="header" href="#interpretation-mongodb-implication">Interpretation: MongoDB implication</a></h2>
+<p>Marked <code>threat</code>. This is our reading, compared against <a href="MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a> using public docs only.</p>
+<ul>
+<li>Oracle is the fourth database vendor in the matrix with memory on its own engine, after MongoDB, <a href="Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a> and <a href="SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a>. Its pitch is the most direct version of MongoDB’s own: memory belongs next to the system of record, under the same governance, without “a second, less-governed version of your business”.</li>
+<li>The product shape differs. Oracle ships a client library that writes into the customer’s database schema, while MongoDB, Redis and SurrealDB run a memory service. Oracle’s route has no extra service to operate, and it leaves extraction compute, background work and model calls in the application process.</li>
+<li>Where Oracle’s public docs are ahead of MongoDB’s: database-enforced per-user isolation tied to identity-provider tokens, documented schema and per-record TTL with purge jobs, cascading and filtered deletion, typed supersede, refine and contradict links with graph traversal, hybrid search with a stated database primitive, an explicit warning about persistent prompt injection, and published LongMemEval and BEAM numbers.</li>
+<li>Where MongoDB’s public docs are ahead: a managed memory service with an MCP endpoint out of the box (Oracle’s MCP server is a docs example), named episodic and taxonomic types, and background snapshot extraction run by the platform. Oracle’s security page says extracted memories do not record which message they came from, so deleting a message leaves derived memories behind.</li>
+<li>Oracle’s benchmark numbers raise the bar for observation 1 on <a href="../Memory%20Systems.html">Memory Systems</a>: a database competitor now publishes full-set LongMemEval and multi-scale BEAM numbers, with a paper that states its own limits.</li>
+</ul>
+<h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
+<p>No source repository, so nothing was pinned to a commit and no code was read. The stores and agentmemory API references were searched, not read. The live announcement post returned 403 and was read from a Wayback snapshot dated 2026-08-28. No price for the database editions that run the library was read, and no Oracle press release was found. Deep Data Security’s availability outside Autonomous AI Database was not established. Nothing was run.</p>
+<details>
+<summary>Record details</summary>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Property</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>type</td><td>resource</td></tr>
+<tr><td>collection</td><td>agentic-memory</td></tr>
+<tr><td>status</td><td>reviewed</td></tr>
+<tr><td>created</td><td>2026-12-22</td></tr>
+<tr><td>updated</td><td>2026-12-22</td></tr>
+<tr><td>tags</td><td>agentic-memory; agentic-memory/product</td></tr>
+<tr><td>resource_kind</td><td>memory-product</td></tr>
+<tr><td>purpose</td><td>Compare Oracle AI Agent Memory, a Python library from a database vendor that keeps threads, extracted memories, profiles and typed memory links in Oracle AI Database tables, with database-enforced per-user isolation.</td></tr>
+<tr><td>url</td><td>https://docs.oracle.com/en/database/oracle/agent-memory/index.html</td></tr>
+<tr><td>availability</td><td>Python package oracleagentmemory on PyPI since 26.4.0 (2026-04-30); current 26.11.0 (2026-12-09), classifier “Development Status :: 5 - Production/Stable”. Runs against Oracle AI Database 23ai (23.4) or later, which the docs show locally (Free Lite image), on FreeSQL and on Autonomous AI Database. The docs read carry no preview or beta label. The product page at /ca-en/ is a regional copy of /database/ai-agent-memory/ with the same text.</td></tr>
+<tr><td>last_verified</td><td>2026-12-22</td></tr>
+<tr><td>reviewed_revision</td><td></td></tr>
+<tr><td>reviewed_version</td><td>oracleagentmemory 26.11.0 (PyPI, uploaded 2026-12-09); docs release 26.11, retrieved 2026-12-22</td></tr>
+<tr><td>license</td><td>Apache-2.0 OR UPL-1.0 (PyPI license_expression; dual licence, user’s choice)</td></tr>
+<tr><td>review_scope</td><td>No public source repository found: the PyPI metadata has no project URL, the Codex guide cites a repository examples/codex_plugin directory that we could not locate, and a GitHub search found only third-party demos. Pinned to the PyPI release 26.11.0 (metadata and README) and the 26.11 user guide at docs.oracle.com, crawled 2026-12-22 (37 pages: get started, what is new, security, time-to-live, graph memory, extraction, hybrid search, Deep Data Security guide and API, MCP server, LangGraph, WayFlow, Codex, the records, search and models API pages, run locally, Autonomous AI Database and FreeSQL). Also read the product page (global and ca-en), the 2026-03-23 announcement post through a Wayback snapshot because the live blog returned 403, and the arXiv technical report v1 (architecture, evaluation, limitations). The stores and agentmemory API references were fetched but only searched, not read in full. Ran nothing.</td></tr>
+<tr><td>vendor</td><td>Oracle</td></tr>
+<tr><td>offering</td><td>library; plugin; platform-feature</td></tr>
+<tr><td>mem_working</td><td>short-term or working memory: thread summaries and context cards (white paper term; the README calls them “prompt-ready short-term context”)</td></tr>
+<tr><td>mem_episodic</td><td></td></tr>
+<tr><td>mem_semantic</td><td>long-term factual memory: facts, preferences, profile-like attributes and domain knowledge (white paper term); record types memory, fact and preference</td></tr>
+<tr><td>mem_procedural</td><td>long-term experiential or procedural memory: lessons, strategies and guidelines (white paper term); record type guideline</td></tr>
+<tr><td>mem_shared</td><td>agent-scoped memories shared across users; unscoped (user_id NULL) global memories readable under GlobalMemoriesDeepDataSecurityPolicy; an MCP server shares memory across agents and runtimes</td></tr>
+<tr><td>memory_types_note</td><td>Record types are message, memory, guideline, fact, preference, thread, user_profile, agent_profile and thread_summary, with images on messages. The white paper groups them into working, long-term factual and long-term experiential or procedural memory. Raw messages are kept as evidence alongside derived memories. No record type is named episodic.</td></tr>
+<tr><td>write_extraction</td><td>add_messages() stores messages and, when an LLM is configured and extraction is on, extracts durable memories asynchronously at a configurable frequency. Client- or thread-level custom extraction instructions. add_memory() writes explicit memories with a type. Extraction can be turned off (extract_memories=False) for application-controlled writes.</td></tr>
+<tr><td>write_consolidation</td><td>Typed memory links (supersedes, refines, duplicates, supports, contradicts). Since 26.8 automatic linking runs after extraction (POST_EXTRACTION, one extra LLM call over bounded candidates) or during it. supersedes, refines and duplicates keep the older memory as history and mark it invalid. The white paper (v1, July 2026) lists deduplication and conflict resolution as future work.</td></tr>
+<tr><td>write_forgetting</td><td>Schema default TTL with an optional maximum (values above it are clamped) and per-record ttl_days and anchor (created_at or event timestamp). A managed scheduler job purges expired rows in batches; expired rows stay filtered from reads if the job is missing. Delete by message, memory, thread, user or agent, with cascade to derived memories by default for user and agent. purge_records() (26.11) deletes by type, scope, metadata or time range in one transaction. delete_message() does not remove memories derived from it because per-message provenance is not stored.</td></tr>
+<tr><td>retrieval</td><td>vector; keyword; hybrid; graph</td></tr>
+<tr><td>retrieval_note</td><td>SearchStrategy VECTOR, KEYWORD or HYBRID. HYBRID uses an Oracle-managed hybrid vector index and DBMS_HYBRID_VECTOR.SEARCH and needs database 23.6 or later with an in-database embedding model. Filters by user, agent and thread scope with exact-match flags, record types and SODA query-by-example metadata filters. Graph search follows memory links in both directions for 0 to 5 hops. Optional reranker, including OCI Generative AI. Context cards assemble summary, relevant records, topics and recent messages. Fusion method not stated.</td></tr>
+<tr><td>deployment</td><td>library; self-hosted; managed</td></tr>
+<tr><td>mcp</td><td>yes</td></tr>
+<tr><td>integrations</td><td>MCP: a docs example builds a server exposing get_or_create_thread, add_messages, get_messages, add_memory and search_memory over streamable HTTP; not a packaged server; Codex plugin (downloadable zip) with a Memory skill, search and add MCP tools, optional prompt-capture hooks and a reference MCP server; Guides for LangGraph (memory-search tool and StateGraph) and WayFlow, both directly and through MCP; Oracle AI Database Private Agent Factory can select Agent Memory as an agent’s memory store (announcement post); LiteLLM for model calls; notes on CrewAI dependency conflicts</td></tr>
+<tr><td>benchmarks_reported</td><td>LongMemEval (full 500 questions): 94.4%, 472/500. Knowledge update 94.0, multi-session 88.0, temporal 98.0, single-session user 97.0, single-session assistant 100.0, preference 93.0. Answer model GPT-5.5 at xhigh reasoning; mean answer tokens 29,042. Source: PyPI README 26.11.0 and product page. Judge not stated.; LongMemEval (white paper v1, 2026-07-14): 93.8%, 469/500, gpt-5.5 xhigh, nomic-embed-v1.5, HNSW index. Judge not stated.; BEAM (README 26.11.0): total 68.5% at 100K, 65.6% at 1M, 50.3% at 10M, answering with GPT-5.5 at xhigh. Event ordering 22-25%.; BEAM 1M (white paper): 0.680 with event-presence scoring against a Mem0-reported 0.641 (not reproduced), 0.630 with order-sensitive scoring; 10M 0.510.; Token use (white paper): about 1,300 against about 13,900 estimated input tokens at turn 80 of one scripted 80-turn conversation (10.7x), characters/4 estimate, not billed tokens.</td></tr>
+<tr><td>benchmark_basis</td><td>vendor-reported</td></tr>
+<tr><td>scoping</td><td>Explicit user_id, agent_id and thread_id on records and searches, with exact-match flags. Top-level search requires a user scope and rejects non-exact user matching. Stores are isolated by memory_store_id (table prefix) within an owner schema. The docs say scope filters are a retrieval control, not an authorization boundary.</td></tr>
+<tr><td>ttl</td><td>Yes: MemoryRetentionConfig default_ttl_days and max_ttl_days per schema, per-record ttl_days and ttl_anchor, purge by managed scheduler job.</td></tr>
+<tr><td>governance</td><td>Oracle Deep Data Security (26.8 and later, Autonomous AI Database) enforces per-user isolation in the database: UserOwnRowsDeepDataSecurityPolicy (read and write own rows, column-limited writes) and GlobalMemoriesDeepDataSecurityPolicy, bound to OCI IAM end-user tokens; audit of Deep Sec operations to the audit trail. Separate owner, runtime and security-admin accounts; read-only runtime user supported. Security page warns that stored memory can carry persistent prompt injection. No compliance certification on the pages read.</td></tr>
+<tr><td>backing_store</td><td>Oracle AI Database 23ai or later (eight managed tables per store, vector, keyword or hybrid vector indexes, a property graph for memory links, PL/SQL package, purge jobs)</td></tr>
+<tr><td>mongodb_backend</td><td>no (the docs name only Oracle AI Database; Oracle Database is the persistence layer)</td></tr>
+<tr><td>pricing</td><td>SDK free under Apache-2.0 or UPL-1.0. No Agent Memory price published on the pages read (2026-12-22). Requires an Oracle AI Database; the docs use the free Free Lite image, FreeSQL and Autonomous AI Database. Database pricing not read.</td></tr>
+<tr><td>model_providers</td><td>Any model through LiteLLM; docs name OpenAI, Cohere, Google AI and OCI Generative AI, in-database embedding models (OracleDBEmbedder), and OCI Generative AI reranking. Benchmarks used GPT-5.5 and nomic-embed-v1.5.</td></tr>
+<tr><td>backlog_refs</td><td></td></tr>
+<tr><td>backlog_checked</td><td>2026-12-22</td></tr>
+<tr><td>mongodb_implication</td><td>threat</td></tr>
+<tr><td>mongodb_implication_why</td><td>A fourth database vendor ships memory on its own engine, and its public docs show what MongoDB’s do not yet show publicly, namely database-enforced per-user isolation, documented TTL and cascading deletion, typed supersession links and published LongMemEval and BEAM numbers.</td></tr>
+<tr><td>themes</td><td><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.html">2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory</a>; <a href="../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate</a>; <a href="../Articles/undated%20-%20Oracle%20-%20Oracle%20Agent%20Memory%20product%20page.html">undated - Oracle - Oracle Agent Memory product page</a></td></tr>
+<tr><td>local_observations</td><td></td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<details class="backlinks">
+<summary>Referenced by (5)</summary>
+<ul>
+<li><a href="../Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.html">Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory</a></li>
+<li><a href="../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate</a></li>
+<li><a href="../Articles/undated%20-%20Oracle%20-%20Oracle%20Agent%20Memory%20product%20page.html">Oracle - Oracle Agent Memory product page</a></li>
+<li><a href="../Memory%20Systems.html">Memory systems</a></li>
+<li><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></li>
+</ul>
+</details>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../Resources/MongoDB Agent Engine memory.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../Resources/Redis Iris Agent Memory.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../Resources/MongoDB Agent Engine memory.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../Resources/Redis Iris Agent Memory.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="../tables-1900080d.js"></script>
+        <script src="../catalogue-a729ec34.js"></script>
+
+
+
+    </div>
+    </body>
+</html>
