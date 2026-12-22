@@ -31,7 +31,7 @@ As of 2026-12-22: nine active, cap 10. All start as `watching`. No owner decisio
 | [Ontology and controlled vocabulary](Concepts/Ontology%20and%20controlled%20vocabulary.md) | `ontology-vocabulary` | watching | gap | weak | 2026-12-21 |
 | [Versioned memory and supersession](Concepts/Versioned%20memory%20and%20supersession.md) | `versioned-supersession` | watching | partial | strong | 2026-12-22 |
 | [Security, tenancy and secrets in memory](Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.md) | `memory-security-tenancy` | watching | partial | moderate | 2026-12-22 |
-| [Hybrid and lexical retrieval](Concepts/Hybrid%20and%20lexical%20retrieval.md) | `hybrid-lexical-retrieval` | watching | partial | strong | 2026-12-22 |
+| [Hybrid and lexical retrieval](Concepts/Hybrid%20and%20lexical%20retrieval.md) | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-22 |
 | [Provenance and as-of reads](Concepts/Provenance%20and%20as-of%20reads.md) | `provenance-as-of-reads` | watching | gap | strong | 2026-12-22 |
 | [Benchmark divergence and own-task evaluation](Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.md) | `own-task-evaluation` | watching | gap | strong | 2026-12-22 |
 | [Database-native memory](Concepts/Database-native%20memory.md) | `database-native-memory` | watching | have | strong | 2026-12-22 |
@@ -58,6 +58,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 - **Monthly pass.** Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.
 
 ## Change log
+
+2026-12-22: [Hybrid and lexical retrieval](Concepts/Hybrid%20and%20lexical%20retrieval.md) position moved from partial to have, because the public Python memory SDK reference documents text and hybrid retrieval modes. Found while building [Database vendor memory comparison](Database%20vendor%20memory%20comparison.md). Status and strength unchanged.
 
 2026-12-22: merged the candidate `cost-vs-raw-history` into [Benchmark divergence and own-task evaluation](Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.md) on the owner's approval. Its Memgraph and Eggshell token results joined that ledger, and MemROI's cost-per-correct-answer framing joined the concept and product action. Status, strength and owner decision unchanged. Five candidates remain.
 

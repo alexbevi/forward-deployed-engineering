@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "55c16732512b47330507e9a68258f62669a3c789",
+  "source_commit": "a5b81af11cb5fa815ca5d3f08700a27faa3a41f6",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4821,15 +4821,15 @@
         "collection": "agentic-memory",
         "slug": "hybrid-lexical-retrieval",
         "status": "watching",
-        "mongodb_position": "partial",
-        "mongodb_position_source": "https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/",
+        "mongodb_position": "have",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/",
         "evidence_strength": "strong",
         "independent_sources": 8,
         "content_types": [
           "paper",
           "vendor"
         ],
-        "product_action": "Use Atlas hybrid search ($rankFusion or $scoreFusion over Search and Vector Search) in memory retrieval and document the fusion method.",
+        "product_action": "Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool.",
         "first_seen": "2026-12-11",
         "last_evidence": "2026-12-22",
         "last_reviewed": "2026-12-22",
@@ -5180,6 +5180,40 @@
         "Product action implied": "product-action-implied",
         "Demo idea": "demo-idea",
         "Open questions": "open-questions"
+      }
+    },
+    "Database vendor memory comparison.md": {
+      "path": "Database vendor memory comparison.md",
+      "meta": {
+        "type": "synthesis",
+        "collection": "agentic-memory",
+        "status": "evolving",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/comparison"
+        ]
+      },
+      "headings": {
+        "Database vendor memory comparison": "database-vendor-memory-comparison",
+        "How to read the cells": "how-to-read-the-cells",
+        "What was checked, and when": "what-was-checked-and-when",
+        "Side by side": "side-by-side",
+        "Memory types": "memory-types",
+        "Extraction and consolidation": "extraction-and-consolidation",
+        "Updates, supersession and provenance": "updates-supersession-and-provenance",
+        "Retrieval": "retrieval",
+        "Ontology and schema control": "ontology-and-schema-control",
+        "Tenancy and security": "tenancy-and-security",
+        "Retention and deletion": "retention-and-deletion",
+        "Framework integrations": "framework-integrations",
+        "Deployment and availability": "deployment-and-availability",
+        "Pricing": "pricing",
+        "Benchmark claims, as reported": "benchmark-claims-as-reported",
+        "Ranked gaps for Agent Engine": "ranked-gaps-for-agent-engine",
+        "Where Agent Engine is ahead": "where-agent-engine-is-ahead",
+        "Limits": "limits"
       }
     },
     "FDE.md": {
@@ -7319,7 +7353,7 @@
         "collection": "agentic-memory",
         "status": "reviewed",
         "created": "2026-12-21",
-        "updated": "2026-12-21",
+        "updated": "2026-12-22",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -7328,7 +7362,7 @@
         "purpose": "Reference row for comparison: MongoDB Atlas Agent Engine memory as described in the published Agent Engine documentation.",
         "url": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "availability": "Public Preview documentation",
-        "last_verified": "2026-12-21",
+        "last_verified": "2026-12-22",
         "reviewed_revision": "050e16bf13c19f42689e75e92d4da213cfc04429",
         "reviewed_version": null,
         "license": null,
@@ -7343,14 +7377,16 @@
         "mem_semantic": "semantic: labeled facts (user scope)",
         "mem_procedural": "procedural: reusable step-by-step workflows (user scope)",
         "mem_shared": "taxonomic: domain terms and definitions, project-wide, org visibility",
-        "memory_types_note": "Short-term plus four long-term types. The config sample comment lists valid extraction types as semantic, episodic, taxonomic, entity, preferences and procedural, while the type pages describe four. Custom memory types with their own collection are also configurable (memory.txt).",
+        "memory_types_note": "Short-term plus four long-term types. The SDK reference adds feature-flagged custom types declared in project config (save and retrieve), whose declarations cannot be edited once accepted. The config sample comment lists valid extraction types as semantic, episodic, taxonomic, entity, preferences and procedural, while the type pages describe four. Custom memory types with their own collection are also configurable (memory.txt).",
         "write_extraction": "Turns are recorded to the configured MongoDB cluster. A platform process bundles them into snapshots at a message count (sample default 20) or idle period (sample default 3 minutes). Each enabled handler prompts an LLM over the snapshot, asynchronously. Direct writes through the SDK.",
         "write_consolidation": "Every handler reconciles against existing records: ADD creates a document, UPDATE writes a new version and marks the previous one superseded, REINFORCE strengthens an existing record without a duplicate.",
-        "write_forgetting": "No automatic expiry of long-term memory is documented. The SDK docs show a DeleteResult model and delete_procedural (release notes v0.7.0). Delete methods for other types were not found in the pages read.",
+        "write_forgetting": "No automatic expiry of long-term memory is documented. The public Memory facade (SDK API page, 2026-12-22) lists no delete method; release notes v0.7.0 mention update_procedural and delete_procedural, get_procedure takes include_deleted, and deleted is a reserved field. Delete by user or scope was not found.",
         "retrieval": [
-          "vector"
+          "vector",
+          "keyword",
+          "hybrid"
         ],
-        "retrieval_note": "Memories get an embedding at extraction time for semantic search. The pages say memory requires Atlas Search and Vector Search indexes. How the keyword index is used in retrieval is not stated. build_context ranks, de-duplicates and trims to a token budget.",
+        "retrieval_note": "Python SDK reference (re-checked 2026-12-22): build_context_from_sources sets a retrieval mode per source (semantic = vector, text = keyword, hybrid = both legs with fused rankings, fusion method not named), a declared metadata filter (up to 10 partition keys) and top_k, then merges, de-duplicates, optionally reranks and trims to a token budget. build_context applies one mode (semantic) and one filter to every source. Hybrid is recommended as the default. Memories that fail to embed are still found by text and hybrid search.",
         "deployment": [
           "managed",
           "library"
@@ -7358,7 +7394,8 @@
         "mcp": "yes",
         "integrations": [
           "MCP over Streamable HTTP at /api/v1/projects/<project_id>/mcp with tools record_turn, build_context and search_memories",
-          "Python and TypeScript SDKs",
+          "Python and TypeScript SDKs (agent-engine-sdk-memory 0.11.19 on PyPI, 2026-12-15; depends only on pydantic and httpx)",
+          "LangGraph and Google ADK platform SDKs expose app.memory",
           "Claude Code and Codex connection examples",
           "platform-deployed agents get app.memory"
         ],
@@ -7366,7 +7403,7 @@
         "benchmark_basis": null,
         "scoping": "Project isolation. Private (owner only, default for semantic, episodic, procedural) and org (any user in the project, default for taxonomic) visibility. Reads restricted to the caller's project and user scope. Default database name mdb_memory_<project-id>.",
         "ttl": "No long-term memory TTL is documented. The config sample lists background_extraction.snapshot.ttl_days: 30 and delete_promoted: false without defining them in the prose, so what expires after 30 days is unverified.",
-        "governance": "MCP access uses a project service account with the PROJECT_OWNER role and an OAuth client-credentials bearer token that expires after one hour. Provider keys are uploaded as project secrets. No audit log, compliance certification or SSO is mentioned on the pages read.",
+        "governance": "MCP and hosted SDK access use a project service account with the PROJECT_OWNER role and an OAuth client-credentials bearer token that expires after one hour. Every read is filtered by identity inside the database query. Once a project enforces identity, a human credential naming another user is rejected with 403 and cannot update or delete another user's record. Provider keys are uploaded as project secrets, and memory config uploads reject values matching common secret patterns. No PII or secret screening of memory content, audit log, compliance certification or SSO is mentioned on the pages read.",
         "backing_store": [
           "MongoDB Atlas cluster you provision (Flex is the minimum, M10 or higher recommended) with Atlas Search and Vector Search indexes"
         ],
@@ -7386,6 +7423,7 @@
       "headings": {
         "MongoDB Agent Engine memory": "mongodb-agent-engine-memory",
         "Source map": "source-map",
+        "Change notes": "change-notes",
         "Backlog": "backlog",
         "Interpretation": "interpretation",
         "Limits": "limits"
@@ -11410,7 +11448,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "b7368c7d6a1fe4ac7e2402886ab9f49cd9b2993b92c9fa0c391424916b5d124b",
+        "base:Bases/Memory concepts.base": "e80b41fc92e2f234380b933081d549db02015f4734d332da2bdfef30cebab9a8",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -11449,7 +11487,7 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "b17d23cbf758cb7c23a64042d6e055ce80a87800af4a60a2cb3f9d041c1619ce"
+      "sha256": "51f80015fe623a3f032c1e711916aa15db17ff9c2f2121b4fccd87809a97f3d7"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
@@ -11619,7 +11657,7 @@
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "a2285b099dc35d93d177a5306d8d811794ad2ff7f9fb614e9fc44731fe37ddf8",
+        "base:Bases/Memory vendors.base": "99bd37b411ee0896735594db578c9f8182c3818c93929f6c079f522ee0df7107",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -11702,7 +11740,7 @@
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "2e3691e0760533d687895f3be2747b78aa6d158bee6fd7e37d50c7ad8b571ddd"
+      "sha256": "ff5b2ece5a2a3f7df7818f6f517c5b130ca3a8fa5c076275dd2c2593c41e3f9c"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -12618,10 +12656,14 @@
         "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration": [
           "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md",
           ""
+        ],
+        "Database vendor memory comparison": [
+          "Database vendor memory comparison.md",
+          ""
         ]
       },
-      "source_blob": "d9bc683ff2e853602815813bca088273f985803c",
-      "sha256": "8bfa8b33d753e44818e8df94a1e77352db90f4a4908be0b0514ba58fc28b7c27"
+      "source_blob": "e4c3047f2a2b8981595e889c3538d16dc6dab95d",
+      "sha256": "f02fa9bfd59fbcebfb3f4bcf132fcf49ea98820db7f5a37201bfae0b99b58a97"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -12790,8 +12832,8 @@
           ""
         ]
       },
-      "source_blob": "188bdd24edd9848dea6bc7f1d661cd90564bb019",
-      "sha256": "e4895a1dde47ad994eac1353248f2b26d0776601762dcefdeb31b811f4d0d481"
+      "source_blob": "5586e23673c6e2c560e49efdcf585e3e997c07b6",
+      "sha256": "e238952e913a7f3052604313c1837b9939489d838d5cf62fd0163be9be234fab"
     },
     "Concepts/Offline consolidation and silent-loss checks.md": {
       "dependencies": {
@@ -13065,6 +13107,56 @@
       "source_blob": "764ae93b2d236d013888840caeaa4fe0cff31fa1",
       "sha256": "9468b8682cb1dea31c7f7636b4b82cb4d9125af6e0b173aa2933851107e77d87"
     },
+    "Database vendor memory comparison.md": {
+      "dependencies": {
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Concepts": [
+          "Concepts.md",
+          ""
+        ],
+        "Concepts/Database-native memory": [
+          "Concepts/Database-native memory.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
+        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
+          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
+          ""
+        ],
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ]
+      },
+      "source_blob": "08560c8429fa2f113d52634d7bd02d1de4d7e06c",
+      "sha256": "b59bec7079ec267335575c95f55271fb24e47d565efc1d9e90c7e615aec1c072"
+    },
     "FDE.md": {
       "dependencies": {
         "Operating models/Product-oriented FDE": [
@@ -13317,8 +13409,16 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Database vendor memory comparison": [
+          "Database vendor memory comparison.md",
+          ""
+        ],
         "Concepts": [
           "Concepts.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
           ""
         ],
         "Resources/Oracle AI Agent Memory": [
@@ -13489,10 +13589,6 @@
           "Resources/Hindsight.md",
           ""
         ],
-        "Resources/MongoDB Agent Engine memory": [
-          "Resources/MongoDB Agent Engine memory.md",
-          ""
-        ],
         "Articles/undated - Memori Labs - LoCoMo benchmark": [
           "Articles/undated - Memori Labs - LoCoMo benchmark.md",
           ""
@@ -13506,8 +13602,8 @@
           ""
         ]
       },
-      "source_blob": "335826606f308835ee76c693fcefc0981ebc3ce4",
-      "sha256": "3aeb64e6716baff9ab8d6341a783149127e04c1896f340a0a0cd4164ebd31221"
+      "source_blob": "fea2289570534009b256b796774696c3b73d5e2a",
+      "sha256": "2391fe8ef8f13e3b0a7e0ed78d8f039eb24df5eb0b815a7c7bc85cca2c01a982"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -14837,6 +14933,10 @@
     },
     "Resources/MongoDB Agent Engine memory.md": {
       "dependencies": {
+        "Database vendor memory comparison": [
+          "Database vendor memory comparison.md",
+          ""
+        ],
         "Memory Systems": [
           "Memory Systems.md",
           ""
@@ -14846,8 +14946,8 @@
           ""
         ]
       },
-      "source_blob": "9ccf8dc1589ed59a9408f6fe1ddccc702b89eb5d",
-      "sha256": "433efb20ab8e4d65d7db2f0e9e85de3cf471bdf78d7c8a6bf101e593dece3fb3"
+      "source_blob": "fab73fae021b90c02a6895b282a4d2e5a65e95ae",
+      "sha256": "f41cd5e7071f91e00efffc36567dade14d5696e2525d3708c2955c38ea82869d"
     },
     "Resources/Obsidian Bases syntax.md": {
       "dependencies": {
