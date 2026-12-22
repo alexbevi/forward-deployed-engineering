@@ -42,9 +42,8 @@ Two seeded concepts clear the bar only narrowly. In [Security, tenancy and secre
 
 ## Candidates
 
-Below the bar, or held back. One line each: slug, why it might matter, sources so far.
+Below the bar. One line each: slug, why it might matter, sources so far.
 
-- `cost-vs-raw-history`: whether memory costs less than putting the raw history in context. Meets the bar ([MemROI](Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.md) and [Eggshell](Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.md), both practitioner, plus Databricks, Memori and Google token claims) but held as a candidate because it overlaps `own-task-evaluation`. Owner to decide whether to merge or admit.
 - `cross-agent-shared-memory`: one memory that several agents or users read and write. Vendor-only so far: [Honcho](Resources/Honcho.md), [Redis Iris Agent Memory](Resources/Redis%20Iris%20Agent%20Memory.md) shared namespaces, [Oracle AI Agent Memory](Resources/Oracle%20AI%20Agent%20Memory.md) over MCP, [Zep](Resources/Zep.md) shared graphs, [Semvec](Resources/Semvec.md) Cortex. The Cognoscenti shared-memory benchmark was read in the 2026-12-22 scan without a record.
 - `graph-memory`: graph traversal over memories. [Graphiti](Resources/Graphiti.md), [Zep](Resources/Zep.md), [SurrealDB Agent Memory](Resources/SurrealDB%20Agent%20Memory.md), Partenit's argument for graph stores. No concrete MongoDB product action yet beyond what `provenance-as-of-reads` and `ontology-vocabulary` cover.
 - `memory-portability`: export and import of memory between products. One family: [Cognee's COGX 1.0](Articles/2026-12-18%20-%20Cognee%20-%20cognee%20v1.6.17%20release.md) and [its alternatives post](Articles/2026-12-19%20-%20Xavier%20Francuski%20-%208%20cognee%20alternatives.md).
@@ -59,6 +58,8 @@ Below the bar, or held back. One line each: slug, why it might matter, sources s
 - **Monthly pass.** Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.
 
 ## Change log
+
+2026-12-22: merged the candidate `cost-vs-raw-history` into [Benchmark divergence and own-task evaluation](Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.md) on the owner's approval. Its Memgraph and Eggshell token results joined that ledger, and MemROI's cost-per-correct-answer framing joined the concept and product action. Status, strength and owner decision unchanged. Five candidates remain.
 
 2026-12-22: created the collection with nine active concepts seeded from existing vault records and six candidates. Added the `concept` type, the cap and staleness checks to the shared validator, and [Memory concepts](Bases/Memory%20concepts.md).
 

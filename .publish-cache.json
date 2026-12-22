@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "39b1ab9471c0f96ebf47e47a3bbe7a806c413123",
+  "source_commit": "55c16732512b47330507e9a68258f62669a3c789",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4710,12 +4710,13 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 8,
+        "independent_sources": 10,
         "content_types": [
           "paper",
-          "vendor"
+          "vendor",
+          "practitioner"
         ],
-        "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and token cost.",
+        "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.",
         "first_seen": "2026-12-11",
         "last_evidence": "2026-12-22",
         "last_reviewed": "2026-12-22",
@@ -4741,7 +4742,9 @@
           "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
           "[[Articles/undated - Hindsight AI - Homepage benchmark claims]]",
           "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
-          "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]"
+          "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]",
+          "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
+          "[[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]"
         ]
       },
       "headings": {
@@ -11407,7 +11410,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "8fe3972e3a9f9b09027bb14f5318655c3b8df78d266bb244149e217806dd08fe",
+        "base:Bases/Memory concepts.base": "b7368c7d6a1fe4ac7e2402886ab9f49cd9b2993b92c9fa0c391424916b5d124b",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -11446,7 +11449,7 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "408a7b78c3b392375606142c645ad539f643d9876b01795b6cb9076ab6588f21"
+      "sha256": "b17d23cbf758cb7c23a64042d6e055ce80a87800af4a60a2cb3f9d041c1619ce"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
@@ -12568,14 +12571,6 @@
           "Concepts/Offline consolidation and silent-loss checks.md",
           ""
         ],
-        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
-          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
-          ""
-        ],
-        "Articles/2026-12-20 - momonpya - Eggshell agent work cache": [
-          "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
-          ""
-        ],
         "Resources/Honcho": [
           "Resources/Honcho.md",
           ""
@@ -12616,13 +12611,17 @@
           "Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents.md",
           ""
         ],
+        "Articles/2026-12-20 - momonpya - Eggshell agent work cache": [
+          "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
+          ""
+        ],
         "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration": [
           "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md",
           ""
         ]
       },
-      "source_blob": "de1e038d2c0cd3f6f26725ba025fdcb76e05641f",
-      "sha256": "de2ac9735bfd67792eefba9726f8f0cd0f7ecd06acd07911cd5c14d288091c93"
+      "source_blob": "d9bc683ff2e853602815813bca088273f985803c",
+      "sha256": "8bfa8b33d753e44818e8df94a1e77352db90f4a4908be0b0514ba58fc28b7c27"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -12662,6 +12661,14 @@
           "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
           ""
         ],
+        "Articles/2026-12-20 - momonpya - Eggshell agent work cache": [
+          "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
+          ""
+        ],
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims": [
           "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
           ""
@@ -12679,8 +12686,8 @@
           ""
         ]
       },
-      "source_blob": "16fe55178bd02f28bc8226bbd610bb05cf1cf71b",
-      "sha256": "fb412a4ed04c4d676a9f757436862f457b619260c3f78738d02061826e693964"
+      "source_blob": "a83ca87d123fc5ab13709c15f5527d4349f33d9d",
+      "sha256": "1f9155887286983f04a8ba1ae2d464891b103afbdb20e783af55bd08267e60e7"
     },
     "Concepts/Database-native memory.md": {
       "dependencies": {
