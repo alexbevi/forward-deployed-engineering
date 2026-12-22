@@ -8,6 +8,8 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 ## Recent changes
 
+2026-12-22: added [Honcho](Resources/Honcho.md), [EverOS](Resources/EverOS.md) and [MemMachine](Resources/MemMachine.md) to the matrix. Their public materials describe three different options for shared context, inspectable local memory, and separate storage for episodes and profiles. Added [LongMemEval-V2](Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.md) as evidence about reusing environment experience. Its fixed-reader accuracy does not measure completed work.
+
 2026-12-21: captured Narasimhan's Towards AI essay on two kinds of ontology for agent memory ([2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology](Articles/2026-06-23%20-%20Sriram%20Narasimhan%20-%20Your%20agent%20memory%20probably%20needs%20an%20ontology.md)). The ontology and grounding sources now read as one thread under "What is moving", observation 5 cites the split, and step 1 of [Choose and prove agent memory](Playbooks/Choose%20and%20prove%20agent%20memory.md) now separates an extraction schema from a full ontology. No row or class changed.
 
 2026-12-21: captured Partenit's earlier Medium post on ontological memory ([2025-07-25 - Partenit - Ontological memory in AI](Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.md)). It is a separate text from the partenit.io essay, not a repost, and shares its evidence family, so it adds no independent support. No row or class changed.
@@ -69,6 +71,8 @@ Vendor-claim articles: [2026-10-20 - The Databricks AI Research Team - MemCurren
 
 ## Open questions
 
+- Would a memory service improve a later Software Factory task beyond project notes and search? Compare those two arms on the same historical correction with the same model, budget and acceptance criteria. Score whether the agent cites the current rule, applies it correctly, and asks when evidence is missing. Track elapsed time and review effort. This is a proposed trial.
+
 - Pricing and benchmarks are still null on the MongoDB row, and the docs do not define the sample `ttl_days` setting. Which of these are absent from the product, and which only undocumented?
 - Do the LoCoMo and LongMemEval claims hold on one reader model, judge and token budget? A proposed local trial would run two or three products and the MongoDB service on the same conversation set with the same acceptance judge. That trial has not been run.
 - What do the vendors' deletion and audit claims amount to when tested? Semvec's signed deletion certificates are one example.
@@ -107,5 +111,5 @@ Next evidence step: the owner can check these against Agent Engine's own backlog
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-21 |
+| updated | 2026-12-22 |
 | tags | agentic-memory |

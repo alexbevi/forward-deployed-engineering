@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "e75745742791b3ad61e94b7cf1a12af03611598f",
+  "source_commit": "fc01e9a9e55254e64d729cc49102416a8bd360c4",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -597,6 +597,55 @@
         "Elephants, Goldfish and software engineering": "elephants-goldfish-and-software-engineering",
         "Contribution and evidence": "contribution-and-evidence",
         "Placement and verification": "placement-and-verification"
+      }
+    },
+    "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md": {
+      "path": "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
+      "meta": {
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "type": "article",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+        "author": [
+          "Di Wu",
+          "Zixiang Ji",
+          "Asmi Kawatkar",
+          "Bryan Kwan",
+          "Jia-Chen Gu",
+          "Nanyun Peng",
+          "Kai-Wei Chang"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/html/2605.12493v1",
+        "canonical_url": "https://arxiv.org/abs/2605.12493v1",
+        "primary_source_url": "https://arxiv.org/html/2605.12493v1",
+        "source_format": "html",
+        "source_kind": "research-paper",
+        "publication_date": "2026-05-12",
+        "publication_date_basis": "arXiv v1 submission date",
+        "accessed": "2026-12-22",
+        "arxiv_id": "2605.12493",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "evidence_family": "arxiv-2605-12493",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Evaluates whether memory retrieves evidence from prior work in a specific environment for a fixed answer model.",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ]
+      },
+      "headings": {
+        "LongMemEval-V2": "longmemeval-v2",
+        "Decision and limits": "decision-and-limits"
       }
     },
     "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md": {
@@ -1744,6 +1793,49 @@
         "How a forward-deployed engagement works": "how-a-forward-deployed-engagement-works",
         "Evidence and limits": "evidence-and-limits",
         "Verification": "verification"
+      }
+    },
+    "Articles/2026-10-15 - Ruiqi Gao - AgentEval.md": {
+      "path": "Articles/2026-10-15 - Ruiqi Gao - AgentEval.md",
+      "meta": {
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "type": "article",
+        "collection": "agentic-development",
+        "status": "reviewed",
+        "title": "AgentEval: Evidence-Bounded Assessment of Stateful Agents",
+        "author": [
+          "Ruiqi Gao"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/html/2610.21177v1",
+        "canonical_url": "https://arxiv.org/abs/2610.21177v1",
+        "primary_source_url": "https://arxiv.org/html/2610.21177v1",
+        "source_format": "html",
+        "source_kind": "research-paper",
+        "publication_date": "2026-10-15",
+        "publication_date_basis": "arXiv v1 submission date",
+        "accessed": "2026-12-22",
+        "arxiv_id": "2610.21177",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "evidence_family": "arxiv-2610-21177",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Distinguishes a satisfied subgoal, full task completion and a verdict that lacks sufficient evidence.",
+        "tags": [
+          "agentic-development",
+          "agentic-development/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ]
+      },
+      "headings": {
+        "AgentEval": "agenteval",
+        "Decision and limits": "decision-and-limits"
       }
     },
     "Articles/2026-10-16 - Forte Group - FDEs in AI-shaped organizations.md": {
@@ -2937,6 +3029,55 @@
       "headings": {
         "Anthropic agent delivery lifecycle": "anthropic-agent-delivery-lifecycle",
         "Evidence and interpretation": "evidence-and-interpretation"
+      }
+    },
+    "Articles/2026-12-14 - Zifei Shan et al - AS1Bench.md": {
+      "path": "Articles/2026-12-14 - Zifei Shan et al - AS1Bench.md",
+      "meta": {
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "type": "article",
+        "collection": "agentic-development",
+        "status": "reviewed",
+        "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+        "author": [
+          "Zifei Shan",
+          "Yao Zhou",
+          "Haolin Yan",
+          "Dahai Peng",
+          "Lifan Zhao",
+          "Jizhan Fang",
+          "Qian Chen"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/html/2612.22634v1",
+        "canonical_url": "https://arxiv.org/abs/2612.22634v1",
+        "primary_source_url": "https://arxiv.org/html/2612.22634v1",
+        "source_format": "html",
+        "source_kind": "research-paper",
+        "publication_date": "2026-12-14",
+        "publication_date_basis": "arXiv v1 submission date",
+        "accessed": "2026-12-22",
+        "arxiv_id": "2612.22634",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "evidence_family": "arxiv-2612-22634",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Separates local agent decisions, including memory selection and completion verification, from overall agent performance.",
+        "tags": [
+          "agentic-development",
+          "agentic-development/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ]
+      },
+      "headings": {
+        "AS1Bench": "as1bench",
+        "Decision and limits": "decision-and-limits"
       }
     },
     "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md": {
@@ -4257,7 +4398,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-21",
+        "updated": "2026-12-22",
         "tags": [
           "agentic-memory"
         ]
@@ -4986,7 +5127,7 @@
         "type": "playbook",
         "collection": "fde",
         "created": "2026-12-21",
-        "updated": "2026-12-21",
+        "updated": "2026-12-22",
         "tags": [
           "fde",
           "agentic-memory"
@@ -5000,7 +5141,8 @@
           "[[Articles/2026-11-19 - K R Jayaram et al - How much should an agent remember]]",
           "[[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support]]",
           "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]",
-          "[[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]]"
+          "[[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]]",
+          "[[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2]]"
         ],
         "local_observations": []
       },
@@ -5492,6 +5634,82 @@
         "Evidence limits and proposed trial": "evidence-limits-and-proposed-trial"
       }
     },
+    "Resources/EverOS.md": {
+      "path": "Resources/EverOS.md",
+      "meta": {
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Assess portable, inspectable memory shared across coding agent hosts.",
+        "url": "https://github.com/EverMind-AI/EverOS",
+        "sources": [],
+        "last_verified": "2026-12-22",
+        "reviewed_revision": "b1f865ed8388cc9a1982ee4382056751e0207a3e",
+        "reviewed_version": "1.8.0",
+        "license": "Apache-2.0",
+        "review_scope": "Pinned README, root manifest and repository license metadata. Version is the manifest value.",
+        "local_observations": [],
+        "mem_working": null,
+        "mem_episodic": "Dated conversation episodes in Markdown.",
+        "mem_semantic": null,
+        "mem_procedural": null,
+        "mem_shared": "Local Markdown memory shared across supported agent hosts.",
+        "write_extraction": null,
+        "write_consolidation": null,
+        "write_forgetting": null,
+        "retrieval": null,
+        "retrieval_note": null,
+        "mcp": "yes",
+        "ttl": null,
+        "governance": null,
+        "scoping": "App and project directories with user and agent subdirectories in the documented local layout.",
+        "backing_store": [
+          "Markdown files",
+          "SQLite",
+          "LanceDB"
+        ],
+        "mongodb_backend": null,
+        "pricing": null,
+        "model_providers": null,
+        "benchmark_basis": "vendor-reported",
+        "backlog_refs": null,
+        "backlog_checked": null,
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "A file-based substitute for deployments that prioritise local inspection and shared context across coding harnesses.",
+        "benchmarks_reported": [
+          "README headline: LoCoMo 94.61%.",
+          "README headline: LongMemEval 94.00%."
+        ],
+        "vendor": "EverMind AI",
+        "offering": [
+          "library",
+          "plugin",
+          "managed-service"
+        ],
+        "deployment": [
+          "self-hosted",
+          "managed"
+        ],
+        "memory_types_note": "The README also shows an evolving user profile and agent skill directories.",
+        "integrations": [
+          "Local and hosted MCP",
+          "Claude Code and Codex plugins"
+        ]
+      },
+      "headings": {
+        "EverOS": "everos",
+        "MongoDB comparison": "mongodb-comparison",
+        "Source map": "source-map",
+        "Limits": "limits"
+      }
+    },
     "Resources/FDE Mission.md": {
       "path": "Resources/FDE Mission.md",
       "meta": {
@@ -5775,6 +5993,79 @@
         "Limits": "limits"
       }
     },
+    "Resources/Honcho.md": {
+      "path": "Resources/Honcho.md",
+      "meta": {
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Assess memory representations for multiple people and agents that share a workflow.",
+        "url": "https://github.com/plastic-labs/honcho",
+        "sources": [],
+        "last_verified": "2026-12-22",
+        "reviewed_revision": "4394fd4f6f0812974f31756ac77da3130bcc4d87",
+        "reviewed_version": "3.9.0",
+        "license": "AGPL-3.0",
+        "review_scope": "Pinned README, root manifest, repository license metadata and vendor eval page. Version is the manifest value.",
+        "local_observations": [],
+        "mem_working": null,
+        "mem_episodic": null,
+        "mem_semantic": null,
+        "mem_procedural": null,
+        "mem_shared": null,
+        "write_extraction": "A background worker reasons over session messages and derives peer conclusions.",
+        "write_consolidation": null,
+        "write_forgetting": null,
+        "retrieval": [
+          "hybrid"
+        ],
+        "retrieval_note": "BM25 and vector search as documented for peer and session search.",
+        "mcp": null,
+        "ttl": null,
+        "governance": null,
+        "scoping": "Workspaces, peers, sessions, and named groups of sessions called scopes.",
+        "backing_store": [
+          "PostgreSQL with pgvector"
+        ],
+        "mongodb_backend": null,
+        "pricing": null,
+        "model_providers": null,
+        "benchmark_basis": "vendor-reported",
+        "backlog_refs": null,
+        "backlog_checked": null,
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "Competes for shared workflows by offering representations specific to an observer and observed peer.",
+        "benchmarks_reported": [
+          "LongMemEval-S overall 90.4% vs Claude Haiku 4.5 with full conversation 62.6%.",
+          "LoCoMo LLM-judged overall 89.9% vs 75.6%.",
+          "BEAM 100K mean rubric grade 0.630 vs 0.533 in the summary table."
+        ],
+        "vendor": "Plastic Labs",
+        "offering": [
+          "library",
+          "self-hosted-server",
+          "managed-service"
+        ],
+        "deployment": [
+          "self-hosted",
+          "managed"
+        ],
+        "memory_types_note": "The README uses messages, conclusions, representations and session context."
+      },
+      "headings": {
+        "Honcho": "honcho",
+        "MongoDB comparison": "mongodb-comparison",
+        "Source map": "source-map",
+        "Limits": "limits"
+      }
+    },
     "Resources/LangMem.md": {
       "path": "Resources/LangMem.md",
       "meta": {
@@ -6019,6 +6310,78 @@
         "Source map": "source-map",
         "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
         "Update 2026-12-21: security incident": "update-2026-12-21-security-incident",
+        "Limits": "limits"
+      }
+    },
+    "Resources/MemMachine.md": {
+      "path": "Resources/MemMachine.md",
+      "meta": {
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "type": "resource",
+        "collection": "agentic-memory",
+        "status": "reviewed",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "resource_kind": "memory-product",
+        "purpose": "Compare a memory service with separate episodic graph and profile stores.",
+        "url": "https://github.com/MemMachine/MemMachine",
+        "sources": [],
+        "last_verified": "2026-12-22",
+        "reviewed_revision": "793e49d4fd7c0d309dac4596168c2253a245d600",
+        "reviewed_version": null,
+        "license": "Apache-2.0",
+        "review_scope": "Pinned README, meta/server manifests and repository license metadata. The manifests declare dynamic versions, so no package version is assigned to this revision.",
+        "local_observations": [],
+        "mem_working": "Current session context",
+        "mem_episodic": "Graph-based conversational context across sessions",
+        "mem_semantic": null,
+        "mem_procedural": null,
+        "mem_shared": null,
+        "write_extraction": null,
+        "write_consolidation": null,
+        "write_forgetting": null,
+        "retrieval": null,
+        "retrieval_note": null,
+        "mcp": "yes",
+        "ttl": null,
+        "governance": null,
+        "scoping": null,
+        "backing_store": [
+          "Neo4j for episodic memory",
+          "SQL for profiles"
+        ],
+        "mongodb_backend": null,
+        "pricing": null,
+        "model_providers": null,
+        "benchmark_basis": null,
+        "backlog_refs": null,
+        "backlog_checked": null,
+        "mongodb_implication": "threat",
+        "mongodb_implication_why": "A separately deployable substitute with different storage choices for profiles and episodes.",
+        "benchmarks_reported": [],
+        "vendor": "MemMachine",
+        "offering": [
+          "self-hosted-server",
+          "managed-service"
+        ],
+        "deployment": [
+          "self-hosted",
+          "managed"
+        ],
+        "memory_types_note": "Profile memory holds long-term facts and preferences in SQL.",
+        "integrations": [
+          "MCP over stdio or HTTP",
+          "REST API",
+          "Python and TypeScript SDKs"
+        ]
+      },
+      "headings": {
+        "MemMachine": "memmachine",
+        "MongoDB comparison": "mongodb-comparison",
+        "Source map": "source-map",
         "Limits": "limits"
       }
     },
@@ -6752,7 +7115,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-21",
+        "updated": "2026-12-22",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -7388,6 +7751,14 @@
           "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
           ""
         ],
+        "Articles/2026-12-14 - Zifei Shan et al - AS1Bench": [
+          "Articles/2026-12-14 - Zifei Shan et al - AS1Bench.md",
+          ""
+        ],
+        "Articles/2026-10-15 - Ruiqi Gao - AgentEval": [
+          "Articles/2026-10-15 - Ruiqi Gao - AgentEval.md",
+          ""
+        ],
         "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents": [
           "Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents.md",
           ""
@@ -7453,8 +7824,8 @@
           ""
         ]
       },
-      "source_blob": "72c0803fe5f7d6ffdabd4ee4e7ab4b860da3e66c",
-      "sha256": "574a7a6a00e202715f7da0bd57e134ce2c5d3b0e51f3be82dcc4c49d3d7adf0d"
+      "source_blob": "db6acbd3fe57d0ebaf822d42d64bae6af37aeae5",
+      "sha256": "5ac6bdbfcda25380075b277fc07176dec0fa61a190acac743c818d6b1e328323"
     },
     "Approaches.md": {
       "dependencies": {
@@ -7825,6 +8196,16 @@
       },
       "source_blob": "3b5b1663f4fa9a9ca5f60766bfd6410c291e672a",
       "sha256": "588500d8b97b52c2476ee553df658a177929dbfb25c6a708d4632569216af76f"
+    },
+    "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "f950cbfff59effa36ed6c117fb596ef53773b6b8",
+      "sha256": "a74251d5bef2eedb33fc719f5462215b0400683931f78338fb363f5ba5a06917"
     },
     "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md": {
       "dependencies": {
@@ -8600,6 +8981,16 @@
       "source_blob": "3d305ea19f25eb13f309b2aadf7551b4515dd7c0",
       "sha256": "4e4c015154ea0b2354ddf4b1618ba08dcf096330fc2a0882cb96f8eb21c96102"
     },
+    "Articles/2026-10-15 - Ruiqi Gao - AgentEval.md": {
+      "dependencies": {
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "0a2a935ae4cd41c0cc8657225c0095b6dcbcef29",
+      "sha256": "30485b001d90d28d5f3339e9e6ca4a2db5de9283924eda0f3ad250053ad703bc"
+    },
     "Articles/2026-10-16 - Forte Group - FDEs in AI-shaped organizations.md": {
       "dependencies": {
         "Operating models/Product-oriented FDE": [
@@ -9127,6 +9518,16 @@
       },
       "source_blob": "b4d87b0f4e186fa6f689626871d730e7dfff9ac3",
       "sha256": "7263ee4d50b9f7d602df85ddb0b6964f715c92f3d772f822e3e2c3584e731446"
+    },
+    "Articles/2026-12-14 - Zifei Shan et al - AS1Bench.md": {
+      "dependencies": {
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "39a60e7ab3fb03e85d4f3636169f06128554ffad",
+      "sha256": "0d2b7f711c98e0f217c540a770fda561d703eca8b6af359d4a22ca1275fc2cb0"
     },
     "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md": {
       "dependencies": {
@@ -9795,7 +10196,7 @@
     },
     "Bases/Agentic sources.md": {
       "dependencies": {
-        "base:Bases/Agentic sources.base": "42574bed118f537ee61b5755c2386c638064d8e33f47e5cddef5c15ee1abd93b",
+        "base:Bases/Agentic sources.base": "37911eeda1f6ce84f960efb2dc842c57685f05dd9f67f7aa0a852816ca3924f2",
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
@@ -9828,6 +10229,10 @@
           "Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost.md",
           ""
         ],
+        "Articles/2026-10-15 - Ruiqi Gao - AgentEval.md": [
+          "Articles/2026-10-15 - Ruiqi Gao - AgentEval.md",
+          ""
+        ],
         "Articles/2026-10-23 - Sean Goedecke - Performance design before language rewrites.md": [
           "Articles/2026-10-23 - Sean Goedecke - Performance design before language rewrites.md",
           ""
@@ -9848,6 +10253,10 @@
           "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
           ""
         ],
+        "Articles/2026-12-14 - Zifei Shan et al - AS1Bench.md": [
+          "Articles/2026-12-14 - Zifei Shan et al - AS1Bench.md",
+          ""
+        ],
         "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md": [
           "Articles/2026-12-16 - Uday Kiran Medisetty et al - Uber SWE Benchmark.md",
           ""
@@ -9866,7 +10275,7 @@
         ]
       },
       "source_blob": "b3f4258665d082ff63547b2867ca16fab98a4bf0",
-      "sha256": "21fb82c46caf1b4f16ebff97175704710b6c98df3db6ca77d882d072d800942b"
+      "sha256": "7488f163a9dcd5d9639d9418785101726155c7e1b6f8f53be5b0c7f87161baa3"
     },
     "Bases/Approaches.md": {
       "dependencies": {
@@ -9920,7 +10329,7 @@
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "172bec50bf0084a7cb71f40dcc3e5abe83a401f185141b484bba3d7cd76c74c4",
+        "base:Bases/Memory sources.base": "c71fc11daf45a4c8b05a1488c4f5700a8636413eee26df84d2661fd80aebc4fe",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -9935,6 +10344,10 @@
         ],
         "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md": [
           "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md": [
+          "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
           ""
         ],
         "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md": [
@@ -10035,11 +10448,11 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "072df53ffc8b42de2d63ea71d8690ffa4bf6de939f50dba9ac2bd72176426e6c"
+      "sha256": "c0e0165e9b76b78f6f51e6fd5d4cd98e4c6e3de7b74d4a9f4488dc9c79592f72"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "f97d39d205e9c3df588da713f4c283bd38f3b7ed83dbd7bd01f5ab19aac354b0",
+        "base:Bases/Memory vendors.base": "d83b41aeda9c6a80626dd2d3f8b9f40e3993888aebd854af6b815a815713bfdb",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -10048,12 +10461,20 @@
           "Resources/Databricks Agent Bricks Memory.md",
           ""
         ],
+        "Resources/EverOS.md": [
+          "Resources/EverOS.md",
+          ""
+        ],
         "Resources/Graphiti.md": [
           "Resources/Graphiti.md",
           ""
         ],
         "Resources/Hindsight.md": [
           "Resources/Hindsight.md",
+          ""
+        ],
+        "Resources/Honcho.md": [
+          "Resources/Honcho.md",
           ""
         ],
         "Resources/LangMem.md": [
@@ -10066,6 +10487,10 @@
         ],
         "Resources/Mem0.md": [
           "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/MemMachine.md": [
+          "Resources/MemMachine.md",
           ""
         ],
         "Resources/Memori.md": [
@@ -10106,7 +10531,7 @@
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "f71decd199871d0730877c12816df7c903af165c1c14df7befe408a7b702bc68"
+      "sha256": "de482aa607f702d43f3c2028f6a14fd8bd8b40557966030b9560ed4dee7374fe"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -10380,7 +10805,7 @@
     },
     "Bases/Playbooks.md": {
       "dependencies": {
-        "base:Bases/Playbooks.base": "287702fafada7667b005baa48b773bd00875fa8a04fd014ce07981e8200293f3",
+        "base:Bases/Playbooks.base": "698a95d8946450246d7920d131fdea7f099f74244af4ce72d02c97bc55e39517",
         "Playbooks/Build and review safely.md": [
           "Playbooks/Build and review safely.md",
           ""
@@ -10427,6 +10852,10 @@
         ],
         "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident": [
           "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+          ""
+        ],
+        "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2": [
+          "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
           ""
         ],
         "Playbooks/Evaluate outcomes and reuse.md": [
@@ -10535,7 +10964,7 @@
         ]
       },
       "source_blob": "68cc8706522ff3e1ad8660172d56d7053ee8b215",
-      "sha256": "9b3c2de59e1833ca7026a72c6f50ca667bc753a56fe231fe735a104ef09a3298"
+      "sha256": "fbdb6848db08708a67799c61453bd2aa5408b013ab45aa41cd5c4c0bdf76b88f"
     },
     "Bases/Resources.md": {
       "dependencies": {
@@ -11177,6 +11606,22 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Resources/Honcho": [
+          "Resources/Honcho.md",
+          ""
+        ],
+        "Resources/EverOS": [
+          "Resources/EverOS.md",
+          ""
+        ],
+        "Resources/MemMachine": [
+          "Resources/MemMachine.md",
+          ""
+        ],
+        "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2": [
+          "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
+          ""
+        ],
         "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology": [
           "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
           ""
@@ -11314,8 +11759,8 @@
           ""
         ]
       },
-      "source_blob": "76d15aa8ed3541953ce6b761a3a22be940ff01cd",
-      "sha256": "7540a94e15b2533f343ce23f6ea9bc5c4c652c1d4666646a4671f327a5f0fd7c"
+      "source_blob": "5b629134c972ad4face183e9cceb23a07742c275",
+      "sha256": "28c6c99f89448acb3afa0ef4702662dfb9b67cdd8921755a56f486304f3f0fa8"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -12032,6 +12477,10 @@
     },
     "Playbooks/Choose and prove agent memory.md": {
       "dependencies": {
+        "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2": [
+          "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
+          ""
+        ],
         "Resources/Cognee": [
           "Resources/Cognee.md",
           ""
@@ -12089,8 +12538,8 @@
           ""
         ]
       },
-      "source_blob": "c1cbc1b777baee505a7fa86d08f1cca4fc8059b7",
-      "sha256": "3c4cfc52049b67d9fdcf1c352a6f5d965f8d829e61ce0270ba5063d4c0682e14"
+      "source_blob": "79abbedcf9fb0670143c44752e1f2eab616bfb37",
+      "sha256": "2f5ad44f7cd036116fee579c6ee59b51b59a5127328c3f1fd9aafb9e243bc17f"
     },
     "Playbooks/Evaluate outcomes and reuse.md": {
       "dependencies": {
@@ -12448,6 +12897,11 @@
       "source_blob": "497e830b9cf7830a7c66edf4253f81c55f6c261a",
       "sha256": "1f912ac317dc3830b95aa0b12a0233b32f10eb4e23db5465598c7b645b823963"
     },
+    "Resources/EverOS.md": {
+      "dependencies": {},
+      "source_blob": "ec82f5aa05f04cf8437cbae57b4345b2200de5bb",
+      "sha256": "cdcb7073b4432a2dfa8a514e5772dc40c0da61c8e39080956435c3b8e8ab69a7"
+    },
     "Resources/FDE Mission.md": {
       "dependencies": {
         "Articles/2026-09-28 - Pavan Belagatti - How to become a forward deployed engineer": [
@@ -12546,6 +13000,11 @@
       "source_blob": "7d1ac2f9568b84a2dac5f0acd286a8667d3da72a",
       "sha256": "86a89a14a7f6c2d0bd6f86fb8321e849299bd5ccd94166c21d8e863f2e91109d"
     },
+    "Resources/Honcho.md": {
+      "dependencies": {},
+      "source_blob": "3d7fe4639c42ed9b0017305bc301a1c21aab3727",
+      "sha256": "5780a66f12cde6485d7c05911fcca01a602e201ed39d055c9d8b7045907e9cf5"
+    },
     "Resources/LangMem.md": {
       "dependencies": {
         "Themes/Agent memory products": [
@@ -12583,6 +13042,11 @@
       },
       "source_blob": "823ea3e1f51702cbcd371128550466d9ae0ac98a",
       "sha256": "f0662ea0574fe57b4597678130cbe4479e27981ed7b623b30d415a38e092da25"
+    },
+    "Resources/MemMachine.md": {
+      "dependencies": {},
+      "source_blob": "b235b7feb8c5bcb0c9573bb8c621db207b4cfc99",
+      "sha256": "4a074f4fb47ab280fa528d4d379b678e31f0a26abee16233f5a862c7a43918b5"
     },
     "Resources/Memori.md": {
       "dependencies": {
@@ -12812,6 +13276,18 @@
     },
     "Themes/Agent harnesses and verification.md": {
       "dependencies": {
+        "Articles/2026-12-14 - Zifei Shan et al - AS1Bench": [
+          "Articles/2026-12-14 - Zifei Shan et al - AS1Bench.md",
+          ""
+        ],
+        "Articles/2026-10-15 - Ruiqi Gao - AgentEval": [
+          "Articles/2026-10-15 - Ruiqi Gao - AgentEval.md",
+          ""
+        ],
+        "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2": [
+          "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
+          ""
+        ],
         "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions": [
           "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md",
           ""
@@ -12893,11 +13369,27 @@
           ""
         ]
       },
-      "source_blob": "79200188bf8a5c1bd8ac94df9313b8dc90fbc659",
-      "sha256": "9b80c757756d776d7a97a229e7164568c510beee888f11406de86b7720a8e35c"
+      "source_blob": "564eb5262f1c4fcc56f46b9969ecb5fd5e12bd8d",
+      "sha256": "dd08c14a98da0b72ebec8c93c836d4f35d427f7eac54ce901c8ba83e8086fd2c"
     },
     "Themes/Agent memory products.md": {
       "dependencies": {
+        "Resources/Honcho": [
+          "Resources/Honcho.md",
+          ""
+        ],
+        "Resources/EverOS": [
+          "Resources/EverOS.md",
+          ""
+        ],
+        "Resources/MemMachine": [
+          "Resources/MemMachine.md",
+          ""
+        ],
+        "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2": [
+          "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
+          ""
+        ],
         "Bases/Memory vendors.base": [
           "Bases/Memory vendors.md",
           ""
@@ -13099,8 +13591,8 @@
           ""
         ]
       },
-      "source_blob": "6454c062ed9df668240f80ccaf76d7c95dce672b",
-      "sha256": "71b90c63f373217a52370146ec364f7190dd29262922901eeadb81c04199cc10"
+      "source_blob": "afb832582035e57893929b4717dc1c0b11aa3bf2",
+      "sha256": "62e337beabf79d08e49ca010aabb797cc10612392a7dad2628cc1b51cbf0fea5"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

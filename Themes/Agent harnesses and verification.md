@@ -4,6 +4,10 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 
 ## Catalogue
 
+- [AS1Bench](../Articles/2026-12-14%20-%20Zifei%20Shan%20et%20al%20-%20AS1Bench.md). Scores local agent decisions such as completion judgment independently of whole-workflow acceptance.
+- [AgentEval](../Articles/2026-10-15%20-%20Ruiqi%20Gao%20-%20AgentEval.md). Checks which obligations are established by recorded state and events, and distinguishes missing evidence from failure.
+- [LongMemEval-V2](../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.md). A memory benchmark with a fixed reader. A separate downstream test is needed to show later work improved.
+
 - [Jan, Stack Overflow, 2026](../Articles/2026-12-21%20-%20Saqib%20Jan%20-%20So%20your%20agent%20is%20testing%20its%20own%20assumptions.md). Reported example of a passing test that repeats an implementation error and a requirement-based check that catches it.
 
 - [Sapunov, Fora Soft, 2026](../Articles/2026-12-19%20-%20Nikolay%20Sapunov%20-%20Agentic%20coding%20at%20team%20scale.md). Reported review and QA returns, false failures, and the cost of adding separate gates.

@@ -4,6 +4,10 @@ How do memory products for agents differ in what they store, how memories are wr
 
 ## Catalogue
 
+Additional product records cover [peer-specific representations](../Resources/Honcho.md), [shared local Markdown](../Resources/EverOS.md) and [separate episode and profile stores](../Resources/MemMachine.md).
+
+- [LongMemEval-V2](../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.md). Measures how prior browser work supplies evidence to a fixed reader. Its scores describe answer accuracy, leaving downstream task execution open.
+
 Product records live in the matrix at [Memory vendors](../Bases/Memory%20vendors.md). The seed set is [Mem0](../Resources/Mem0.md), [Zep](../Resources/Zep.md), [Graphiti](../Resources/Graphiti.md), [Letta](../Resources/Letta.md), [LangMem](../Resources/LangMem.md), [Cognee](../Resources/Cognee.md), [Supermemory](../Resources/Supermemory.md), [Memori](../Resources/Memori.md), [Semvec](../Resources/Semvec.md), [Hindsight](../Resources/Hindsight.md), [Databricks Agent Bricks Memory](../Resources/Databricks%20Agent%20Bricks%20Memory.md), [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md) and [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md) (both added 2026-12-21) and the reference row [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md).
 
 Source records, all vendor claims:
@@ -65,5 +69,5 @@ For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20p
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-21 |
+| updated | 2026-12-22 |
 | tags | agentic-memory; agentic-memory/product |
