@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-1dc97e99.js";
+            window.path_to_searchindex_js = "searchindex-b7353bf6.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-2211d97d.js"></script>
+        <script src="toc-ef713f63.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -179,7 +179,7 @@
 <p><a href="FDE.html">FDE</a> and <a href="Staff%20Engineer.html">Staff Engineer</a> remain separate role syntheses. A technical method can be relevant to either without establishing a claim about that role. Qualified applications belong beside their assumptions and evidence; domain sources do not automatically enter the role catalogues.</p>
 <h2 id="initial-working-position"><a class="header" href="#initial-working-position">Initial working position</a></h2>
 <p>Separate feedback used while an agent builds from the independent checks used to accept its output. <a href="Articles/2026-10-13%20-%20Naresh%20Jain%20-%20Are%20Harnesses%20Worth%20the%20Cost.html">Jain’s experiment</a> motivates investigating feedback cadence against task outcomes and total cost; it does not establish a universal model-selection rule.</p>
-<p>Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. These are questions for investigation, not a locally validated procedure.</p>
+<p>Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. For a critical generated test, derive the expectation from the approved requirement or an independent reference, then check that it rejects a plausible wrong result and accepts a known-correct one. <a href="Articles/2026-12-21%20-%20Saqib%20Jan%20-%20So%20your%20agent%20is%20testing%20its%20own%20assumptions.html">Jan’s reported coupon example</a> illustrates why a passing test can miss the same rule as the implementation. This proposed check remains untested locally.</p>
 <p>When adding a review or QA gate, measure the consequential misses it catches beyond the current workflow, along with false returns and rework. <a href="Articles/2026-12-19%20-%20Nikolay%20Sapunov%20-%20Agentic%20coding%20at%20team%20scale.html">Fora Soft</a> reports returns during testing after review and a generated test that rejected a correct solution. The two observations motivate measuring both sides of the decision. They come from different settings and give no estimate of the net benefit of adding the gate.</p>
 <p>For model economics, keep estimated token cost per attempt, cost per accepted delivery and spend per user distinct. <a href="Articles/2026-11-18%20-%20Alan%20Yao%20et%20al%20-%20Cost%20per%20task%20for%20coding%20agents.html">Airbnb’s case</a> motivates checking task mix and acceptance after rollout.</p>
 <p><a href="Articles/2026-10-12%20-%20Robert%20Kimani%20-%20Your%20engineering%20strategy%20has%20a%20new%20failure%20mode.html">Kimani</a> adds a system-level question: does faster implementation increase accepted delivery, or move the constraint downstream? His assumption register is practitioner guidance, not a validated intervention.</p>
@@ -216,7 +216,7 @@
 <tr><td>collection</td><td>agentic-development</td></tr>
 <tr><td>status</td><td>evolving</td></tr>
 <tr><td>created</td><td>2026-10-21</td></tr>
-<tr><td>updated</td><td>2026-12-21</td></tr>
+<tr><td>updated</td><td>2026-12-22</td></tr>
 <tr><td>tags</td><td>agentic-development</td></tr>
 </tbody>
 </table>
