@@ -1,0 +1,67 @@
+# Hybrid and lexical retrieval
+
+## Concept
+
+Memory retrieval combines a lexical leg (BM25 or a rare-token index) with vector similarity and fuses the rankings. Rare identifiers such as order numbers, ticket IDs and product codes are where embeddings alone tend to miss.
+
+## Why it could differentiate us
+
+Interpretation. Atlas already has full-text search, vector search and fusion stages in one query engine. Competitors had to assemble the same thing. If memory retrieval uses them, MongoDB can claim a documented hybrid method without new infrastructure.
+
+## Who does it today
+
+[Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md) (reciprocal rank fusion through FT.HYBRID), [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) (HYBRID strategy), [Honcho](../Resources/Honcho.md) (BM25 and vector), [Hindsight](../Resources/Hindsight.md) (semantic, BM25, graph and temporal in parallel), [Mem0](../Resources/Mem0.md) (managed platform fuses semantic, BM25, entity and temporal signals) and [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md) (vector, BM25 and graph fusion).
+
+## Evidence ledger
+
+- 2026-12-22, vendor-claim: [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents VECTOR, KEYWORD and HYBRID search strategies.
+- 2026-12-22, vendor-claim: [Honcho](../Resources/Honcho.md) documents BM25 and vector search for peer and session search.
+- 2026-12-21, measured: [IMPRINT](../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.md) reports a training-free rare-token index beating dense and structured baselines on LoCoMo (R@3 +13.90) and LongMemEval (R@3 +15.75). Single-group preprint, retrieval metrics only.
+- 2026-12-21, vendor-claim: [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md) documents `hybrid=true` with reciprocal rank fusion.
+- 2026-12-21, vendor-claim: [Hindsight](../Resources/Hindsight.md) runs four retrieval legs in parallel.
+- 2026-12-21, vendor-claim: [Mem0](../Resources/Mem0.md) fuses semantic, BM25, entity and temporal signals on its managed platform.
+- 2026-12-21, vendor-claim: [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md) fuses vector, BM25 and graph over 256 candidates.
+- 2026-12-11, measured: [Hatchery](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md) tests SQL/FTS5 retrieval over raw logs against compressed memory and in-context baselines. Vendor-run.
+
+## MongoDB position
+
+Fact: Atlas documents hybrid search with `$rankFusion` (reciprocal rank fusion, MongoDB 8.0 and later) and `$scoreFusion` (8.3 and later) over `$search` and `$vectorSearch` ([hybrid search page](https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/), read 2026-12-22). The Agent Engine memory pages, as recorded in [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md), list vector retrieval and require both Search and Vector Search indexes without saying how the keyword index is used.
+
+Partial: the database has it, and the memory docs do not show memory retrieval using it.
+
+## Product action implied
+
+Interpretation. Route `search_memories` and `build_context` through a fusion stage and document the method and weights. This is a documentation change if it already happens, and a small engineering change if it does not.
+
+## Demo idea
+
+Store memories that mention ticket IDs. Query for one ID with vector-only retrieval and with `$rankFusion`, and show which one returns the right memory.
+
+## Open questions
+
+- Does a lexical leg help answer quality, or only retrieval recall? IMPRINT measures retrieval.
+- Does the memory service already use the Search index it requires? The public docs do not say.
+
+## Record metadata
+
+| Property | Value |
+| --- | --- |
+| type | concept |
+| collection | agentic-memory |
+| slug | hybrid-lexical-retrieval |
+| status | watching |
+| mongodb_position | partial |
+| mongodb_position_source | https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/ |
+| evidence_strength | strong |
+| independent_sources | 8 |
+| content_types | paper; vendor |
+| product_action | Use Atlas hybrid search ($rankFusion or $scoreFusion over Search and Vector Search) in memory retrieval and document the fusion method. |
+| first_seen | 2026-12-11 |
+| last_evidence | 2026-12-22 |
+| last_reviewed | 2026-12-22 |
+| owner_decision |  |
+| created | 2026-12-22 |
+| updated | 2026-12-22 |
+| tags | agentic-memory; agentic-memory/concept |
+| resources | [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Honcho](../Resources/Honcho.md); [Hindsight](../Resources/Hindsight.md); [Mem0](../Resources/Mem0.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
+| sources | [2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory](../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.md); [2026-12-02 - Arjun Kumar - The bitter lesson for agent memory](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md) |

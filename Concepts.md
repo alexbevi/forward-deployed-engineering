@@ -1,0 +1,74 @@
+# Memory concepts
+
+A short, capped list of high-level concepts that MongoDB may need to lean into for a differentiated or best-in-class agent memory offering. This is market research. Each concept rests on records already in the vault: source records in `Articles/` and vendor records in `Resources/`. Positions on MongoDB come from public MongoDB documentation only. Product actions, demos and "why it could differentiate us" are our interpretation and are labelled as such in each note.
+
+This list sits beside [Memory Systems](Memory%20Systems.md), which compares products. Concepts cut across products: each one names a capability, who ships it, what the evidence says and where MongoDB stands. Maintenance follows `Skills/memory-systems-catalogue/SKILL.md`.
+
+[Memory concepts](Bases/Memory%20concepts.md)
+
+## Rules
+
+**Admission bar.** A concept becomes an active note only with at least three independent sources across at least two content types (paper, vendor, practitioner), and a concrete product action. Records from one evidence family count once. A vendor-authored paper counts as a paper by form, and the note says so. Anything below the bar goes in the Candidates list below, one line each.
+
+**Hard cap.** At most 10 active concepts (status `watching`, `leaning-in` or `committed`). Parked concepts keep their note and do not count. To admit an eleventh, park or merge one first. The validator fails when the active count exceeds 10.
+
+**Statuses.** `watching`: evidence is being collected. `leaning-in`: the owner wants a product action explored. `committed`: the owner has decided MongoDB should do it. `parked`: kept for reference, not tracked. Only the owner changes a status; the weekly roll-up proposes changes.
+
+**MongoDB position.** `have`, `partial` or `gap`, judged from public MongoDB docs, with the page URL in `mongodb_position_source`. `gap` means the docs read document no such capability while competitors document one; it may be undocumented rather than absent. `null` means we have not checked.
+
+**Evidence strength.** `weak`: opinion or vendor claims only. `moderate`: a vendor feature shipped or a single measured result. `strong`: multiple independent measured results, or several competitors shipping it.
+
+**Evidence labels.** Each ledger entry is labelled `measured` (we read methods and results), `vendor-claim` (a vendor says or documents it), or `opinion` (an argument without measurement). Ledger dates are the date the evidence entered the vault, so `last_evidence` tracks new evidence, not publication dates.
+
+**Staleness.** An active concept with no new ledger entry and no owner decision for 60 days is flagged "stale: propose parking". The validator prints this as a warning. The Base cannot compute it, because the publisher does not evaluate formulas, so read `last_evidence` in the table above.
+
+## Active concepts
+
+As of 2026-12-22: nine active, cap 10. All start as `watching`. No owner decision has been recorded.
+
+| Concept | Slug | Status | MongoDB position | Strength | Last evidence |
+| --- | --- | --- | --- | --- | --- |
+| [Ontology and controlled vocabulary](Concepts/Ontology%20and%20controlled%20vocabulary.md) | `ontology-vocabulary` | watching | gap | weak | 2026-12-21 |
+| [Versioned memory and supersession](Concepts/Versioned%20memory%20and%20supersession.md) | `versioned-supersession` | watching | partial | strong | 2026-12-22 |
+| [Security, tenancy and secrets in memory](Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.md) | `memory-security-tenancy` | watching | partial | moderate | 2026-12-22 |
+| [Hybrid and lexical retrieval](Concepts/Hybrid%20and%20lexical%20retrieval.md) | `hybrid-lexical-retrieval` | watching | partial | strong | 2026-12-22 |
+| [Provenance and as-of reads](Concepts/Provenance%20and%20as-of%20reads.md) | `provenance-as-of-reads` | watching | gap | strong | 2026-12-22 |
+| [Benchmark divergence and own-task evaluation](Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.md) | `own-task-evaluation` | watching | gap | strong | 2026-12-22 |
+| [Database-native memory](Concepts/Database-native%20memory.md) | `database-native-memory` | watching | have | strong | 2026-12-22 |
+| [Retention, expiry and scoped deletion](Concepts/Retention%2C%20expiry%20and%20scoped%20deletion.md) | `retention-deletion` | watching | gap | strong | 2026-12-22 |
+| [Offline consolidation and silent-loss checks](Concepts/Offline%20consolidation%20and%20silent-loss%20checks.md) | `offline-consolidation` | watching | partial | strong | 2026-12-22 |
+
+Two seeded concepts clear the bar only narrowly. In [Security, tenancy and secrets in memory](Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.md) and [Database-native memory](Concepts/Database-native%20memory.md), every source is a vendor, and the only paper is Oracle's own technical report.
+
+## Candidates
+
+Below the bar, or held back. One line each: slug, why it might matter, sources so far.
+
+- `cost-vs-raw-history`: whether memory costs less than putting the raw history in context. Meets the bar ([MemROI](Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.md) and [Eggshell](Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.md), both practitioner, plus Databricks, Memori and Google token claims) but held as a candidate because it overlaps `own-task-evaluation`. Owner to decide whether to merge or admit.
+- `cross-agent-shared-memory`: one memory that several agents or users read and write. Vendor-only so far: [Honcho](Resources/Honcho.md), [Redis Iris Agent Memory](Resources/Redis%20Iris%20Agent%20Memory.md) shared namespaces, [Oracle AI Agent Memory](Resources/Oracle%20AI%20Agent%20Memory.md) over MCP, [Zep](Resources/Zep.md) shared graphs, [Semvec](Resources/Semvec.md) Cortex. The Cognoscenti shared-memory benchmark was read in the 2026-12-22 scan without a record.
+- `graph-memory`: graph traversal over memories. [Graphiti](Resources/Graphiti.md), [Zep](Resources/Zep.md), [SurrealDB Agent Memory](Resources/SurrealDB%20Agent%20Memory.md), Partenit's argument for graph stores. No concrete MongoDB product action yet beyond what `provenance-as-of-reads` and `ontology-vocabulary` cover.
+- `memory-portability`: export and import of memory between products. One family: [Cognee's COGX 1.0](Articles/2026-12-18%20-%20Cognee%20-%20cognee%20v1.6.17%20release.md) and [its alternatives post](Articles/2026-12-19%20-%20Xavier%20Francuski%20-%208%20cognee%20alternatives.md).
+- `code-memory`: memory of repository structure for coding agents. Two sources: [Spanner code graphs](Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.md) and [Eggshell](Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.md).
+- `handoff-state-packets`: passing small deterministic state at agent or model handoffs instead of prose. One source: [Amnesic Orchestration](Articles/2026-12-17%20-%20TJ%20Barton%20-%20Amnesic%20Orchestration.md).
+
+## How this is maintained
+
+- **Daily scan.** Each scan item that bears on a concept is tagged with the concept's slug, or a candidate slug, in the daily log under `Memory scans/Daily/`. A tag is a lead. Only a source record in `Articles/` or `Resources/` becomes a ledger entry.
+- **Friday roll-up.** The weekly roll-up in `Memory scans/Weekly/` adds a Concepts section: new evidence per concept, candidates that crossed the admission bar, stale concepts, and proposed status changes.
+- **Owner approval.** The owner approves every status change and records it in `owner_decision` with the date. Nothing moves to `leaning-in`, `committed` or `parked` without it.
+- **Monthly pass.** Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.
+
+## Change log
+
+2026-12-22: created the collection with nine active concepts seeded from existing vault records and six candidates. Added the `concept` type, the cap and staleness checks to the shared validator, and [Memory concepts](Bases/Memory%20concepts.md).
+
+## Record metadata
+
+| Property | Value |
+| --- | --- |
+| type | synthesis |
+| collection | agentic-memory |
+| status | evolving |
+| created | 2026-12-22 |
+| updated | 2026-12-22 |
+| tags | agentic-memory; agentic-memory/concept |

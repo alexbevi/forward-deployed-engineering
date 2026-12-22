@@ -6,7 +6,11 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 [Memory vendors](Bases/Memory%20vendors.md)
 
+[Concepts](Concepts.md) keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.
+
 ## Recent changes
+
+2026-12-22: added the [Concepts](Concepts.md) collection: nine active concepts seeded from existing records, six candidates, a cap of 10 and a 60-day staleness check. No matrix cell or class changed.
 
 2026-12-22: added [Oracle AI Agent Memory](Resources/Oracle%20AI%20Agent%20Memory.md), the `oracleagentmemory` Python library that keeps agent memory in an Oracle AI Database schema (26.11.0, Apache-2.0 or UPL-1.0). Three source records from one provenance: [the announcement](Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.md), [the product page](Articles/undated%20-%20Oracle%20-%20Oracle%20Agent%20Memory%20product%20page.md) and [Oracle's technical report](Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md). Classed `threat`. This closes the Oracle 26.11 lead from the 2026-12-21 scan. Positioning observations 1, 3 and 6 now cite Oracle, and "What is moving" now treats the database vendors as a cluster.
 

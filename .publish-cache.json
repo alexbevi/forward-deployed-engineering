@@ -1,6 +1,6 @@
 {
-  "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "8b03b37afc19c079d842ba19d6fb035d8a595dc7",
+  "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
+  "source_commit": "39b1ab9471c0f96ebf47e47a3bbe7a806c413123",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4678,6 +4678,507 @@
         "Catalogue": "catalogue"
       }
     },
+    "Concepts.md": {
+      "path": "Concepts.md",
+      "meta": {
+        "type": "synthesis",
+        "collection": "agentic-memory",
+        "status": "evolving",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ]
+      },
+      "headings": {
+        "Memory concepts": "memory-concepts",
+        "Rules": "rules",
+        "Active concepts": "active-concepts",
+        "Candidates": "candidates",
+        "How this is maintained": "how-this-is-maintained",
+        "Change log": "change-log"
+      }
+    },
+    "Concepts/Benchmark divergence and own-task evaluation.md": {
+      "path": "Concepts/Benchmark divergence and own-task evaluation.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "own-task-evaluation",
+        "status": "watching",
+        "mongodb_position": "gap",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
+        "evidence_strength": "strong",
+        "independent_sources": 8,
+        "content_types": [
+          "paper",
+          "vendor"
+        ],
+        "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and token cost.",
+        "first_seen": "2026-12-11",
+        "last_evidence": "2026-12-22",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/Oracle AI Agent Memory]]",
+          "[[Resources/Honcho]]",
+          "[[Resources/Mem0]]",
+          "[[Resources/Hindsight]]",
+          "[[Resources/Databricks Agent Bricks Memory]]",
+          "[[Resources/MongoDB Agent Engine memory]]"
+        ],
+        "sources": [
+          "[[Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall]]",
+          "[[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2]]",
+          "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]",
+          "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
+          "[[Articles/undated - Hindsight AI - Homepage benchmark claims]]",
+          "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
+          "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]"
+        ]
+      },
+      "headings": {
+        "Benchmark divergence and own-task evaluation": "benchmark-divergence-and-own-task-evaluation",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
+    "Concepts/Database-native memory.md": {
+      "path": "Concepts/Database-native memory.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "database-native-memory",
+        "status": "watching",
+        "mongodb_position": "have",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
+        "evidence_strength": "strong",
+        "independent_sources": 6,
+        "content_types": [
+          "vendor",
+          "paper"
+        ],
+        "product_action": "Show that memory collections inherit Atlas operations (backup, encryption, access control, query) and compete on lifecycle controls, since \"memory in your database\" alone no longer separates vendors.",
+        "first_seen": "2026-12-21",
+        "last_evidence": "2026-12-22",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/Oracle AI Agent Memory]]",
+          "[[Resources/Redis Iris Agent Memory]]",
+          "[[Resources/SurrealDB Agent Memory]]",
+          "[[Resources/Databricks Agent Bricks Memory]]",
+          "[[Resources/MongoDB Agent Engine memory]]"
+        ],
+        "sources": [
+          "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]",
+          "[[Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory]]",
+          "[[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]",
+          "[[Articles/2026-05-18 - Rowan Trollope - Context is all you need]]",
+          "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
+          "[[Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents]]",
+          "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
+        ]
+      },
+      "headings": {
+        "Database-native memory": "database-native-memory",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
+    "Concepts/Hybrid and lexical retrieval.md": {
+      "path": "Concepts/Hybrid and lexical retrieval.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "hybrid-lexical-retrieval",
+        "status": "watching",
+        "mongodb_position": "partial",
+        "mongodb_position_source": "https://www.mongodb.com/docs/atlas/atlas-vector-search/hybrid-search/",
+        "evidence_strength": "strong",
+        "independent_sources": 8,
+        "content_types": [
+          "paper",
+          "vendor"
+        ],
+        "product_action": "Use Atlas hybrid search ($rankFusion or $scoreFusion over Search and Vector Search) in memory retrieval and document the fusion method.",
+        "first_seen": "2026-12-11",
+        "last_evidence": "2026-12-22",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/Redis Iris Agent Memory]]",
+          "[[Resources/Oracle AI Agent Memory]]",
+          "[[Resources/Honcho]]",
+          "[[Resources/Hindsight]]",
+          "[[Resources/Mem0]]",
+          "[[Resources/SurrealDB Agent Memory]]",
+          "[[Resources/MongoDB Agent Engine memory]]"
+        ],
+        "sources": [
+          "[[Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory]]",
+          "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
+        ]
+      },
+      "headings": {
+        "Hybrid and lexical retrieval": "hybrid-and-lexical-retrieval",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
+    "Concepts/Offline consolidation and silent-loss checks.md": {
+      "path": "Concepts/Offline consolidation and silent-loss checks.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "offline-consolidation",
+        "status": "watching",
+        "mongodb_position": "partial",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
+        "evidence_strength": "strong",
+        "independent_sources": 8,
+        "content_types": [
+          "paper",
+          "vendor"
+        ],
+        "product_action": "Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable.",
+        "first_seen": "2026-12-11",
+        "last_evidence": "2026-12-22",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/Databricks Agent Bricks Memory]]",
+          "[[Resources/Letta]]",
+          "[[Resources/Mem0]]",
+          "[[Resources/Hindsight]]",
+          "[[Resources/MongoDB Agent Engine memory]]"
+        ],
+        "sources": [
+          "[[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench]]",
+          "[[Articles/2026-12-18 - Leikun Liang et al - MemRetain silent forgetting]]",
+          "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
+          "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]",
+          "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
+        ]
+      },
+      "headings": {
+        "Offline consolidation and silent-loss checks": "offline-consolidation-and-silent-loss-checks",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
+    "Concepts/Ontology and controlled vocabulary.md": {
+      "path": "Concepts/Ontology and controlled vocabulary.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "ontology-vocabulary",
+        "status": "watching",
+        "mongodb_position": "gap",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
+        "evidence_strength": "weak",
+        "independent_sources": 4,
+        "content_types": [
+          "vendor",
+          "practitioner"
+        ],
+        "product_action": "Let a project import a controlled vocabulary (terms, aliases, allowed relations) and canonicalise extracted memories against it, flagging unmatched terms.",
+        "first_seen": "2026-12-21",
+        "last_evidence": "2026-12-21",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/Cognee]]",
+          "[[Resources/SurrealDB Agent Memory]]",
+          "[[Resources/MongoDB Agent Engine memory]]"
+        ],
+        "sources": [
+          "[[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies]]",
+          "[[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems]]",
+          "[[Articles/2025-07-25 - Partenit - Ontological memory in AI]]",
+          "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]",
+          "[[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology]]"
+        ]
+      },
+      "headings": {
+        "Ontology and controlled vocabulary": "ontology-and-controlled-vocabulary",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
+    "Concepts/Provenance and as-of reads.md": {
+      "path": "Concepts/Provenance and as-of reads.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "provenance-as-of-reads",
+        "status": "watching",
+        "mongodb_position": "gap",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
+        "evidence_strength": "strong",
+        "independent_sources": 8,
+        "content_types": [
+          "paper",
+          "vendor"
+        ],
+        "product_action": "Return the source turn or snapshot with each memory, and accept an as-of time on memory search.",
+        "first_seen": "2026-12-21",
+        "last_evidence": "2026-12-22",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/Oracle AI Agent Memory]]",
+          "[[Resources/Zep]]",
+          "[[Resources/Graphiti]]",
+          "[[Resources/SurrealDB Agent Memory]]",
+          "[[Resources/Redis Iris Agent Memory]]",
+          "[[Resources/MongoDB Agent Engine memory]]"
+        ],
+        "sources": [
+          "[[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval]]",
+          "[[Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger]]",
+          "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]",
+          "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
+          "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]"
+        ]
+      },
+      "headings": {
+        "Provenance and as-of reads": "provenance-and-as-of-reads",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
+    "Concepts/Retention, expiry and scoped deletion.md": {
+      "path": "Concepts/Retention, expiry and scoped deletion.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "retention-deletion",
+        "status": "watching",
+        "mongodb_position": "gap",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
+        "evidence_strength": "strong",
+        "independent_sources": 6,
+        "content_types": [
+          "paper",
+          "vendor"
+        ],
+        "product_action": "Document a long-term TTL per memory type and a delete by user or scope that cascades to derived memories, with deletion granularity stated.",
+        "first_seen": "2026-12-21",
+        "last_evidence": "2026-12-22",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/Oracle AI Agent Memory]]",
+          "[[Resources/Redis Iris Agent Memory]]",
+          "[[Resources/SurrealDB Agent Memory]]",
+          "[[Resources/Supermemory]]",
+          "[[Resources/Semvec]]",
+          "[[Resources/MongoDB Agent Engine memory]]"
+        ],
+        "sources": [
+          "[[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench]]"
+        ]
+      },
+      "headings": {
+        "Retention, expiry and scoped deletion": "retention-expiry-and-scoped-deletion",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
+    "Concepts/Security, tenancy and secrets in memory.md": {
+      "path": "Concepts/Security, tenancy and secrets in memory.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "memory-security-tenancy",
+        "status": "watching",
+        "mongodb_position": "partial",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
+        "evidence_strength": "moderate",
+        "independent_sources": 5,
+        "content_types": [
+          "vendor",
+          "paper"
+        ],
+        "product_action": "Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.",
+        "first_seen": "2026-12-21",
+        "last_evidence": "2026-12-22",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/Oracle AI Agent Memory]]",
+          "[[Resources/Redis Iris Agent Memory]]",
+          "[[Resources/Mem0]]",
+          "[[Resources/Zep]]",
+          "[[Resources/Graphiti]]",
+          "[[Resources/SurrealDB Agent Memory]]",
+          "[[Resources/MongoDB Agent Engine memory]]"
+        ],
+        "sources": [
+          "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]",
+          "[[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]]",
+          "[[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]",
+          "[[Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice]]"
+        ]
+      },
+      "headings": {
+        "Security, tenancy and secrets in memory": "security-tenancy-and-secrets-in-memory",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
+    "Concepts/Versioned memory and supersession.md": {
+      "path": "Concepts/Versioned memory and supersession.md",
+      "meta": {
+        "type": "concept",
+        "collection": "agentic-memory",
+        "slug": "versioned-supersession",
+        "status": "watching",
+        "mongodb_position": "partial",
+        "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
+        "evidence_strength": "strong",
+        "independent_sources": 8,
+        "content_types": [
+          "paper",
+          "vendor"
+        ],
+        "product_action": "Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.",
+        "first_seen": "2026-12-21",
+        "last_evidence": "2026-12-22",
+        "last_reviewed": "2026-12-22",
+        "owner_decision": null,
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/concept"
+        ],
+        "resources": [
+          "[[Resources/MongoDB Agent Engine memory]]",
+          "[[Resources/SurrealDB Agent Memory]]",
+          "[[Resources/Graphiti]]",
+          "[[Resources/Zep]]",
+          "[[Resources/Oracle AI Agent Memory]]",
+          "[[Resources/Mem0]]"
+        ],
+        "sources": [
+          "[[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval]]",
+          "[[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support]]",
+          "[[Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory]]",
+          "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
+          "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]"
+        ]
+      },
+      "headings": {
+        "Versioned memory and supersession": "versioned-memory-and-supersession",
+        "Concept": "concept",
+        "Why it could differentiate us": "why-it-could-differentiate-us",
+        "Who does it today": "who-does-it-today",
+        "Evidence ledger": "evidence-ledger",
+        "MongoDB position": "mongodb-position",
+        "Product action implied": "product-action-implied",
+        "Demo idea": "demo-idea",
+        "Open questions": "open-questions"
+      }
+    },
     "FDE.md": {
       "path": "FDE.md",
       "meta": {
@@ -7801,6 +8302,57 @@
         }
       ]
     },
+    "Bases/Memory concepts.base": {
+      "filters": {
+        "and": [
+          "file.ext == \"md\"",
+          "note.collection == \"agentic-memory\"",
+          "note.type == \"concept\""
+        ]
+      },
+      "views": [
+        {
+          "type": "table",
+          "name": "Concepts by status",
+          "order": [
+            "file.name",
+            "note.status",
+            "note.mongodb_position",
+            "note.evidence_strength",
+            "note.last_evidence",
+            "note.owner_decision",
+            "note.slug"
+          ],
+          "groupBy": {
+            "property": "note.status",
+            "direction": "ASC"
+          }
+        },
+        {
+          "type": "table",
+          "name": "Admission and action",
+          "order": [
+            "file.name",
+            "note.independent_sources",
+            "note.content_types",
+            "note.product_action",
+            "note.mongodb_position_source"
+          ]
+        },
+        {
+          "type": "table",
+          "name": "Review dates",
+          "order": [
+            "file.name",
+            "note.status",
+            "note.first_seen",
+            "note.last_evidence",
+            "note.last_reviewed",
+            "note.owner_decision"
+          ]
+        }
+      ]
+    },
     "Bases/Memory scans.base": {
       "filters": {
         "and": [
@@ -10853,6 +11405,49 @@
       "source_blob": "e49ab111303689be560123511ad646fbccc1339c",
       "sha256": "8336122ed64d0fce306c254e7c86f938760cb596ef13dd96325ce8504632f758"
     },
+    "Bases/Memory concepts.md": {
+      "dependencies": {
+        "base:Bases/Memory concepts.base": "8fe3972e3a9f9b09027bb14f5318655c3b8df78d266bb244149e217806dd08fe",
+        "Concepts/Benchmark divergence and own-task evaluation.md": [
+          "Concepts/Benchmark divergence and own-task evaluation.md",
+          ""
+        ],
+        "Concepts/Database-native memory.md": [
+          "Concepts/Database-native memory.md",
+          ""
+        ],
+        "Concepts/Hybrid and lexical retrieval.md": [
+          "Concepts/Hybrid and lexical retrieval.md",
+          ""
+        ],
+        "Concepts/Offline consolidation and silent-loss checks.md": [
+          "Concepts/Offline consolidation and silent-loss checks.md",
+          ""
+        ],
+        "Concepts/Ontology and controlled vocabulary.md": [
+          "Concepts/Ontology and controlled vocabulary.md",
+          ""
+        ],
+        "Concepts/Provenance and as-of reads.md": [
+          "Concepts/Provenance and as-of reads.md",
+          ""
+        ],
+        "Concepts/Retention, expiry and scoped deletion.md": [
+          "Concepts/Retention, expiry and scoped deletion.md",
+          ""
+        ],
+        "Concepts/Security, tenancy and secrets in memory.md": [
+          "Concepts/Security, tenancy and secrets in memory.md",
+          ""
+        ],
+        "Concepts/Versioned memory and supersession.md": [
+          "Concepts/Versioned memory and supersession.md",
+          ""
+        ]
+      },
+      "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
+      "sha256": "408a7b78c3b392375606142c645ad539f643d9876b01795b6cb9076ab6588f21"
+    },
     "Bases/Memory scans.md": {
       "dependencies": {
         "base:Bases/Memory scans.base": "73acf8322d08aaa74a0ba0d1a0edb1098339bb699e353c61d47c9d12fc44ff48",
@@ -11927,6 +12522,542 @@
       "source_blob": "9c600774256b16caf637339270c16f3d60bd8bcc",
       "sha256": "a2565416f0f95c9595ec4be5e55c746d4ea2db735ba9a9a36b7058e583af9b8b"
     },
+    "Concepts.md": {
+      "dependencies": {
+        "Memory Systems": [
+          "Memory Systems.md",
+          ""
+        ],
+        "Bases/Memory concepts.base": [
+          "Bases/Memory concepts.md",
+          ""
+        ],
+        "Concepts/Ontology and controlled vocabulary": [
+          "Concepts/Ontology and controlled vocabulary.md",
+          ""
+        ],
+        "Concepts/Versioned memory and supersession": [
+          "Concepts/Versioned memory and supersession.md",
+          ""
+        ],
+        "Concepts/Security, tenancy and secrets in memory": [
+          "Concepts/Security, tenancy and secrets in memory.md",
+          ""
+        ],
+        "Concepts/Hybrid and lexical retrieval": [
+          "Concepts/Hybrid and lexical retrieval.md",
+          ""
+        ],
+        "Concepts/Provenance and as-of reads": [
+          "Concepts/Provenance and as-of reads.md",
+          ""
+        ],
+        "Concepts/Benchmark divergence and own-task evaluation": [
+          "Concepts/Benchmark divergence and own-task evaluation.md",
+          ""
+        ],
+        "Concepts/Database-native memory": [
+          "Concepts/Database-native memory.md",
+          ""
+        ],
+        "Concepts/Retention, expiry and scoped deletion": [
+          "Concepts/Retention, expiry and scoped deletion.md",
+          ""
+        ],
+        "Concepts/Offline consolidation and silent-loss checks": [
+          "Concepts/Offline consolidation and silent-loss checks.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Articles/2026-12-20 - momonpya - Eggshell agent work cache": [
+          "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
+          ""
+        ],
+        "Resources/Honcho": [
+          "Resources/Honcho.md",
+          ""
+        ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Resources/Semvec": [
+          "Resources/Semvec.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Cognee - cognee v1.6.17 release": [
+          "Articles/2026-12-18 - Cognee - cognee v1.6.17 release.md",
+          ""
+        ],
+        "Articles/2026-12-19 - Xavier Francuski - 8 cognee alternatives": [
+          "Articles/2026-12-19 - Xavier Francuski - 8 cognee alternatives.md",
+          ""
+        ],
+        "Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents": [
+          "Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents.md",
+          ""
+        ],
+        "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration": [
+          "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md",
+          ""
+        ]
+      },
+      "source_blob": "de1e038d2c0cd3f6f26725ba025fdcb76e05641f",
+      "sha256": "de2ac9735bfd67792eefba9726f8f0cd0f7ecd06acd07911cd5c14d288091c93"
+    },
+    "Concepts/Benchmark divergence and own-task evaluation.md": {
+      "dependencies": {
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Resources/Honcho": [
+          "Resources/Honcho.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/Hindsight": [
+          "Resources/Hindsight.md",
+          ""
+        ],
+        "Resources/Databricks Agent Bricks Memory": [
+          "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall": [
+          "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md",
+          ""
+        ],
+        "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2": [
+          "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
+        "Articles/undated - Hindsight AI - Homepage benchmark claims": [
+          "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
+          ""
+        ],
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository": [
+          "Articles/2026-12-18 - sl4m3 - MemROI benchmark repository.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ]
+      },
+      "source_blob": "16fe55178bd02f28bc8226bbd610bb05cf1cf71b",
+      "sha256": "fb412a4ed04c4d676a9f757436862f457b619260c3f78738d02061826e693964"
+    },
+    "Concepts/Database-native memory.md": {
+      "dependencies": {
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Resources/Databricks Agent Bricks Memory": [
+          "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
+          ""
+        ],
+        "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory": [
+          "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
+          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
+          ""
+        ],
+        "Articles/2026-05-18 - Rowan Trollope - Context is all you need": [
+          "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
+        "Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents": [
+          "Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents.md",
+          ""
+        ],
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Concepts/Retention, expiry and scoped deletion": [
+          "Concepts/Retention, expiry and scoped deletion.md",
+          ""
+        ],
+        "Concepts/Security, tenancy and secrets in memory": [
+          "Concepts/Security, tenancy and secrets in memory.md",
+          ""
+        ]
+      },
+      "source_blob": "d509779075d3ac5c90a0a8e3ab2e002b80697e1c",
+      "sha256": "44b17a76df226201e40c82010efd0af06f98292fe2a488995a3aec574305a947"
+    },
+    "Concepts/Hybrid and lexical retrieval.md": {
+      "dependencies": {
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Resources/Honcho": [
+          "Resources/Honcho.md",
+          ""
+        ],
+        "Resources/Hindsight": [
+          "Resources/Hindsight.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
+          "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ]
+      },
+      "source_blob": "188bdd24edd9848dea6bc7f1d661cd90564bb019",
+      "sha256": "e4895a1dde47ad994eac1353248f2b26d0776601762dcefdeb31b811f4d0d481"
+    },
+    "Concepts/Offline consolidation and silent-loss checks.md": {
+      "dependencies": {
+        "Resources/Databricks Agent Bricks Memory": [
+          "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Resources/Letta": [
+          "Resources/Letta.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/Hindsight": [
+          "Resources/Hindsight.md",
+          ""
+        ],
+        "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench": [
+          "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Leikun Liang et al - MemRetain silent forgetting": [
+          "Articles/2026-12-18 - Leikun Liang et al - MemRetain silent forgetting.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+          ""
+        ],
+        "Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents": [
+          "Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents.md",
+          ""
+        ],
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ]
+      },
+      "source_blob": "ac8a40de3d59f16c282dc7bff39393cdc81ee78b",
+      "sha256": "2b5e1f50b6f442c9987bd5e38bfa756f2f7636518602deb7c5491982a075b7b8"
+    },
+    "Concepts/Ontology and controlled vocabulary.md": {
+      "dependencies": {
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology": [
+          "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+          ""
+        ],
+        "Articles/2025-07-25 - Partenit - Ontological memory in AI": [
+          "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
+          ""
+        ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ]
+      },
+      "source_blob": "16c4dc8fa91f837e52ac0c98b62fe7d8a8c0f8f2",
+      "sha256": "f13e1de1534da384b0b695b01ba54b7a359c04149bd5cb6b9a233ca189359a20"
+    },
+    "Concepts/Provenance and as-of reads.md": {
+      "dependencies": {
+        "Concepts/Versioned memory and supersession": [
+          "Concepts/Versioned memory and supersession.md",
+          ""
+        ],
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval": [
+          "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger": [
+          "Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
+        "Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents": [
+          "Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ]
+      },
+      "source_blob": "66bf9b364db3ae127ff282062693f7d58bd2326e",
+      "sha256": "cc3cf4252ee22abda202ef97392ca56f60789a662937f003e3bbb0d103c5871f"
+    },
+    "Concepts/Retention, expiry and scoped deletion.md": {
+      "dependencies": {
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Resources/Supermemory": [
+          "Resources/Supermemory.md",
+          ""
+        ],
+        "Resources/Semvec": [
+          "Resources/Semvec.md",
+          ""
+        ],
+        "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench": [
+          "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ]
+      },
+      "source_blob": "0dcb2e84f28156526d38e44b576915b8f5e6f6ca",
+      "sha256": "923c12ff854647fa540035bdfbf4d7bc920076af41a303ad9f274e6fca18ebd7"
+    },
+    "Concepts/Security, tenancy and secrets in memory.md": {
+      "dependencies": {
+        "Resources/Redis Iris Agent Memory": [
+          "Resources/Redis Iris Agent Memory.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident": [
+          "Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident.md",
+          ""
+        ],
+        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
+          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice": [
+          "Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ]
+      },
+      "source_blob": "f28a12feb536fc31472606c3f6e76ebee0f002f8",
+      "sha256": "1c25cfc8fdce192b304b855e0c33f233b0c219a7c43eee6769fa43268f54df3b"
+    },
+    "Concepts/Versioned memory and supersession.md": {
+      "dependencies": {
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
+        "Resources/Zep": [
+          "Resources/Zep.md",
+          ""
+        ],
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval": [
+          "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support": [
+          "Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support.md",
+          ""
+        ],
+        "Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory": [
+          "Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory.md",
+          ""
+        ],
+        "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history": [
+          "Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
+          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
+          ""
+        ]
+      },
+      "source_blob": "764ae93b2d236d013888840caeaa4fe0cff31fa1",
+      "sha256": "9468b8682cb1dea31c7f7636b4b82cb4d9125af6e0b173aa2933851107e77d87"
+    },
     "FDE.md": {
       "dependencies": {
         "Operating models/Product-oriented FDE": [
@@ -12179,6 +13310,10 @@
           "Bases/Memory vendors.md",
           ""
         ],
+        "Concepts": [
+          "Concepts.md",
+          ""
+        ],
         "Resources/Oracle AI Agent Memory": [
           "Resources/Oracle AI Agent Memory.md",
           ""
@@ -12364,8 +13499,8 @@
           ""
         ]
       },
-      "source_blob": "d1a48e587b89964786919d6d202a9878c9d19274",
-      "sha256": "f14ad5d2e038d536c81c3b58193cd99df313f315b733b13f394dc6b5cb3c6d7b"
+      "source_blob": "335826606f308835ee76c693fcefc0981ebc3ce4",
+      "sha256": "3aeb64e6716baff9ab8d6341a783149127e04c1896f340a0a0cd4164ebd31221"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {

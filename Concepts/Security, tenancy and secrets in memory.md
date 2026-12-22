@@ -1,0 +1,71 @@
+# Security, tenancy and secrets in memory
+
+## Concept
+
+Memory accumulates whatever users and tools say, including credentials and personal data, and it outlives the session. The concept covers what is screened before a memory is saved, what boundary stops one user or tenant reading another's memories, and what evidence of access exists afterwards.
+
+## Why it could differentiate us
+
+Interpretation. Atlas already sells encryption, network isolation and access control at the database layer. If memory inherits those controls visibly, MongoDB can answer the security review that the Mem0 incident put in front of buyers. Today the public memory docs say little on this axis.
+
+## Who does it today
+
+- [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md): built-in and custom PII detectors redact or reject before save, agent keys with per-store grants.
+- [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md): Deep Data Security enforces per-user isolation in the database from OCI IAM tokens.
+- [Zep](../Resources/Zep.md): policy-based access, audit and API logs, SOC 2 Type II under Enterprise.
+- [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md): hierarchical scope grants that fail closed.
+- [Mem0](../Resources/Mem0.md) says it redacts secrets from extracted memories. That claim is untested here.
+
+## Evidence ledger
+
+- 2026-12-22, vendor-claim: [Oracle's technical report](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md) states that its user, agent and thread scope flags are retrieval controls, not an authorization boundary, which belongs to database privileges and policy. Vendor-authored paper. [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents Deep Data Security for that boundary.
+- 2026-12-21, vendor-claim: [Mem0's postmortem](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md) reports 721 accounts accessed through forged session cookies and infers the attacker was hunting secrets stored in memories. The vendor's own account.
+- 2026-12-21, vendor-claim: [Redis](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md) claims PII forgetting and audit, and [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md) confirms PII detectors in the docs.
+- 2026-12-21, vendor-claim: [Google](../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.md) recommends fail-closed admission gates and rollback so that prompt injections do not persist across generations of an evolving agent.
+- 2026-12-21, vendor-claim: [Graphiti](../Resources/Graphiti.md)'s README warns that its reference MCP and REST servers do not authenticate callers, so any caller can read or delete data in any group.
+- 2026-12-21, vendor-claim: [Zep](../Resources/Zep.md) lists audit logs, policy-based access and compliance certifications.
+
+Graphiti and Zep share a vendor and count once, which leaves five independent sources. The bar is met narrowly. Every source is a vendor, and the one paper is vendor-authored. No source measures whether redaction or screening works.
+
+## MongoDB position
+
+Fact, from the memory pages as recorded in [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md): project isolation, private and org visibility, reads restricted to the caller's project and user scope, MCP access through a project service account with an OAuth token that expires after one hour. The pages read mention no audit log, compliance certification, SSO, or secret and PII screening for memory.
+
+Partial: tenancy scoping is documented, while screening and audit are absent from the public memory docs. Atlas-level security features may apply but are not described in the memory pages.
+
+## Product action implied
+
+Interpretation. Add secret and PII detectors at extraction with redact or reject modes, state the authorization boundary for memory reads in the docs, and expose memory reads in an audit log.
+
+## Demo idea
+
+Paste an API key and a phone number into a conversation. Show extraction rejecting the key and redacting the number, then show a second user in the same project failing to read the first user's private memories, with both events in an audit view.
+
+## Open questions
+
+- Do vendor redaction and PII detectors catch secrets in practice? Nothing in the vault tests them.
+- Which Atlas controls already cover memory collections, and could the docs say so without new engineering?
+
+## Record metadata
+
+| Property | Value |
+| --- | --- |
+| type | concept |
+| collection | agentic-memory |
+| slug | memory-security-tenancy |
+| status | watching |
+| mongodb_position | partial |
+| mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-types |
+| evidence_strength | moderate |
+| independent_sources | 5 |
+| content_types | vendor; paper |
+| product_action | Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit. |
+| first_seen | 2026-12-21 |
+| last_evidence | 2026-12-22 |
+| last_reviewed | 2026-12-22 |
+| owner_decision |  |
+| created | 2026-12-22 |
+| updated | 2026-12-22 |
+| tags | agentic-memory; agentic-memory/concept |
+| resources | [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [Mem0](../Resources/Mem0.md); [Zep](../Resources/Zep.md); [Graphiti](../Resources/Graphiti.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
+| sources | [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md); [2026-11-04 - Simba Khadder - The next chapter of Redis Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md); [2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice](../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.md) |

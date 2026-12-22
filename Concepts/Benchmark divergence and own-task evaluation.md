@@ -1,0 +1,69 @@
+# Benchmark divergence and own-task evaluation
+
+## Concept
+
+Public memory benchmarks (LoCoMo, LongMemEval, BEAM) rank systems differently from the tasks buyers run, and vendor numbers are self-run under different readers, judges and retrieval budgets. The concept is to evaluate memory on the buyer's own task, against a raw-history baseline, and publish the method.
+
+## Why it could differentiate us
+
+Interpretation. Every competitor with a number reports it on its own harness, and the numbers do not line up. A vendor that ships a reproducible harness customers can run on their own data would change the conversation from "whose leaderboard" to "what happens on your work". MongoDB publishes no memory benchmark, so there is no prior number to defend.
+
+## Who does it today
+
+Self-run benchmark claims: [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md), [Honcho](../Resources/Honcho.md), [Mem0](../Resources/Mem0.md), [Hindsight](../Resources/Hindsight.md). [Databricks Agent Bricks Memory](../Resources/Databricks%20Agent%20Bricks%20Memory.md) ran an internal enterprise benchmark that includes a competitor. Nobody in the matrix ships an own-task harness for customers.
+
+## Evidence ledger
+
+- 2026-12-22, measured: [Rashomon Recall](../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.md) finds plain dated vector search beats the author's memory by 11.1 points on LongMemEval, while the author's memory wins by 17.4 on six real chat histories. The sign follows whose words the questions ask about. Pre-registered, single author.
+- 2026-12-22, measured: [LongMemEval-V2](../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.md) measures fixed-reader accuracy over environment experience and does not observe an agent completing new work.
+- 2026-12-22, vendor-claim: [Oracle](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md) reports 94.4% on full LongMemEval in its README and 93.8% in its report with the same reader and no named judge. Self-run.
+- 2026-12-22, vendor-claim: [Honcho](../Resources/Honcho.md) reports LongMemEval-S 90.4% against 62.6% for a full-context baseline. Self-run.
+- 2026-12-21, measured: [Databricks MemCurrent](../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md) scores Mem0 at 43.9% on an internal enterprise benchmark, far below Mem0's own headline numbers. Competitor-run.
+- 2026-12-21, vendor-claim: [Mem0](../Resources/Mem0.md) reports LoCoMo 92.5 and LongMemEval 94.4 on its managed platform with a top-200 retrieval budget.
+- 2026-12-21, vendor-claim: [Hindsight](../Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.md) claims leading scores and an independent reproduction we have not read.
+- 2026-12-11, measured: [Hatchery](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md) finds wiki consolidation helps weaker models and adds nothing on the strongest, against a raw-log retrieval arm. Vendor-run.
+
+[MemROI](../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.md) is a practitioner harness that scores whether memory holds the current state of work and costs less than raw history. We read its README but no results, so it is not a ledger entry.
+
+## MongoDB position
+
+Fact: the memory pages as recorded in [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) report no benchmark (`benchmarks_reported` is empty).
+
+Gap in reporting. It says nothing about quality.
+
+## Product action implied
+
+Interpretation. Ship a small harness that runs a customer's conversations or task traces against memory and a raw-history arm, with the reader, judge, retrieval budget and token cost fixed and printed. Publish our own results on it, including where memory loses.
+
+## Demo idea
+
+Run the harness on two public sets with opposite framings (a LongMemEval slice and a real-chat-style set) and show the winner flip, then run it on a sample customer-shaped trace.
+
+## Open questions
+
+- Would the same harness score MongoDB comparably to Oracle or Mem0 under a shared reader and judge? No one has run it.
+- Should the harness borrow MemROI's current-state and cost framing? Its integrity document is unread.
+
+## Record metadata
+
+| Property | Value |
+| --- | --- |
+| type | concept |
+| collection | agentic-memory |
+| slug | own-task-evaluation |
+| status | watching |
+| mongodb_position | gap |
+| mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-types |
+| evidence_strength | strong |
+| independent_sources | 8 |
+| content_types | paper; vendor |
+| product_action | Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and token cost. |
+| first_seen | 2026-12-11 |
+| last_evidence | 2026-12-22 |
+| last_reviewed | 2026-12-22 |
+| owner_decision |  |
+| created | 2026-12-22 |
+| updated | 2026-12-22 |
+| tags | agentic-memory; agentic-memory/concept |
+| resources | [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Honcho](../Resources/Honcho.md); [Mem0](../Resources/Mem0.md); [Hindsight](../Resources/Hindsight.md); [Databricks Agent Bricks Memory](../Resources/Databricks%20Agent%20Bricks%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
+| sources | [2026-12-21 - Deepesh Sonar - Rashomon Recall](../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.md); [2026-05-12 - Di Wu et al - LongMemEval-V2](../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.md); [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-10-20 - The Databricks AI Research Team - MemCurrent](../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md); [undated - Hindsight AI - Homepage benchmark claims](../Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.md); [2026-12-02 - Arjun Kumar - The bitter lesson for agent memory](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md); [2026-12-18 - sl4m3 - MemROI benchmark repository](../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.md) |
