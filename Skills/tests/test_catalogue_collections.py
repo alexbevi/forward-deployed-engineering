@@ -92,6 +92,60 @@ class CollectionTests(unittest.TestCase):
             VALIDATOR.validate(self.root)
         self.assertIn("Duplicate source identity:", output.getvalue())
 
+    def concept(self, name, status="watching", last="2026-12-22", decision=None, ledger=None):
+        (self.root / "Resources").mkdir(exist_ok=True)
+        (self.root / "Resources" / "Vendor.md").write_text("---\n" + yaml.safe_dump({
+            "type": "resource", "collection": "agentic-memory", "status": "reviewed", "created": "2026-12-22",
+            "updated": "2026-12-22", "tags": [], "resource_kind": "memory-product", "purpose": "x",
+            "url": "https://example.com", "sources": [], "last_verified": "2026-12-22"}) + "---\n")
+        meta = {
+            "type": "concept", "collection": "agentic-memory", "slug": name.lower(), "status": status,
+            "mongodb_position": "gap", "mongodb_position_source": "https://example.com", "evidence_strength": "weak",
+            "independent_sources": 3, "content_types": ["paper", "vendor"], "product_action": "Do a thing.",
+            "first_seen": last, "last_evidence": last, "last_reviewed": last, "owner_decision": decision,
+            "created": last, "updated": last, "tags": [], "resources": ["[[Resources/Vendor]]"], "sources": [],
+        }
+        body = ledger if ledger is not None else f"- {last}, measured: [[Resources/Vendor]] result.\n"
+        path = self.root / "Concepts" / f"{name}.md"
+        path.parent.mkdir(exist_ok=True)
+        path.write_text("---\n" + yaml.safe_dump(meta) + "---\n# C\n\n## Evidence ledger\n\n" + body + "\n## MongoDB position\n")
+
+    def run_validator(self, today="2026-12-22"):
+        output = io.StringIO()
+        with redirect_stdout(output):
+            VALIDATOR.validate(self.root, VALIDATOR.date.fromisoformat(today))
+        return output.getvalue()
+
+    def test_active_concepts_above_the_cap_fail(self):
+        for n in range(11):
+            self.concept(f"C{n}")
+        self.concept("Parked", status="parked")
+        self.assertIn("11 active concepts exceed the cap of 10", self.run_validator())
+
+    def test_ten_active_concepts_and_parked_ones_pass_the_cap(self):
+        for n in range(10):
+            self.concept(f"C{n}")
+        self.concept("Parked", status="parked")
+        output = self.run_validator()
+        self.assertIn("Concepts: 10 active of a cap of 10", output)
+        self.assertNotIn("exceed the cap", output)
+
+    def test_stale_concept_warns_unless_decided_or_parked(self):
+        self.concept("Old", last="2026-09-01")
+        self.concept("Decided", last="2026-09-01", decision={"decision": "Keep watching", "date": "2026-12-01"})
+        self.concept("Shelved", status="parked", last="2026-09-01")
+        output = self.run_validator()
+        self.assertIn("Concepts/Old: stale: propose parking", output)
+        self.assertNotIn("Concepts/Decided: stale", output)
+        self.assertNotIn("Concepts/Shelved: stale", output)
+
+    def test_ledger_must_match_last_evidence_and_carry_labels(self):
+        self.concept("Mismatch", last="2026-12-22", ledger="- 2026-12-20, measured: [[Resources/Vendor]] x.\n")
+        self.concept("Unlabelled", ledger="- 2026-12-22, rumour: [[Resources/Vendor]] x.\n")
+        output = self.run_validator()
+        self.assertIn("Concepts/Mismatch: last_evidence must equal the newest ledger date", output)
+        self.assertIn("Concepts/Unlabelled: ledger entry needs", output)
+
 
 if __name__ == "__main__":
     unittest.main()

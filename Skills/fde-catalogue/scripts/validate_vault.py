@@ -13,6 +13,81 @@ import yaml
 
 COLLECTIONS = {"fde", "agentic-development", "agentic-memory"}
 
+# Concepts collection (Concepts/, agentic-memory). See Skills/memory-systems-catalogue/references/schema.md.
+CONCEPT_STATUS = {"watching", "leaning-in", "committed", "parked"}
+ACTIVE_CONCEPTS = {"watching", "leaning-in", "committed"}
+CONCEPT_CAP = 10
+STALE_DAYS = 60
+LEDGER_ENTRY = re.compile(r"^- (\d{4}-\d{2}-\d{2}), (measured|vendor-claim|opinion): (.+)$")
+
+
+def as_date(value) -> date | None:
+    if value is None:
+        return None
+    if isinstance(value, date):
+        return value
+    try:
+        return date.fromisoformat(str(value))
+    except ValueError:
+        return None
+
+
+def check_concept(name: str, meta: dict, text: str, today: date, errors: list[str], warnings: list[str]) -> bool:
+    """Check one concept note. Return True when it counts against the active cap."""
+    status = meta.get("status")
+    if status not in CONCEPT_STATUS:
+        errors.append(f"{name}: invalid concept status {status}")
+    if meta.get("mongodb_position") not in {"have", "partial", "gap", None}:
+        errors.append(f"{name}: invalid mongodb_position")
+    if meta.get("evidence_strength") not in {"weak", "moderate", "strong"}:
+        errors.append(f"{name}: invalid evidence_strength")
+    decision = meta.get("owner_decision")
+    decided = None
+    if decision is not None:
+        decided = as_date(decision.get("date")) if isinstance(decision, dict) else None
+        if not decided or not isinstance(decision.get("decision"), str) or not decision["decision"].strip():
+            errors.append(f"{name}: owner_decision needs decision text and an ISO date, or null")
+    if not meta.get("sources") and not meta.get("resources"):
+        errors.append(f"{name}: concept needs linked sources or resources")
+    # Admission bar: 3 independent sources across 2 content types, and a concrete product action.
+    independent = meta.get("independent_sources")
+    kinds = meta.get("content_types")
+    if not isinstance(independent, int) or independent < 3:
+        errors.append(f"{name}: below admission bar: independent_sources must be 3 or more")
+    if not isinstance(kinds, list) or set(kinds) - {"paper", "vendor", "practitioner"} or len(set(kinds)) < 2:
+        errors.append(f"{name}: below admission bar: content_types needs 2 of paper, vendor, practitioner")
+    if not isinstance(meta.get("product_action"), str) or not meta["product_action"].strip():
+        errors.append(f"{name}: below admission bar: missing product_action")
+    if not isinstance(meta.get("slug"), str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", meta["slug"]):
+        errors.append(f"{name}: concept needs a kebab-case slug")
+    section = re.search(r"^## Evidence ledger\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    entries = []
+    if not section:
+        errors.append(f"{name}: missing Evidence ledger section")
+    else:
+        for line in section[1].splitlines():
+            if not line.startswith("- "):
+                continue
+            match = LEDGER_ENTRY.match(line)
+            if not match or not as_date(match[1]):
+                errors.append(f"{name}: ledger entry needs '- YYYY-MM-DD, measured|vendor-claim|opinion: ...': {line[:60]}")
+                continue
+            if not re.search(r"\[\[(Articles|Resources)/", match[3]):
+                errors.append(f"{name}: ledger entry must link an Articles/ or Resources/ record: {line[:60]}")
+            entries.append(as_date(match[1]))
+        if not entries:
+            errors.append(f"{name}: Evidence ledger has no entries")
+        elif entries != sorted(entries, reverse=True):
+            errors.append(f"{name}: Evidence ledger must be newest first")
+    last = as_date(meta.get("last_evidence"))
+    if entries and last != max(entries):
+        errors.append(f"{name}: last_evidence must equal the newest ledger date ({max(entries)})")
+    active = status in ACTIVE_CONCEPTS
+    latest = max(filter(None, [last, decided]), default=None)
+    if active and latest and (today - latest).days > STALE_DAYS:
+        warnings.append(f"{name}: stale: propose parking (no new evidence or owner decision since {latest})")
+    return active
+
 
 def validate_bases(root: Path, records: dict, errors: list[str]) -> None:
     counts = Counter((meta.get("collection"), meta.get("type")) for meta, _ in records.values())
@@ -38,9 +113,12 @@ def validate_bases(root: Path, records: dict, errors: list[str]) -> None:
             errors.append(f"{path.name}: invalid Base structure: {exc}")
 
 
-def validate(root: Path) -> int:
+def validate(root: Path, today: date | None = None) -> int:
     root = root.resolve()
+    today = today or date.today()
     errors: list[str] = []
+    warnings: list[str] = []
+    active_concepts: list[str] = []
     records: dict[str, tuple[dict, str]] = {}
     for path in sorted(root.rglob("*.md")):
         rel = path.relative_to(root)
@@ -49,7 +127,7 @@ def validate(root: Path) -> int:
         text = path.read_text()
         match = re.match(r"^---\n(.*?)\n---\n", text, re.S)
         if not match:
-            if rel.parts[0] in {"Articles", "Themes", "Operating models", "Playbooks", "People", "Resources", "Attachments", "Approaches", "Memory scans"}:
+            if rel.parts[0] in {"Articles", "Themes", "Operating models", "Playbooks", "People", "Resources", "Attachments", "Approaches", "Memory scans", "Concepts"}:
                 errors.append(f"{rel}: missing frontmatter")
             continue
         try:
@@ -70,10 +148,11 @@ def validate(root: Path) -> int:
         "person": {"person_name", "relevance", "public_url", "sources"},
         "resource": {"resource_kind", "purpose", "url", "sources"},
         "attachment-text": {"sources", "attachment", "source_url", "sha256", "byte_size", "page_count", "downloaded", "indexed", "extraction_method", "extraction_status", "pages_with_text"},
+        "concept": {"slug", "mongodb_position", "mongodb_position_source", "product_action", "independent_sources", "content_types", "evidence_strength", "first_seen", "last_evidence", "last_reviewed", "owner_decision", "resources", "sources"},
         "theme": set(), "index": set(), "synthesis": set(),
     }
     identities: dict[str, str] = {}
-    dates = {"created", "updated", "publication_date", "source_updated", "accessed", "last_verified", "downloaded", "indexed", "landing_publication_date", "landing_updated"}
+    dates = {"created", "updated", "publication_date", "source_updated", "accessed", "last_verified", "downloaded", "indexed", "landing_publication_date", "landing_updated", "first_seen", "last_evidence", "last_reviewed"}
     typed_links = {"sources": "article", "themes": "theme", "models": "operating-model", "playbooks": "playbook", "people": "person", "resources": "resource", "text_indexes": "attachment-text", "approaches": "approach"}
 
     def resolve(target: str, caller: str) -> str | None:
@@ -226,6 +305,8 @@ def validate(root: Path) -> int:
                 errors.append(f"{name}: invalid practice_status")
             if meta.get("practice_status") == "locally-tried" and not meta.get("local_observations"):
                 errors.append(f"{name}: locally-tried needs actual observations")
+        if kind == "concept" and check_concept(name, meta, text, today, errors, warnings):
+            active_concepts.append(name)
         if kind == "resource":
             if meta.get("status") not in {"mentioned", "reviewed", "used"}:
                 errors.append(f"{name}: invalid resource status")
@@ -237,7 +318,13 @@ def validate(root: Path) -> int:
     for name in ["Sources", "Operating models", "Approaches", "Playbooks", "People", "Resources"]:
         if not (root / "Bases" / f"{name}.base").is_file():
             errors.append(f"Missing Base: {name}")
+    if active_concepts:
+        print(f"Concepts: {len(active_concepts)} active of a cap of {CONCEPT_CAP}")
+    if len(active_concepts) > CONCEPT_CAP:
+        errors.append(f"Concepts: {len(active_concepts)} active concepts exceed the cap of {CONCEPT_CAP}; park or merge before adding")
     validate_bases(root, records, errors)
+    for warning in sorted(set(warnings)):
+        print(f"Warning: {warning}")
     if errors:
         print("\n".join(sorted(set(errors))))
         return 1
@@ -248,4 +335,6 @@ def validate(root: Path) -> int:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[3])
-    raise SystemExit(validate(parser.parse_args().root.resolve()))
+    parser.add_argument("--today", type=date.fromisoformat, default=None, help="Override today's date for the concept staleness check")
+    arguments = parser.parse_args()
+    raise SystemExit(validate(arguments.root.resolve(), arguments.today))

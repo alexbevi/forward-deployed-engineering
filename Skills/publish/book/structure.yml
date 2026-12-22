@@ -36,6 +36,12 @@
       title: Memory product matrix
       folder: Resources
       collection: agentic-memory
+    - page: Concepts.md
+      title: Memory concepts to lean into
+      folder: Concepts
+      collection: agentic-memory
+    - page: Bases/Memory concepts.md
+      title: Memory concepts table
 
 - part: V · Staff engineering
   chapters:
@@ -88,7 +94,7 @@
     - page: inventories.md
       title: Comparison tables
       folder: Bases
-      except: [Sources, Agentic sources, Agentic approaches, Agentic resources, Memory vendors, Memory sources, Memory scans]
+      except: [Sources, Agentic sources, Agentic approaches, Agentic resources, Memory vendors, Memory sources, Memory scans, Memory concepts]
     - page: documents.md
       title: Primary documents
       folder: Attachments

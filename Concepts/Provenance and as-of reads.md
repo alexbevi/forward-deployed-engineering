@@ -1,0 +1,84 @@
+---
+type: concept
+collection: agentic-memory
+slug: provenance-as-of-reads
+status: watching
+mongodb_position: gap
+mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
+evidence_strength: strong
+independent_sources: 8
+content_types:
+  - paper
+  - vendor
+product_action: Return the source turn or snapshot with each memory, and accept an as-of time on memory search.
+first_seen: 2026-12-21
+last_evidence: 2026-12-22
+last_reviewed: 2026-12-22
+owner_decision: null
+created: 2026-12-22
+updated: 2026-12-22
+tags:
+  - agentic-memory
+  - agentic-memory/concept
+resources:
+  - "[[Resources/Oracle AI Agent Memory]]"
+  - "[[Resources/Zep]]"
+  - "[[Resources/Graphiti]]"
+  - "[[Resources/SurrealDB Agent Memory]]"
+  - "[[Resources/Redis Iris Agent Memory]]"
+  - "[[Resources/MongoDB Agent Engine memory]]"
+sources:
+  - "[[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval]]"
+  - "[[Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger]]"
+  - "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]"
+  - "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
+  - "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]"
+---
+
+# Provenance and as-of reads
+
+## Concept
+
+Each memory carries where it came from (the turn, document or tool result, and whether a user said it or the model inferred it), and a reader can ask what the memory held at a past time. This is the read side of [[Concepts/Versioned memory and supersession]]: versioning keeps history, provenance and as-of reads make it usable.
+
+## Why it could differentiate us
+
+Interpretation. Agents that act on memory need to justify an answer and to reconstruct what they believed when they acted. MongoDB stores turns and memories in the same cluster, so linking a memory to its source turn is a join over data the customer already owns.
+
+## Who does it today
+
+- [[Resources/Zep]]: query current truth or an as-of past time, with source episodes for provenance. [[Resources/Graphiti]] keeps validity windows.
+- [[Resources/SurrealDB Agent Memory]]: superseded values stay readable by time, and conflicting provenances become uncertainty.
+- [[Resources/Redis Iris Agent Memory]]: provenance and audit in the docs.
+- [[Resources/Oracle AI Agent Memory]]: typed supports and contradicts links between memories.
+
+## Evidence ledger
+
+- 2026-12-22, vendor-claim: [[Resources/Oracle AI Agent Memory]] documents supports and contradicts links alongside supersedes, kept as a property graph.
+- 2026-12-22, measured: [[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval|T-MEM]] restores the source events of selected facts and attaches a confidence signal. Its ablations credit version chains and structural retrieval for evidence quality.
+- 2026-12-21, measured: [[Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger|AffectLedger]] keeps an append-only ledger with evidence spans beside an existing memory host and reports accuracy gains in all ten host comparisons on CloneMem (+4.30 to +13.98 points at 100k). Single-author preprint.
+- 2026-12-21, vendor-claim: [[Resources/Zep]] documents as-of queries and source episodes.
+- 2026-12-21, vendor-claim: [[Resources/SurrealDB Agent Memory]] documents time-closed values and provenance-aware conflict handling.
+- 2026-12-21, vendor-claim: [[Resources/Redis Iris Agent Memory]] documents provenance for memories.
+- 2026-12-21, vendor-claim: [[Articles/2026-10-29 - Jon Aiken - Remembering the correction|Pivot on the SurrealDB blog]] keeps source statements, model inferences and reviewer decisions apart. Fictional walkthrough.
+- 2026-12-21, vendor-claim: [[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history|Memgraph]] keeps each extracted fact with its source sentence.
+- 2026-12-21, vendor-claim: [[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents|LangChain]] separates what the user said from the agent's inferences in its dreaming buffer.
+
+## MongoDB position
+
+Fact, from the memory pages as recorded in [[Resources/MongoDB Agent Engine memory]]: turns are recorded to the cluster and extraction runs over snapshots. The pages read document no as-of query, no source reference returned with a memory, and no said-versus-inferred label. [[Resources/Graphiti]] documents as-of queries that MongoDB's docs do not.
+
+Gap in the documented capability. The underlying data may exist.
+
+## Product action implied
+
+Interpretation. Return a source reference (turn or snapshot ID, speaker, extracted or stated) with every memory, and accept an `as_of` time on search that reads the version chain.
+
+## Demo idea
+
+Ask an agent why it recommended a plan. Show the memory it used, the turn that produced it, and what the same query returned a week earlier, before the customer changed their mind.
+
+## Open questions
+
+- Is the snapshot-to-memory link already stored? If so, this is an API and docs change.
+- Does citing provenance change user trust or correction rates? None of the sources measures it.

@@ -1,0 +1,36 @@
+filters:
+  and:
+  - file.ext == "md"
+  - note.collection == "agentic-memory"
+  - note.type == "concept"
+views:
+- type: table
+  name: Concepts by status
+  order:
+  - file.name
+  - note.status
+  - note.mongodb_position
+  - note.evidence_strength
+  - note.last_evidence
+  - note.owner_decision
+  - note.slug
+  groupBy:
+    property: note.status
+    direction: ASC
+- type: table
+  name: Admission and action
+  order:
+  - file.name
+  - note.independent_sources
+  - note.content_types
+  - note.product_action
+  - note.mongodb_position_source
+- type: table
+  name: Review dates
+  order:
+  - file.name
+  - note.status
+  - note.first_seen
+  - note.last_evidence
+  - note.last_reviewed
+  - note.owner_decision

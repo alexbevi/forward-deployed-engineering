@@ -65,6 +65,16 @@ This collection serves the FDE path. When a capture changes a matrix cell or a c
 
 `Memory Systems.md` holds what is moving, new entries, open questions and MongoDB positioning gaps. After each ingest, update the dated "Recent changes" list, reconcile the gaps section with the matrix, and move closed questions out. Add a theme only when a recurring question needs one.
 
+## Maintain the concepts list
+
+`Concepts.md` and `Concepts/` hold a capped list of high-level concepts MongoDB may need to lean into for its memory offering. It is market research: do not reference customers or engagements, and judge MongoDB's position from public docs only. Schema and validator rules are in [references/schema.md](references/schema.md).
+
+- **Admission bar.** A concept gets its own note only with at least three independent sources across at least two content types (paper, vendor, practitioner) and a concrete product action. Below that it is a one-line entry in the Candidates list on `Concepts.md`: slug, why, sources so far.
+- **Cap.** At most 10 active concepts (`watching`, `leaning-in`, `committed`). Park or merge before admitting another. Parked notes stay and do not count.
+- **Evidence labels.** Ledger entries are `measured`, `vendor-claim` or `opinion`, dated the day the record entered the vault, newest first, each linking an `Articles/` or `Resources/` record. A scan log line is never a ledger entry. Update `last_evidence` and `evidence_strength` when an entry changes them.
+- **Weekly flow.** The daily scan tags items with concept or candidate slugs. The Friday roll-up adds a Concepts section: new evidence per concept, candidates that crossed the bar, stale concepts (60 days without new evidence or an owner decision) and proposed status changes. The owner approves status changes, recorded in `owner_decision`. A monthly pass reviews the list against the cap.
+- Record each change in the dated change log on `Concepts.md` and keep its active table in step with the notes.
+
 ## Validate and publish
 
 Run the shared validator and compare against the pre-edit baseline:
@@ -73,4 +83,4 @@ Run the shared validator and compare against the pre-edit baseline:
 uv run --with pyyaml python Skills/fde-catalogue/scripts/validate_vault.py
 ```
 
-Check that `Bases/Memory vendors.base` selects every memory-product record. Commit to `main` with a Conventional Commit such as `docs(memory): add Mem0 vendor record`, and run `git push origin main`. Check the publication run afterwards, as `AGENTS.md` describes. Never claim local trials, rendered Base output or verification you did not perform.
+Check that `Bases/Memory vendors.base` selects every memory-product record and `Bases/Memory concepts.base` every concept note. Commit to `main` with a Conventional Commit such as `docs(memory): add Mem0 vendor record`, and run `git push origin main`. Check the publication run afterwards, as `AGENTS.md` describes. Never claim local trials, rendered Base output or verification you did not perform.

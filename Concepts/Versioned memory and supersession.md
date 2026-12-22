@@ -1,0 +1,83 @@
+---
+type: concept
+collection: agentic-memory
+slug: versioned-supersession
+status: watching
+mongodb_position: partial
+mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-extraction
+evidence_strength: strong
+independent_sources: 8
+content_types:
+  - paper
+  - vendor
+product_action: Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.
+first_seen: 2026-12-21
+last_evidence: 2026-12-22
+last_reviewed: 2026-12-22
+owner_decision: null
+created: 2026-12-22
+updated: 2026-12-22
+tags:
+  - agentic-memory
+  - agentic-memory/concept
+resources:
+  - "[[Resources/MongoDB Agent Engine memory]]"
+  - "[[Resources/SurrealDB Agent Memory]]"
+  - "[[Resources/Graphiti]]"
+  - "[[Resources/Zep]]"
+  - "[[Resources/Oracle AI Agent Memory]]"
+  - "[[Resources/Mem0]]"
+sources:
+  - "[[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval]]"
+  - "[[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support]]"
+  - "[[Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory]]"
+  - "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
+  - "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]"
+---
+
+# Versioned memory and supersession
+
+## Concept
+
+When a fact changes, the memory writes a new version and marks the old one superseded instead of overwriting or appending a contradiction. Reads return the current version by default, and the chain of earlier versions stays available.
+
+## Why it could differentiate us
+
+Interpretation. Stale-as-current answers are the failure buyers notice first. MongoDB's reconciliation rule already marks old versions superseded, which [[Resources/Mem0]]'s add-only algorithm does not. Documents with a version field are a natural fit for MongoDB, so this is a place to lead rather than catch up.
+
+## Who does it today
+
+- [[Resources/Graphiti]] and [[Resources/Zep]]: facts carry validity windows, and new information invalidates old facts while keeping history.
+- [[Resources/SurrealDB Agent Memory]]: a newer value from the same kind of source supersedes the old one, which is "closed in time, not erased".
+- [[Resources/Oracle AI Agent Memory]]: typed links (supersedes, refines, duplicates) keep the older memory.
+- [[Resources/Mem0]] takes the opposite path: its April 2026 algorithm only adds and needs an explicit update call for corrections.
+
+## Evidence ledger
+
+- 2026-12-22, measured: [[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval|T-MEM]] records whether a new fact confirms, coexists with or supersedes an earlier one, and reports up to 6.3% relative gain on LoCoMo and 18.9% on LongMemEval-S over the strongest baseline. Authors ran the baselines.
+- 2026-12-22, vendor-claim: [[Resources/Oracle AI Agent Memory]] documents typed supersedes, refines and duplicates links that keep the older memory.
+- 2026-12-21, measured: [[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support|A two-week production A/B]] reports stale-as-current replies falling from 11.4% to 2.3% with versioned memory. Confounded with a wider memory upgrade.
+- 2026-12-21, measured: [[Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory|Qi et al.]] find rerankers pass 0/100 direction-sensitive conflict pairs, and sorting by recency fixes audited corrections but loses 21 accepted answers overall. Supersession has to be explicit, not left to ranking.
+- 2026-12-21, vendor-claim: [[Resources/SurrealDB Agent Memory]] documents a reconciler that closes superseded values in time and turns cross-source conflicts into uncertainty.
+- 2026-12-21, vendor-claim: [[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history|Memgraph]] argues for keeping raw history, with extracted memories as entry points.
+- 2026-12-21, vendor-claim: [[Resources/Graphiti]] documents validity windows that invalidate rather than delete.
+- 2026-12-21, vendor-claim: [[Resources/Mem0]] describes an add-only algorithm with no automatic update or delete, the counter-design.
+
+## MongoDB position
+
+Fact, from the [memory extraction page](https://www.mongodb.com/docs/agentengine/add-features/memory-extraction) as recorded in [[Resources/MongoDB Agent Engine memory]]: every handler applies ADD, UPDATE (writes a new version and marks the previous one superseded) or REINFORCE.
+
+Partial: supersession exists, but the pages read document no query over earlier versions and no measurement of stale answers.
+
+## Product action implied
+
+Interpretation. Document and expose the version chain: a `current only` default, a history read per memory, and a stale-answer rate on a correction-heavy test set. This turns an existing internal rule into a claim we can show.
+
+## Demo idea
+
+Replay a conversation in which a customer's plan changes three times. Show the current answer, then the chain of superseded versions with their timestamps, then the same query against an add-only store.
+
+## Open questions
+
+- Does supersession with kept history reduce stale answers on a trial of our own? The only production evidence is one confounded A/B.
+- Should conflicts across different kinds of source become uncertainty, as SurrealDB does, rather than a replacement?
