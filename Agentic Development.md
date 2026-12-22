@@ -8,7 +8,7 @@ This collection develops subject-matter knowledge about building software with a
 
 Separate feedback used while an agent builds from the independent checks used to accept its output. [Jain's experiment](Articles/2026-10-13%20-%20Naresh%20Jain%20-%20Are%20Harnesses%20Worth%20the%20Cost.md) motivates investigating feedback cadence against task outcomes and total cost; it does not establish a universal model-selection rule.
 
-Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. These are questions for investigation, not a locally validated procedure.
+Before adopting a workflow, ask which requirements the checks cover, which failure modes remain unobserved, who defined the expected results, and what human effort the cost accounting leaves out. For a critical generated test, derive the expectation from the approved requirement or an independent reference, then check that it rejects a plausible wrong result and accepts a known-correct one. [Jan's reported coupon example](Articles/2026-12-21%20-%20Saqib%20Jan%20-%20So%20your%20agent%20is%20testing%20its%20own%20assumptions.md) illustrates why a passing test can miss the same rule as the implementation. This proposed check remains untested locally.
 
 When adding a review or QA gate, measure the consequential misses it catches beyond the current workflow, along with false returns and rework. [Fora Soft](Articles/2026-12-19%20-%20Nikolay%20Sapunov%20-%20Agentic%20coding%20at%20team%20scale.md) reports returns during testing after review and a generated test that rejected a correct solution. The two observations motivate measuring both sides of the decision. They come from different settings and give no estimate of the net benefit of adding the gate.
 
@@ -58,5 +58,5 @@ No local experiments have been recorded for this collection yet. [Catalogue](Cat
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-21 |
+| updated | 2026-12-22 |
 | tags | agentic-development |

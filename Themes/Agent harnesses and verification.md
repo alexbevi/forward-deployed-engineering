@@ -4,6 +4,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 
 ## Catalogue
 
+- [Jan, Stack Overflow, 2026](../Articles/2026-12-21%20-%20Saqib%20Jan%20-%20So%20your%20agent%20is%20testing%20its%20own%20assumptions.md). Reported example of a passing test that repeats an implementation error and a requirement-based check that catches it.
+
 - [Sapunov, Fora Soft, 2026](../Articles/2026-12-19%20-%20Nikolay%20Sapunov%20-%20Agentic%20coding%20at%20team%20scale.md). Reported review and QA returns, false failures, and the cost of adding separate gates.
 
 - [Kumar, Hatchery, 2026](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md). Raw-log retrieval baseline; vendor-reported evidence.
@@ -44,5 +46,5 @@ Return to [Agentic Development](../Agentic%20Development.md).
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-21 |
+| updated | 2026-12-22 |
 | tags | agentic-development; agentic-development/verification; agentic-development/harnesses |

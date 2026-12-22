@@ -1,6 +1,6 @@
 {
   "fingerprint": "ad615c6914fda2f54a6b3e894b3b8098b7057b25044f6b55eb41dd7dfd2dea59",
-  "source_commit": "1d47be9376902291a22534575233ee2908460471",
+  "source_commit": "e75745742791b3ad61e94b7cf1a12af03611598f",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -24,7 +24,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-12-21",
+        "updated": "2026-12-22",
         "tags": [
           "agentic-development"
         ]
@@ -3836,6 +3836,44 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md": {
+      "path": "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-development",
+        "title": "So Your Agent Is Testing Its Own Assumptions",
+        "author": [
+          "Saqib Jan"
+        ],
+        "site": "Stack Overflow Blog",
+        "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+        "canonical_url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+        "publication_date": "2026-12-21",
+        "publication_date_basis": "Visible article date",
+        "accessed": "2026-12-22",
+        "created": "2026-12-22",
+        "updated": "2026-12-22",
+        "status": "reviewed",
+        "source_kind": "practitioner-article",
+        "tags": [
+          "agentic-development",
+          "agentic-development/verification"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ],
+        "evidence_family": "stack-overflow-agent-test-assumptions",
+        "evidence_basis": [
+          "practitioner-argument",
+          "reported-experience"
+        ],
+        "contribution": "Shows how generated code and tests can share a mistaken business rule, and suggests checking the source of expected behavior before treating a test as acceptance evidence."
+      },
+      "headings": {
+        "So your agent is testing its own assumptions": "so-your-agent-is-testing-its-own-assumptions",
+        "Decision and application": "decision-and-application"
+      }
+    },
     "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md": {
       "path": "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md",
       "meta": {
@@ -6693,7 +6731,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-12-21",
+        "updated": "2026-12-22",
         "tags": [
           "agentic-development",
           "agentic-development/verification",
@@ -7342,6 +7380,10 @@
           "Articles/2026-10-13 - Naresh Jain - Are Harnesses Worth the Cost.md",
           ""
         ],
+        "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions": [
+          "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md",
+          ""
+        ],
         "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale": [
           "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
           ""
@@ -7411,8 +7453,8 @@
           ""
         ]
       },
-      "source_blob": "4fef63fe262b511e634c19f163c80785f86386e6",
-      "sha256": "4132e2eb4474f35e035cc46c235a82e7392a37c47678973d7290dede5c2d2a54"
+      "source_blob": "72c0803fe5f7d6ffdabd4ee4e7ab4b860da3e66c",
+      "sha256": "574a7a6a00e202715f7da0bd57e134ce2c5d3b0e51f3be82dcc4c49d3d7adf0d"
     },
     "Approaches.md": {
       "dependencies": {
@@ -9428,6 +9470,20 @@
       "source_blob": "3717000d36b9b12a3731a6de2fbdac4a66a9334f",
       "sha256": "99691cb1d77835df8d65e51f32d5901208f1187ec4dfe04eceb7af7600f129c1"
     },
+    "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md": {
+      "dependencies": {
+        "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale": [
+          "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
+          ""
+        ],
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "333b20ff16706641c0300f4a77611e0e570ee9d7",
+      "sha256": "f5523a005f12e130cadbf8a7727668cf3ef227c827dd468a059d583e3ed73267"
+    },
     "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md": {
       "dependencies": {
         "FDE": [
@@ -9739,7 +9795,7 @@
     },
     "Bases/Agentic sources.md": {
       "dependencies": {
-        "base:Bases/Agentic sources.base": "6418e45681c9758fd02719cd2b35921102233f7598caff13e17b70bba2d0076c",
+        "base:Bases/Agentic sources.base": "42574bed118f537ee61b5755c2386c638064d8e33f47e5cddef5c15ee1abd93b",
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
@@ -9803,10 +9859,14 @@
         "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": [
           "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
           ""
+        ],
+        "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md": [
+          "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md",
+          ""
         ]
       },
       "source_blob": "b3f4258665d082ff63547b2867ca16fab98a4bf0",
-      "sha256": "e6b2c9cfdf1d78d48642e96a525d92e01cfda63a6cf5b59a1956753641b967aa"
+      "sha256": "21fb82c46caf1b4f16ebff97175704710b6c98df3db6ca77d882d072d800942b"
     },
     "Bases/Approaches.md": {
       "dependencies": {
@@ -12752,6 +12812,10 @@
     },
     "Themes/Agent harnesses and verification.md": {
       "dependencies": {
+        "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions": [
+          "Articles/2026-12-21 - Saqib Jan - So your agent is testing its own assumptions.md",
+          ""
+        ],
         "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale": [
           "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
           ""
@@ -12829,8 +12893,8 @@
           ""
         ]
       },
-      "source_blob": "d4bb1f4029dd2e49c3da7ae9c7d23c6355a58df7",
-      "sha256": "f55ced7513116d9d822c73b98a3ba9d9f7a7228e55d0fcbb89b41523c039ea2e"
+      "source_blob": "79200188bf8a5c1bd8ac94df9313b8dc90fbc659",
+      "sha256": "9b80c757756d776d7a97a229e7164568c510beee888f11406de86b7720a8e35c"
     },
     "Themes/Agent memory products.md": {
       "dependencies": {
