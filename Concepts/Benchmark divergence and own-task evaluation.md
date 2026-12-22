@@ -6,11 +6,12 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 8
+independent_sources: 10
 content_types:
   - paper
   - vendor
-product_action: Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and token cost.
+  - practitioner
+product_action: Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.
 first_seen: 2026-12-11
 last_evidence: 2026-12-22
 last_reviewed: 2026-12-22
@@ -35,13 +36,15 @@ sources:
   - "[[Articles/undated - Hindsight AI - Homepage benchmark claims]]"
   - "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
   - "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]"
+  - "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
+  - "[[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]"
 ---
 
 # Benchmark divergence and own-task evaluation
 
 ## Concept
 
-Public memory benchmarks (LoCoMo, LongMemEval, BEAM) rank systems differently from the tasks buyers run, and vendor numbers are self-run under different readers, judges and retrieval budgets. The concept is to evaluate memory on the buyer's own task, against a raw-history baseline, and publish the method.
+Public memory benchmarks (LoCoMo, LongMemEval, BEAM) rank systems differently from the tasks buyers run, and vendor numbers are self-run under different readers, judges and retrieval budgets. The concept is to evaluate memory on the buyer's own task, against a raw-history baseline, and publish the method. Cost is half of the comparison: a memory earns its place only if it holds the current state of the work and costs less per correct answer than putting the raw history in context. Token savings reported without the matching accuracy, or accuracy without the token budget, do not answer that question.
 
 ## Why it could differentiate us
 
@@ -49,7 +52,7 @@ Interpretation. Every competitor with a number reports it on its own harness, an
 
 ## Who does it today
 
-Self-run benchmark claims: [[Resources/Oracle AI Agent Memory]], [[Resources/Honcho]], [[Resources/Mem0]], [[Resources/Hindsight]]. [[Resources/Databricks Agent Bricks Memory]] ran an internal enterprise benchmark that includes a competitor. Nobody in the matrix ships an own-task harness for customers.
+Self-run benchmark claims: [[Resources/Oracle AI Agent Memory]], [[Resources/Honcho]], [[Resources/Mem0]], [[Resources/Hindsight]]. [[Resources/Databricks Agent Bricks Memory]] ran an internal enterprise benchmark that includes a competitor. Token-cost claims against full history come from Memgraph, Databricks and Eggshell, each on its own setup. Nobody in the matrix ships an own-task harness for customers.
 
 ## Evidence ledger
 
@@ -57,12 +60,14 @@ Self-run benchmark claims: [[Resources/Oracle AI Agent Memory]], [[Resources/Hon
 - 2026-12-22, measured: [[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2|LongMemEval-V2]] measures fixed-reader accuracy over environment experience and does not observe an agent completing new work.
 - 2026-12-22, vendor-claim: [[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate|Oracle]] reports 94.4% on full LongMemEval in its README and 93.8% in its report with the same reader and no named judge. Self-run.
 - 2026-12-22, vendor-claim: [[Resources/Honcho]] reports LongMemEval-S 90.4% against 62.6% for a full-context baseline. Self-run.
-- 2026-12-21, measured: [[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent|Databricks MemCurrent]] scores Mem0 at 43.9% on an internal enterprise benchmark, far below Mem0's own headline numbers. Competitor-run.
+- 2026-12-21, measured: [[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent|Databricks MemCurrent]] scores Mem0 at 43.9% on an internal enterprise benchmark, far below Mem0's own headline numbers, and its own system at 88.1% against 87.8% for full context with 8.4K against 103K input tokens per question. Competitor-run and vendor-run.
+- 2026-12-21, measured: [[Articles/2026-12-20 - momonpya - Eggshell agent work cache|Eggshell]] reports total tokens falling 70.1% across 36 matched Codex pairs, with answer checks at 84 of 90 against 81 of 90 on source investigation but 9 of 18 against 11 of 18 on a diagnostic task. Author-reported, and it shows a quality loss alongside the saving.
+- 2026-12-21, vendor-claim: [[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history|Memgraph]] reports 5,863 tokens per question against about 115,000 for a full-history reread on LongMemEval-S, at 87.4%. The post names no reader or judge and gives no accuracy for the full-history baseline, so the saving has no matching quality comparison.
 - 2026-12-21, vendor-claim: [[Resources/Mem0]] reports LoCoMo 92.5 and LongMemEval 94.4 on its managed platform with a top-200 retrieval budget.
 - 2026-12-21, vendor-claim: [[Articles/undated - Hindsight AI - Homepage benchmark claims|Hindsight]] claims leading scores and an independent reproduction we have not read.
 - 2026-12-11, measured: [[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory|Hatchery]] finds wiki consolidation helps weaker models and adds nothing on the strongest, against a raw-log retrieval arm. Vendor-run.
 
-[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository|MemROI]] is a practitioner harness that scores whether memory holds the current state of work and costs less than raw history. We read its README but no results, so it is not a ledger entry.
+[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository|MemROI]] is a practitioner harness built around the cost question: it scores current-state accuracy, cost at pinned rates and cost per correct answer relative to raw history, with no-memory, raw-history and SQLite FTS5 arms beside external products. We read its README but no results, so it shapes the framing above and is not a ledger entry.
 
 ## MongoDB position
 
@@ -72,7 +77,7 @@ Gap in reporting. It says nothing about quality.
 
 ## Product action implied
 
-Interpretation. Ship a small harness that runs a customer's conversations or task traces against memory and a raw-history arm, with the reader, judge, retrieval budget and token cost fixed and printed. Publish our own results on it, including where memory loses.
+Interpretation. Ship a small harness that runs a customer's conversations or task traces against memory and a raw-history arm, with the reader, judge and retrieval budget fixed and printed, and accuracy, token cost and cost per correct answer reported side by side. Publish our own results on it, including where memory loses.
 
 ## Demo idea
 
