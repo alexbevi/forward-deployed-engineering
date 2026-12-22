@@ -18,6 +18,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 
 ## Recent changes
 
+2026-12-22: captured the daily scan ([[Memory scans/Daily/2026-12-22 scan]]). Three source records: [[Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall|Rashomon Recall]], which finds that the winning memory flips between LongMemEval and real chat histories, [[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench|AgentForgetBench]] on deletion granularity, and [[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval|T-MEM]] on version chains. Hindsight v1.4 and ClickHouse Loom are leads in the daily note. No matrix cell or class changed.
+
 2026-12-22: added [[Resources/Honcho]], [[Resources/EverOS]] and [[Resources/MemMachine]] to the matrix. Their public materials describe three different options for shared context, inspectable local memory, and separate storage for episodes and profiles. Added [[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2|LongMemEval-V2]] as evidence about reusing environment experience. Its fixed-reader accuracy does not measure completed work.
 
 2026-12-21: captured Narasimhan's Towards AI essay on two kinds of ontology for agent memory ([[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology]]). The ontology and grounding sources now read as one thread under "What is moving", observation 5 cites the split, and step 1 of [[Playbooks/Choose and prove agent memory]] now separates an extraction schema from a full ontology. No row or class changed.
