@@ -35,7 +35,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-bf99cae0.js";
+            window.path_to_searchindex_js = "searchindex-7096e3ce.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-52361fa1.js"></script>
@@ -208,9 +208,8 @@
 </div>
 <p>Two seeded concepts clear the bar only narrowly. In <a href="Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.html">Security, tenancy and secrets in memory</a> and <a href="Concepts/Database-native%20memory.html">Database-native memory</a>, every source is a vendor, and the only paper is Oracle’s own technical report.</p>
 <h2 id="candidates"><a class="header" href="#candidates">Candidates</a></h2>
-<p>Below the bar, or held back. One line each: slug, why it might matter, sources so far.</p>
+<p>Below the bar. One line each: slug, why it might matter, sources so far.</p>
 <ul>
-<li><code>cost-vs-raw-history</code>: whether memory costs less than putting the raw history in context. Meets the bar (<a href="Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">MemROI</a> and <a href="Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">Eggshell</a>, both practitioner, plus Databricks, Memori and Google token claims) but held as a candidate because it overlaps <code>own-task-evaluation</code>. Owner to decide whether to merge or admit.</li>
 <li><code>cross-agent-shared-memory</code>: one memory that several agents or users read and write. Vendor-only so far: <a href="Resources/Honcho.html">Honcho</a>, <a href="Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a> shared namespaces, <a href="Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a> over MCP, <a href="Resources/Zep.html">Zep</a> shared graphs, <a href="Resources/Semvec.html">Semvec</a> Cortex. The Cognoscenti shared-memory benchmark was read in the 2026-12-22 scan without a record.</li>
 <li><code>graph-memory</code>: graph traversal over memories. <a href="Resources/Graphiti.html">Graphiti</a>, <a href="Resources/Zep.html">Zep</a>, <a href="Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a>, Partenit’s argument for graph stores. No concrete MongoDB product action yet beyond what <code>provenance-as-of-reads</code> and <code>ontology-vocabulary</code> cover.</li>
 <li><code>memory-portability</code>: export and import of memory between products. One family: <a href="Articles/2026-12-18%20-%20Cognee%20-%20cognee%20v1.6.17%20release.html">Cognee’s COGX 1.0</a> and <a href="Articles/2026-12-19%20-%20Xavier%20Francuski%20-%208%20cognee%20alternatives.html">its alternatives post</a>.</li>
@@ -225,6 +224,7 @@
 <li><strong>Monthly pass.</strong> Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.</li>
 </ul>
 <h2 id="change-log"><a class="header" href="#change-log">Change log</a></h2>
+<p>2026-12-22: merged the candidate <code>cost-vs-raw-history</code> into <a href="Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.html">Benchmark divergence and own-task evaluation</a> on the owner’s approval. Its Memgraph and Eggshell token results joined that ledger, and MemROI’s cost-per-correct-answer framing joined the concept and product action. Status, strength and owner decision unchanged. Five candidates remain.</p>
 <p>2026-12-22: created the collection with nine active concepts seeded from existing vault records and six candidates. Added the <code>concept</code> type, the cap and staleness checks to the shared validator, and <a href="Bases/Memory%20concepts.html">Memory concepts</a>.</p>
 <details>
 <summary>Record details</summary>

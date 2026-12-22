@@ -35,7 +35,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-bf99cae0.js";
+            window.path_to_searchindex_js = "../searchindex-7096e3ce.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="../toc-52361fa1.js"></script>
@@ -176,28 +176,30 @@
                     <main>
                         <h1 id="benchmark-divergence-and-own-task-evaluation"><a class="header" href="#benchmark-divergence-and-own-task-evaluation">Benchmark divergence and own-task evaluation</a></h1>
 <h2 id="concept"><a class="header" href="#concept">Concept</a></h2>
-<p>Public memory benchmarks (LoCoMo, LongMemEval, BEAM) rank systems differently from the tasks buyers run, and vendor numbers are self-run under different readers, judges and retrieval budgets. The concept is to evaluate memory on the buyer’s own task, against a raw-history baseline, and publish the method.</p>
+<p>Public memory benchmarks (LoCoMo, LongMemEval, BEAM) rank systems differently from the tasks buyers run, and vendor numbers are self-run under different readers, judges and retrieval budgets. The concept is to evaluate memory on the buyer’s own task, against a raw-history baseline, and publish the method. Cost is half of the comparison: a memory earns its place only if it holds the current state of the work and costs less per correct answer than putting the raw history in context. Token savings reported without the matching accuracy, or accuracy without the token budget, do not answer that question.</p>
 <h2 id="why-it-could-differentiate-us"><a class="header" href="#why-it-could-differentiate-us">Why it could differentiate us</a></h2>
 <p>Interpretation. Every competitor with a number reports it on its own harness, and the numbers do not line up. A vendor that ships a reproducible harness customers can run on their own data would change the conversation from “whose leaderboard” to “what happens on your work”. MongoDB publishes no memory benchmark, so there is no prior number to defend.</p>
 <h2 id="who-does-it-today"><a class="header" href="#who-does-it-today">Who does it today</a></h2>
-<p>Self-run benchmark claims: <a href="../Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a>, <a href="../Resources/Honcho.html">Honcho</a>, <a href="../Resources/Mem0.html">Mem0</a>, <a href="../Resources/Hindsight.html">Hindsight</a>. <a href="../Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a> ran an internal enterprise benchmark that includes a competitor. Nobody in the matrix ships an own-task harness for customers.</p>
+<p>Self-run benchmark claims: <a href="../Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a>, <a href="../Resources/Honcho.html">Honcho</a>, <a href="../Resources/Mem0.html">Mem0</a>, <a href="../Resources/Hindsight.html">Hindsight</a>. <a href="../Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a> ran an internal enterprise benchmark that includes a competitor. Token-cost claims against full history come from Memgraph, Databricks and Eggshell, each on its own setup. Nobody in the matrix ships an own-task harness for customers.</p>
 <h2 id="evidence-ledger"><a class="header" href="#evidence-ledger">Evidence ledger</a></h2>
 <ul>
 <li>2026-12-22, measured: <a href="../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.html">Rashomon Recall</a> finds plain dated vector search beats the author’s memory by 11.1 points on LongMemEval, while the author’s memory wins by 17.4 on six real chat histories. The sign follows whose words the questions ask about. Pre-registered, single author.</li>
 <li>2026-12-22, measured: <a href="../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.html">LongMemEval-V2</a> measures fixed-reader accuracy over environment experience and does not observe an agent completing new work.</li>
 <li>2026-12-22, vendor-claim: <a href="../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">Oracle</a> reports 94.4% on full LongMemEval in its README and 93.8% in its report with the same reader and no named judge. Self-run.</li>
 <li>2026-12-22, vendor-claim: <a href="../Resources/Honcho.html">Honcho</a> reports LongMemEval-S 90.4% against 62.6% for a full-context baseline. Self-run.</li>
-<li>2026-12-21, measured: <a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">Databricks MemCurrent</a> scores Mem0 at 43.9% on an internal enterprise benchmark, far below Mem0’s own headline numbers. Competitor-run.</li>
+<li>2026-12-21, measured: <a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">Databricks MemCurrent</a> scores Mem0 at 43.9% on an internal enterprise benchmark, far below Mem0’s own headline numbers, and its own system at 88.1% against 87.8% for full context with 8.4K against 103K input tokens per question. Competitor-run and vendor-run.</li>
+<li>2026-12-21, measured: <a href="../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">Eggshell</a> reports total tokens falling 70.1% across 36 matched Codex pairs, with answer checks at 84 of 90 against 81 of 90 on source investigation but 9 of 18 against 11 of 18 on a diagnostic task. Author-reported, and it shows a quality loss alongside the saving.</li>
+<li>2026-12-21, vendor-claim: <a href="../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">Memgraph</a> reports 5,863 tokens per question against about 115,000 for a full-history reread on LongMemEval-S, at 87.4%. The post names no reader or judge and gives no accuracy for the full-history baseline, so the saving has no matching quality comparison.</li>
 <li>2026-12-21, vendor-claim: <a href="../Resources/Mem0.html">Mem0</a> reports LoCoMo 92.5 and LongMemEval 94.4 on its managed platform with a top-200 retrieval budget.</li>
 <li>2026-12-21, vendor-claim: <a href="../Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.html">Hindsight</a> claims leading scores and an independent reproduction we have not read.</li>
 <li>2026-12-11, measured: <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">Hatchery</a> finds wiki consolidation helps weaker models and adds nothing on the strongest, against a raw-log retrieval arm. Vendor-run.</li>
 </ul>
-<p><a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">MemROI</a> is a practitioner harness that scores whether memory holds the current state of work and costs less than raw history. We read its README but no results, so it is not a ledger entry.</p>
+<p><a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">MemROI</a> is a practitioner harness built around the cost question: it scores current-state accuracy, cost at pinned rates and cost per correct answer relative to raw history, with no-memory, raw-history and SQLite FTS5 arms beside external products. We read its README but no results, so it shapes the framing above and is not a ledger entry.</p>
 <h2 id="mongodb-position"><a class="header" href="#mongodb-position">MongoDB position</a></h2>
 <p>Fact: the memory pages as recorded in <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a> report no benchmark (<code>benchmarks_reported</code> is empty).</p>
 <p>Gap in reporting. It says nothing about quality.</p>
 <h2 id="product-action-implied"><a class="header" href="#product-action-implied">Product action implied</a></h2>
-<p>Interpretation. Ship a small harness that runs a customer’s conversations or task traces against memory and a raw-history arm, with the reader, judge, retrieval budget and token cost fixed and printed. Publish our own results on it, including where memory loses.</p>
+<p>Interpretation. Ship a small harness that runs a customer’s conversations or task traces against memory and a raw-history arm, with the reader, judge and retrieval budget fixed and printed, and accuracy, token cost and cost per correct answer reported side by side. Publish our own results on it, including where memory loses.</p>
 <h2 id="demo-idea"><a class="header" href="#demo-idea">Demo idea</a></h2>
 <p>Run the harness on two public sets with opposite framings (a LongMemEval slice and a real-chat-style set) and show the winner flip, then run it on a sample customer-shaped trace.</p>
 <h2 id="open-questions"><a class="header" href="#open-questions">Open questions</a></h2>
@@ -220,9 +222,9 @@
 <tr><td>mongodb_position</td><td>gap</td></tr>
 <tr><td>mongodb_position_source</td><td>https://www.mongodb.com/docs/agentengine/add-features/memory-types</td></tr>
 <tr><td>evidence_strength</td><td>strong</td></tr>
-<tr><td>independent_sources</td><td>8</td></tr>
-<tr><td>content_types</td><td>paper; vendor</td></tr>
-<tr><td>product_action</td><td>Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and token cost.</td></tr>
+<tr><td>independent_sources</td><td>10</td></tr>
+<tr><td>content_types</td><td>paper; vendor; practitioner</td></tr>
+<tr><td>product_action</td><td>Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.</td></tr>
 <tr><td>first_seen</td><td>2026-12-11</td></tr>
 <tr><td>last_evidence</td><td>2026-12-22</td></tr>
 <tr><td>last_reviewed</td><td>2026-12-22</td></tr>
@@ -231,7 +233,7 @@
 <tr><td>updated</td><td>2026-12-22</td></tr>
 <tr><td>tags</td><td>agentic-memory; agentic-memory/concept</td></tr>
 <tr><td>resources</td><td><a href="../Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a>; <a href="../Resources/Honcho.html">Honcho</a>; <a href="../Resources/Mem0.html">Mem0</a>; <a href="../Resources/Hindsight.html">Hindsight</a>; <a href="../Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a>; <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a></td></tr>
-<tr><td>sources</td><td><a href="../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.html">2026-12-21 - Deepesh Sonar - Rashomon Recall</a>; <a href="../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.html">2026-05-12 - Di Wu et al - LongMemEval-V2</a>; <a href="../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate</a>; <a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">2026-10-20 - The Databricks AI Research Team - MemCurrent</a>; <a href="../Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.html">undated - Hindsight AI - Homepage benchmark claims</a>; <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">2026-12-02 - Arjun Kumar - The bitter lesson for agent memory</a>; <a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">2026-12-18 - sl4m3 - MemROI benchmark repository</a></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.html">2026-12-21 - Deepesh Sonar - Rashomon Recall</a>; <a href="../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.html">2026-05-12 - Di Wu et al - LongMemEval-V2</a>; <a href="../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate</a>; <a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">2026-10-20 - The Databricks AI Research Team - MemCurrent</a>; <a href="../Articles/undated%20-%20Hindsight%20AI%20-%20Homepage%20benchmark%20claims.html">undated - Hindsight AI - Homepage benchmark claims</a>; <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">2026-12-02 - Arjun Kumar - The bitter lesson for agent memory</a>; <a href="../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">2026-12-18 - sl4m3 - MemROI benchmark repository</a>; <a href="../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">2026-12-04 - Sara Tilly - Why AI memory should keep agent history</a>; <a href="../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">2026-12-20 - momonpya - Eggshell agent work cache</a></td></tr>
 </tbody>
 </table>
 </div>
