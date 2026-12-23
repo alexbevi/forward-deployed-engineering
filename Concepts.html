@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-d19db27f.js";
+            window.path_to_searchindex_js = "searchindex-df57029f.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-64b44e7b.js"></script>
+        <script src="toc-2de26ccd.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -194,26 +194,26 @@
 <tr><th>Concept</th><th>Slug</th><th>Status</th><th>MongoDB position</th><th>Strength</th><th>Last evidence</th></tr>
 </thead>
 <tbody>
-<tr><td><a href="Concepts/Ontology%20and%20controlled%20vocabulary.html">Ontology and controlled vocabulary</a></td><td><code>ontology-vocabulary</code></td><td>watching</td><td>gap</td><td>weak</td><td>2026-12-21</td></tr>
-<tr><td><a href="Concepts/Versioned%20memory%20and%20supersession.html">Versioned memory and supersession</a></td><td><code>versioned-supersession</code></td><td>watching</td><td>partial</td><td>strong</td><td>2026-12-22</td></tr>
-<tr><td><a href="Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.html">Security, tenancy and secrets in memory</a></td><td><code>memory-security-tenancy</code></td><td>watching</td><td>partial</td><td>moderate</td><td>2026-12-22</td></tr>
-<tr><td><a href="Concepts/Hybrid%20and%20lexical%20retrieval.html">Hybrid and lexical retrieval</a></td><td><code>hybrid-lexical-retrieval</code></td><td>watching</td><td>have</td><td>strong</td><td>2026-12-22</td></tr>
+<tr><td><a href="Concepts/Ontology%20and%20controlled%20vocabulary.html">Ontology and controlled vocabulary</a></td><td><code>ontology-vocabulary</code></td><td>watching</td><td>gap</td><td>weak</td><td>2026-12-23</td></tr>
+<tr><td><a href="Concepts/Versioned%20memory%20and%20supersession.html">Versioned memory and supersession</a></td><td><code>versioned-supersession</code></td><td>watching</td><td>partial</td><td>strong</td><td>2026-12-23</td></tr>
+<tr><td><a href="Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.html">Security, tenancy and secrets in memory</a></td><td><code>memory-security-tenancy</code></td><td>watching</td><td>partial</td><td>moderate</td><td>2026-12-23</td></tr>
+<tr><td><a href="Concepts/Hybrid%20and%20lexical%20retrieval.html">Hybrid and lexical retrieval</a></td><td><code>hybrid-lexical-retrieval</code></td><td>watching</td><td>have</td><td>strong</td><td>2026-12-23</td></tr>
 <tr><td><a href="Concepts/Provenance%20and%20as-of%20reads.html">Provenance and as-of reads</a></td><td><code>provenance-as-of-reads</code></td><td>watching</td><td>gap</td><td>strong</td><td>2026-12-22</td></tr>
-<tr><td><a href="Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.html">Benchmark divergence and own-task evaluation</a></td><td><code>own-task-evaluation</code></td><td>watching</td><td>gap</td><td>strong</td><td>2026-12-22</td></tr>
-<tr><td><a href="Concepts/Database-native%20memory.html">Database-native memory</a></td><td><code>database-native-memory</code></td><td>watching</td><td>have</td><td>strong</td><td>2026-12-22</td></tr>
+<tr><td><a href="Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.html">Benchmark divergence and own-task evaluation</a></td><td><code>own-task-evaluation</code></td><td>watching</td><td>gap</td><td>strong</td><td>2026-12-23</td></tr>
+<tr><td><a href="Concepts/Database-native%20memory.html">Database-native memory</a></td><td><code>database-native-memory</code></td><td>watching</td><td>have</td><td>strong</td><td>2026-12-23</td></tr>
 <tr><td><a href="Concepts/Retention%2C%20expiry%20and%20scoped%20deletion.html">Retention, expiry and scoped deletion</a></td><td><code>retention-deletion</code></td><td>watching</td><td>gap</td><td>strong</td><td>2026-12-22</td></tr>
 <tr><td><a href="Concepts/Offline%20consolidation%20and%20silent-loss%20checks.html">Offline consolidation and silent-loss checks</a></td><td><code>offline-consolidation</code></td><td>watching</td><td>partial</td><td>strong</td><td>2026-12-22</td></tr>
 </tbody>
 </table>
 </div>
-<p>Two seeded concepts clear the bar only narrowly. In <a href="Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.html">Security, tenancy and secrets in memory</a> and <a href="Concepts/Database-native%20memory.html">Database-native memory</a>, every source is a vendor, and the only paper is Oracle’s own technical report.</p>
+<p>Two seeded concepts clear the bar only narrowly. In <a href="Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.html">Security, tenancy and secrets in memory</a> and <a href="Concepts/Database-native%20memory.html">Database-native memory</a>, every measured or product source is a vendor. Since 2026-12-23, database-native memory also has one non-vendor paper, which argues without measuring.</p>
 <h2 id="candidates"><a class="header" href="#candidates">Candidates</a></h2>
 <p>Below the bar. One line each: slug, why it might matter, sources so far.</p>
 <ul>
-<li><code>cross-agent-shared-memory</code>: one memory that several agents or users read and write. Vendor-only so far: <a href="Resources/Honcho.html">Honcho</a>, <a href="Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a> shared namespaces, <a href="Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a> over MCP, <a href="Resources/Zep.html">Zep</a> shared graphs, <a href="Resources/Semvec.html">Semvec</a> Cortex. The Cognoscenti shared-memory benchmark was read in the 2026-12-22 scan without a record.</li>
+<li><code>cross-agent-shared-memory</code>: one memory that several agents or users read and write. Mostly vendor: <a href="Resources/Honcho.html">Honcho</a>, <a href="Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a> shared namespaces, <a href="Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a> over MCP, <a href="Resources/Zep.html">Zep</a> shared graphs, <a href="Resources/Semvec.html">Semvec</a> Cortex, and on 2026-12-23 <a href="Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.html">LangChain team agent</a> and the <a href="Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a> paper. The Cognoscenti shared-memory benchmark was read in the 2026-12-22 scan without a record. Now has vendor and paper sources, so the Friday roll-up should test it against the admission bar.</li>
 <li><code>graph-memory</code>: graph traversal over memories. <a href="Resources/Graphiti.html">Graphiti</a>, <a href="Resources/Zep.html">Zep</a>, <a href="Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a>, Partenit’s argument for graph stores. No concrete MongoDB product action yet beyond what <code>provenance-as-of-reads</code> and <code>ontology-vocabulary</code> cover.</li>
 <li><code>memory-portability</code>: export and import of memory between products. One family: <a href="Articles/2026-12-18%20-%20Cognee%20-%20cognee%20v1.6.17%20release.html">Cognee’s COGX 1.0</a> and <a href="Articles/2026-12-19%20-%20Xavier%20Francuski%20-%208%20cognee%20alternatives.html">its alternatives post</a>.</li>
-<li><code>code-memory</code>: memory of repository structure for coding agents. Two sources: <a href="Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.html">Spanner code graphs</a> and <a href="Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">Eggshell</a>.</li>
+<li><code>code-memory</code>: memory of repository structure for coding agents. Two sources: <a href="Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.html">Spanner code graphs</a> and <a href="Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">Eggshell</a>. Added 2026-12-23: <a href="Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.html">Cognee v1.6.18</a> extends its code graph, a third source. For the Friday roll-up to test against the bar.</li>
 <li><code>handoff-state-packets</code>: passing small deterministic state at agent or model handoffs instead of prose. One source: <a href="Articles/2026-12-17%20-%20TJ%20Barton%20-%20Amnesic%20Orchestration.html">Amnesic Orchestration</a>.</li>
 </ul>
 <h2 id="how-this-is-maintained"><a class="header" href="#how-this-is-maintained">How this is maintained</a></h2>
@@ -224,6 +224,7 @@
 <li><strong>Monthly pass.</strong> Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.</li>
 </ul>
 <h2 id="change-log"><a class="header" href="#change-log">Change log</a></h2>
+<p>2026-12-23: daily scan added ledger entries to six concepts and new sources to the <code>cross-agent-shared-memory</code> and <code>code-memory</code> candidates. Status, strength and owner decisions unchanged.</p>
 <p>2026-12-22: <a href="Concepts/Hybrid%20and%20lexical%20retrieval.html">Hybrid and lexical retrieval</a> position moved from partial to have, because the public Python memory SDK reference documents text and hybrid retrieval modes. Found while building <a href="Database%20vendor%20memory%20comparison.html">Database vendor memory comparison</a>. Status and strength unchanged.</p>
 <p>2026-12-22: merged the candidate <code>cost-vs-raw-history</code> into <a href="Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.html">Benchmark divergence and own-task evaluation</a> on the owner’s approval. Its Memgraph and Eggshell token results joined that ledger, and MemROI’s cost-per-correct-answer framing joined the concept and product action. Status, strength and owner decision unchanged. Five candidates remain.</p>
 <p>2026-12-22: created the collection with nine active concepts seeded from existing vault records and six candidates. Added the <code>concept</code> type, the cap and staleness checks to the shared validator, and <a href="Bases/Memory%20concepts.html">Memory concepts</a>.</p>
@@ -239,16 +240,17 @@
 <tr><td>collection</td><td>agentic-memory</td></tr>
 <tr><td>status</td><td>evolving</td></tr>
 <tr><td>created</td><td>2026-12-22</td></tr>
-<tr><td>updated</td><td>2026-12-22</td></tr>
+<tr><td>updated</td><td>2026-12-23</td></tr>
 <tr><td>tags</td><td>agentic-memory; agentic-memory/concept</td></tr>
 </tbody>
 </table>
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (2)</summary>
+<summary>Referenced by (3)</summary>
 <ul>
 <li><a href="Database%20vendor%20memory%20comparison.html">Database vendor memory comparison</a></li>
+<li><a href="Memory%20scans/Daily/2026-12-23%20scan.html">Memory scan 2026-12-23</a></li>
 <li><a href="Memory%20Systems.html">Memory systems</a></li>
 </ul>
 </details>

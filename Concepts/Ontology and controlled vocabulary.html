@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-d19db27f.js";
+            window.path_to_searchindex_js = "../searchindex-df57029f.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-64b44e7b.js"></script>
+        <script src="../toc-2de26ccd.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -186,13 +186,14 @@
 </ul>
 <h2 id="evidence-ledger"><a class="header" href="#evidence-ledger">Evidence ledger</a></h2>
 <ul>
+<li>2026-12-23, measured: <a href="../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a> traces conflict detection to facts landing on a curated set of topic pages and tags: its governed arms detect 29 of 30 and a stock personal-assistant schema detects none. One single-run control arm on an authored benchmark, so it is weak support.</li>
 <li>2026-12-21, opinion: <a href="../Articles/2026-06-23%20-%20Sriram%20Narasimhan%20-%20Your%20agent%20memory%20probably%20needs%20an%20ontology.html">Narasimhan</a> argues that every multi-writer memory needs a small extraction schema (about 20 classes, 15 relations, aliases) from day one, and that OWL/SHACL belongs only to a few contested terms behind a human gate. Hypothetical examples.</li>
 <li>2026-12-21, vendor-claim: <a href="../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">Pivot on the SurrealDB blog</a> types assertions by voice and kind in the application schema and keeps reviewer decisions as separate records. Fictional walkthrough, no results.</li>
 <li>2026-12-21, opinion: <a href="../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">Partenit</a> argues for typed entities with domain, range and cardinality constraints in a graph store. No evidence cited.</li>
 <li>2026-12-21, opinion: <a href="../Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.html">Partenit’s earlier overview</a> makes the same case. Same evidence family as the entry above, so it adds no independent support.</li>
 <li>2026-12-21, vendor-claim: <a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">Cognee</a> describes ontology grounding with fuzzy matching and a per-node validity flag. It claims fewer duplicates and better answers and measures neither.</li>
 </ul>
-<p>The cluster agrees that unconstrained extraction fragments entities into near-duplicates. It disagrees on how much ontology to build and where it lives. No source measures the effect.</p>
+<p>The cluster agrees that unconstrained extraction fragments entities into near-duplicates. It disagrees on how much ontology to build and where it lives. Only one source measures an effect, on conflict detection with a curated page vocabulary (BeliefGraph, added 2026-12-23), and none measures duplicate entities.</p>
 <h2 id="mongodb-position"><a class="header" href="#mongodb-position">MongoDB position</a></h2>
 <p>Fact, from the <a href="https://www.mongodb.com/docs/agentengine/add-features/memory-types">memory types page</a> as recorded in <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a>: the <code>taxonomic</code> type holds domain terms and definitions that an LLM extracts from conversations, project-wide with org visibility. The pages read describe no import of a reference vocabulary, no canonicalisation step and no constraint or validation gate on extracted memories.</p>
 <p>Gap: there is no documented way to bring a domain vocabulary.</p>
@@ -221,18 +222,18 @@
 <tr><td>mongodb_position</td><td>gap</td></tr>
 <tr><td>mongodb_position_source</td><td>https://www.mongodb.com/docs/agentengine/add-features/memory-types</td></tr>
 <tr><td>evidence_strength</td><td>weak</td></tr>
-<tr><td>independent_sources</td><td>4</td></tr>
+<tr><td>independent_sources</td><td>5</td></tr>
 <tr><td>content_types</td><td>vendor; practitioner</td></tr>
 <tr><td>product_action</td><td>Let a project import a controlled vocabulary (terms, aliases, allowed relations) and canonicalise extracted memories against it, flagging unmatched terms.</td></tr>
 <tr><td>first_seen</td><td>2026-12-21</td></tr>
-<tr><td>last_evidence</td><td>2026-12-21</td></tr>
+<tr><td>last_evidence</td><td>2026-12-23</td></tr>
 <tr><td>last_reviewed</td><td>2026-12-22</td></tr>
 <tr><td>owner_decision</td><td></td></tr>
 <tr><td>created</td><td>2026-12-22</td></tr>
-<tr><td>updated</td><td>2026-12-22</td></tr>
+<tr><td>updated</td><td>2026-12-23</td></tr>
 <tr><td>tags</td><td>agentic-memory; agentic-memory/concept</td></tr>
 <tr><td>resources</td><td><a href="../Resources/Cognee.html">Cognee</a>; <a href="../Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a>; <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a></td></tr>
-<tr><td>sources</td><td><a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">2026-03-17 - David Myriel - Grounding AI memory with ontologies</a>; <a href="../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems</a>; <a href="../Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.html">2025-07-25 - Partenit - Ontological memory in AI</a>; <a href="../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">2026-10-29 - Jon Aiken - Remembering the correction</a>; <a href="../Articles/2026-06-23%20-%20Sriram%20Narasimhan%20-%20Your%20agent%20memory%20probably%20needs%20an%20ontology.html">2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology</a></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">2026-03-17 - David Myriel - Grounding AI memory with ontologies</a>; <a href="../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems</a>; <a href="../Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.html">2025-07-25 - Partenit - Ontological memory in AI</a>; <a href="../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">2026-10-29 - Jon Aiken - Remembering the correction</a>; <a href="../Articles/2026-06-23%20-%20Sriram%20Narasimhan%20-%20Your%20agent%20memory%20probably%20needs%20an%20ontology.html">2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology</a>; <a href="../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">2026-12-22 - Jianhong Xin et al - BeliefGraph</a></td></tr>
 </tbody>
 </table>
 </div>
