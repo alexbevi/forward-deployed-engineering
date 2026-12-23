@@ -2,7 +2,7 @@
 
 ## When to use it
 
-When defining an agent's initial action scope or considering more autonomy. This is our proposed adaptation of the source, not a validated procedure or a universal requirement to progress toward automation.
+When defining an agent's initial action scope or considering more autonomy. This is a proposed procedure. The appropriate action scope can stay fixed.
 
 ## Source idea
 
@@ -18,7 +18,7 @@ When defining an agent's initial action scope or considering more autonomy. This
 4. Make audit evidence, exception context, escalation, containment, and recovery explicit for the chosen action scope.
 5. Test representative authorised, unauthorised, incomplete, conflicting, and out-of-scope cases. Report accepted and escalated volumes; escalation of every case is not task transfer.
 6. Agree stopping conditions for unsupported material findings, lost obligations, inaccessible required sources, unauthorized commitments, and persistent quality or service deterioration.
-7. Review operational outcomes and residual human effort with the accountable owner before changing permissions or action scope. Revisit the decision when policies, sources, tools, or models change.
+7. Review operational outcomes and residual human effort before changing permissions or action scope. Have the delivery team submit the evidence and a named customer approver record the decision, including whether stop and recovery controls are ready. [Xebia's illustrative workflow](../Articles/2026-12-22%20-%20Gaurav%20Tripathi%20-%20How%20a%20forward%20deployed%20engineering%20pod%20works.md) provides one example of this division of responsibility. Revisit the decision when policies, sources, tools, or models change.
 
 ## Artifact and checks
 
@@ -32,11 +32,11 @@ No local use is recorded. Return to [Playbooks](../Playbooks.md) and [FDE](../FD
 | --- | --- |
 | collection | fde |
 | created | 2026-10-06 |
-| updated | 2026-10-07T08:35 |
+| updated | 2026-12-23 |
 | tags | fde |
 | type | playbook |
 | status | draft |
 | practice_status | proposed |
 | purpose | Choose and review the actions an agent may take |
-| sources | [undated - Atlassian - Forward deployed engineering playbook](../Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.md); [2026-09-24 - Jeremy Canale - The Last Human Gate](../Articles/2026-09-24%20-%20Jeremy%20Canale%20-%20The%20Last%20Human%20Gate.md) |
+| sources | [undated - Atlassian - Forward deployed engineering playbook](../Articles/undated%20-%20Atlassian%20-%20Forward%20deployed%20engineering%20playbook.md); [2026-09-24 - Jeremy Canale - The Last Human Gate](../Articles/2026-09-24%20-%20Jeremy%20Canale%20-%20The%20Last%20Human%20Gate.md); [2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works](../Articles/2026-12-22%20-%20Gaurav%20Tripathi%20-%20How%20a%20forward%20deployed%20engineering%20pod%20works.md) |
 | local_observations |  |

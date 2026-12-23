@@ -4,6 +4,8 @@ How do FDEs understand a customer's problem and deliver a solution that works in
 
 ## Catalogue
 
+- [Tripathi, Xebia, 2026](../Articles/2026-12-22%20-%20Gaurav%20Tripathi%20-%20How%20a%20forward%20deployed%20engineering%20pod%20works.md). Vendor-described role split and customer approval for expanded agent autonomy, illustrated with invoice processing.
+
 - [Dudhara, Aubergine, 2026](../Articles/2026-12-21%20-%20Sarthak%20Dudhara%20-%20Forward%20deployed%20engineer%20and%20designer%20pairing.md). Requester and frontline decision-maker gaps as an adoption risk and a reason to consider embedded design.
 
 - [Gautham B, Mactores, 2026](../Articles/2026-12-17%20-%20Gautham%20B%20-%20The%20Forward-Deployed%20Engineering%20Model%20Explained.md). Vendor-described phase gates, riskiest-assumption proof first and rehearsed cutover.
@@ -57,5 +59,5 @@ Use [Scope an engagement](../Playbooks/Scope%20an%20engagement.md), [Build and r
 | collection | fde |
 | status | evolving |
 | created | 2026-10-05 |
-| updated | 2026-12-22 |
+| updated | 2026-12-23 |
 | tags | fde; fde/discovery; fde/execution |

@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "a5b81af11cb5fa815ca5d3f08700a27faa3a41f6",
+  "source_commit": "032a2231a49e7952132a57dbfba1cf6107dc7ca6",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4324,6 +4324,51 @@
         "Forward deployed engineer and designer pairing": "forward-deployed-engineer-and-designer-pairing"
       }
     },
+    "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md": {
+      "path": "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md",
+      "meta": {
+        "type": "article",
+        "collection": "fde",
+        "title": "How a Forward Deployed Engineering Pod Works: From Business Problem to AI Agent in Production",
+        "author": [
+          "Gaurav Tripathi"
+        ],
+        "site": "Xebia",
+        "url": "https://xebia.com/articles/how-a-forward-deployed-engineering-pod-works-from-business-problem-to-ai-agent-in-production/",
+        "canonical_url": "https://xebia.com/articles/how-a-forward-deployed-engineering-pod-works-from-business-problem-to-ai-agent-in-production/",
+        "publication_date": "2026-12-22",
+        "publication_date_basis": "Visible article date and structured publication metadata",
+        "source_updated": "2026-12-22",
+        "source_updated_basis": "Structured modification metadata",
+        "accessed": "2026-12-23",
+        "created": "2026-12-23",
+        "updated": "2026-12-23",
+        "status": "reviewed",
+        "source_kind": "vendor-point-of-view",
+        "tags": [
+          "fde",
+          "fde/execution",
+          "fde/ownership",
+          "fde/agentic-ai"
+        ],
+        "themes": [
+          "[[Themes/Field discovery and execution]]"
+        ],
+        "evidence_family": "xebia-fde-pod-series",
+        "evidence_basis": [
+          "source-reported-model",
+          "hypothetical-example"
+        ],
+        "contribution": "Separates accountability for business results, delivery and agent controls from the customer decision to expand autonomy.",
+        "playbooks": [
+          "[[Playbooks/Stage agent autonomy]]"
+        ]
+      },
+      "headings": {
+        "How a forward deployed engineering pod works": "how-a-forward-deployed-engineering-pod-works",
+        "Application and limits": "application-and-limits"
+      }
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "path": "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
       "meta": {
@@ -6170,7 +6215,7 @@
       "meta": {
         "collection": "fde",
         "created": "2026-10-06",
-        "updated": "2026-10-07T08:35",
+        "updated": "2026-12-23",
         "tags": [
           "fde"
         ],
@@ -6180,7 +6225,8 @@
         "purpose": "Choose and review the actions an agent may take",
         "sources": [
           "[[Articles/undated - Atlassian - Forward deployed engineering playbook]]",
-          "[[Articles/2026-09-24 - Jeremy Canale - The Last Human Gate]]"
+          "[[Articles/2026-09-24 - Jeremy Canale - The Last Human Gate]]",
+          "[[Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works]]"
         ],
         "local_observations": []
       },
@@ -8130,7 +8176,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "fde",
           "fde/discovery",
@@ -11019,6 +11065,20 @@
       "source_blob": "703409178d7e2c5eb32aeca98c3fd83eaf133bc3",
       "sha256": "764c67206433144a3071e2aad621d6bce7b9c2440c9b400d48937a6b94270ab6"
     },
+    "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md": {
+      "dependencies": {
+        "Playbooks/Stage agent autonomy": [
+          "Playbooks/Stage agent autonomy.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ]
+      },
+      "source_blob": "d435430cf57d7348185c2280c933b318a3d72ce4",
+      "sha256": "d648a3aca23e409e5e043bcaa089d77fa744d16db8f3be333ddfee51ae7ce908"
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
         "Attachments/atlassian-fde-playbook-c9cd5956a217.pdf": [
@@ -12014,7 +12074,7 @@
     },
     "Bases/Playbooks.md": {
       "dependencies": {
-        "base:Bases/Playbooks.base": "698a95d8946450246d7920d131fdea7f099f74244af4ce72d02c97bc55e39517",
+        "base:Bases/Playbooks.base": "0e9f93fac62f11c32ed8801ee1d83036121ca4f9578bf38bd2d55ebf49202158",
         "Playbooks/Build and review safely.md": [
           "Playbooks/Build and review safely.md",
           ""
@@ -12170,10 +12230,14 @@
         "Playbooks/Stage agent autonomy.md": [
           "Playbooks/Stage agent autonomy.md",
           ""
+        ],
+        "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works": [
+          "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md",
+          ""
         ]
       },
       "source_blob": "68cc8706522ff3e1ad8660172d56d7053ee8b215",
-      "sha256": "fbdb6848db08708a67799c61453bd2aa5408b013ab45aa41cd5c4c0bdf76b88f"
+      "sha256": "b4f11a9e10cb7f9827a75bc96d405b5539b9b1339b9b92769db9f503791d3805"
     },
     "Bases/Resources.md": {
       "dependencies": {
@@ -12248,7 +12312,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "a8fe289bc5b2383ca63d5fd330ec883564e8196811545d1e2d80e9a0afa3c730",
+        "base:Bases/Sources.base": "0b437139b59ec8e3652932c6c4acf00360a2bf5fd26ba1f32b6950d2bdf55b07",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -12481,6 +12545,10 @@
           "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md",
           ""
         ],
+        "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md": [
+          "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md",
+          ""
+        ],
         "Articles/undated - Atlassian - Forward deployed engineering playbook.md": [
           "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
           ""
@@ -12503,7 +12571,7 @@
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "467e668914b5caab428e8794c82e02e0c4b99eda718a8385ffd129053149ce91"
+      "sha256": "3d8a87f75691144b6a25d4b0f89e93c5eddd9392b80f2323f515b855050744af"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -14592,6 +14660,10 @@
           "Articles/2026-09-24 - Jeremy Canale - The Last Human Gate.md",
           ""
         ],
+        "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works": [
+          "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md",
+          ""
+        ],
         "Playbooks": [
           "Playbooks.md",
           ""
@@ -14605,8 +14677,8 @@
           ""
         ]
       },
-      "source_blob": "c7ea9ec1a3180a4f04dfd15e4b5ae737c62cf529",
-      "sha256": "df6ced13a954035ed9e1c93a5d1a524a65501fb6d609736c8a5ff0616c2298ad"
+      "source_blob": "8e14de80e9b29fecca5d50a3509e237d1dfb0eca",
+      "sha256": "fd62705b741647c8b56953d9fef437a3eaa1ad6a97f604af30e1df49df5c2236"
     },
     "README.md": {
       "dependencies": {
@@ -15553,6 +15625,10 @@
     },
     "Themes/Field discovery and execution.md": {
       "dependencies": {
+        "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works": [
+          "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md",
+          ""
+        ],
         "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing": [
           "Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing.md",
           ""
@@ -15702,8 +15778,8 @@
           ""
         ]
       },
-      "source_blob": "44d5fdca05890e212b12dc0b26b28e02bbb75628",
-      "sha256": "7ab56edd55ed78cf997cf59b5bc32716cd3687523307ad6e5b5ab3822dc2e4ad"
+      "source_blob": "9d852ccc953c1aaade90175d7d7f06769f79aa16",
+      "sha256": "1bd2fa9b1f381c77b7d0106e84f4bbfd932f35dc5a39b00b6cc89f1fd8dd820c"
     },
     "Themes/Ownership and sustainable delivery.md": {
       "dependencies": {
