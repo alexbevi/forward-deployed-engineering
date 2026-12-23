@@ -1,7 +1,7 @@
 ---
 collection: fde
 created: 2026-10-06
-updated: 2026-10-07T08:35
+updated: 2026-12-23
 tags:
   - fde
 type: playbook
@@ -11,6 +11,7 @@ purpose: Choose and review the actions an agent may take
 sources:
   - "[[Articles/undated - Atlassian - Forward deployed engineering playbook]]"
   - "[[Articles/2026-09-24 - Jeremy Canale - The Last Human Gate]]"
+  - "[[Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works]]"
 local_observations: []
 ---
 
@@ -18,7 +19,7 @@ local_observations: []
 
 ## When to use it
 
-When defining an agent's initial action scope or considering more autonomy. This is our proposed adaptation of the source, not a validated procedure or a universal requirement to progress toward automation.
+When defining an agent's initial action scope or considering more autonomy. This is a proposed procedure. The appropriate action scope can stay fixed.
 
 ## Source idea
 
@@ -34,7 +35,7 @@ When defining an agent's initial action scope or considering more autonomy. This
 4. Make audit evidence, exception context, escalation, containment, and recovery explicit for the chosen action scope.
 5. Test representative authorised, unauthorised, incomplete, conflicting, and out-of-scope cases. Report accepted and escalated volumes; escalation of every case is not task transfer.
 6. Agree stopping conditions for unsupported material findings, lost obligations, inaccessible required sources, unauthorized commitments, and persistent quality or service deterioration.
-7. Review operational outcomes and residual human effort with the accountable owner before changing permissions or action scope. Revisit the decision when policies, sources, tools, or models change.
+7. Review operational outcomes and residual human effort before changing permissions or action scope. Have the delivery team submit the evidence and a named customer approver record the decision, including whether stop and recovery controls are ready. [[Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works|Xebia's illustrative workflow]] provides one example of this division of responsibility. Revisit the decision when policies, sources, tools, or models change.
 
 ## Artifact and checks
 

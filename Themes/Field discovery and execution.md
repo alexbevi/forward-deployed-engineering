@@ -3,7 +3,7 @@ type: theme
 collection: fde
 status: evolving
 created: 2026-10-05
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - fde
   - fde/discovery
@@ -15,6 +15,8 @@ tags:
 How do FDEs understand a customer's problem and deliver a solution that works in practice?
 
 ## Catalogue
+
+- [[Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works|Tripathi, Xebia, 2026]]. Vendor-described role split and customer approval for expanded agent autonomy, illustrated with invoice processing.
 
 - [[Articles/2026-12-21 - Sarthak Dudhara - Forward deployed engineer and designer pairing|Dudhara, Aubergine, 2026]]. Requester and frontline decision-maker gaps as an adoption risk and a reason to consider embedded design.
 
