@@ -14,6 +14,7 @@ Interpretation. Atlas already has full-text search, vector search and fusion sta
 
 ## Evidence ledger
 
+- 2026-12-23, measured: [TagGraph v2](../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.md) finds generated tags added to the indexed text raise hybrid complete-evidence retrieval from 81.23% to 84.00%. Its own tag filter scores 84.62% QA against 81.85% for hybrid, an interval that includes zero.
 - 2026-12-22, vendor-claim: [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents VECTOR, KEYWORD and HYBRID search strategies.
 - 2026-12-22, vendor-claim: [Honcho](../Resources/Honcho.md) documents BM25 and vector search for peer and session search.
 - 2026-12-21, measured: [IMPRINT](../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.md) reports a training-free rare-token index beating dense and structured baselines on LoCoMo (R@3 +13.90) and LongMemEval (R@3 +15.75). Single-group preprint, retrieval metrics only.
@@ -53,15 +54,15 @@ Store memories that mention ticket IDs. Query for one ID with vector-only retrie
 | mongodb_position | have |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/ |
 | evidence_strength | strong |
-| independent_sources | 8 |
+| independent_sources | 9 |
 | content_types | paper; vendor |
 | product_action | Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool. |
 | first_seen | 2026-12-11 |
-| last_evidence | 2026-12-22 |
+| last_evidence | 2026-12-23 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-22 |
+| updated | 2026-12-23 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Honcho](../Resources/Honcho.md); [Hindsight](../Resources/Hindsight.md); [Mem0](../Resources/Mem0.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
-| sources | [2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory](../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.md); [2026-12-02 - Arjun Kumar - The bitter lesson for agent memory](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md) |
+| sources | [2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory](../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.md); [2026-12-02 - Arjun Kumar - The bitter lesson for agent memory](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md); [2026-12-22 - Yu-Shu Chen et al - TagGraph v2](../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.md) |

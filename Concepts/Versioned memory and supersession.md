@@ -17,6 +17,7 @@ Interpretation. Stale-as-current answers are the failure buyers notice first. Mo
 
 ## Evidence ledger
 
+- 2026-12-23, measured: [BeliefGraph](../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.md) detects planted cross-topic conflicts at write time (29 of 30, none with the check off) and retires the losing fact, keeping a decision record. Authored 30-scenario benchmark, and the authors ran the baselines.
 - 2026-12-22, measured: [T-MEM](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md) records whether a new fact confirms, coexists with or supersedes an earlier one, and reports up to 6.3% relative gain on LoCoMo and 18.9% on LongMemEval-S over the strongest baseline. Authors ran the baselines.
 - 2026-12-22, vendor-claim: [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents typed supersedes, refines and duplicates links that keep the older memory.
 - 2026-12-21, measured: [A two-week production A/B](../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.md) reports stale-as-current replies falling from 11.4% to 2.3% with versioned memory. Confounded with a wider memory upgrade.
@@ -56,15 +57,15 @@ Replay a conversation in which a customer's plan changes three times. Show the c
 | mongodb_position | partial |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-extraction |
 | evidence_strength | strong |
-| independent_sources | 8 |
+| independent_sources | 9 |
 | content_types | paper; vendor |
 | product_action | Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement. |
 | first_seen | 2026-12-21 |
-| last_evidence | 2026-12-22 |
+| last_evidence | 2026-12-23 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-22 |
+| updated | 2026-12-23 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [Graphiti](../Resources/Graphiti.md); [Zep](../Resources/Zep.md); [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Mem0](../Resources/Mem0.md) |
-| sources | [2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md); [2026-12-18 - Ming Xu et al - Versioned memory for advertiser support](../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.md); [2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory](../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.md); [2026-12-04 - Sara Tilly - Why AI memory should keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md); [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md) |
+| sources | [2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md); [2026-12-18 - Ming Xu et al - Versioned memory for advertiser support](../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.md); [2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory](../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.md); [2026-12-04 - Sara Tilly - Why AI memory should keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md); [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-12-22 - Jianhong Xin et al - BeliefGraph](../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.md) |

@@ -18,6 +18,7 @@ Interpretation. Atlas already sells encryption, network isolation and access con
 
 ## Evidence ledger
 
+- 2026-12-23, vendor-claim: [LangChain](../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md) splits a team agent's memory into a shared agent layer and a per-user layer so one person's preferences do not reach others. No access-control detail.
 - 2026-12-22, vendor-claim: [Oracle's technical report](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md) states that its user, agent and thread scope flags are retrieval controls, not an authorization boundary, which belongs to database privileges and policy. Vendor-authored paper. [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents Deep Data Security for that boundary.
 - 2026-12-21, vendor-claim: [Mem0's postmortem](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md) reports 721 accounts accessed through forged session cookies and infers the attacker was hunting secrets stored in memories. The vendor's own account.
 - 2026-12-21, vendor-claim: [Redis](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md) claims PII forgetting and audit, and [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md) confirms PII detectors in the docs.
@@ -25,7 +26,7 @@ Interpretation. Atlas already sells encryption, network isolation and access con
 - 2026-12-21, vendor-claim: [Graphiti](../Resources/Graphiti.md)'s README warns that its reference MCP and REST servers do not authenticate callers, so any caller can read or delete data in any group.
 - 2026-12-21, vendor-claim: [Zep](../Resources/Zep.md) lists audit logs, policy-based access and compliance certifications.
 
-Graphiti and Zep share a vendor and count once, which leaves five independent sources. The bar is met narrowly. Every source is a vendor, and the one paper is vendor-authored. No source measures whether redaction or screening works.
+Graphiti and Zep share a vendor and count once, which left five independent sources at seeding (LangChain, added 2026-12-23, makes six). The bar is met narrowly. Every source is a vendor, and the one paper is vendor-authored. No source measures whether redaction or screening works.
 
 ## MongoDB position
 
@@ -57,15 +58,15 @@ Paste an API key and a phone number into a conversation. Show extraction rejecti
 | mongodb_position | partial |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-types |
 | evidence_strength | moderate |
-| independent_sources | 5 |
+| independent_sources | 6 |
 | content_types | vendor; paper |
 | product_action | Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit. |
 | first_seen | 2026-12-21 |
-| last_evidence | 2026-12-22 |
+| last_evidence | 2026-12-23 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-22 |
+| updated | 2026-12-23 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [Mem0](../Resources/Mem0.md); [Zep](../Resources/Zep.md); [Graphiti](../Resources/Graphiti.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
-| sources | [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md); [2026-11-04 - Simba Khadder - The next chapter of Redis Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md); [2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice](../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.md) |
+| sources | [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md); [2026-11-04 - Simba Khadder - The next chapter of Redis Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md); [2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice](../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.md); [2026-12-22 - Ishaan Lal - How to build a company coding agent](../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md) |

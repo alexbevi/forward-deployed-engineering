@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "032a2231a49e7952132a57dbfba1cf6107dc7ca6",
+  "source_commit": "564e39d0278d660d4f2a1522a01dde5aac40839d",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4324,6 +4324,48 @@
         "Forward deployed engineer and designer pairing": "forward-deployed-engineer-and-designer-pairing"
       }
     },
+    "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md": {
+      "path": "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "cognee v1.6.18 release notes",
+        "author": [
+          "Cognee"
+        ],
+        "site": "GitHub",
+        "url": "https://github.com/topoteretes/cognee/releases/tag/v1.6.18",
+        "canonical_url": "https://github.com/topoteretes/cognee/releases/tag/v1.6.18",
+        "publication_date": "2026-12-22",
+        "publication_date_basis": "Date shown on the page.",
+        "accessed": "2026-12-23",
+        "created": "2026-12-23",
+        "updated": "2026-12-23",
+        "status": "reviewed",
+        "source_kind": "vendor-release-notes",
+        "evidence_family": "cognee-release-1-6-18",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Release notes adding code-graph branch selection, file-content attribution on code answers and per-file lessons, read as notes only",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Cognee]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "cognee v1.6.18 release notes": "cognee-v1618-release-notes",
+        "What the notes say": "what-the-notes-say",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md": {
       "path": "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md",
       "meta": {
@@ -4367,6 +4409,206 @@
       "headings": {
         "How a forward deployed engineering pod works": "how-a-forward-deployed-engineering-pod-works",
         "Application and limits": "application-and-limits"
+      }
+    },
+    "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md": {
+      "path": "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "How to build a company coding agent",
+        "author": [
+          "Ishaan Lal"
+        ],
+        "site": "LangChain",
+        "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+        "canonical_url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+        "publication_date": "2026-12-22",
+        "publication_date_basis": "Date shown on the page.",
+        "accessed": "2026-12-23",
+        "created": "2026-12-23",
+        "updated": "2026-12-23",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "langchain-company-coding-agent-2026-12",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "A team coding agent on LangSmith Managed Agents with a shared agent memory layer and a separate per-user layer, as a vendor tutorial with no measurements",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "How to build a company coding agent": "how-to-build-a-company-coding-agent",
+        "What the post says": "what-the-post-says",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md": {
+      "path": "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
+        "author": [
+          "Jianhong Xin",
+          "Jake Schulte",
+          "Vinod Durairaj",
+          "Gary Chen",
+          "Rajeev Ranjan",
+          "Terry Ding",
+          "Juan Pablo De la Cruz Weinstein"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Amazon (author email addresses)",
+        "url": "https://arxiv.org/html/2612.36217v1",
+        "canonical_url": "https://arxiv.org/abs/2612.36217v1",
+        "publication_date": "2026-12-22",
+        "publication_date_basis": "arXiv v1 date on the HTML page; announced 2026-12-23.",
+        "accessed": "2026-12-23",
+        "created": "2026-12-23",
+        "updated": "2026-12-23",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.36217",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.36217v1",
+        "evidence_family": "arxiv-2612-36217",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A shared team memory that finds cross-topic conflicts when a fact is written and settles them under a team rule file, tested on an authored finance benchmark and one LoCoMo conversation",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/temporal",
+          "agentic-memory/shared"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory": "beliefgraph-query-independent-conflict-detection-and-resolution-for-long-term-agent-memory",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md": {
+      "path": "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+        "author": [
+          "Yu Wang",
+          "Bowen Qin",
+          "Xinle Wu",
+          "Yao Lu",
+          "Jiaheng Lu"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "University of Helsinki and National University of Singapore",
+        "url": "https://arxiv.org/html/2612.36815v1",
+        "canonical_url": "https://arxiv.org/abs/2612.36815v1",
+        "publication_date": "2026-12-22",
+        "publication_date_basis": "arXiv v1 date on the HTML page; announced 2026-12-23.",
+        "accessed": "2026-12-23",
+        "created": "2026-12-23",
+        "updated": "2026-12-23",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.36815",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.36815v1",
+        "evidence_family": "arxiv-2612-36815",
+        "evidence_basis": [
+          "conceptual-argument"
+        ],
+        "contribution": "A database-research tutorial proposal that treats agent memory as a write, maintain and retrieve workload across five database paradigms",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/database"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers": "long-term-memory-as-a-database-workload-foundations-systems-and-research-frontiers",
+        "What it argues": "what-it-argues",
+        "Evidence status": "evidence-status",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md": {
+      "path": "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+        "author": [
+          "Yu-Shu Chen",
+          "Yu-Jung Liang",
+          "Pengtao Xie"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "University of California, San Diego",
+        "url": "https://arxiv.org/html/2612.36145v1",
+        "canonical_url": "https://arxiv.org/abs/2612.36145v1",
+        "publication_date": "2026-12-22",
+        "publication_date_basis": "arXiv v1 date on the HTML page; announced 2026-12-23.",
+        "accessed": "2026-12-23",
+        "created": "2026-12-23",
+        "updated": "2026-12-23",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.36145",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.36145v1",
+        "evidence_family": "arxiv-2612-36145",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Preserved interactions indexed with grounded who/what/when/where/why tags, with inspectable admission, ranking and packing, against BM25, dense and hybrid baselines",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/retrieval"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval": "taggraph-v2-hierarchical-5w-filtering-for-auditable-agent-memory-retrieval",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
       }
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
@@ -4730,7 +4972,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -4755,7 +4997,7 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 10,
+        "independent_sources": 11,
         "content_types": [
           "paper",
           "vendor",
@@ -4763,11 +5005,11 @@
         ],
         "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-22",
+        "last_evidence": "2026-12-23",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -4789,7 +5031,8 @@
           "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
           "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]",
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
-          "[[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]"
+          "[[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]",
+          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
         ]
       },
       "headings": {
@@ -4814,18 +5057,18 @@
         "mongodb_position": "have",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 6,
+        "independent_sources": 7,
         "content_types": [
           "vendor",
           "paper"
         ],
         "product_action": "Show that memory collections inherit Atlas operations (backup, encryption, access control, query) and compete on lifecycle controls, since \"memory in your database\" alone no longer separates vendors.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-22",
+        "last_evidence": "2026-12-23",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -4844,7 +5087,8 @@
           "[[Articles/2026-05-18 - Rowan Trollope - Context is all you need]]",
           "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
           "[[Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents]]",
-          "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
+          "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
+          "[[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload]]"
         ]
       },
       "headings": {
@@ -4869,18 +5113,18 @@
         "mongodb_position": "have",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/",
         "evidence_strength": "strong",
-        "independent_sources": 8,
+        "independent_sources": 9,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-22",
+        "last_evidence": "2026-12-23",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -4896,7 +5140,8 @@
         ],
         "sources": [
           "[[Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory]]",
-          "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
+          "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
+          "[[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2]]"
         ]
       },
       "headings": {
@@ -4974,18 +5219,18 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "weak",
-        "independent_sources": 4,
+        "independent_sources": 5,
         "content_types": [
           "vendor",
           "practitioner"
         ],
         "product_action": "Let a project import a controlled vocabulary (terms, aliases, allowed relations) and canonicalise extracted memories against it, flagging unmatched terms.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-21",
+        "last_evidence": "2026-12-23",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5000,7 +5245,8 @@
           "[[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems]]",
           "[[Articles/2025-07-25 - Partenit - Ontological memory in AI]]",
           "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]",
-          "[[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology]]"
+          "[[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology]]",
+          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
         ]
       },
       "headings": {
@@ -5129,18 +5375,18 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "moderate",
-        "independent_sources": 5,
+        "independent_sources": 6,
         "content_types": [
           "vendor",
           "paper"
         ],
         "product_action": "Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-22",
+        "last_evidence": "2026-12-23",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5158,7 +5404,8 @@
           "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]",
           "[[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]]",
           "[[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]",
-          "[[Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice]]"
+          "[[Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice]]",
+          "[[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent]]"
         ]
       },
       "headings": {
@@ -5183,18 +5430,18 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
         "evidence_strength": "strong",
-        "independent_sources": 8,
+        "independent_sources": 9,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-22",
+        "last_evidence": "2026-12-23",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5212,7 +5459,8 @@
           "[[Articles/2026-12-18 - Ming Xu et al - Versioned memory for advertiser support]]",
           "[[Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory]]",
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
-          "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]"
+          "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]",
+          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
         ]
       },
       "headings": {
@@ -5292,7 +5540,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory"
         ]
@@ -5359,6 +5607,31 @@
         "Dropped as duplicates": "dropped-as-duplicates"
       }
     },
+    "Memory scans/Daily/2026-12-23 scan.md": {
+      "path": "Memory scans/Daily/2026-12-23 scan.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "daily",
+        "scan_date": "2026-12-23",
+        "status": "reviewed",
+        "created": "2026-12-23",
+        "updated": "2026-12-23",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory scan 2026-12-23": "memory-scan-2026-12-23",
+        "Coverage": "coverage",
+        "Papers": "papers",
+        "Vendors and products": "vendors-and-products",
+        "Community": "community",
+        "Sources and influencers": "sources-and-influencers",
+        "Dropped as duplicates": "dropped-as-duplicates"
+      }
+    },
     "Memory scans/Sources and influencers.md": {
       "path": "Memory scans/Sources and influencers.md",
       "meta": {
@@ -5367,7 +5640,7 @@
         "scan_kind": "sources",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/scan"
@@ -8136,7 +8409,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-22",
+        "updated": "2026-12-23",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -11065,6 +11338,20 @@
       "source_blob": "703409178d7e2c5eb32aeca98c3fd83eaf133bc3",
       "sha256": "764c67206433144a3071e2aad621d6bce7b9c2440c9b400d48937a6b94270ab6"
     },
+    "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md": {
+      "dependencies": {
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "592cef4445876b70a78db4bbe3a72e1ce7372bb6",
+      "sha256": "35092a1bdce7c136ee9362ecd490ca5387a127bf593def12a850f878597df010"
+    },
     "Articles/2026-12-22 - Gaurav Tripathi - How a forward deployed engineering pod works.md": {
       "dependencies": {
         "Playbooks/Stage agent autonomy": [
@@ -11078,6 +11365,58 @@
       },
       "source_blob": "d435430cf57d7348185c2280c933b318a3d72ce4",
       "sha256": "d648a3aca23e409e5e043bcaa089d77fa744d16db8f3be333ddfee51ae7ce908"
+    },
+    "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md": {
+      "dependencies": {
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "fe67d22aff863eaa13d3fc21411318c3a5331ac0",
+      "sha256": "713ce774f0ae6c64cb9ea030bc7c376cb965b5aee25c2aa9df8668395f2d0d4c"
+    },
+    "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md": {
+      "dependencies": {
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "2db75d427d250a6ad4c8541b2164efaa98fd00ab",
+      "sha256": "ae4dd40b2f313b954944734b9a04704807fb844960b0f72a9f9e231368539572"
+    },
+    "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "f21eb855c4852f74bd45d4ac0ac4b749016e6441",
+      "sha256": "49532a7b4e3036589824192bd95afed005cbc729121aa074b17a5b42f610b0fd"
+    },
+    "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md": {
+      "dependencies": {
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "492842da261ab43ef9d5898fb3d45ae4734e43e9",
+      "sha256": "28d62e975820aa995f7beddb0d4889c03f40c87d556ae102709dc01bfcac5753"
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
@@ -11508,7 +11847,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "e80b41fc92e2f234380b933081d549db02015f4734d332da2bdfef30cebab9a8",
+        "base:Bases/Memory concepts.base": "6daf3aff76e5724595bc2c7d7d619e8b2215455b22d5619d99c5c61b154dc7b0",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -11547,11 +11886,11 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "51f80015fe623a3f032c1e711916aa15db17ff9c2f2121b4fccd87809a97f3d7"
+      "sha256": "788e4d3b945fdd709733819621ebc6d869160dcacb8b644eb7f5e417180e1e95"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
-        "base:Bases/Memory scans.base": "73acf8322d08aaa74a0ba0d1a0edb1098339bb699e353c61d47c9d12fc44ff48",
+        "base:Bases/Memory scans.base": "c231058cda272c0ee88dc694c9063f72e6af96c5b58f11e903c4a11bb99f4115",
         "Memory scans/Daily/2026-12-21 scan.md": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -11560,17 +11899,21 @@
           "Memory scans/Daily/2026-12-22 scan.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-23 scan.md": [
+          "Memory scans/Daily/2026-12-23 scan.md",
+          ""
+        ],
         "Memory scans/Sources and influencers.md": [
           "Memory scans/Sources and influencers.md",
           ""
         ]
       },
       "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
-      "sha256": "bbb3a2c5c6d5a05e76d846661df3fca917190ab2bf9e9c72b44cbfb8f6f1cc79"
+      "sha256": "1f21998748f51f4d1ccd2bff8355f29a96ae704b72af6b7e1db6f5cd3ecf3c55"
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "863d28cb3ce8fcfbda8ae9214f726ac75feb59ea0644198aa6088acac41f6b47",
+        "base:Bases/Memory sources.base": "fd6f0f31a75baee04d0326d0039c129a0d4511d5decec7a0e825376c0b651b1c",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -11695,6 +12038,26 @@
           "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
           ""
         ],
+        "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md": [
+          "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md": [
+          "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md": [
+          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md": [
+          "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md": [
+          "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
+          ""
+        ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
           "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
           ""
@@ -11713,7 +12076,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "ab5548bc828fc6b254bc678e3ba3d2d0fc4844889a64ae22e66ec67f7117837f"
+      "sha256": "1a317df88ccd807dcf0a1caad8c3af8a972a9307e9160fd041274dac8291fa2e"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -12697,6 +13060,14 @@
           "Resources/Semvec.md",
           ""
         ],
+        "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent": [
+          "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
+          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
+          ""
+        ],
         "Resources/Graphiti": [
           "Resources/Graphiti.md",
           ""
@@ -12721,6 +13092,10 @@
           "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
           ""
         ],
+        "Articles/2026-12-22 - Cognee - cognee v1.6.18 release": [
+          "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md",
+          ""
+        ],
         "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration": [
           "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md",
           ""
@@ -12730,8 +13105,8 @@
           ""
         ]
       },
-      "source_blob": "e4c3047f2a2b8981595e889c3538d16dc6dab95d",
-      "sha256": "f02fa9bfd59fbcebfb3f4bcf132fcf49ea98820db7f5a37201bfae0b99b58a97"
+      "source_blob": "fc817b39b16c6e154e3753ea4034643b6f03ffd2",
+      "sha256": "5c9cc62f3fb68f9493700f30d8cc0396c5b879772e5202e5ccf11dc0183463ce"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -12753,6 +13128,10 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
+          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
           ""
         ],
         "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall": [
@@ -12796,8 +13175,8 @@
           ""
         ]
       },
-      "source_blob": "a83ca87d123fc5ab13709c15f5527d4349f33d9d",
-      "sha256": "1f9155887286983f04a8ba1ae2d464891b103afbdb20e783af55bd08267e60e7"
+      "source_blob": "fd9f9722ff7af322fcb19e0ef9739db4bfc6a05a",
+      "sha256": "d4814ba8a46f5725059bcd2025a2293da3cf84520f683a477b7dc91356d0a5b7"
     },
     "Concepts/Database-native memory.md": {
       "dependencies": {
@@ -12815,6 +13194,10 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload": [
+          "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
           ""
         ],
         "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
@@ -12858,8 +13241,8 @@
           ""
         ]
       },
-      "source_blob": "d509779075d3ac5c90a0a8e3ab2e002b80697e1c",
-      "sha256": "44b17a76df226201e40c82010efd0af06f98292fe2a488995a3aec574305a947"
+      "source_blob": "30fff0477895650085d32e11df5ed75341aaedb1",
+      "sha256": "681670e61544ba9c3598daa64469b8b363717a00190a50d51a4d8e1f2cc7f018"
     },
     "Concepts/Hybrid and lexical retrieval.md": {
       "dependencies": {
@@ -12887,6 +13270,10 @@
           "Resources/SurrealDB Agent Memory.md",
           ""
         ],
+        "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2": [
+          "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
+          ""
+        ],
         "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory": [
           "Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory.md",
           ""
@@ -12900,8 +13287,8 @@
           ""
         ]
       },
-      "source_blob": "5586e23673c6e2c560e49efdcf585e3e997c07b6",
-      "sha256": "e238952e913a7f3052604313c1837b9939489d838d5cf62fd0163be9be234fab"
+      "source_blob": "f3cc4c0a85b357c062dfc7fe7316f7182d0fb8db",
+      "sha256": "bd19526b39216f33c053b48eda4d6124b93b4ef239aae89ee5069d6cdae512a5"
     },
     "Concepts/Offline consolidation and silent-loss checks.md": {
       "dependencies": {
@@ -12959,6 +13346,10 @@
           "Resources/SurrealDB Agent Memory.md",
           ""
         ],
+        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
+          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
+          ""
+        ],
         "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology": [
           "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
           ""
@@ -12984,8 +13375,8 @@
           ""
         ]
       },
-      "source_blob": "16c4dc8fa91f837e52ac0c98b62fe7d8a8c0f8f2",
-      "sha256": "f13e1de1534da384b0b695b01ba54b7a359c04149bd5cb6b9a233ca189359a20"
+      "source_blob": "56ec059092a1dc3263a5de782b78a72e796df0dd",
+      "sha256": "8fcac762eee70f2915b050ba73eebda7c186ac2d548860c59332795afb425c39"
     },
     "Concepts/Provenance and as-of reads.md": {
       "dependencies": {
@@ -13097,6 +13488,10 @@
           "Resources/Mem0.md",
           ""
         ],
+        "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent": [
+          "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md",
+          ""
+        ],
         "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
           "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
           ""
@@ -13122,8 +13517,8 @@
           ""
         ]
       },
-      "source_blob": "f28a12feb536fc31472606c3f6e76ebee0f002f8",
-      "sha256": "1c25cfc8fdce192b304b855e0c33f233b0c219a7c43eee6769fa43268f54df3b"
+      "source_blob": "bc627dfaa14d96555f76af575bf9efcc3b818b8d",
+      "sha256": "19c43dabd8a43d31403e9c096e724d080223bf2317e6ffcd19c5d264a9839aef"
     },
     "Concepts/Versioned memory and supersession.md": {
       "dependencies": {
@@ -13145,6 +13540,10 @@
         ],
         "Resources/Oracle AI Agent Memory": [
           "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
+          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
           ""
         ],
         "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval": [
@@ -13172,8 +13571,8 @@
           ""
         ]
       },
-      "source_blob": "764ae93b2d236d013888840caeaa4fe0cff31fa1",
-      "sha256": "9468b8682cb1dea31c7f7636b4b82cb4d9125af6e0b173aa2933851107e77d87"
+      "source_blob": "b700b95ba7839b2ae418d3b2dd97ec1627da6866",
+      "sha256": "5815ea843ca646ac6764217fd462cc488c9bcba6e10519dbe55a9a8ee7432873"
     },
     "Database vendor memory comparison.md": {
       "dependencies": {
@@ -13485,6 +13884,30 @@
           "Concepts.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-23 scan": [
+          "Memory scans/Daily/2026-12-23 scan.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
+          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2": [
+          "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload": [
+          "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent": [
+          "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Cognee - cognee v1.6.18 release": [
+          "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md",
+          ""
+        ],
         "Resources/MongoDB Agent Engine memory": [
           "Resources/MongoDB Agent Engine memory.md",
           ""
@@ -13670,8 +14093,8 @@
           ""
         ]
       },
-      "source_blob": "fea2289570534009b256b796774696c3b73d5e2a",
-      "sha256": "2391fe8ef8f13e3b0a7e0ed78d8f039eb24df5eb0b815a7c7bc85cca2c01a982"
+      "source_blob": "d0640de49940e815fb9396c4434dc6af03dd3b91",
+      "sha256": "b99f31197f3b4e8276c01ed74e6146d426abe569103fcff46291a3db3b3d9968"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -13781,10 +14204,44 @@
       "source_blob": "db1a03e6e26a6b8c65a3806affd9242449b43bdf",
       "sha256": "3d301d04b135fcf87ec5dfc53503003226fa7dd981e63d195332e8ead38d53d2"
     },
+    "Memory scans/Daily/2026-12-23 scan.md": {
+      "dependencies": {
+        "Concepts": [
+          "Concepts.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
+          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2": [
+          "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload": [
+          "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent": [
+          "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Cognee - cognee v1.6.18 release": [
+          "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "982b1f9cae5940aab0ca6e960fc266086e9c85ba",
+      "sha256": "56d11acdfc2b6d2fd2214f53d28738fdf6c9b7f8abcca2cf6ed5874b705ae363"
+    },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "7d46fdbd419937fc280391c51d6f97bd24816ae1",
-      "sha256": "3a56f6c65f0239037049ddd56a254b956c8f753c959bc9e55c28b1c53b341725"
+      "source_blob": "3c78a99ce76420b903ea76ca22afd770ae846273",
+      "sha256": "a707ad4e97dae9696bf3cccc0ab4cfd5be4b1313b933653d9a61e4086c7c547a"
     },
     "Operating models.md": {
       "dependencies": {
@@ -15573,6 +16030,26 @@
           "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
           ""
         ],
+        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
+          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2": [
+          "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload": [
+          "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent": [
+          "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Cognee - cognee v1.6.18 release": [
+          "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md",
+          ""
+        ],
         "Memory scans/Sources and influencers": [
           "Memory scans/Sources and influencers.md",
           ""
@@ -15602,8 +16079,8 @@
           ""
         ]
       },
-      "source_blob": "2446b0a6387a91e4edf1900e95839ec75e5573c0",
-      "sha256": "b60742ca0b3cf706d18abfb3b00850e0060ce01f911971dece5589bd091991dd"
+      "source_blob": "591d895459fad34865517fa0bd07690630561515",
+      "sha256": "6875dde60c5f3f6c7c8da09053da8371a28a8907da79a49ea7136c16723d6ee1"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

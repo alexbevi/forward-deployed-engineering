@@ -12,6 +12,8 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 ## Recent changes
 
+2026-12-23: captured the daily scan ([2026-12-23 scan](Memory%20scans/Daily/2026-12-23%20scan.md)). Five source records: [BeliefGraph](Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.md) on write-time conflict repair in shared memory, [TagGraph v2](Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.md) on tags and hybrid retrieval, [a database-workload tutorial](Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.md), [LangChain's team coding agent](Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md) and [Cognee v1.6.18](Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.md). Six concepts gained ledger entries. No matrix cell or class changed.
+
 2026-12-22: added [Database vendor memory comparison](Database%20vendor%20memory%20comparison.md), which compares MongoDB with Redis Iris, SurrealDB and Oracle across eleven capabilities and ranks MongoDB's gaps. Re-checking the public Agent Engine docs found the Python memory SDK reference, so [MongoDB Agent Engine memory](Resources/MongoDB%20Agent%20Engine%20memory.md) now records text and hybrid retrieval, identity enforcement and custom types. The hybrid concept's position moved to have. No vendor row or class changed.
 
 2026-12-22: added the [Concepts](Concepts.md) collection: nine active concepts seeded from existing records, six candidates, a cap of 10 and a 60-day staleness check. No matrix cell or class changed.
@@ -129,5 +131,5 @@ Next evidence step: the owner can check these against Agent Engine's own backlog
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-22 |
+| updated | 2026-12-23 |
 | tags | agentic-memory |

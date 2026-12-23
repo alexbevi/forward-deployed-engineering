@@ -14,6 +14,7 @@ Interpretation. It mostly no longer does. MongoDB, Redis, SurrealDB and Oracle a
 
 ## Evidence ledger
 
+- 2026-12-23, opinion: [A database-research tutorial](../Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.md) frames agent memory as a database workload and proposes five database paradigms, a polyglot design. No results in the text we read.
 - 2026-12-22, vendor-claim: [Oracle's report](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md) and [launch post](../Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.md) frame Oracle AI Database as the memory core for agents. One evidence family.
 - 2026-12-21, vendor-claim: [Redis](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md) made Agent Memory GA in Iris on 2026-11-04, after [the May launch](../Articles/2026-05-18%20-%20Rowan%20Trollope%20-%20Context%20is%20all%20you%20need.md).
 - 2026-12-21, vendor-claim: [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md) runs managed memory on SurrealDB's multi-model engine.
@@ -21,7 +22,7 @@ Interpretation. It mostly no longer does. MongoDB, Redis, SurrealDB and Oracle a
 - 2026-12-21, vendor-claim: [Google](../Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.md) launched a code-graph indexer that stores repository structure in Spanner for coding agents.
 - 2026-12-21, vendor-claim: [Memgraph](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md) positions its graph database as the store for agent history.
 
-The only paper is vendor-authored (Oracle), so the content-type count rests on form, not independence. Several competitors shipping is what makes the strength `strong`.
+The one non-vendor paper (Helsinki and NUS, added 2026-12-23) is an argument without measurement, so the measured case still rests on vendors. Several competitors shipping is what makes the strength `strong`.
 
 ## MongoDB position
 
@@ -53,15 +54,15 @@ Query the memory collection directly with an aggregation (which users have memor
 | mongodb_position | have |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-types |
 | evidence_strength | strong |
-| independent_sources | 6 |
+| independent_sources | 7 |
 | content_types | vendor; paper |
 | product_action | Show that memory collections inherit Atlas operations (backup, encryption, access control, query) and compete on lifecycle controls, since "memory in your database" alone no longer separates vendors. |
 | first_seen | 2026-12-21 |
-| last_evidence | 2026-12-22 |
+| last_evidence | 2026-12-23 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-22 |
+| updated | 2026-12-23 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [Databricks Agent Bricks Memory](../Resources/Databricks%20Agent%20Bricks%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
-| sources | [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory](../Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.md); [2026-11-04 - Simba Khadder - The next chapter of Redis Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md); [2026-05-18 - Rowan Trollope - Context is all you need](../Articles/2026-05-18%20-%20Rowan%20Trollope%20-%20Context%20is%20all%20you%20need.md); [2026-10-20 - The Databricks AI Research Team - MemCurrent](../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md); [2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents](../Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.md); [2026-12-04 - Sara Tilly - Why AI memory should keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md) |
+| sources | [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory](../Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.md); [2026-11-04 - Simba Khadder - The next chapter of Redis Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md); [2026-05-18 - Rowan Trollope - Context is all you need](../Articles/2026-05-18%20-%20Rowan%20Trollope%20-%20Context%20is%20all%20you%20need.md); [2026-10-20 - The Databricks AI Research Team - MemCurrent](../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md); [2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents](../Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.md); [2026-12-04 - Sara Tilly - Why AI memory should keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md); [2026-12-22 - Yu Wang et al - Long-term memory as a database workload](../Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.md) |

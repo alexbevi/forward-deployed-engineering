@@ -50,6 +50,11 @@ Research and open projects, read as reported experiments:
 - [Rashomon Recall](../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.md). Pre-registered comparison where the winning memory flips between LongMemEval and real chat histories, mostly by whose words the questions target.
 - [AgentForgetBench](../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.md). Deletion granularity changes outcomes more than forgetting policy, with audits of Graphiti, MemMachine and Mem0 editing.
 - [T-MEM](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md). Version chains with supersession and a retrieval confidence signal, reported on LoCoMo and LongMemEval-S.
+- [BeliefGraph](../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.md). Write-time conflict repair for shared team memory, on an authored benchmark.
+- [TagGraph v2](../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.md). Grounded tags over preserved interactions against BM25, dense and hybrid baselines.
+- [Long-term memory as a database workload](../Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.md). Database-research argument, no results.
+- [LangChain company coding agent](../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md). Vendor tutorial with shared and per-user memory layers.
+- [Cognee v1.6.18](../Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.md). Release notes on code-graph memory.
 
 Scan logs and the watched-sources list live in [Memory scans](../Memory%20scans/Sources%20and%20influencers.md).
 
@@ -75,5 +80,5 @@ For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20p
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-22 |
+| updated | 2026-12-23 |
 | tags | agentic-memory; agentic-memory/product |
