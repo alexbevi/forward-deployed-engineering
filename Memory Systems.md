@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - agentic-memory
 ---
@@ -21,6 +21,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 [[Concepts]] keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.
 
 ## Recent changes
+
+2026-12-23: captured the daily scan ([[Memory scans/Daily/2026-12-23 scan]]). Five source records: [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]] on write-time conflict repair in shared memory, [[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2|TagGraph v2]] on tags and hybrid retrieval, [[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload|a database-workload tutorial]], [[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent|LangChain's team coding agent]] and [[Articles/2026-12-22 - Cognee - cognee v1.6.18 release|Cognee v1.6.18]]. Six concepts gained ledger entries. No matrix cell or class changed.
 
 2026-12-22: added [[Database vendor memory comparison]], which compares MongoDB with Redis Iris, SurrealDB and Oracle across eleven capabilities and ranks MongoDB's gaps. Re-checking the public Agent Engine docs found the Python memory SDK reference, so [[Resources/MongoDB Agent Engine memory]] now records text and hybrid retrieval, identity enforcement and custom types. The hybrid concept's position moved to have. No vendor row or class changed.
 

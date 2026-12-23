@@ -4,7 +4,7 @@ collection: agentic-memory
 scan_kind: sources
 status: evolving
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - agentic-memory
   - agentic-memory/scan
@@ -18,7 +18,7 @@ People and publications worth watching for agent memory. An entry is a candidate
 | --- | --- | --- | --- | --- | --- |
 | Zep and Graphiti blog | [getzep.com/blog](https://www.getzep.com/blog) | Posts on context graphs, security and the Graphiti 1.0 release | 2026-12-21 | 1 | candidate |
 | Sara Tilly | [Memgraph blog](https://memgraph.com/blog) | Argues for keeping raw agent history with graph-indexed memory. Seen again on 2026-12-19 only as a Hacker News repost of the same article, so it stays a candidate | 2026-12-21 | 2 | candidate |
-| Cognee blog (David Myriel and others) | [cognee.ai/blog](https://www.cognee.ai/blog) | Deep dives on ontology grounding, schema-guided extraction and competitor comparisons, the v1.6.17 release with COGX export and the December 2026 alternatives post. Three relevant items across the scans | 2026-12-21 | 3 | tracked |
+| Cognee blog (David Myriel and others) | [cognee.ai/blog](https://www.cognee.ai/blog) | Deep dives on ontology grounding, schema-guided extraction and competitor comparisons, the v1.6.17 release with COGX export the December 2026 alternatives post and the v1.6.18 code-graph release. Four relevant items across the scans | 2026-12-21 | 4 | tracked |
 | Iuliia Gorshkova (Partenit) | [partenit.io/news](https://partenit.io/news/), [Medium @yuliyagorshkova](https://medium.com/@yuliyagorshkova) | Robot-safety vendor writing conceptual pieces on ontological memory and AI governance. The Medium account is Partenit-branded and probably the same author; neither page confirms it | 2026-12-21 | 2 | tracked |
 | Sriram Narasimhan | [sriram-narasim.medium.com](https://sriram-narasim.medium.com/) | Procurement engineering lead writing a series on RDF/OWL, multi-agent failures and ontology for agent memory (part 3 published in Towards AI) | 2026-12-21 | 1 | candidate |
 | SurrealDB blog (Jon Aiken, writing for Pivot) | [surrealdb.com/blog](https://surrealdb.com/blog) | Database vendor blog with agent-memory posts; the 2026-10-29 Pivot post shows an attributed-assertion ontology beside SurrealDB Agent Memory | 2026-12-21 | 1 | candidate |
@@ -34,3 +34,7 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Hindsight maintainers | [github.com/hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Ship the highest-starred open-source agent memory project; v1.4 added the Sessions API | 2026-12-22 | 1 | candidate |
 | Oracle AI Database blog and Agent Memory docs | [blogs.oracle.com/database](https://blogs.oracle.com/database/), [docs](https://docs.oracle.com/en/database/oracle/agent-memory/index.html) | Database vendor shipping a memory library on roughly two-monthly releases (26.4 to 26.11) with a what's-new page per release. The blog returns 403 to scripted clients | 2026-12-21 | 2 | tracked |
 | Richmond Alake (Oracle) | [arXiv 2607.13157](https://arxiv.org/abs/2607.13157) | First author of Oracle's Agent Memory technical report, which argues for memory-centric metrics beyond answer accuracy. Vendor-affiliated | 2026-12-22 | 1 | candidate |
+| Jianhong Xin and co-authors (Amazon) | [arXiv 2612.36217](https://arxiv.org/abs/2612.36217) | Authors of BeliefGraph, write-time conflict repair for shared team memory | 2026-12-23 | 1 | candidate |
+| Pengtao Xie group (UC San Diego) | [arXiv 2612.36145](https://arxiv.org/abs/2612.36145) | TagGraph v2, inspectable tag-based retrieval with same-memory controls | 2026-12-23 | 1 | candidate |
+| Jiaheng Lu group (University of Helsinki) | [arXiv 2612.36815](https://arxiv.org/abs/2612.36815) | Database researchers treating agent memory as a database workload | 2026-12-23 | 1 | candidate |
+| Ishaan Lal (LangChain) | [LangChain blog](https://www.langchain.com/blog/how-to-build-a-company-coding-agent) | Wrote the team coding-agent tutorial with shared and per-user memory layers. Vendor-affiliated | 2026-12-23 | 1 | candidate |

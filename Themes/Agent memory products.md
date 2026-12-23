@@ -3,7 +3,7 @@ type: theme
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - agentic-memory
   - agentic-memory/product
@@ -61,6 +61,11 @@ Research and open projects, read as reported experiments:
 - [[Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall|Rashomon Recall]]. Pre-registered comparison where the winning memory flips between LongMemEval and real chat histories, mostly by whose words the questions target.
 - [[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench|AgentForgetBench]]. Deletion granularity changes outcomes more than forgetting policy, with audits of Graphiti, MemMachine and Mem0 editing.
 - [[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval|T-MEM]]. Version chains with supersession and a retrieval confidence signal, reported on LoCoMo and LongMemEval-S.
+- [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]]. Write-time conflict repair for shared team memory, on an authored benchmark.
+- [[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2|TagGraph v2]]. Grounded tags over preserved interactions against BM25, dense and hybrid baselines.
+- [[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload|Long-term memory as a database workload]]. Database-research argument, no results.
+- [[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent|LangChain company coding agent]]. Vendor tutorial with shared and per-user memory layers.
+- [[Articles/2026-12-22 - Cognee - cognee v1.6.18 release|Cognee v1.6.18]]. Release notes on code-graph memory.
 
 Scan logs and the watched-sources list live in [[Memory scans/Sources and influencers|Memory scans]].
 

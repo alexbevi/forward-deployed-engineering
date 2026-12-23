@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -39,26 +39,26 @@ As of 2026-12-22: nine active, cap 10. All start as `watching`. No owner decisio
 
 | Concept | Slug | Status | MongoDB position | Strength | Last evidence |
 | --- | --- | --- | --- | --- | --- |
-| [[Concepts/Ontology and controlled vocabulary]] | `ontology-vocabulary` | watching | gap | weak | 2026-12-21 |
-| [[Concepts/Versioned memory and supersession]] | `versioned-supersession` | watching | partial | strong | 2026-12-22 |
-| [[Concepts/Security, tenancy and secrets in memory]] | `memory-security-tenancy` | watching | partial | moderate | 2026-12-22 |
-| [[Concepts/Hybrid and lexical retrieval]] | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-22 |
+| [[Concepts/Ontology and controlled vocabulary]] | `ontology-vocabulary` | watching | gap | weak | 2026-12-23 |
+| [[Concepts/Versioned memory and supersession]] | `versioned-supersession` | watching | partial | strong | 2026-12-23 |
+| [[Concepts/Security, tenancy and secrets in memory]] | `memory-security-tenancy` | watching | partial | moderate | 2026-12-23 |
+| [[Concepts/Hybrid and lexical retrieval]] | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-23 |
 | [[Concepts/Provenance and as-of reads]] | `provenance-as-of-reads` | watching | gap | strong | 2026-12-22 |
-| [[Concepts/Benchmark divergence and own-task evaluation]] | `own-task-evaluation` | watching | gap | strong | 2026-12-22 |
-| [[Concepts/Database-native memory]] | `database-native-memory` | watching | have | strong | 2026-12-22 |
+| [[Concepts/Benchmark divergence and own-task evaluation]] | `own-task-evaluation` | watching | gap | strong | 2026-12-23 |
+| [[Concepts/Database-native memory]] | `database-native-memory` | watching | have | strong | 2026-12-23 |
 | [[Concepts/Retention, expiry and scoped deletion]] | `retention-deletion` | watching | gap | strong | 2026-12-22 |
 | [[Concepts/Offline consolidation and silent-loss checks]] | `offline-consolidation` | watching | partial | strong | 2026-12-22 |
 
-Two seeded concepts clear the bar only narrowly. In [[Concepts/Security, tenancy and secrets in memory]] and [[Concepts/Database-native memory]], every source is a vendor, and the only paper is Oracle's own technical report.
+Two seeded concepts clear the bar only narrowly. In [[Concepts/Security, tenancy and secrets in memory]] and [[Concepts/Database-native memory]], every measured or product source is a vendor. Since 2026-12-23, database-native memory also has one non-vendor paper, which argues without measuring.
 
 ## Candidates
 
 Below the bar. One line each: slug, why it might matter, sources so far.
 
-- `cross-agent-shared-memory`: one memory that several agents or users read and write. Vendor-only so far: [[Resources/Honcho]], [[Resources/Redis Iris Agent Memory]] shared namespaces, [[Resources/Oracle AI Agent Memory]] over MCP, [[Resources/Zep]] shared graphs, [[Resources/Semvec]] Cortex. The Cognoscenti shared-memory benchmark was read in the 2026-12-22 scan without a record.
+- `cross-agent-shared-memory`: one memory that several agents or users read and write. Mostly vendor: [[Resources/Honcho]], [[Resources/Redis Iris Agent Memory]] shared namespaces, [[Resources/Oracle AI Agent Memory]] over MCP, [[Resources/Zep]] shared graphs, [[Resources/Semvec]] Cortex, and on 2026-12-23 [[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent|LangChain team agent]] and the [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]] paper. The Cognoscenti shared-memory benchmark was read in the 2026-12-22 scan without a record. Now has vendor and paper sources, so the Friday roll-up should test it against the admission bar.
 - `graph-memory`: graph traversal over memories. [[Resources/Graphiti]], [[Resources/Zep]], [[Resources/SurrealDB Agent Memory]], Partenit's argument for graph stores. No concrete MongoDB product action yet beyond what `provenance-as-of-reads` and `ontology-vocabulary` cover.
 - `memory-portability`: export and import of memory between products. One family: [[Articles/2026-12-18 - Cognee - cognee v1.6.17 release|Cognee's COGX 1.0]] and [[Articles/2026-12-19 - Xavier Francuski - 8 cognee alternatives|its alternatives post]].
-- `code-memory`: memory of repository structure for coding agents. Two sources: [[Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents|Spanner code graphs]] and [[Articles/2026-12-20 - momonpya - Eggshell agent work cache|Eggshell]].
+- `code-memory`: memory of repository structure for coding agents. Two sources: [[Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents|Spanner code graphs]] and [[Articles/2026-12-20 - momonpya - Eggshell agent work cache|Eggshell]]. Added 2026-12-23: [[Articles/2026-12-22 - Cognee - cognee v1.6.18 release|Cognee v1.6.18]] extends its code graph, a third source. For the Friday roll-up to test against the bar.
 - `handoff-state-packets`: passing small deterministic state at agent or model handoffs instead of prose. One source: [[Articles/2026-12-17 - TJ Barton - Amnesic Orchestration|Amnesic Orchestration]].
 
 ## How this is maintained
@@ -69,6 +69,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 - **Monthly pass.** Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.
 
 ## Change log
+
+2026-12-23: daily scan added ledger entries to six concepts and new sources to the `cross-agent-shared-memory` and `code-memory` candidates. Status, strength and owner decisions unchanged.
 
 2026-12-22: [[Concepts/Hybrid and lexical retrieval]] position moved from partial to have, because the public Python memory SDK reference documents text and hybrid retrieval modes. Found while building [[Database vendor memory comparison]]. Status and strength unchanged.
 

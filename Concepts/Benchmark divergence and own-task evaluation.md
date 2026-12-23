@@ -6,18 +6,18 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 10
+independent_sources: 11
 content_types:
   - paper
   - vendor
   - practitioner
 product_action: Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.
 first_seen: 2026-12-11
-last_evidence: 2026-12-22
+last_evidence: 2026-12-23
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -38,6 +38,7 @@ sources:
   - "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]"
   - "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
   - "[[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]"
+  - "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
 ---
 
 # Benchmark divergence and own-task evaluation
@@ -56,6 +57,7 @@ Self-run benchmark claims: [[Resources/Oracle AI Agent Memory]], [[Resources/Hon
 
 ## Evidence ledger
 
+- 2026-12-23, measured: [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]] scores 164 of 199 on LoCoMo conv-26 against 176 of 199 for the whole conversation, and no compared memory system beat that line. It spends about 1.32 million write-time input tokens per finance scenario against 45 thousand for Mem0.
 - 2026-12-22, measured: [[Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall|Rashomon Recall]] finds plain dated vector search beats the author's memory by 11.1 points on LongMemEval, while the author's memory wins by 17.4 on six real chat histories. The sign follows whose words the questions ask about. Pre-registered, single author.
 - 2026-12-22, measured: [[Articles/2026-05-12 - Di Wu et al - LongMemEval-V2|LongMemEval-V2]] measures fixed-reader accuracy over environment experience and does not observe an agent completing new work.
 - 2026-12-22, vendor-claim: [[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate|Oracle]] reports 94.4% on full LongMemEval in its README and 93.8% in its report with the same reader and no named judge. Self-run.

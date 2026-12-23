@@ -6,17 +6,17 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: weak
-independent_sources: 4
+independent_sources: 5
 content_types:
   - vendor
   - practitioner
 product_action: Let a project import a controlled vocabulary (terms, aliases, allowed relations) and canonicalise extracted memories against it, flagging unmatched terms.
 first_seen: 2026-12-21
-last_evidence: 2026-12-21
+last_evidence: 2026-12-23
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -30,6 +30,7 @@ sources:
   - "[[Articles/2025-07-25 - Partenit - Ontological memory in AI]]"
   - "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]"
   - "[[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology]]"
+  - "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
 ---
 
 # Ontology and controlled vocabulary
@@ -49,13 +50,14 @@ Interpretation. Regulated buyers often already own a vocabulary (SNOMED CT, FIBO
 
 ## Evidence ledger
 
+- 2026-12-23, measured: [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]] traces conflict detection to facts landing on a curated set of topic pages and tags: its governed arms detect 29 of 30 and a stock personal-assistant schema detects none. One single-run control arm on an authored benchmark, so it is weak support.
 - 2026-12-21, opinion: [[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology|Narasimhan]] argues that every multi-writer memory needs a small extraction schema (about 20 classes, 15 relations, aliases) from day one, and that OWL/SHACL belongs only to a few contested terms behind a human gate. Hypothetical examples.
 - 2026-12-21, vendor-claim: [[Articles/2026-10-29 - Jon Aiken - Remembering the correction|Pivot on the SurrealDB blog]] types assertions by voice and kind in the application schema and keeps reviewer decisions as separate records. Fictional walkthrough, no results.
 - 2026-12-21, opinion: [[Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems|Partenit]] argues for typed entities with domain, range and cardinality constraints in a graph store. No evidence cited.
 - 2026-12-21, opinion: [[Articles/2025-07-25 - Partenit - Ontological memory in AI|Partenit's earlier overview]] makes the same case. Same evidence family as the entry above, so it adds no independent support.
 - 2026-12-21, vendor-claim: [[Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies|Cognee]] describes ontology grounding with fuzzy matching and a per-node validity flag. It claims fewer duplicates and better answers and measures neither.
 
-The cluster agrees that unconstrained extraction fragments entities into near-duplicates. It disagrees on how much ontology to build and where it lives. No source measures the effect.
+The cluster agrees that unconstrained extraction fragments entities into near-duplicates. It disagrees on how much ontology to build and where it lives. Only one source measures an effect, on conflict detection with a curated page vocabulary (BeliefGraph, added 2026-12-23), and none measures duplicate entities.
 
 ## MongoDB position
 
