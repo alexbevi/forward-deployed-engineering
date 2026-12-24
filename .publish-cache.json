@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "564e39d0278d660d4f2a1522a01dde5aac40839d",
+  "source_commit": "a2fbbf112029c006a434a58448783adb27528670",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4508,6 +4508,58 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md": {
+      "path": "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+        "author": [
+          "Yi Lin",
+          "Guanye Li",
+          "Hanyuan Zhu",
+          "Kuai Fang"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "GauzMem; Xidian University; Sun Yat-sen University",
+        "url": "https://arxiv.org/html/2612.38062v1",
+        "canonical_url": "https://arxiv.org/abs/2612.38062v1",
+        "publication_date": "2026-12-22",
+        "publication_date_basis": "arXiv v1 date on the abstract page; announced 2026-12-24.",
+        "accessed": "2026-12-24",
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.38062",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.38062v1",
+        "evidence_family": "arxiv-2612-38062",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Dependency and execution links over unmodified session logs, with withholding and write guards when a prerequisite is revoked",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/temporal"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "SMASH: Structured Memory from Agent Session Hypergraphs": "smash-structured-memory-from-agent-session-hypergraphs",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md": {
       "path": "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
       "meta": {
@@ -4608,6 +4660,284 @@
         "Method and evaluation": "method-and-evaluation",
         "Results": "results",
         "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md": {
+      "path": "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "The bitter lesson for agent memory, part 2",
+        "author": [
+          "Arjun Kumar"
+        ],
+        "site": "Hatchery",
+        "url": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time",
+        "canonical_url": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time",
+        "publication_date": "2026-12-23",
+        "publication_date_basis": "Date shown on the page.",
+        "accessed": "2026-12-24",
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "status": "reviewed",
+        "source_kind": "engineering-blog",
+        "evidence_family": "hatchery-bitter-lesson-2026-12",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A recursive language model querying a raw session log through a REPL against direct SQL, keyword and vector tools on Letta Frontier Memory",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmark"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "The bitter lesson for agent memory, part 2": "the-bitter-lesson-for-agent-memory-part-2",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md": {
+      "path": "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Project Quarry expands to detecting memory poisoning in AI agents",
+        "author": [
+          "Idan Habler",
+          "Ankit Garg",
+          "Amy Chang",
+          "Ravikumar Balakrishnan",
+          "Konstantin Berlin"
+        ],
+        "site": "Cisco Blogs",
+        "url": "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents",
+        "canonical_url": "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents",
+        "publication_date": "2026-12-23",
+        "publication_date_basis": "Date shown on the page.",
+        "accessed": "2026-12-24",
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "status": "reviewed",
+        "source_kind": "vendor-engineering-blog",
+        "evidence_family": "cisco-project-quarry-2026-12",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Open-source detection rules that link memory reads and writes with later tool calls on one timeline, shown on a hypothetical support agent",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/security"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Project Quarry expands to detecting memory poisoning in AI agents": "project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents",
+        "What the post says": "what-the-post-says",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md": {
+      "path": "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+        "author": [
+          "Igor Santos-Grueiro"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Universidad Internacional de La Rioja",
+        "url": "https://arxiv.org/html/2612.39085v1",
+        "canonical_url": "https://arxiv.org/abs/2612.39085v1",
+        "publication_date": "2026-12-23",
+        "publication_date_basis": "arXiv v1 date on the abstract page; announced 2026-12-24.",
+        "accessed": "2026-12-24",
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.39085",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.39085v1",
+        "evidence_family": "arxiv-2612-39085",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Measures what a service that links an account learns about a user after agent memory is deleted, and proposes keeping only a secret seed",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/security"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents": "some-things-are-best-left-remembered-the-privacy-cost-of-forgetting-in-ai-agents",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md": {
+      "path": "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search",
+        "author": [
+          "Takumi Yamaguchi",
+          "Kazuki Takasan",
+          "Daisuke Hashimoto"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Woven by Toyota",
+        "url": "https://arxiv.org/html/2612.38552v1",
+        "canonical_url": "https://arxiv.org/abs/2612.38552v1",
+        "publication_date": "2026-12-23",
+        "publication_date_basis": "arXiv v1 date on the abstract page; announced 2026-12-24.",
+        "accessed": "2026-12-24",
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.38552",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.38552v1",
+        "evidence_family": "arxiv-2612-38552",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Fixed Situation-Task-Action-Result schema with typed concept tags against unstructured summaries on meeting archives",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/retrieval"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search": "when-does-symbolic-structure-help-retrieval-from-meeting-archives-comparing-evidence-gathering-and-precedent-search",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md": {
+      "path": "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
+        "author": [
+          "Yunhao Liang",
+          "Li Meng",
+          "Shiwen Ni"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/html/2612.38409v1",
+        "canonical_url": "https://arxiv.org/abs/2612.38409v1",
+        "publication_date": "2026-12-23",
+        "publication_date_basis": "arXiv v1 date on the abstract page; announced 2026-12-24.",
+        "accessed": "2026-12-24",
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.38409",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.38409v1",
+        "evidence_family": "arxiv-2612-38409",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Controlled tests of memory cards after one rule or API contract changes, comparing unchanged reuse, unscoped edits and scoped revision",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmark"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments": "when-useful-experience-fails-silently-applicability-boundaries-and-selective-adaptation-of-agent-memory-in-evolving-environments",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md": {
+      "path": "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "cognee v1.6.19 release notes",
+        "author": [
+          "Cognee"
+        ],
+        "site": "GitHub",
+        "url": "https://github.com/topoteretes/cognee/releases/tag/v1.6.19",
+        "canonical_url": "https://github.com/topoteretes/cognee/releases/tag/v1.6.19",
+        "publication_date": "2026-12-24",
+        "publication_date_basis": "Release date on the page.",
+        "accessed": "2026-12-24",
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "status": "reviewed",
+        "source_kind": "vendor-release-notes",
+        "evidence_family": "cognee-release-1-6-19",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Release notes adding review and index-build settings to improve and memify, with fixes to conflict review, read as notes only",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/product"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Cognee]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "cognee v1.6.19 release notes": "cognee-v1619-release-notes",
+        "What the notes say": "what-the-notes-say",
         "Interpretation": "interpretation"
       }
     },
@@ -4972,7 +5302,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-22",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5005,11 +5335,11 @@
         ],
         "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-23",
+        "last_evidence": "2026-12-24",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5032,7 +5362,8 @@
           "[[Articles/2026-12-18 - sl4m3 - MemROI benchmark repository]]",
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
           "[[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]",
-          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
+          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]",
+          "[[Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2]]"
         ]
       },
       "headings": {
@@ -5113,18 +5444,18 @@
         "mongodb_position": "have",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/",
         "evidence_strength": "strong",
-        "independent_sources": 9,
+        "independent_sources": 10,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-23",
+        "last_evidence": "2026-12-24",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5141,7 +5472,8 @@
         "sources": [
           "[[Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory]]",
           "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
-          "[[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2]]"
+          "[[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2]]",
+          "[[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives]]"
         ]
       },
       "headings": {
@@ -5166,18 +5498,18 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
         "evidence_strength": "strong",
-        "independent_sources": 8,
+        "independent_sources": 10,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-22",
+        "last_evidence": "2026-12-24",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5194,7 +5526,9 @@
           "[[Articles/2026-12-18 - Leikun Liang et al - MemRetain silent forgetting]]",
           "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
           "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]",
-          "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
+          "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
+          "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]",
+          "[[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory]]"
         ]
       },
       "headings": {
@@ -5219,18 +5553,19 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "weak",
-        "independent_sources": 5,
+        "independent_sources": 6,
         "content_types": [
+          "paper",
           "vendor",
           "practitioner"
         ],
         "product_action": "Let a project import a controlled vocabulary (terms, aliases, allowed relations) and canonicalise extracted memories against it, flagging unmatched terms.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-23",
+        "last_evidence": "2026-12-24",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5246,7 +5581,8 @@
           "[[Articles/2025-07-25 - Partenit - Ontological memory in AI]]",
           "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]",
           "[[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology]]",
-          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
+          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]",
+          "[[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives]]"
         ]
       },
       "headings": {
@@ -5271,18 +5607,18 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 8,
+        "independent_sources": 9,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Return the source turn or snapshot with each memory, and accept an as-of time on memory search.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-22",
+        "last_evidence": "2026-12-24",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5300,7 +5636,8 @@
           "[[Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger]]",
           "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]",
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
-          "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]"
+          "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]",
+          "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]"
         ]
       },
       "headings": {
@@ -5325,18 +5662,18 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 6,
+        "independent_sources": 7,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Document a long-term TTL per memory type and a delete by user or scope that cascades to derived memories, with deletion granularity stated.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-22",
+        "last_evidence": "2026-12-24",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5350,7 +5687,8 @@
           "[[Resources/MongoDB Agent Engine memory]]"
         ],
         "sources": [
-          "[[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench]]"
+          "[[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench]]",
+          "[[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting]]"
         ]
       },
       "headings": {
@@ -5375,18 +5713,18 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "moderate",
-        "independent_sources": 6,
+        "independent_sources": 7,
         "content_types": [
           "vendor",
           "paper"
         ],
         "product_action": "Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-23",
+        "last_evidence": "2026-12-24",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5405,7 +5743,8 @@
           "[[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident]]",
           "[[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]",
           "[[Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice]]",
-          "[[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent]]"
+          "[[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent]]",
+          "[[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules]]"
         ]
       },
       "headings": {
@@ -5430,18 +5769,18 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
         "evidence_strength": "strong",
-        "independent_sources": 9,
+        "independent_sources": 12,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-23",
+        "last_evidence": "2026-12-24",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5460,7 +5799,10 @@
           "[[Articles/2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory]]",
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
           "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]",
-          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
+          "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]",
+          "[[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory]]",
+          "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]",
+          "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]"
         ]
       },
       "headings": {
@@ -5540,7 +5882,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory"
         ]
@@ -5632,6 +5974,30 @@
         "Dropped as duplicates": "dropped-as-duplicates"
       }
     },
+    "Memory scans/Daily/2026-12-24 scan.md": {
+      "path": "Memory scans/Daily/2026-12-24 scan.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "daily",
+        "scan_date": "2026-12-24",
+        "status": "reviewed",
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory scan 2026-12-24": "memory-scan-2026-12-24",
+        "Coverage": "coverage",
+        "Papers": "papers",
+        "Vendors and products": "vendors-and-products",
+        "Community": "community",
+        "Sources and influencers": "sources-and-influencers"
+      }
+    },
     "Memory scans/Sources and influencers.md": {
       "path": "Memory scans/Sources and influencers.md",
       "meta": {
@@ -5640,7 +6006,7 @@
         "scan_kind": "sources",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/scan"
@@ -8409,7 +8775,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -11394,6 +11760,16 @@
       "source_blob": "2db75d427d250a6ad4c8541b2164efaa98fd00ab",
       "sha256": "ae4dd40b2f313b954944734b9a04704807fb844960b0f72a9f9e231368539572"
     },
+    "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "94d1528d192a11ddc6ea4e28902c4aa33b0867a8",
+      "sha256": "753d5d711f502b67b7280e95f70beed4fafd18849671030b672c9da79439723e"
+    },
     "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md": {
       "dependencies": {
         "Themes/Agent memory products": [
@@ -11417,6 +11793,78 @@
       },
       "source_blob": "492842da261ab43ef9d5898fb3d45ae4734e43e9",
       "sha256": "28d62e975820aa995f7beddb0d4889c03f40c87d556ae102709dc01bfcac5753"
+    },
+    "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md": {
+      "dependencies": {
+        "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
+          "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "8458f181364737e9429687d5ce43b43586f93d84",
+      "sha256": "7d83f1aa0f518f40322381bbb88844ddb19564e560e6c8968c72b645bab55aa2"
+    },
+    "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "34ba12effc50f5be53d6b402294a5cff1ec88900",
+      "sha256": "f1c22d921acae8781e6f6c97f46caa5f6deac667508c8d7e53589bc057cb0a90"
+    },
+    "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "ecbf64b341221f5650568e006efe5b7c91d681e4",
+      "sha256": "2ba6af1a43a4ac05be0e60d888d6d928033a046043459f74bab2508fd264e86a"
+    },
+    "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "aa33323aef4cd3f229e91e5dc870e212fc57fb42",
+      "sha256": "beb98c8ecbdae13da3aa862e042c635ce00b36f22d6d6892e365240d230e3ac2"
+    },
+    "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md": {
+      "dependencies": {
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "69fb81c8314f338f4bfc45bfe25a762b31f5a8e8",
+      "sha256": "db71374fff3f95ed0bfbecbca04ac1e7344f441cce927c8336dbd6c584eca824"
+    },
+    "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md": {
+      "dependencies": {
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "187cab774afc91f153e07af16bd755b9ace7ce1c",
+      "sha256": "5bc53f881e5815a3e74a1fac1d935c43cd2ba0c816aa5865a87bd3e04cd22b66"
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
@@ -11847,7 +12295,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "6daf3aff76e5724595bc2c7d7d619e8b2215455b22d5619d99c5c61b154dc7b0",
+        "base:Bases/Memory concepts.base": "b51551b31aa80b89b32267c47eb89919bdc5e82c33585069b888109aa32f7e85",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -11886,11 +12334,11 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "788e4d3b945fdd709733819621ebc6d869160dcacb8b644eb7f5e417180e1e95"
+      "sha256": "a5c9332b6833a408add7d970cb4f25d4e0ef6c2fe82993d0f72b9fb5ebce6561"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
-        "base:Bases/Memory scans.base": "c231058cda272c0ee88dc694c9063f72e6af96c5b58f11e903c4a11bb99f4115",
+        "base:Bases/Memory scans.base": "135048ce085068dd27b211d0efc04439be1a8e151732a8498954e5f48e838fb4",
         "Memory scans/Daily/2026-12-21 scan.md": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -11903,17 +12351,21 @@
           "Memory scans/Daily/2026-12-23 scan.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-24 scan.md": [
+          "Memory scans/Daily/2026-12-24 scan.md",
+          ""
+        ],
         "Memory scans/Sources and influencers.md": [
           "Memory scans/Sources and influencers.md",
           ""
         ]
       },
       "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
-      "sha256": "1f21998748f51f4d1ccd2bff8355f29a96ae704b72af6b7e1db6f5cd3ecf3c55"
+      "sha256": "f6c719772739a5bd4aa3130ae096175464bba4ae8c25b703e44e503944b541bc"
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "fd6f0f31a75baee04d0326d0039c129a0d4511d5decec7a0e825376c0b651b1c",
+        "base:Bases/Memory sources.base": "88693d1a70fb4811170960137d86dbf04df44cbcb74d3f4c7e92bf08493d7625",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -12050,12 +12502,40 @@
           "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
           ""
         ],
+        "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md": [
+          "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+          ""
+        ],
         "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md": [
           "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
           ""
         ],
         "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md": [
           "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md": [
+          "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md": [
+          "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md": [
+          "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md": [
+          "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md": [
+          "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md": [
+          "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
           ""
         ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
@@ -12076,7 +12556,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "1a317df88ccd807dcf0a1caad8c3af8a972a9307e9160fd041274dac8291fa2e"
+      "sha256": "d8565cdbdf9f3190c699e06d5c1725236bf31274a7e7992ca72754b4984a21d2"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -13105,8 +13585,8 @@
           ""
         ]
       },
-      "source_blob": "fc817b39b16c6e154e3753ea4034643b6f03ffd2",
-      "sha256": "5c9cc62f3fb68f9493700f30d8cc0396c5b879772e5202e5ccf11dc0183463ce"
+      "source_blob": "1ee05bd62566c3341aa378aa2e4909a0d6226ead",
+      "sha256": "300d2a201cebfe2a05ed4f68da460ec829bc8bc47835e5d36f6b39dddc882755"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -13128,6 +13608,10 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2": [
+          "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md",
           ""
         ],
         "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
@@ -13175,8 +13659,8 @@
           ""
         ]
       },
-      "source_blob": "fd9f9722ff7af322fcb19e0ef9739db4bfc6a05a",
-      "sha256": "d4814ba8a46f5725059bcd2025a2293da3cf84520f683a477b7dc91356d0a5b7"
+      "source_blob": "f769291a0a493448f1e142dfe5c2917bc1cb6e9f",
+      "sha256": "f4ba9760d4e0342da17165d7939811d16e14985ba0428b8c6fdaa89b6a3c5241"
     },
     "Concepts/Database-native memory.md": {
       "dependencies": {
@@ -13270,6 +13754,10 @@
           "Resources/SurrealDB Agent Memory.md",
           ""
         ],
+        "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives": [
+          "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
+          ""
+        ],
         "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2": [
           "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
           ""
@@ -13287,8 +13775,8 @@
           ""
         ]
       },
-      "source_blob": "f3cc4c0a85b357c062dfc7fe7316f7182d0fb8db",
-      "sha256": "bd19526b39216f33c053b48eda4d6124b93b4ef239aae89ee5069d6cdae512a5"
+      "source_blob": "a2567cd86298cce73ee29debb588a25dab412afb",
+      "sha256": "0f7dfc9b7180c790860084703d401f92717bd70307ba569ee7ef5842be2557ef"
     },
     "Concepts/Offline consolidation and silent-loss checks.md": {
       "dependencies": {
@@ -13306,6 +13794,14 @@
         ],
         "Resources/Hindsight": [
           "Resources/Hindsight.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory": [
+          "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory": [
+          "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
           ""
         ],
         "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench": [
@@ -13333,8 +13829,8 @@
           ""
         ]
       },
-      "source_blob": "ac8a40de3d59f16c282dc7bff39393cdc81ee78b",
-      "sha256": "2b5e1f50b6f442c9987bd5e38bfa756f2f7636518602deb7c5491982a075b7b8"
+      "source_blob": "fe666e975dcb86a79c8684b45d79bf1880e239a9",
+      "sha256": "45d059cc96e5e7b2b2a36aaf4f54f99a3c958c24882e759c19050bd3b2053236"
     },
     "Concepts/Ontology and controlled vocabulary.md": {
       "dependencies": {
@@ -13344,6 +13840,10 @@
         ],
         "Resources/SurrealDB Agent Memory": [
           "Resources/SurrealDB Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives": [
+          "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
           ""
         ],
         "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
@@ -13375,8 +13875,8 @@
           ""
         ]
       },
-      "source_blob": "56ec059092a1dc3263a5de782b78a72e796df0dd",
-      "sha256": "8fcac762eee70f2915b050ba73eebda7c186ac2d548860c59332795afb425c39"
+      "source_blob": "78f7cef861aee42b23588ded625110bfa7f281f1",
+      "sha256": "a16a33bd7d0fd848bf030849c39ef8354ac238d1bcabfccec41ff3a3c7841594"
     },
     "Concepts/Provenance and as-of reads.md": {
       "dependencies": {
@@ -13404,6 +13904,10 @@
           "Resources/Oracle AI Agent Memory.md",
           ""
         ],
+        "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory": [
+          "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+          ""
+        ],
         "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval": [
           "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
           ""
@@ -13429,8 +13933,8 @@
           ""
         ]
       },
-      "source_blob": "66bf9b364db3ae127ff282062693f7d58bd2326e",
-      "sha256": "cc3cf4252ee22abda202ef97392ca56f60789a662937f003e3bbb0d103c5871f"
+      "source_blob": "9a7375bf79239f45cb260370bf991499bd686502",
+      "sha256": "ee6beaf13405ffdfdcbae75420556fa3a3c8bee0b270b297ac0ede3a25e4e429"
     },
     "Concepts/Retention, expiry and scoped deletion.md": {
       "dependencies": {
@@ -13454,6 +13958,10 @@
           "Resources/Semvec.md",
           ""
         ],
+        "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting": [
+          "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
+          ""
+        ],
         "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench": [
           "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
           ""
@@ -13463,8 +13971,8 @@
           ""
         ]
       },
-      "source_blob": "0dcb2e84f28156526d38e44b576915b8f5e6f6ca",
-      "sha256": "923c12ff854647fa540035bdfbf4d7bc920076af41a303ad9f274e6fca18ebd7"
+      "source_blob": "d03aae6f5f186eb5abe157436c46607f9863c1d3",
+      "sha256": "b7ed6aa21b5e7cc61d8f22875b3fc87013aa58c91deead38cd7ddc7137623e6c"
     },
     "Concepts/Security, tenancy and secrets in memory.md": {
       "dependencies": {
@@ -13486,6 +13994,10 @@
         ],
         "Resources/Mem0": [
           "Resources/Mem0.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules": [
+          "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md",
           ""
         ],
         "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent": [
@@ -13517,8 +14029,8 @@
           ""
         ]
       },
-      "source_blob": "bc627dfaa14d96555f76af575bf9efcc3b818b8d",
-      "sha256": "19c43dabd8a43d31403e9c096e724d080223bf2317e6ffcd19c5d264a9839aef"
+      "source_blob": "aaf423326a44813b92d04762970385cb8668d4fd",
+      "sha256": "aff37a8e19870d781054a904365a2dd98a85cd30c8e2bbcfd0560d73c3f835e3"
     },
     "Concepts/Versioned memory and supersession.md": {
       "dependencies": {
@@ -13540,6 +14052,18 @@
         ],
         "Resources/Oracle AI Agent Memory": [
           "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory": [
+          "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory": [
+          "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cognee - cognee v1.6.19 release": [
+          "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
           ""
         ],
         "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
@@ -13571,8 +14095,8 @@
           ""
         ]
       },
-      "source_blob": "b700b95ba7839b2ae418d3b2dd97ec1627da6866",
-      "sha256": "5815ea843ca646ac6764217fd462cc488c9bcba6e10519dbe55a9a8ee7432873"
+      "source_blob": "bc035f6f4137243888c8a896a24b63977e004fc3",
+      "sha256": "89d3d2af59bbb8679abae7fdfe8aa08d9b0cdc330e38c9de6ca117faa7da7e23"
     },
     "Database vendor memory comparison.md": {
       "dependencies": {
@@ -13884,6 +14408,38 @@
           "Concepts.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-24 scan": [
+          "Memory scans/Daily/2026-12-24 scan.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory": [
+          "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting": [
+          "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives": [
+          "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory": [
+          "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2": [
+          "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules": [
+          "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cognee - cognee v1.6.19 release": [
+          "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
+          ""
+        ],
         "Memory scans/Daily/2026-12-23 scan": [
           "Memory scans/Daily/2026-12-23 scan.md",
           ""
@@ -14093,8 +14649,8 @@
           ""
         ]
       },
-      "source_blob": "d0640de49940e815fb9396c4434dc6af03dd3b91",
-      "sha256": "b99f31197f3b4e8276c01ed74e6146d426abe569103fcff46291a3db3b3d9968"
+      "source_blob": "86cd19ad804e227b34417bf1fcb25c0b135ad5db",
+      "sha256": "a3b9e533ccb5e3b23bc5ec7bbd9a2d67a5cad35d9341ea8d96e69268c2856a51"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -14238,10 +14794,52 @@
       "source_blob": "982b1f9cae5940aab0ca6e960fc266086e9c85ba",
       "sha256": "56d11acdfc2b6d2fd2214f53d28738fdf6c9b7f8abcca2cf6ed5874b705ae363"
     },
+    "Memory scans/Daily/2026-12-24 scan.md": {
+      "dependencies": {
+        "Concepts": [
+          "Concepts.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory": [
+          "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting": [
+          "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives": [
+          "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory": [
+          "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules": [
+          "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cognee - cognee v1.6.19 release": [
+          "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2": [
+          "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "899a4f61833ab3ba477fcaa94e2ea9df0344380f",
+      "sha256": "c3fa8980ac5ebb4842dbb81cca11a9ade3e4ce65f99c06bd3bba69df97531d6d"
+    },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "3c78a99ce76420b903ea76ca22afd770ae846273",
-      "sha256": "a707ad4e97dae9696bf3cccc0ab4cfd5be4b1313b933653d9a61e4086c7c547a"
+      "source_blob": "daf7dc01fb298eea5be3376b404c8df6bb4fc900",
+      "sha256": "b9cc19fc40954346245b9e6e1d026c4b3b1809c19a83a9d643b84c5ede57b926"
     },
     "Operating models.md": {
       "dependencies": {
@@ -16050,6 +16648,34 @@
           "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md",
           ""
         ],
+        "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory": [
+          "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting": [
+          "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives": [
+          "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
+          ""
+        ],
+        "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory": [
+          "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2": [
+          "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules": [
+          "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cognee - cognee v1.6.19 release": [
+          "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
+          ""
+        ],
         "Memory scans/Sources and influencers": [
           "Memory scans/Sources and influencers.md",
           ""
@@ -16079,8 +16705,8 @@
           ""
         ]
       },
-      "source_blob": "591d895459fad34865517fa0bd07690630561515",
-      "sha256": "6875dde60c5f3f6c7c8da09053da8371a28a8907da79a49ea7136c16723d6ee1"
+      "source_blob": "25eb8a9099b94c36d57eb44257d0177c79f8072d",
+      "sha256": "e59aa53e36207646e0a1c722e1f9f0a9b2d2f38a9d94b798ecde2e9eefeba3d2"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

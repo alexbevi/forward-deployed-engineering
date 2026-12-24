@@ -55,6 +55,13 @@ Research and open projects, read as reported experiments:
 - [Long-term memory as a database workload](../Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.md). Database-research argument, no results.
 - [LangChain company coding agent](../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md). Vendor tutorial with shared and per-user memory layers.
 - [Cognee v1.6.18](../Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.md). Release notes on code-graph memory.
+- [Applicability boundaries](../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.md). What a memory card does after one rule changes.
+- [Privacy cost of forgetting](../Articles/2026-12-23%20-%20Igor%20Santos-Grueiro%20-%20The%20privacy%20cost%20of%20forgetting.md). What a linking service learns after memory deletion.
+- [STAR meeting memory](../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.md). Typed tags against unstructured summaries.
+- [SMASH](../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md). Vendor-authored dependency links over raw session logs.
+- [The bitter lesson, part 2](../Articles/2026-12-23%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory%20part%202.md). Recursive retrieval over a raw log on Frontier Memory.
+- [Cisco Project Quarry](../Articles/2026-12-23%20-%20Idan%20Habler%20et%20al%20-%20Project%20Quarry%20memory%20poisoning%20rules.md). Detection rules for memory poisoning, no rates reported.
+- [Cognee v1.6.19](../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.md). Release notes on conflict review.
 
 Scan logs and the watched-sources list live in [Memory scans](../Memory%20scans/Sources%20and%20influencers.md).
 
@@ -80,5 +87,5 @@ For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20p
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-23 |
+| updated | 2026-12-24 |
 | tags | agentic-memory; agentic-memory/product |

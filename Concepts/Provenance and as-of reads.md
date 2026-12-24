@@ -17,6 +17,7 @@ Interpretation. Agents that act on memory need to justify an answer and to recon
 
 ## Evidence ledger
 
+- 2026-12-24, measured: [SMASH](../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md) (vendor-authored) keeps raw logs unchanged and links derived conclusions to the records they rest on, so a revoked record withholds what depended on it.
 - 2026-12-22, vendor-claim: [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents supports and contradicts links alongside supersedes, kept as a property graph.
 - 2026-12-22, measured: [T-MEM](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md) restores the source events of selected facts and attaches a confidence signal. Its ablations credit version chains and structural retrieval for evidence quality.
 - 2026-12-21, measured: [AffectLedger](../Articles/2026-12-18%20-%20Rui%20Zhang%20-%20AffectLedger%20longitudinal%20evidence%20ledger.md) keeps an append-only ledger with evidence spans beside an existing memory host and reports accuracy gains in all ten host comparisons on CloneMem (+4.30 to +13.98 points at 100k). Single-author preprint.
@@ -57,15 +58,15 @@ Ask an agent why it recommended a plan. Show the memory it used, the turn that p
 | mongodb_position | gap |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-types |
 | evidence_strength | strong |
-| independent_sources | 8 |
+| independent_sources | 9 |
 | content_types | paper; vendor |
 | product_action | Return the source turn or snapshot with each memory, and accept an as-of time on memory search. |
 | first_seen | 2026-12-21 |
-| last_evidence | 2026-12-22 |
+| last_evidence | 2026-12-24 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-22 |
+| updated | 2026-12-24 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Zep](../Resources/Zep.md); [Graphiti](../Resources/Graphiti.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
-| sources | [2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md); [2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger](../Articles/2026-12-18%20-%20Rui%20Zhang%20-%20AffectLedger%20longitudinal%20evidence%20ledger.md); [2026-10-29 - Jon Aiken - Remembering the correction](../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.md); [2026-12-04 - Sara Tilly - Why AI memory should keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md); [2026-12-19 - Nathan Drezner - Patterns for building persistent agents](../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.md) |
+| sources | [2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md); [2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger](../Articles/2026-12-18%20-%20Rui%20Zhang%20-%20AffectLedger%20longitudinal%20evidence%20ledger.md); [2026-10-29 - Jon Aiken - Remembering the correction](../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.md); [2026-12-04 - Sara Tilly - Why AI memory should keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md); [2026-12-19 - Nathan Drezner - Patterns for building persistent agents](../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.md); [2026-12-22 - Yi Lin et al - SMASH session hypergraph memory](../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md) |

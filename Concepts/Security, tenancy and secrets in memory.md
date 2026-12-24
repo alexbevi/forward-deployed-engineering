@@ -18,6 +18,7 @@ Interpretation. Atlas already sells encryption, network isolation and access con
 
 ## Evidence ledger
 
+- 2026-12-24, vendor-claim: [Cisco Project Quarry](../Articles/2026-12-23%20-%20Idan%20Habler%20et%20al%20-%20Project%20Quarry%20memory%20poisoning%20rules.md) detects memory poisoning by linking memory reads and writes to later tool calls, with no detection rates reported.
 - 2026-12-23, vendor-claim: [LangChain](../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md) splits a team agent's memory into a shared agent layer and a per-user layer so one person's preferences do not reach others. No access-control detail.
 - 2026-12-22, vendor-claim: [Oracle's technical report](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md) states that its user, agent and thread scope flags are retrieval controls, not an authorization boundary, which belongs to database privileges and policy. Vendor-authored paper. [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents Deep Data Security for that boundary.
 - 2026-12-21, vendor-claim: [Mem0's postmortem](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md) reports 721 accounts accessed through forged session cookies and infers the attacker was hunting secrets stored in memories. The vendor's own account.
@@ -58,15 +59,15 @@ Paste an API key and a phone number into a conversation. Show extraction rejecti
 | mongodb_position | partial |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-types |
 | evidence_strength | moderate |
-| independent_sources | 6 |
+| independent_sources | 7 |
 | content_types | vendor; paper |
 | product_action | Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit. |
 | first_seen | 2026-12-21 |
-| last_evidence | 2026-12-23 |
+| last_evidence | 2026-12-24 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-23 |
+| updated | 2026-12-24 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [Mem0](../Resources/Mem0.md); [Zep](../Resources/Zep.md); [Graphiti](../Resources/Graphiti.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
-| sources | [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md); [2026-11-04 - Simba Khadder - The next chapter of Redis Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md); [2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice](../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.md); [2026-12-22 - Ishaan Lal - How to build a company coding agent](../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md) |
+| sources | [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident](../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.md); [2026-11-04 - Simba Khadder - The next chapter of Redis Iris](../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.md); [2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice](../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.md); [2026-12-22 - Ishaan Lal - How to build a company coding agent](../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md); [2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules](../Articles/2026-12-23%20-%20Idan%20Habler%20et%20al%20-%20Project%20Quarry%20memory%20poisoning%20rules.md) |

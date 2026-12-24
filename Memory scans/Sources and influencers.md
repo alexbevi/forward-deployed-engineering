@@ -6,7 +6,7 @@ People and publications worth watching for agent memory. An entry is a candidate
 | --- | --- | --- | --- | --- | --- |
 | Zep and Graphiti blog | [getzep.com/blog](https://www.getzep.com/blog) | Posts on context graphs, security and the Graphiti 1.0 release | 2026-12-21 | 1 | candidate |
 | Sara Tilly | [Memgraph blog](https://memgraph.com/blog) | Argues for keeping raw agent history with graph-indexed memory. Seen again on 2026-12-19 only as a Hacker News repost of the same article, so it stays a candidate | 2026-12-21 | 2 | candidate |
-| Cognee blog (David Myriel and others) | [cognee.ai/blog](https://www.cognee.ai/blog) | Deep dives on ontology grounding, schema-guided extraction and competitor comparisons, the v1.6.17 release with COGX export the December 2026 alternatives post and the v1.6.18 code-graph release. Four relevant items across the scans | 2026-12-21 | 4 | tracked |
+| Cognee blog (David Myriel and others) | [cognee.ai/blog](https://www.cognee.ai/blog) | Deep dives on ontology grounding, schema-guided extraction and competitor comparisons, the v1.6.17 release with COGX export the December 2026 alternatives post the v1.6.18 code-graph release and the v1.6.19 conflict-review release. Five relevant items across the scans | 2026-12-21 | 5 | tracked |
 | Iuliia Gorshkova (Partenit) | [partenit.io/news](https://partenit.io/news/), [Medium @yuliyagorshkova](https://medium.com/@yuliyagorshkova) | Robot-safety vendor writing conceptual pieces on ontological memory and AI governance. The Medium account is Partenit-branded and probably the same author; neither page confirms it | 2026-12-21 | 2 | tracked |
 | Sriram Narasimhan | [sriram-narasim.medium.com](https://sriram-narasim.medium.com/) | Procurement engineering lead writing a series on RDF/OWL, multi-agent failures and ontology for agent memory (part 3 published in Towards AI) | 2026-12-21 | 1 | candidate |
 | SurrealDB blog (Jon Aiken, writing for Pivot) | [surrealdb.com/blog](https://surrealdb.com/blog) | Database vendor blog with agent-memory posts; the 2026-10-29 Pivot post shows an attributed-assertion ontology beside SurrealDB Agent Memory | 2026-12-21 | 1 | candidate |
@@ -26,6 +26,12 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Pengtao Xie group (UC San Diego) | [arXiv 2612.36145](https://arxiv.org/abs/2612.36145) | TagGraph v2, inspectable tag-based retrieval with same-memory controls | 2026-12-23 | 1 | candidate |
 | Jiaheng Lu group (University of Helsinki) | [arXiv 2612.36815](https://arxiv.org/abs/2612.36815) | Database researchers treating agent memory as a database workload | 2026-12-23 | 1 | candidate |
 | Ishaan Lal (LangChain) | [LangChain blog](https://www.langchain.com/blog/how-to-build-a-company-coding-agent) | Wrote the team coding-agent tutorial with shared and per-user memory layers. Vendor-affiliated | 2026-12-23 | 1 | candidate |
+| Arjun Kumar (Hatchery) | [hatchery.build/blog](https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time) | Two measured essays arguing for agentic retrieval over raw logs (2026-12-02 and 2026-12-23) | 2026-12-24 | 2 | tracked |
+| Cisco AI blog (Idan Habler and co-authors) | [blogs.cisco.com/ai](https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents) | Open-source detection rules for memory poisoning. Vendor-affiliated | 2026-12-24 | 1 | candidate |
+| Shiwen Ni and co-authors | [arXiv 2612.38409](https://arxiv.org/abs/2612.38409) | Controlled study of memory going stale after local rule changes | 2026-12-24 | 1 | candidate |
+| Igor Santos-Grueiro (UNIR) | [arXiv 2612.39085](https://arxiv.org/abs/2612.39085) | Measured privacy side effect of deleting agent memory | 2026-12-24 | 1 | candidate |
+| Takumi Yamaguchi and co-authors (Woven by Toyota) | [arXiv 2612.38552](https://arxiv.org/abs/2612.38552) | Typed-schema episodic memory on enterprise meeting archives | 2026-12-24 | 1 | candidate |
+| GauzMem | [github.com/buildsense-ai/SMASH](https://github.com/buildsense-ai/SMASH) | Memory vendor publishing SMASH with code and proofs | 2026-12-24 | 1 | candidate |
 
 ## Record metadata
 
@@ -36,5 +42,5 @@ People and publications worth watching for agent memory. An entry is a candidate
 | scan_kind | sources |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-23 |
+| updated | 2026-12-24 |
 | tags | agentic-memory; agentic-memory/scan |

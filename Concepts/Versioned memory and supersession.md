@@ -17,6 +17,9 @@ Interpretation. Stale-as-current answers are the failure buyers notice first. Mo
 
 ## Evidence ledger
 
+- 2026-12-24, measured: [Liang et al](../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.md) find an unchanged memory card scores 0 of 48 after one rule changes, scoped revision scores 48 of 48, and unscoped edits take unaffected cases to 0 of 36.
+- 2026-12-24, measured: [SMASH](../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md) (vendor-authored) raises MEME v1.1 accuracy from 50.73% to 88.45% by withholding conclusions whose dependencies changed.
+- 2026-12-24, vendor-claim: [Cognee v1.6.19](../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.md) lists conflict-review settings and fixes in its improve pass.
 - 2026-12-23, measured: [BeliefGraph](../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.md) detects planted cross-topic conflicts at write time (29 of 30, none with the check off) and retires the losing fact, keeping a decision record. Authored 30-scenario benchmark, and the authors ran the baselines.
 - 2026-12-22, measured: [T-MEM](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md) records whether a new fact confirms, coexists with or supersedes an earlier one, and reports up to 6.3% relative gain on LoCoMo and 18.9% on LongMemEval-S over the strongest baseline. Authors ran the baselines.
 - 2026-12-22, vendor-claim: [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents typed supersedes, refines and duplicates links that keep the older memory.
@@ -57,15 +60,15 @@ Replay a conversation in which a customer's plan changes three times. Show the c
 | mongodb_position | partial |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-extraction |
 | evidence_strength | strong |
-| independent_sources | 9 |
+| independent_sources | 12 |
 | content_types | paper; vendor |
 | product_action | Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement. |
 | first_seen | 2026-12-21 |
-| last_evidence | 2026-12-23 |
+| last_evidence | 2026-12-24 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-23 |
+| updated | 2026-12-24 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [Graphiti](../Resources/Graphiti.md); [Zep](../Resources/Zep.md); [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Mem0](../Resources/Mem0.md) |
-| sources | [2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md); [2026-12-18 - Ming Xu et al - Versioned memory for advertiser support](../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.md); [2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory](../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.md); [2026-12-04 - Sara Tilly - Why AI memory should keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md); [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-12-22 - Jianhong Xin et al - BeliefGraph](../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.md) |
+| sources | [2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval](../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.md); [2026-12-18 - Ming Xu et al - Versioned memory for advertiser support](../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.md); [2026-12-18 - Jinhu Qi et al - Reranking and conflicting conversational memory](../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.md); [2026-12-04 - Sara Tilly - Why AI memory should keep agent history](../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.md); [2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate](../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.md); [2026-12-22 - Jianhong Xin et al - BeliefGraph](../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.md); [2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory](../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.md); [2026-12-22 - Yi Lin et al - SMASH session hypergraph memory](../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md); [2026-12-24 - Cognee - cognee v1.6.19 release](../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.md) |
