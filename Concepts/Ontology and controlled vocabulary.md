@@ -6,17 +6,18 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: weak
-independent_sources: 5
+independent_sources: 6
 content_types:
+  - paper
   - vendor
   - practitioner
 product_action: Let a project import a controlled vocabulary (terms, aliases, allowed relations) and canonicalise extracted memories against it, flagging unmatched terms.
 first_seen: 2026-12-21
-last_evidence: 2026-12-23
+last_evidence: 2026-12-24
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -31,6 +32,7 @@ sources:
   - "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]"
   - "[[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology]]"
   - "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
+  - "[[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives]]"
 ---
 
 # Ontology and controlled vocabulary
@@ -50,6 +52,7 @@ Interpretation. Regulated buyers often already own a vocabulary (SNOMED CT, FIBO
 
 ## Evidence ledger
 
+- 2026-12-24, measured: [[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives|Yamaguchi et al]] find tags typed by a fixed schema beat untyped tags for precedent retrieval, on 28 queries; plain summaries led for broad evidence gathering under dense retrieval.
 - 2026-12-23, measured: [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]] traces conflict detection to facts landing on a curated set of topic pages and tags: its governed arms detect 29 of 30 and a stock personal-assistant schema detects none. One single-run control arm on an authored benchmark, so it is weak support.
 - 2026-12-21, opinion: [[Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology|Narasimhan]] argues that every multi-writer memory needs a small extraction schema (about 20 classes, 15 relations, aliases) from day one, and that OWL/SHACL belongs only to a few contested terms behind a human gate. Hypothetical examples.
 - 2026-12-21, vendor-claim: [[Articles/2026-10-29 - Jon Aiken - Remembering the correction|Pivot on the SurrealDB blog]] types assertions by voice and kind in the application schema and keeps reviewer decisions as separate records. Fictional walkthrough, no results.

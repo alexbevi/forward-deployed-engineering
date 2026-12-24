@@ -6,17 +6,17 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-extraction
 evidence_strength: strong
-independent_sources: 9
+independent_sources: 12
 content_types:
   - paper
   - vendor
 product_action: Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.
 first_seen: 2026-12-21
-last_evidence: 2026-12-23
+last_evidence: 2026-12-24
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -34,6 +34,9 @@ sources:
   - "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
   - "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]"
   - "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
+  - "[[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory]]"
+  - "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]"
+  - "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]"
 ---
 
 # Versioned memory and supersession
@@ -55,6 +58,9 @@ Interpretation. Stale-as-current answers are the failure buyers notice first. Mo
 
 ## Evidence ledger
 
+- 2026-12-24, measured: [[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory|Liang et al]] find an unchanged memory card scores 0 of 48 after one rule changes, scoped revision scores 48 of 48, and unscoped edits take unaffected cases to 0 of 36.
+- 2026-12-24, measured: [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]] (vendor-authored) raises MEME v1.1 accuracy from 50.73% to 88.45% by withholding conclusions whose dependencies changed.
+- 2026-12-24, vendor-claim: [[Articles/2026-12-24 - Cognee - cognee v1.6.19 release|Cognee v1.6.19]] lists conflict-review settings and fixes in its improve pass.
 - 2026-12-23, measured: [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]] detects planted cross-topic conflicts at write time (29 of 30, none with the check off) and retires the losing fact, keeping a decision record. Authored 30-scenario benchmark, and the authors ran the baselines.
 - 2026-12-22, measured: [[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval|T-MEM]] records whether a new fact confirms, coexists with or supersedes an earlier one, and reports up to 6.3% relative gain on LoCoMo and 18.9% on LongMemEval-S over the strongest baseline. Authors ran the baselines.
 - 2026-12-22, vendor-claim: [[Resources/Oracle AI Agent Memory]] documents typed supersedes, refines and duplicates links that keep the older memory.

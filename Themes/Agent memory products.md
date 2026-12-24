@@ -3,7 +3,7 @@ type: theme
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-23
+updated: 2026-12-24
 tags:
   - agentic-memory
   - agentic-memory/product
@@ -66,6 +66,13 @@ Research and open projects, read as reported experiments:
 - [[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload|Long-term memory as a database workload]]. Database-research argument, no results.
 - [[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent|LangChain company coding agent]]. Vendor tutorial with shared and per-user memory layers.
 - [[Articles/2026-12-22 - Cognee - cognee v1.6.18 release|Cognee v1.6.18]]. Release notes on code-graph memory.
+- [[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory|Applicability boundaries]]. What a memory card does after one rule changes.
+- [[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting|Privacy cost of forgetting]]. What a linking service learns after memory deletion.
+- [[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives|STAR meeting memory]]. Typed tags against unstructured summaries.
+- [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]]. Vendor-authored dependency links over raw session logs.
+- [[Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2|The bitter lesson, part 2]]. Recursive retrieval over a raw log on Frontier Memory.
+- [[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules|Cisco Project Quarry]]. Detection rules for memory poisoning, no rates reported.
+- [[Articles/2026-12-24 - Cognee - cognee v1.6.19 release|Cognee v1.6.19]]. Release notes on conflict review.
 
 Scan logs and the watched-sources list live in [[Memory scans/Sources and influencers|Memory scans]].
 

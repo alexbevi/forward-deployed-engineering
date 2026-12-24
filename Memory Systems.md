@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-23
+updated: 2026-12-24
 tags:
   - agentic-memory
 ---
@@ -21,6 +21,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 [[Concepts]] keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.
 
 ## Recent changes
+
+2026-12-24: captured the daily scan ([[Memory scans/Daily/2026-12-24 scan]]). Seven source records: [[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory|applicability boundaries after rule changes]], [[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting|the privacy cost of deleting memory]], [[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives|typed tags on meeting archives]], [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]], [[Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2|a recursive-retrieval baseline over raw logs]], [[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules|Cisco memory-poisoning rules]] and [[Articles/2026-12-24 - Cognee - cognee v1.6.19 release|Cognee v1.6.19]]. Eight concepts gained ledger entries. No matrix cell or class changed.
 
 2026-12-23: captured the daily scan ([[Memory scans/Daily/2026-12-23 scan]]). Five source records: [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]] on write-time conflict repair in shared memory, [[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2|TagGraph v2]] on tags and hybrid retrieval, [[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload|a database-workload tutorial]], [[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent|LangChain's team coding agent]] and [[Articles/2026-12-22 - Cognee - cognee v1.6.18 release|Cognee v1.6.18]]. Six concepts gained ledger entries. No matrix cell or class changed.
 

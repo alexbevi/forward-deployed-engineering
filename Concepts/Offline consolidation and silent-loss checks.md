@@ -6,17 +6,17 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-extraction
 evidence_strength: strong
-independent_sources: 8
+independent_sources: 10
 content_types:
   - paper
   - vendor
 product_action: Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable.
 first_seen: 2026-12-11
-last_evidence: 2026-12-22
+last_evidence: 2026-12-24
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -32,6 +32,8 @@ sources:
   - "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]"
   - "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]"
   - "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
+  - "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]"
+  - "[[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory]]"
 ---
 
 # Offline consolidation and silent-loss checks
@@ -50,6 +52,8 @@ Interpretation. Several vendors now ship consolidation, and none in the vault do
 
 ## Evidence ledger
 
+- 2026-12-24, measured: [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]] (vendor-authored) reports write-time distillation of LoCoMo turns lowering QA accuracy from 81.5% to 59.9%.
+- 2026-12-24, measured: [[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory|Liang et al]] find revisions automated from one episode become patches that drop clauses which had not changed.
 - 2026-12-22, measured: [[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench|AgentForgetBench]] finds summary compaction causes retrieval loss that lossless rewriting does not fix: BM25 sibling accuracy falls to 61.6% and dense Recall@5 to 27.6% on its Open Food Facts compaction.
 - 2026-12-21, measured: [[Articles/2026-12-18 - Leikun Liang et al - MemRetain silent forgetting|MemRetain]] names silent forgetting and measures it: prompted Mem0 loses 6.12 points of LoCoMo facts later, and a replay reward cuts loss to 3.45 for a trained 4B builder. One backbone, one architecture.
 - 2026-12-21, measured: [[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent|Databricks MemCurrent]] pairs an offline consolidation pipeline with 88.1% against 87.8% for full context at 8.4K against 103K input tokens per question. Vendor-run.

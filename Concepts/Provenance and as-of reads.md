@@ -6,17 +6,17 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 8
+independent_sources: 9
 content_types:
   - paper
   - vendor
 product_action: Return the source turn or snapshot with each memory, and accept an as-of time on memory search.
 first_seen: 2026-12-21
-last_evidence: 2026-12-22
+last_evidence: 2026-12-24
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -33,6 +33,7 @@ sources:
   - "[[Articles/2026-10-29 - Jon Aiken - Remembering the correction]]"
   - "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
   - "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]"
+  - "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]"
 ---
 
 # Provenance and as-of reads
@@ -54,6 +55,7 @@ Interpretation. Agents that act on memory need to justify an answer and to recon
 
 ## Evidence ledger
 
+- 2026-12-24, measured: [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]] (vendor-authored) keeps raw logs unchanged and links derived conclusions to the records they rest on, so a revoked record withholds what depended on it.
 - 2026-12-22, vendor-claim: [[Resources/Oracle AI Agent Memory]] documents supports and contradicts links alongside supersedes, kept as a property graph.
 - 2026-12-22, measured: [[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval|T-MEM]] restores the source events of selected facts and attaches a confidence signal. Its ablations credit version chains and structural retrieval for evidence quality.
 - 2026-12-21, measured: [[Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger|AffectLedger]] keeps an append-only ledger with evidence spans beside an existing memory host and reports accuracy gains in all ten host comparisons on CloneMem (+4.30 to +13.98 points at 100k). Single-author preprint.

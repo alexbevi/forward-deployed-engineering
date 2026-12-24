@@ -6,17 +6,17 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 6
+independent_sources: 7
 content_types:
   - paper
   - vendor
 product_action: Document a long-term TTL per memory type and a delete by user or scope that cascades to derived memories, with deletion granularity stated.
 first_seen: 2026-12-21
-last_evidence: 2026-12-22
+last_evidence: 2026-12-24
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -29,6 +29,7 @@ resources:
   - "[[Resources/MongoDB Agent Engine memory]]"
 sources:
   - "[[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench]]"
+  - "[[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting]]"
 ---
 
 # Retention, expiry and scoped deletion
@@ -51,6 +52,7 @@ Interpretation. Retention is a procurement question for any regulated buyer, and
 
 ## Evidence ledger
 
+- 2026-12-24, measured: [[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting|Santos-Grueiro]] finds deleting memory mid-way lets a linking service see 0.35 more of a user's acceptable options, and proposes keeping only a user-independent seed.
 - 2026-12-22, measured: [[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench|AgentForgetBench]] finds deletion granularity shifts outcomes more than forgetting policy, and that LLM edits of multi-fact Mem0 entries break after three updates unless told to update only changed facts.
 - 2026-12-22, vendor-claim: [[Resources/Oracle AI Agent Memory]] documents schema and per-record TTL, a purge job and cascading delete.
 - 2026-12-21, vendor-claim: [[Resources/Redis Iris Agent Memory]] documents session and long-term TTLs and delete by owner.

@@ -6,17 +6,17 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: moderate
-independent_sources: 6
+independent_sources: 7
 content_types:
   - vendor
   - paper
 product_action: Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.
 first_seen: 2026-12-21
-last_evidence: 2026-12-23
+last_evidence: 2026-12-24
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-24
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -34,6 +34,7 @@ sources:
   - "[[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]"
   - "[[Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice]]"
   - "[[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent]]"
+  - "[[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules]]"
 ---
 
 # Security, tenancy and secrets in memory
@@ -56,6 +57,7 @@ Interpretation. Atlas already sells encryption, network isolation and access con
 
 ## Evidence ledger
 
+- 2026-12-24, vendor-claim: [[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules|Cisco Project Quarry]] detects memory poisoning by linking memory reads and writes to later tool calls, with no detection rates reported.
 - 2026-12-23, vendor-claim: [[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent|LangChain]] splits a team agent's memory into a shared agent layer and a per-user layer so one person's preferences do not reach others. No access-control detail.
 - 2026-12-22, vendor-claim: [[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate|Oracle's technical report]] states that its user, agent and thread scope flags are retrieval controls, not an authorization boundary, which belongs to database privileges and policy. Vendor-authored paper. [[Resources/Oracle AI Agent Memory]] documents Deep Data Security for that boundary.
 - 2026-12-21, vendor-claim: [[Articles/2026-12-18 - Deshraj Yadav - Postmortem of the December 2026 Mem0 account incident|Mem0's postmortem]] reports 721 accounts accessed through forged session cookies and infers the attacker was hunting secrets stored in memories. The vendor's own account.
