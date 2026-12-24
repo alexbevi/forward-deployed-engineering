@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-df57029f.js";
+            window.path_to_searchindex_js = "../searchindex-e2af6799.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-2de26ccd.js"></script>
+        <script src="../toc-97c6d1b7.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -183,6 +183,8 @@
 <p><a href="../Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a> (dreaming splits, merges and resolves conflicts), <a href="../Resources/Letta.html">Letta</a> (sleeptime subagents), <a href="../Resources/Mem0.html">Mem0</a> (“Dream” on the Custom plan), <a href="../Resources/Hindsight.html">Hindsight</a> (observations and mental models), and LangChain’s nightly dreaming pattern.</p>
 <h2 id="evidence-ledger"><a class="header" href="#evidence-ledger">Evidence ledger</a></h2>
 <ul>
+<li>2026-12-24, measured: <a href="../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.html">SMASH</a> (vendor-authored) reports write-time distillation of LoCoMo turns lowering QA accuracy from 81.5% to 59.9%.</li>
+<li>2026-12-24, measured: <a href="../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.html">Liang et al</a> find revisions automated from one episode become patches that drop clauses which had not changed.</li>
 <li>2026-12-22, measured: <a href="../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.html">AgentForgetBench</a> finds summary compaction causes retrieval loss that lossless rewriting does not fix: BM25 sibling accuracy falls to 61.6% and dense Recall@5 to 27.6% on its Open Food Facts compaction.</li>
 <li>2026-12-21, measured: <a href="../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.html">MemRetain</a> names silent forgetting and measures it: prompted Mem0 loses 6.12 points of LoCoMo facts later, and a replay reward cuts loss to 3.45 for a trained 4B builder. One backbone, one architecture.</li>
 <li>2026-12-21, measured: <a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">Databricks MemCurrent</a> pairs an offline consolidation pipeline with 88.1% against 87.8% for full context at 8.4K against 103K input tokens per question. Vendor-run.</li>
@@ -219,18 +221,18 @@
 <tr><td>mongodb_position</td><td>partial</td></tr>
 <tr><td>mongodb_position_source</td><td>https://www.mongodb.com/docs/agentengine/add-features/memory-extraction</td></tr>
 <tr><td>evidence_strength</td><td>strong</td></tr>
-<tr><td>independent_sources</td><td>8</td></tr>
+<tr><td>independent_sources</td><td>10</td></tr>
 <tr><td>content_types</td><td>paper; vendor</td></tr>
 <tr><td>product_action</td><td>Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable.</td></tr>
 <tr><td>first_seen</td><td>2026-12-11</td></tr>
-<tr><td>last_evidence</td><td>2026-12-22</td></tr>
+<tr><td>last_evidence</td><td>2026-12-24</td></tr>
 <tr><td>last_reviewed</td><td>2026-12-22</td></tr>
 <tr><td>owner_decision</td><td></td></tr>
 <tr><td>created</td><td>2026-12-22</td></tr>
-<tr><td>updated</td><td>2026-12-22</td></tr>
+<tr><td>updated</td><td>2026-12-24</td></tr>
 <tr><td>tags</td><td>agentic-memory; agentic-memory/concept</td></tr>
 <tr><td>resources</td><td><a href="../Resources/Databricks%20Agent%20Bricks%20Memory.html">Databricks Agent Bricks Memory</a>; <a href="../Resources/Letta.html">Letta</a>; <a href="../Resources/Mem0.html">Mem0</a>; <a href="../Resources/Hindsight.html">Hindsight</a>; <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a></td></tr>
-<tr><td>sources</td><td><a href="../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.html">2026-12-20 - Qingchuan Lyu et al - AgentForgetBench</a>; <a href="../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.html">2026-12-18 - Leikun Liang et al - MemRetain silent forgetting</a>; <a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">2026-10-20 - The Databricks AI Research Team - MemCurrent</a>; <a href="../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.html">2026-12-19 - Nathan Drezner - Patterns for building persistent agents</a>; <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">2026-12-02 - Arjun Kumar - The bitter lesson for agent memory</a></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.html">2026-12-20 - Qingchuan Lyu et al - AgentForgetBench</a>; <a href="../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.html">2026-12-18 - Leikun Liang et al - MemRetain silent forgetting</a>; <a href="../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">2026-10-20 - The Databricks AI Research Team - MemCurrent</a>; <a href="../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.html">2026-12-19 - Nathan Drezner - Patterns for building persistent agents</a>; <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">2026-12-02 - Arjun Kumar - The bitter lesson for agent memory</a>; <a href="../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.html">2026-12-22 - Yi Lin et al - SMASH session hypergraph memory</a>; <a href="../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.html">2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory</a></td></tr>
 </tbody>
 </table>
 </div>
