@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-e2af6799.js";
+            window.path_to_searchindex_js = "../searchindex-4901a412.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-97c6d1b7.js"></script>
+        <script src="../toc-b01004ed.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -183,6 +183,7 @@
 <p><a href="../Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a> (reciprocal rank fusion through FT.HYBRID), <a href="../Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a> (HYBRID strategy), <a href="../Resources/Honcho.html">Honcho</a> (BM25 and vector), <a href="../Resources/Hindsight.html">Hindsight</a> (semantic, BM25, graph and temporal in parallel), <a href="../Resources/Mem0.html">Mem0</a> (managed platform fuses semantic, BM25, entity and temporal signals) and <a href="../Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a> (vector, BM25 and graph fusion).</p>
 <h2 id="evidence-ledger"><a class="header" href="#evidence-ledger">Evidence ledger</a></h2>
 <ul>
+<li>2026-12-25, measured: <a href="../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.html">Koneru et al</a> raise LongMemEval accuracy from 63.1% to 85.7% at 512 tokens by cross-encoder reranking of a hybrid top-50 pool. The comparison changes pool size and reranking together.</li>
 <li>2026-12-24, measured: <a href="../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.html">Yamaguchi et al</a> find the schema’s dense-retrieval deficit for broad evidence does not appear under BM25 or hybrid search.</li>
 <li>2026-12-23, measured: <a href="../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.html">TagGraph v2</a> finds generated tags added to the indexed text raise hybrid complete-evidence retrieval from 81.23% to 84.00%. Its own tag filter scores 84.62% QA against 81.85% for hybrid, an interval that includes zero.</li>
 <li>2026-12-22, vendor-claim: <a href="../Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a> documents VECTOR, KEYWORD and HYBRID search strategies.</li>
@@ -221,18 +222,18 @@
 <tr><td>mongodb_position</td><td>have</td></tr>
 <tr><td>mongodb_position_source</td><td>https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/</td></tr>
 <tr><td>evidence_strength</td><td>strong</td></tr>
-<tr><td>independent_sources</td><td>10</td></tr>
+<tr><td>independent_sources</td><td>11</td></tr>
 <tr><td>content_types</td><td>paper; vendor</td></tr>
 <tr><td>product_action</td><td>Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool.</td></tr>
 <tr><td>first_seen</td><td>2026-12-11</td></tr>
-<tr><td>last_evidence</td><td>2026-12-24</td></tr>
+<tr><td>last_evidence</td><td>2026-12-25</td></tr>
 <tr><td>last_reviewed</td><td>2026-12-22</td></tr>
 <tr><td>owner_decision</td><td></td></tr>
 <tr><td>created</td><td>2026-12-22</td></tr>
-<tr><td>updated</td><td>2026-12-24</td></tr>
+<tr><td>updated</td><td>2026-12-25</td></tr>
 <tr><td>tags</td><td>agentic-memory; agentic-memory/concept</td></tr>
 <tr><td>resources</td><td><a href="../Resources/Redis%20Iris%20Agent%20Memory.html">Redis Iris Agent Memory</a>; <a href="../Resources/Oracle%20AI%20Agent%20Memory.html">Oracle AI Agent Memory</a>; <a href="../Resources/Honcho.html">Honcho</a>; <a href="../Resources/Hindsight.html">Hindsight</a>; <a href="../Resources/Mem0.html">Mem0</a>; <a href="../Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a>; <a href="../Resources/MongoDB%20Agent%20Engine%20memory.html">MongoDB Agent Engine memory</a></td></tr>
-<tr><td>sources</td><td><a href="../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.html">2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory</a>; <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">2026-12-02 - Arjun Kumar - The bitter lesson for agent memory</a>; <a href="../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.html">2026-12-22 - Yu-Shu Chen et al - TagGraph v2</a>; <a href="../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.html">2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives</a></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.html">2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory</a>; <a href="../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">2026-12-02 - Arjun Kumar - The bitter lesson for agent memory</a>; <a href="../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.html">2026-12-22 - Yu-Shu Chen et al - TagGraph v2</a>; <a href="../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.html">2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives</a>; <a href="../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.html">2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget</a></td></tr>
 </tbody>
 </table>
 </div>
