@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-25
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -41,12 +41,12 @@ As of 2026-12-22: nine active, cap 10. All start as `watching`. No owner decisio
 | --- | --- | --- | --- | --- | --- |
 | [[Concepts/Ontology and controlled vocabulary]] | `ontology-vocabulary` | watching | gap | weak | 2026-12-24 |
 | [[Concepts/Versioned memory and supersession]] | `versioned-supersession` | watching | partial | strong | 2026-12-24 |
-| [[Concepts/Security, tenancy and secrets in memory]] | `memory-security-tenancy` | watching | partial | moderate | 2026-12-24 |
-| [[Concepts/Hybrid and lexical retrieval]] | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-24 |
+| [[Concepts/Security, tenancy and secrets in memory]] | `memory-security-tenancy` | watching | partial | moderate | 2026-12-25 |
+| [[Concepts/Hybrid and lexical retrieval]] | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-25 |
 | [[Concepts/Provenance and as-of reads]] | `provenance-as-of-reads` | watching | gap | strong | 2026-12-24 |
-| [[Concepts/Benchmark divergence and own-task evaluation]] | `own-task-evaluation` | watching | gap | strong | 2026-12-24 |
+| [[Concepts/Benchmark divergence and own-task evaluation]] | `own-task-evaluation` | watching | gap | strong | 2026-12-25 |
 | [[Concepts/Database-native memory]] | `database-native-memory` | watching | have | strong | 2026-12-23 |
-| [[Concepts/Retention, expiry and scoped deletion]] | `retention-deletion` | watching | gap | strong | 2026-12-24 |
+| [[Concepts/Retention, expiry and scoped deletion]] | `retention-deletion` | watching | gap | strong | 2026-12-25 |
 | [[Concepts/Offline consolidation and silent-loss checks]] | `offline-consolidation` | watching | partial | strong | 2026-12-24 |
 
 Two seeded concepts clear the bar only narrowly. In [[Concepts/Security, tenancy and secrets in memory]] and [[Concepts/Database-native memory]], every measured or product source is a vendor. Since 2026-12-23, database-native memory also has one non-vendor paper, which argues without measuring.
@@ -70,6 +70,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 - **Monthly pass.** Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.
 
 ## Change log
+
+2026-12-25: daily scan added ledger entries to four concepts. Status, strength and owner decisions unchanged.
 
 2026-12-24: daily scan added ledger entries to eight concepts and one new candidate, `executable-memory`. Status, strength and owner decisions unchanged.
 

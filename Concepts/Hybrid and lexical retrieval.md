@@ -6,17 +6,17 @@ status: watching
 mongodb_position: have
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/
 evidence_strength: strong
-independent_sources: 10
+independent_sources: 11
 content_types:
   - paper
   - vendor
 product_action: Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool.
 first_seen: 2026-12-11
-last_evidence: 2026-12-24
+last_evidence: 2026-12-25
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-25
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -33,6 +33,7 @@ sources:
   - "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
   - "[[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2]]"
   - "[[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives]]"
+  - "[[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget]]"
 ---
 
 # Hybrid and lexical retrieval
@@ -51,6 +52,7 @@ Interpretation. Atlas already has full-text search, vector search and fusion sta
 
 ## Evidence ledger
 
+- 2026-12-25, measured: [[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget|Koneru et al]] raise LongMemEval accuracy from 63.1% to 85.7% at 512 tokens by cross-encoder reranking of a hybrid top-50 pool. The comparison changes pool size and reranking together.
 - 2026-12-24, measured: [[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives|Yamaguchi et al]] find the schema's dense-retrieval deficit for broad evidence does not appear under BM25 or hybrid search.
 - 2026-12-23, measured: [[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2|TagGraph v2]] finds generated tags added to the indexed text raise hybrid complete-evidence retrieval from 81.23% to 84.00%. Its own tag filter scores 84.62% QA against 81.85% for hybrid, an interval that includes zero.
 - 2026-12-22, vendor-claim: [[Resources/Oracle AI Agent Memory]] documents VECTOR, KEYWORD and HYBRID search strategies.

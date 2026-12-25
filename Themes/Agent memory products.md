@@ -3,7 +3,7 @@ type: theme
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-24
+updated: 2026-12-25
 tags:
   - agentic-memory
   - agentic-memory/product
@@ -89,3 +89,7 @@ For field use, see [[Playbooks/Choose and prove agent memory]] and [[FDE]].
 - Do products that report LoCoMo and LongMemEval handle the tasks a customer's agent actually repeats?
 - What deletion, retention and audit behaviour does each product document, and which of it can be checked?
 - Which products let a person inspect and correct stored memory, and how does that change trust?
+- [[Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory|Residue of deletion requests]]. Cascading a delete over lineage removes copies, not facts that retained entries imply.
+- [[Articles/2026-12-24 - Haotian Chen - Auth2State|Auth2State]]. Whether stores keep to each user's changing authorization; default ingestion and expiry leave residue.
+- [[Articles/2026-12-24 - Cheng Liu et al - Memory is not permission|Memory is not permission]]. Argument-level authorization for tool calls driven by memory. Self-evaluated.
+- [[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget|Retrieval under a token budget]]. Reranking and pool size against Mem0 and full context.

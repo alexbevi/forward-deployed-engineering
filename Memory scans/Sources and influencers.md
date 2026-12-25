@@ -4,7 +4,7 @@ collection: agentic-memory
 scan_kind: sources
 status: evolving
 created: 2026-12-21
-updated: 2026-12-24
+updated: 2026-12-25
 tags:
   - agentic-memory
   - agentic-memory/scan
@@ -44,3 +44,7 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Igor Santos-Grueiro (UNIR) | [arXiv 2612.39085](https://arxiv.org/abs/2612.39085) | Measured privacy side effect of deleting agent memory | 2026-12-24 | 1 | candidate |
 | Takumi Yamaguchi and co-authors (Woven by Toyota) | [arXiv 2612.38552](https://arxiv.org/abs/2612.38552) | Typed-schema episodic memory on enterprise meeting archives | 2026-12-24 | 1 | candidate |
 | GauzMem | [github.com/buildsense-ai/SMASH](https://github.com/buildsense-ai/SMASH) | Memory vendor publishing SMASH with code and proofs | 2026-12-24 | 1 | candidate |
+| Zhimei Chen and Mu Chen | [arXiv 2612.41075](https://arxiv.org/abs/2612.41075) | Controlled audit of what survives memory deletion; cite several further memory papers of their own | 2026-12-25 | 1 | candidate |
+| Haotian Chen (USTC) | [arXiv 2612.40465](https://arxiv.org/abs/2612.40465) | Auth2State, a benchmark of per-user memory authorization over time | 2026-12-25 | 1 | candidate |
+| MAIVER (Cheng Liu and co-authors) | [arXiv 2612.40629](https://arxiv.org/abs/2612.40629) | Authorization control for tool calls driven by memory. Vendor-affiliated | 2026-12-25 | 1 | candidate |
+| Keerthi Koneru and co-authors (Accenture) | [arXiv 2612.40094](https://arxiv.org/abs/2612.40094) | Budgeted conversational-memory retrieval with a Mem0 comparison | 2026-12-25 | 1 | candidate |

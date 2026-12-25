@@ -6,17 +6,17 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: moderate
-independent_sources: 7
+independent_sources: 9
 content_types:
   - vendor
   - paper
 product_action: Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.
 first_seen: 2026-12-21
-last_evidence: 2026-12-24
+last_evidence: 2026-12-25
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-25
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -35,6 +35,8 @@ sources:
   - "[[Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice]]"
   - "[[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent]]"
   - "[[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules]]"
+  - "[[Articles/2026-12-24 - Haotian Chen - Auth2State]]"
+  - "[[Articles/2026-12-24 - Cheng Liu et al - Memory is not permission]]"
 ---
 
 # Security, tenancy and secrets in memory
@@ -57,6 +59,8 @@ Interpretation. Atlas already sells encryption, network isolation and access con
 
 ## Evidence ledger
 
+- 2026-12-25, measured: [[Articles/2026-12-24 - Haotian Chen - Auth2State|Auth2State]] finds Mem0's default ingestion leaves stores 37 to 57 points less privacy-compliant than the same model's explicit decisions. Synthetic personas.
+- 2026-12-25, measured: [[Articles/2026-12-24 - Cheng Liu et al - Memory is not permission|Liu et al]] find memory transformations can widen what a memory authorises a tool call to do, and report unauthorized calls of 0.84% with argument-level receipts. Self-evaluated method.
 - 2026-12-24, vendor-claim: [[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules|Cisco Project Quarry]] detects memory poisoning by linking memory reads and writes to later tool calls, with no detection rates reported.
 - 2026-12-23, vendor-claim: [[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent|LangChain]] splits a team agent's memory into a shared agent layer and a per-user layer so one person's preferences do not reach others. No access-control detail.
 - 2026-12-22, vendor-claim: [[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate|Oracle's technical report]] states that its user, agent and thread scope flags are retrieval controls, not an authorization boundary, which belongs to database privileges and policy. Vendor-authored paper. [[Resources/Oracle AI Agent Memory]] documents Deep Data Security for that boundary.
