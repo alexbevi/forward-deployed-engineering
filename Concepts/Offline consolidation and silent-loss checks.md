@@ -6,7 +6,7 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-extraction
 evidence_strength: strong
-independent_sources: 10
+independent_sources: 11
 content_types:
   - paper
   - vendor
@@ -16,7 +16,7 @@ last_evidence: 2026-12-24
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-24
+updated: 2026-12-25
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -34,6 +34,7 @@ sources:
   - "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]"
   - "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]"
   - "[[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory]]"
+  - "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]"
 ---
 
 # Offline consolidation and silent-loss checks
@@ -52,6 +53,7 @@ Interpretation. Several vendors now ship consolidation, and none in the vault do
 
 ## Evidence ledger
 
+- 2026-12-24, vendor-claim: [[Articles/2026-12-24 - Cognee - cognee v1.6.19 release|Cognee v1.6.19]] lists fixes to its improve pass, which revisits stored memory.
 - 2026-12-24, measured: [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]] (vendor-authored) reports write-time distillation of LoCoMo turns lowering QA accuracy from 81.5% to 59.9%.
 - 2026-12-24, measured: [[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory|Liang et al]] find revisions automated from one episode become patches that drop clauses which had not changed.
 - 2026-12-22, measured: [[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench|AgentForgetBench]] finds summary compaction causes retrieval loss that lossless rewriting does not fix: BM25 sibling accuracy falls to 61.6% and dense Recall@5 to 27.6% on its Open Food Facts compaction.

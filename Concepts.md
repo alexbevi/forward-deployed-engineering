@@ -71,6 +71,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 
 ## Change log
 
+2026-12-25: the [[Memory scans/Weekly/2026-12-25 roll-up|weekly roll-up]] added three ledger entries the daily scans had tagged but not recorded. It proposes admitting `cross-agent-shared-memory` and other changes, which await the owner. Status, strength and owner decisions unchanged.
+
 2026-12-25: daily scan added ledger entries to four concepts. Status, strength and owner decisions unchanged.
 
 2026-12-24: daily scan added ledger entries to eight concepts and one new candidate, `executable-memory`. Status, strength and owner decisions unchanged.
