@@ -1,0 +1,412 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Memory roll-up, week of 2026-12-21 - Forward Deployed Engineering — A Field Guide</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../../css/chrome-d279d366.css">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../../field-guide-85709174.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../../searchindex-5af04a59.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../toc-a15af6c8.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Forward Deployed Engineering — A Field Guide</h1>
+
+                    <div class="right-buttons">
+                        <a href="https://github.com/alexbevi/forward-deployed-engineering" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="memory-roll-up-week-of-2026-12-21"><a class="header" href="#memory-roll-up-week-of-2026-12-21">Memory roll-up, week of 2026-12-21</a></h1>
+<p>Covers the daily scans for <a href="../Daily/2026-12-21%20scan.html">Monday</a> to <a href="../Daily/2026-12-25%20scan.html">Friday</a>. Monday’s window starts Friday 2026-12-18. “Overlaps”, “informs” and “competes” describe the bearing on <a href="https://www.mongodb.com/docs/agentengine/add-features/memory-types">MongoDB Agent Engine memory</a> and are our interpretation, as are the trends, gaps, moves and demos. Numbers are as the sources report them. We ran nothing.</p>
+<h2 id="coverage"><a class="header" href="#coverage">Coverage</a></h2>
+<p>This was a partial scan every day. The roll-up ran no new searches.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Source type</th><th>Unreachable or partial</th></tr>
+</thead>
+<tbody>
+<tr><td>Web search</td><td>Unavailable or unused all five days (<code>search_unauthorized</code> from Wednesday). Discovery ran on direct fetches</td></tr>
+<tr><td>X, LinkedIn, Bluesky, GDELT</td><td>Not attempted any day</td></tr>
+<tr><td>Reddit</td><td>Blocked Monday, not attempted after</td></tr>
+<tr><td>YouTube</td><td>Not covered Monday, Wednesday, Thursday or Friday, and not reported as covered Tuesday</td></tr>
+<tr><td>Substack</td><td>Not covered Monday. Latent Space was read on later days, with no wider Substack sweep</td></tr>
+<tr><td>Semantic Scholar</td><td>429 all five days</td></tr>
+<tr><td>Lobsters</td><td>Bot challenge or unparseable feed all five days</td></tr>
+<tr><td>Oracle database blog</td><td>403 all five days</td></tr>
+<tr><td>arXiv API</td><td>Some queries failed Tuesday and Wednesday, succeeded only on retry Thursday, and 3 of 4 failed Friday. Mailings were reached</td></tr>
+<tr><td>Vendor blogs without a usable feed</td><td>Mem0, Letta, Cognee, Supermemory, Memgraph, Pinecone and LlamaIndex were checked by page dates on most days. SurrealDB returned 500 on Wednesday</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="arxiv-papers"><a class="header" href="#arxiv-papers">arXiv papers</a></h2>
+<p><strong>Deletion, expiry and authorization.</strong> <a href="../../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.html">AgentForgetBench</a> (deletion granularity matters more than forgetting policy), <a href="../../Articles/2026-12-23%20-%20Igor%20Santos-Grueiro%20-%20The%20privacy%20cost%20of%20forgetting.html">Santos-Grueiro</a> (deleting can reveal more to a linking service), <a href="../../Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.html">Chen and Chen</a> (a full cascade removes copies, yet a deleted city was recovered in 66 of 67 requests from a retained entry that implies it), <a href="../../Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.html">Auth2State</a> (88 to 92% of expired Mem0 facts stay readable by ID) and <a href="../../Articles/2026-12-24%20-%20Cheng%20Liu%20et%20al%20-%20Memory%20is%20not%20permission.html">Liu et al</a> (memory transformations can widen what a tool call is allowed to do). <em>Competes:</em> little, these are evaluations. <em>Informs:</em> directly. Agent Engine documents no long-term TTL and no delete by user or scope, and its superseded versions would need to be in any delete.</p>
+<p><strong>Versioning and conflicting facts.</strong> <a href="../../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.html">T-MEM</a>, <a href="../../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a>, <a href="../../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.html">Liang et al</a>, <a href="../../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.html">SMASH</a>, <a href="../../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.html">Qi et al</a> and the <a href="../../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.html">advertiser-support A/B</a>. <a href="../../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.html">Liang et al</a> scores an unchanged memory card 0 of 48 after one rule changes and a scoped revision 48 of 48. <a href="../../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.html">Qi et al</a> finds rerankers do not resolve direction-sensitive conflicts. <em>Overlaps:</em> Agent Engine’s UPDATE already writes a new version and supersedes the old one. <em>Informs:</em> expose the history, and keep unaffected clauses when revising. <em>Competes:</em> <a href="../../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a> catches cross-topic conflicts at write time, which Agent Engine does not document.</p>
+<p><strong>Memory systems against simpler baselines.</strong> <a href="../../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.html">Rashomon Recall</a> (dated vector search wins by 11.1 points on LongMemEval and loses by 17.4 on real chats), <a href="../../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a> (no memory system beat the whole conversation on one LoCoMo sample), <a href="../../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.html">Koneru et al</a> (Mem0 trails reranked original turns on LongMemEval and leads by 11 to 19 points on LoCoMo) and <a href="../../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.html">SMASH</a> (vendor-authored: write-time distillation lowered LoCoMo QA from 81.5% to 59.9%). <em>Informs:</em> extraction must earn its cost against raw history, and Agent Engine publishes no number either way. <em>Competes:</em> raw history plus retrieval is the no-product alternative.</p>
+<p><strong>Retrieval.</strong> <a href="../../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.html">IMPRINT</a> (rare-token lexical index), <a href="../../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.html">TagGraph v2</a> (tags added to indexed text), <a href="../../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.html">STAR</a> (typed tags help precedent lookup) and <a href="../../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.html">Koneru et al</a> (reranking a hybrid pool). <em>Overlaps:</em> Agent Engine documents text, hybrid and rerank. <em>Informs:</em> document the fusion method and test whether hybrid improves answers, since several results measure retrieval only.</p>
+<p><strong>Consolidation and silent loss.</strong> <a href="../../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.html">MemRetain</a> (prompted Mem0 loses 6.12 points of LoCoMo facts later) and <a href="../../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.html">AgentForgetBench</a> (summary compaction causes retrieval loss). <em>Overlaps:</em> write-time reconciliation. <em>Informs:</em> a scheduled consolidation pass needs a replay check.</p>
+<p><strong>Evidence and provenance.</strong> <a href="../../Articles/2026-12-18%20-%20Rui%20Zhang%20-%20AffectLedger%20longitudinal%20evidence%20ledger.html">AffectLedger</a> adds an append-only evidence ledger beside existing hosts and reports gains in all ten comparisons (single author). <em>Informs:</em> return the source turn with each memory.</p>
+<p><strong>Leads only (abstract or unrecorded).</strong> <a href="https://arxiv.org/abs/2612.37536">MemoraX writers</a> and <a href="https://arxiv.org/abs/2612.39825">HandyMem</a> attack write-path cost, <a href="https://arxiv.org/abs/2612.38570">Memory as Program</a> stores experience as executable rules, and <a href="https://arxiv.org/abs/2612.40302">SQCAD</a> separates permission to influence decisions from read access.</p>
+<h2 id="vendor-blog-and-product-announcements"><a class="header" href="#vendor-blog-and-product-announcements">Vendor, blog and product announcements</a></h2>
+<p><strong>Database vendors.</strong> <a href="../../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.html">Redis Iris GA</a>, <a href="../../Resources/SurrealDB%20Agent%20Memory.html">SurrealDB Agent Memory</a>, <a href="../../Articles/2026-03-23%20-%20Rhicheek%20Patra%20and%20Sanjay%20Goil%20-%20Introducing%20Oracle%20AI%20Agent%20Memory.html">Oracle launch post</a> with <a href="../../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">Oracle’s technical report</a>, and <a href="../../Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.html">Spanner code graphs</a>. Most are older publications captured this week, and <a href="../../Database%20vendor%20memory%20comparison.html">Database vendor memory comparison</a> ranks the gaps. <em>Competes:</em> head-on. All argue that memory belongs on the database, so location no longer separates MongoDB. <em>Overlaps:</em> versioning, hybrid retrieval, scoping.</p>
+<p><strong>Security incidents and controls.</strong> <a href="../../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">Mem0’s postmortem</a> (721 accounts accessed through forged cookies, vendor’s account), <a href="../../Articles/2026-12-23%20-%20Idan%20Habler%20et%20al%20-%20Project%20Quarry%20memory%20poisoning%20rules.html">Cisco Project Quarry</a> (memory-poisoning detection rules) and LongMemory 2.1.4 and 2.1.5 release notes (consolidation permission leak fixed). <em>Informs:</em> secret screening, audit and permission inheritance are buying questions. <em>Competes:</em> Redis and Oracle already document controls that Agent Engine’s public memory pages do not.</p>
+<p><strong>Agent frameworks shipping memory patterns.</strong> <a href="../../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.html">LangChain persistent agents</a> (file-shaped memory with a nightly “dreaming” job), <a href="../../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.html">LangChain team coding agent</a> (shared agent memory plus per-user memory) and <a href="../../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.html">Google on self-evolving agents</a> (memory as a revertible part of the harness). <em>Competes:</em> the framework route needs no memory service. <em>Informs:</em> Agent Engine’s shared and private scopes should be shown in a team coding-agent example.</p>
+<p><strong>Open-source memory engines.</strong> <a href="../../Articles/2026-12-17%20-%20Zep%20-%20Graphiti%201.0%20stable%20API.html">Graphiti 1.0</a> (stable API, MongoDB not a named backend), <a href="../../Articles/2026-12-18%20-%20Cognee%20-%20cognee%20v1.6.17%20release.html">Cognee v1.6.17</a> (export and import), <a href="../../Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.html">v1.6.18</a> (code graph, file attribution), <a href="../../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.html">v1.6.19</a> (conflict review), <a href="../../Articles/2026-12-19%20-%20Xavier%20Francuski%20-%208%20cognee%20alternatives.html">Cognee’s competitor map</a> (MongoDB not listed) and Hindsight releases (Sessions API, integrations; mostly leads). <em>Competes:</em> with feature pace and framework reach. <em>Informs:</em> portability, code memory and conflict review.</p>
+<p><strong>Keep history.</strong> <a href="../../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">Memgraph</a> argues for raw history with extracted memories as entry points. <em>Informs:</em> Agent Engine records turns, so linking memories to them is the natural answer.</p>
+<p>Friday’s scan found no new vendor memory post or release (holiday).</p>
+<h2 id="influencer-and-practitioner-content"><a class="header" href="#influencer-and-practitioner-content">Influencer and practitioner content</a></h2>
+<p><strong>Raw logs plus a capable retriever.</strong> <a href="../../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.html">Hatchery part 1</a> and <a href="../../Articles/2026-12-23%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory%20part%202.html">Hatchery part 2</a> (recursive retrieval over one log, +6.7 to +15.6 points on 15 tasks, no significance test). <em>Competes:</em> with any extraction-based memory. <em>Informs:</em> put a raw-history arm in every evaluation.</p>
+<p><strong>Cost per correct answer.</strong> <a href="../../Articles/2026-12-18%20-%20sl4m3%20-%20MemROI%20benchmark%20repository.html">MemROI</a> and <a href="../../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">Eggshell</a> (total tokens down 70.1%, with a quality loss on one diagnostic task). <em>Informs:</em> report accuracy and token cost together.</p>
+<p><strong>Ontology.</strong> <a href="../../Articles/2026-06-23%20-%20Sriram%20Narasimhan%20-%20Your%20agent%20memory%20probably%20needs%20an%20ontology.html">Narasimhan</a>, <a href="../../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">Partenit</a>, <a href="../../Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.html">Partenit’s earlier overview</a> and <a href="../../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">Pivot on SurrealDB</a>. No measurements. <em>Overlaps:</em> the <code>taxonomic</code> type. <em>Informs:</em> accept a supplied vocabulary. <em>Competes:</em> Partenit frames this as graph-store territory.</p>
+<p><strong>Local and coding-agent memory.</strong> Many small Hacker News projects: Tzivia (self-reported 53.9% on LoCoMo), mirabase, OpenNöe, Knotlog, Engram, BloodDB and others, all leads. <em>Competes:</em> weakly, for developers who want local files or SQLite. <em>Informs:</em> MCP and coding-agent onboarding matter.</p>
+<p><strong>Portability.</strong> Aside browser’s “bring your own memory” changelog and coverage of Gemini importing ChatGPT and Claude history, both leads. <em>Informs:</em> buyers may expect to move memory.</p>
+<h2 id="concepts"><a class="header" href="#concepts">Concepts</a></h2>
+<p>The collection was created on 2026-12-22 and seeded from earlier records, so “this week” covers nearly every ledger entry. Labels follow the ledgers.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Concept</th><th>New this week</th><th>What it adds</th></tr>
+</thead>
+<tbody>
+<tr><td><code>versioned-supersession</code></td><td>measured: <a href="../../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.html">T-MEM</a>, <a href="../../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a>, <a href="../../Articles/2026-12-18%20-%20Ming%20Xu%20et%20al%20-%20Versioned%20memory%20for%20advertiser%20support.html">advertiser-support A/B</a>, <a href="../../Articles/2026-12-18%20-%20Jinhu%20Qi%20et%20al%20-%20Reranking%20and%20conflicting%20conversational%20memory.html">Qi et al</a>, <a href="../../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.html">Liang et al</a>, <a href="../../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.html">SMASH</a>. vendor-claim: <a href="../../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.html">v1.6.19</a>, Oracle, SurrealDB, Graphiti, Memgraph, Mem0 (counter-design). opinion: <a href="../../Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.html">database-workload tutorial</a></td><td>Strongest measured support of the week</td></tr>
+<tr><td><code>retention-deletion</code></td><td>measured: <a href="../../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.html">AgentForgetBench</a>, <a href="../../Articles/2026-12-23%20-%20Igor%20Santos-Grueiro%20-%20The%20privacy%20cost%20of%20forgetting.html">Santos-Grueiro</a>, <a href="../../Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.html">Chen and Chen</a>, <a href="../../Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.html">Auth2State</a>. vendor-claim: Oracle, Redis, SurrealDB, Supermemory, Semvec</td><td>Deletion is now measured, and copies are not the only leak</td></tr>
+<tr><td><code>memory-security-tenancy</code></td><td>measured: <a href="../../Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.html">Auth2State</a>, <a href="../../Articles/2026-12-24%20-%20Cheng%20Liu%20et%20al%20-%20Memory%20is%20not%20permission.html">Liu et al</a>. vendor-claim: <a href="../../Articles/2026-12-18%20-%20Deshraj%20Yadav%20-%20Postmortem%20of%20the%20December%202026%20Mem0%20account%20incident.html">Mem0’s postmortem</a>, <a href="../../Articles/2026-12-23%20-%20Idan%20Habler%20et%20al%20-%20Project%20Quarry%20memory%20poisoning%20rules.html">Cisco Project Quarry</a>, <a href="../../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.html">LangChain team coding agent</a>, <a href="../../Articles/2026-07-14%20-%20Richmond%20Alake%20et%20al%20-%20Oracle%20Agent%20Memory%20as%20an%20enterprise%20memory%20substrate.html">Oracle’s technical report</a>, <a href="../../Articles/2026-11-04%20-%20Simba%20Khadder%20-%20The%20next%20chapter%20of%20Redis%20Iris.html">Redis Iris GA</a>, <a href="../../Articles/2026-12-18%20-%20Anant%20Nawalgaria%20et%20al%20-%20Self%20evolving%20AI%20in%20practice.html">Google on self-evolving agents</a>, Graphiti, Zep</td><td>First measured evidence</td></tr>
+<tr><td><code>own-task-evaluation</code></td><td>measured: <a href="../../Articles/2026-12-21%20-%20Deepesh%20Sonar%20-%20Rashomon%20Recall.html">Rashomon Recall</a>, <a href="../../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a>, <a href="../../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.html">Koneru et al</a>, <a href="../../Articles/2026-12-23%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory%20part%202.html">Hatchery part 2</a>, <a href="../../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">Databricks MemCurrent</a>, <a href="../../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">Eggshell</a>. vendor-claim: Oracle, Honcho, Mem0, Hindsight, <a href="../../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">Memgraph</a></td><td>Rankings flip by benchmark</td></tr>
+<tr><td><code>hybrid-lexical-retrieval</code></td><td>measured: <a href="../../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.html">IMPRINT</a>, <a href="../../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.html">TagGraph v2</a>, <a href="../../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.html">STAR</a>, <a href="../../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.html">Koneru et al</a>. vendor-claim: Oracle, Honcho, Redis, Hindsight, Mem0, SurrealDB</td><td>Mostly retrieval metrics</td></tr>
+<tr><td><code>provenance-as-of-reads</code></td><td>measured: <a href="../../Articles/2026-12-18%20-%20Rui%20Zhang%20-%20AffectLedger%20longitudinal%20evidence%20ledger.html">AffectLedger</a>, <a href="../../Articles/2026-12-21%20-%20Jinying%20Xiao%20et%20al%20-%20T-MEM%20version-aware%20retrieval.html">T-MEM</a>, <a href="../../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.html">SMASH</a>. vendor-claim: <a href="../../Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.html">v1.6.18</a>, <a href="../../Articles/2026-12-04%20-%20Sara%20Tilly%20-%20Why%20AI%20memory%20should%20keep%20agent%20history.html">Memgraph</a>, <a href="../../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.html">LangChain persistent agents</a>, <a href="../../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">Pivot on SurrealDB</a>, Zep, Redis, SurrealDB, Oracle</td><td>Steady</td></tr>
+<tr><td><code>offline-consolidation</code></td><td>measured: <a href="../../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.html">AgentForgetBench</a>, <a href="../../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.html">MemRetain</a>, <a href="../../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.html">Databricks MemCurrent</a>, <a href="../../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.html">Liang et al</a>, <a href="../../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.html">SMASH</a>. vendor-claim: <a href="../../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.html">LangChain persistent agents</a>, <a href="../../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.html">v1.6.19</a>, Letta, Mem0, Hindsight</td><td>Loss risk keeps showing up</td></tr>
+<tr><td><code>ontology-vocabulary</code></td><td>measured: <a href="../../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a>, <a href="../../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.html">STAR</a>. vendor-claim: <a href="../../Articles/2026-03-17%20-%20David%20Myriel%20-%20Grounding%20AI%20memory%20with%20ontologies.html">Cognee on ontologies</a>, <a href="../../Articles/2026-10-29%20-%20Jon%20Aiken%20-%20Remembering%20the%20correction.html">Pivot on SurrealDB</a>. opinion: <a href="../../Articles/2026-06-23%20-%20Sriram%20Narasimhan%20-%20Your%20agent%20memory%20probably%20needs%20an%20ontology.html">Narasimhan</a>, <a href="../../Articles/2025-11-24%20-%20Iuliia%20Gorshkova%20-%20What%20is%20ontological%20memory%20in%20AI%20systems.html">Partenit</a>, <a href="../../Articles/2025-07-25%20-%20Partenit%20-%20Ontological%20memory%20in%20AI.html">Partenit’s earlier overview</a></td><td>First measured support, indirect</td></tr>
+<tr><td><code>database-native-memory</code></td><td>vendor-claim: Oracle, Redis, SurrealDB, Databricks, Google, Memgraph. opinion: <a href="../../Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.html">database-workload tutorial</a></td><td>Nothing new since Wednesday</td></tr>
+</tbody>
+</table>
+</div>
+<p>Ledger entries added by this roll-up: <a href="../../Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.html">v1.6.18</a> to provenance, <a href="../../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.html">v1.6.19</a> to consolidation and <a href="../../Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.html">database-workload tutorial</a> to versioning. The daily scans had tagged them and left them out.</p>
+<h3 id="1-candidates-against-the-admission-bar"><a class="header" href="#1-candidates-against-the-admission-bar">1. Candidates against the admission bar</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Candidate</th><th>Result</th><th>Recommendation</th></tr>
+</thead>
+<tbody>
+<tr><td><code>cross-agent-shared-memory</code></td><td>Crosses: vendors (Honcho, Redis, Oracle, Zep, <a href="../../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.html">LangChain team coding agent</a>), papers (<a href="../../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a>), and a concrete action</td><td><strong>Admit</strong></td></tr>
+<tr><td><code>graph-memory</code></td><td>Crosses on count: vendors (Graphiti and Zep as one, SurrealDB, Oracle), papers (<a href="../../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.html">SMASH</a>, <a href="../../Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.html">BeliefGraph</a>)</td><td>Do not admit. Merge into <code>provenance-as-of-reads</code> and <code>versioned-supersession</code>: the action is linked memories with bounded traversal</td></tr>
+<tr><td><code>code-memory</code></td><td>Meets the source count (<a href="../../Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.html">Spanner code graphs</a>, <a href="../../Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.html">Eggshell</a>, <a href="../../Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.html">v1.6.18</a>, <a href="../../Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.html">LangChain team coding agent</a>) across vendor and practitioner</td><td>Hold. No concrete change to Agent Engine memory yet beyond a recipe</td></tr>
+<tr><td><code>memory-portability</code></td><td>One evidence family (Cognee) plus leads</td><td>Below the bar</td></tr>
+<tr><td><code>handoff-state-packets</code></td><td>One source (<a href="../../Articles/2026-12-17%20-%20TJ%20Barton%20-%20Amnesic%20Orchestration.html">Amnesic Orchestration</a>)</td><td>Below the bar</td></tr>
+<tr><td><code>executable-memory</code></td><td>Abstract-only leads</td><td>Below the bar</td></tr>
+</tbody>
+</table>
+</div>
+<p>Proposed note for <code>cross-agent-shared-memory</code>:</p>
+<ul>
+<li><strong>Concept:</strong> one memory that several agents and users read and write, with each write attributed and conflicts resolved before others rely on it.</li>
+<li><strong>Status and strength:</strong> <code>watching</code>, <code>moderate</code> (vendors ship it, one measured result).</li>
+<li><strong>MongoDB position:</strong> <code>partial</code>. Public docs describe org visibility within a project. They document no per-agent attribution or cross-writer conflict record.</li>
+<li><strong>Product action:</strong> attribute each shared memory to its writer and source, and keep a decision record when one writer’s fact supersedes another’s.</li>
+<li><strong>Demo:</strong> two agents learn contradicting facts about one account. A third reads the current one and can show who wrote each.</li>
+</ul>
+<h3 id="2-stale-concepts"><a class="header" href="#2-stale-concepts">2. Stale concepts</a></h3>
+<p>None. The oldest ledger entry is 2026-12-11, well inside 60 days. No proposal to park for staleness.</p>
+<h3 id="3-proposed-changes-owner-decides"><a class="header" href="#3-proposed-changes-owner-decides">3. Proposed changes (owner decides)</a></h3>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Concept</th><th>Change</th><th>Reason</th></tr>
+</thead>
+<tbody>
+<tr><td><code>memory-security-tenancy</code></td><td>strength <code>moderate</code> to <code>strong</code></td><td>Two measured papers this week, and several competitors ship controls</td></tr>
+<tr><td><code>ontology-vocabulary</code></td><td>strength <code>weak</code> to <code>moderate</code></td><td>A shipped vendor feature (Cognee) and two measured results, both indirect</td></tr>
+<tr><td><code>retention-deletion</code></td><td>status <code>watching</code> to <code>leaning-in</code></td><td>Documented gap, four measured papers, three database competitors ship controls</td></tr>
+<tr><td><code>memory-security-tenancy</code></td><td>status <code>watching</code> to <code>leaning-in</code></td><td>Same pattern, with a real incident behind it</td></tr>
+<tr><td><code>database-native-memory</code></td><td>status to <code>parked</code></td><td>It is a competitive frame with no new evidence since Wednesday. Its actions live in the other concepts</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="4-cap"><a class="header" href="#4-cap">4. Cap</a></h3>
+<p>At risk. Nine are active with a cap of 10, so admitting <code>cross-agent-shared-memory</code> fills it. Parking <code>database-native-memory</code> keeps one slot free.</p>
+<p>Validator: <code>Concepts: 9 active of a cap of 10</code>, no stale or other concept warnings.</p>
+<h2 id="top-trends"><a class="header" href="#top-trends">Top trends</a></h2>
+<ol>
+<li><strong>Forgetting became testable.</strong> Five papers measure deletion, expiry or authorization. “We have TTL” will not be a sufficient answer.</li>
+<li><strong>Correction handling is the quality battleground.</strong> Versioning, conflict detection and scoped revision all have measurements.</li>
+<li><strong>Simple baselines keep winning some rounds.</strong> Raw history and reranked turns challenge extraction, and results flip by benchmark.</li>
+<li><strong>Memory is becoming shared.</strong> Team coding agents, shared-memory conflict repair and org scopes.</li>
+<li><strong>Database vendors all make the MongoDB pitch.</strong> Redis, SurrealDB and Oracle argue the same thing.</li>
+</ol>
+<h2 id="gaps-and-risks-for-agent-engine-memory"><a class="header" href="#gaps-and-risks-for-agent-engine-memory">Gaps and risks for Agent Engine memory</a></h2>
+<p>From public docs only.</p>
+<ul>
+<li><strong>Deletion (highest).</strong> No documented long-term TTL or delete by user or scope. Keeping superseded versions means old values survive a correction unless delete reaches them.</li>
+<li><strong>Security evidence.</strong> No documented secret or PII screening or memory-read audit. MCP access uses the broad <code>PROJECT_OWNER</code> role.</li>
+<li><strong>No published evaluation</strong>, while papers show extraction can lose to raw history.</li>
+<li><strong>History is not readable as a feature.</strong> No documented as-of read or source reference per memory.</li>
+<li><strong>Maturity.</strong> Public Preview against a GA Redis service.</li>
+<li><strong>Framework substitution.</strong> LangChain’s patterns get teams a workable memory without a memory service.</li>
+</ul>
+<h2 id="suggested-moves"><a class="header" href="#suggested-moves">Suggested moves</a></h2>
+<ol>
+<li>Lead with <strong>correct, forget and prove</strong>: a delete by user and scope that covers superseded versions, snapshots and derived memories, a TTL per type, and the source of each memory. Claim it only once it ships.</li>
+<li>Today’s claimable points: explicit supersede or reinforce, identity applied inside the query, text and hybrid retrieval with optional rerank, and data in the customer’s own Atlas cluster.</li>
+<li>Publish an own-task harness with a raw-history arm, reporting accuracy and cost per correct answer, including losses.</li>
+<li>Name the hybrid fusion method and make hybrid the default in <code>build_context</code> and MCP search.</li>
+<li>Add secret and PII redact-or-reject and a narrower memory role.</li>
+</ol>
+<h2 id="worth-demoing"><a class="header" href="#worth-demoing">Worth demoing</a></h2>
+<p>All untested by us.</p>
+<ol>
+<li><strong>Changing plan.</strong> A customer’s plan changes three times. Show the current answer, then the superseded versions queried directly in Atlas. The public docs describe no history API or collection schema, so check what is stored first.</li>
+<li><strong>Erase one user.</strong> Delete, then probe by search, by ID, in history and for implied facts. Run it privately first: it may expose the gap above.</li>
+<li><strong>Exact identifier recall.</strong> Store memories with ticket IDs and compare <code>semantic</code> with <code>hybrid</code> in <code>build_context_from_sources</code>.</li>
+</ol>
+<h2 id="influencer-list-changes"><a class="header" href="#influencer-list-changes">Influencer list changes</a></h2>
+<p>Applied to <a href="../Sources%20and%20influencers.html">Sources and influencers</a>.</p>
+<ul>
+<li><strong>Promote to tracked:</strong> Hindsight maintainers (releases on three days), LangChain blog (two posts, rows merged), Zep and Graphiti blog and Mem0 blog (both shape the space).</li>
+<li><strong>Demote to candidate:</strong> Iuliia Gorshkova (Partenit). Two items from one evidence family with no measurements.</li>
+<li><strong>Drop:</strong> none. The list is five days old.</li>
+</ul>
+<details>
+<summary>Record details</summary>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Property</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>type</td><td>index</td></tr>
+<tr><td>collection</td><td>agentic-memory</td></tr>
+<tr><td>scan_kind</td><td>weekly</td></tr>
+<tr><td>scan_date</td><td>2026-12-25</td></tr>
+<tr><td>status</td><td>reviewed</td></tr>
+<tr><td>created</td><td>2026-12-25</td></tr>
+<tr><td>updated</td><td>2026-12-25</td></tr>
+<tr><td>tags</td><td>agentic-memory; agentic-memory/scan</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<details class="backlinks">
+<summary>Referenced by (2)</summary>
+<ul>
+<li><a href="../../Concepts.html">Memory concepts</a></li>
+<li><a href="../../Memory%20Systems.html">Memory systems</a></li>
+</ul>
+</details>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../Memory scans/Sources and influencers.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../../People.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../Memory scans/Sources and influencers.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../../People.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../../mark-09e88c2c.min.js"></script>
+        <script src="../../searcher-09f2665d.js"></script>
+
+        <script src="../../clipboard-1626706a.min.js"></script>
+        <script src="../../highlight-abc7f01d.js"></script>
+        <script src="../../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="../../tables-1900080d.js"></script>
+        <script src="../../catalogue-a729ec34.js"></script>
+
+
+
+    </div>
+    </body>
+</html>
