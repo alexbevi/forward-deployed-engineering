@@ -14,6 +14,7 @@ Interpretation. Several vendors now ship consolidation, and none in the vault do
 
 ## Evidence ledger
 
+- 2026-12-24, vendor-claim: [Cognee v1.6.19](../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.md) lists fixes to its improve pass, which revisits stored memory.
 - 2026-12-24, measured: [SMASH](../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md) (vendor-authored) reports write-time distillation of LoCoMo turns lowering QA accuracy from 81.5% to 59.9%.
 - 2026-12-24, measured: [Liang et al](../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.md) find revisions automated from one episode become patches that drop clauses which had not changed.
 - 2026-12-22, measured: [AgentForgetBench](../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.md) finds summary compaction causes retrieval loss that lossless rewriting does not fix: BM25 sibling accuracy falls to 61.6% and dense Recall@5 to 27.6% on its Open Food Facts compaction.
@@ -55,7 +56,7 @@ Run a month of synthetic conversations through consolidation. Show the token red
 | mongodb_position | partial |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-extraction |
 | evidence_strength | strong |
-| independent_sources | 10 |
+| independent_sources | 11 |
 | content_types | paper; vendor |
 | product_action | Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable. |
 | first_seen | 2026-12-11 |
@@ -63,7 +64,7 @@ Run a month of synthetic conversations through consolidation. Show the token red
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-24 |
+| updated | 2026-12-25 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [Databricks Agent Bricks Memory](../Resources/Databricks%20Agent%20Bricks%20Memory.md); [Letta](../Resources/Letta.md); [Mem0](../Resources/Mem0.md); [Hindsight](../Resources/Hindsight.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
-| sources | [2026-12-20 - Qingchuan Lyu et al - AgentForgetBench](../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.md); [2026-12-18 - Leikun Liang et al - MemRetain silent forgetting](../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.md); [2026-10-20 - The Databricks AI Research Team - MemCurrent](../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md); [2026-12-19 - Nathan Drezner - Patterns for building persistent agents](../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.md); [2026-12-02 - Arjun Kumar - The bitter lesson for agent memory](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md); [2026-12-22 - Yi Lin et al - SMASH session hypergraph memory](../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md); [2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory](../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.md) |
+| sources | [2026-12-20 - Qingchuan Lyu et al - AgentForgetBench](../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.md); [2026-12-18 - Leikun Liang et al - MemRetain silent forgetting](../Articles/2026-12-18%20-%20Leikun%20Liang%20et%20al%20-%20MemRetain%20silent%20forgetting.md); [2026-10-20 - The Databricks AI Research Team - MemCurrent](../Articles/2026-10-20%20-%20The%20Databricks%20AI%20Research%20Team%20-%20MemCurrent.md); [2026-12-19 - Nathan Drezner - Patterns for building persistent agents](../Articles/2026-12-19%20-%20Nathan%20Drezner%20-%20Patterns%20for%20building%20persistent%20agents.md); [2026-12-02 - Arjun Kumar - The bitter lesson for agent memory](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md); [2026-12-22 - Yi Lin et al - SMASH session hypergraph memory](../Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md); [2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory](../Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.md); [2026-12-24 - Cognee - cognee v1.6.19 release](../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.md) |

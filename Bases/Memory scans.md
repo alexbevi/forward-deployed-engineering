@@ -10,3 +10,4 @@
 | [2026-12-24 scan](../Memory%20scans/Daily/2026-12-24%20scan.md) | daily | 2026-12-24 | reviewed | 2026-12-24 |
 | [2026-12-25 scan](../Memory%20scans/Daily/2026-12-25%20scan.md) | daily | 2026-12-25 | reviewed | 2026-12-25 |
 | [Sources and influencers](../Memory%20scans/Sources%20and%20influencers.md) | sources |  | evolving | 2026-12-25 |
+| [2026-12-25 roll-up](../Memory%20scans/Weekly/2026-12-25%20roll-up.md) | weekly | 2026-12-25 | reviewed | 2026-12-25 |
