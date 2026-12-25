@@ -14,6 +14,7 @@ Interpretation. Atlas already has full-text search, vector search and fusion sta
 
 ## Evidence ledger
 
+- 2026-12-25, measured: [Koneru et al](../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.md) raise LongMemEval accuracy from 63.1% to 85.7% at 512 tokens by cross-encoder reranking of a hybrid top-50 pool. The comparison changes pool size and reranking together.
 - 2026-12-24, measured: [Yamaguchi et al](../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.md) find the schema's dense-retrieval deficit for broad evidence does not appear under BM25 or hybrid search.
 - 2026-12-23, measured: [TagGraph v2](../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.md) finds generated tags added to the indexed text raise hybrid complete-evidence retrieval from 81.23% to 84.00%. Its own tag filter scores 84.62% QA against 81.85% for hybrid, an interval that includes zero.
 - 2026-12-22, vendor-claim: [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents VECTOR, KEYWORD and HYBRID search strategies.
@@ -55,15 +56,15 @@ Store memories that mention ticket IDs. Query for one ID with vector-only retrie
 | mongodb_position | have |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/ |
 | evidence_strength | strong |
-| independent_sources | 10 |
+| independent_sources | 11 |
 | content_types | paper; vendor |
 | product_action | Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool. |
 | first_seen | 2026-12-11 |
-| last_evidence | 2026-12-24 |
+| last_evidence | 2026-12-25 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-24 |
+| updated | 2026-12-25 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Honcho](../Resources/Honcho.md); [Hindsight](../Resources/Hindsight.md); [Mem0](../Resources/Mem0.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
-| sources | [2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory](../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.md); [2026-12-02 - Arjun Kumar - The bitter lesson for agent memory](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md); [2026-12-22 - Yu-Shu Chen et al - TagGraph v2](../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.md); [2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives](../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.md) |
+| sources | [2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory](../Articles/2026-12-18%20-%20Zhang%20et%20al%20-%20IMPRINT%20retrieval%20for%20long-term%20agent%20memory.md); [2026-12-02 - Arjun Kumar - The bitter lesson for agent memory](../Articles/2026-12-02%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory.md); [2026-12-22 - Yu-Shu Chen et al - TagGraph v2](../Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.md); [2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives](../Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.md); [2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget](../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.md) |

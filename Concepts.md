@@ -30,12 +30,12 @@ As of 2026-12-22: nine active, cap 10. All start as `watching`. No owner decisio
 | --- | --- | --- | --- | --- | --- |
 | [Ontology and controlled vocabulary](Concepts/Ontology%20and%20controlled%20vocabulary.md) | `ontology-vocabulary` | watching | gap | weak | 2026-12-24 |
 | [Versioned memory and supersession](Concepts/Versioned%20memory%20and%20supersession.md) | `versioned-supersession` | watching | partial | strong | 2026-12-24 |
-| [Security, tenancy and secrets in memory](Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.md) | `memory-security-tenancy` | watching | partial | moderate | 2026-12-24 |
-| [Hybrid and lexical retrieval](Concepts/Hybrid%20and%20lexical%20retrieval.md) | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-24 |
+| [Security, tenancy and secrets in memory](Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.md) | `memory-security-tenancy` | watching | partial | moderate | 2026-12-25 |
+| [Hybrid and lexical retrieval](Concepts/Hybrid%20and%20lexical%20retrieval.md) | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-25 |
 | [Provenance and as-of reads](Concepts/Provenance%20and%20as-of%20reads.md) | `provenance-as-of-reads` | watching | gap | strong | 2026-12-24 |
-| [Benchmark divergence and own-task evaluation](Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.md) | `own-task-evaluation` | watching | gap | strong | 2026-12-24 |
+| [Benchmark divergence and own-task evaluation](Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.md) | `own-task-evaluation` | watching | gap | strong | 2026-12-25 |
 | [Database-native memory](Concepts/Database-native%20memory.md) | `database-native-memory` | watching | have | strong | 2026-12-23 |
-| [Retention, expiry and scoped deletion](Concepts/Retention%2C%20expiry%20and%20scoped%20deletion.md) | `retention-deletion` | watching | gap | strong | 2026-12-24 |
+| [Retention, expiry and scoped deletion](Concepts/Retention%2C%20expiry%20and%20scoped%20deletion.md) | `retention-deletion` | watching | gap | strong | 2026-12-25 |
 | [Offline consolidation and silent-loss checks](Concepts/Offline%20consolidation%20and%20silent-loss%20checks.md) | `offline-consolidation` | watching | partial | strong | 2026-12-24 |
 
 Two seeded concepts clear the bar only narrowly. In [Security, tenancy and secrets in memory](Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.md) and [Database-native memory](Concepts/Database-native%20memory.md), every measured or product source is a vendor. Since 2026-12-23, database-native memory also has one non-vendor paper, which argues without measuring.
@@ -60,6 +60,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 
 ## Change log
 
+2026-12-25: daily scan added ledger entries to four concepts. Status, strength and owner decisions unchanged.
+
 2026-12-24: daily scan added ledger entries to eight concepts and one new candidate, `executable-memory`. Status, strength and owner decisions unchanged.
 
 2026-12-23: daily scan added ledger entries to six concepts and new sources to the `cross-agent-shared-memory` and `code-memory` candidates. Status, strength and owner decisions unchanged.
@@ -78,5 +80,5 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-22 |
-| updated | 2026-12-24 |
+| updated | 2026-12-25 |
 | tags | agentic-memory; agentic-memory/concept |

@@ -12,6 +12,8 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 ## Recent changes
 
+2026-12-25: captured the daily scan ([2026-12-25 scan](Memory%20scans/Daily/2026-12-25%20scan.md)). Four source records: [what survives a deletion request](Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.md), [Auth2State on memory authorization](Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.md), [authorization for memory-driven tool calls](Articles/2026-12-24%20-%20Cheng%20Liu%20et%20al%20-%20Memory%20is%20not%20permission.md) and [retrieval under a token budget](Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.md). Four concepts gained ledger entries. No matrix cell or class changed.
+
 2026-12-24: captured the daily scan ([2026-12-24 scan](Memory%20scans/Daily/2026-12-24%20scan.md)). Seven source records: [applicability boundaries after rule changes](Articles/2026-12-23%20-%20Yunhao%20Liang%20et%20al%20-%20Applicability%20boundaries%20in%20agent%20memory.md), [the privacy cost of deleting memory](Articles/2026-12-23%20-%20Igor%20Santos-Grueiro%20-%20The%20privacy%20cost%20of%20forgetting.md), [typed tags on meeting archives](Articles/2026-12-23%20-%20Takumi%20Yamaguchi%20et%20al%20-%20STAR%20memory%20for%20meeting%20archives.md), [SMASH](Articles/2026-12-22%20-%20Yi%20Lin%20et%20al%20-%20SMASH%20session%20hypergraph%20memory.md), [a recursive-retrieval baseline over raw logs](Articles/2026-12-23%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory%20part%202.md), [Cisco memory-poisoning rules](Articles/2026-12-23%20-%20Idan%20Habler%20et%20al%20-%20Project%20Quarry%20memory%20poisoning%20rules.md) and [Cognee v1.6.19](Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.md). Eight concepts gained ledger entries. No matrix cell or class changed.
 
 2026-12-23: captured the daily scan ([2026-12-23 scan](Memory%20scans/Daily/2026-12-23%20scan.md)). Five source records: [BeliefGraph](Articles/2026-12-22%20-%20Jianhong%20Xin%20et%20al%20-%20BeliefGraph.md) on write-time conflict repair in shared memory, [TagGraph v2](Articles/2026-12-22%20-%20Yu-Shu%20Chen%20et%20al%20-%20TagGraph%20v2.md) on tags and hybrid retrieval, [a database-workload tutorial](Articles/2026-12-22%20-%20Yu%20Wang%20et%20al%20-%20Long-term%20memory%20as%20a%20database%20workload.md), [LangChain's team coding agent](Articles/2026-12-22%20-%20Ishaan%20Lal%20-%20How%20to%20build%20a%20company%20coding%20agent.md) and [Cognee v1.6.18](Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.md). Six concepts gained ledger entries. No matrix cell or class changed.
@@ -133,5 +135,5 @@ Next evidence step: the owner can check these against Agent Engine's own backlog
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-24 |
+| updated | 2026-12-25 |
 | tags | agentic-memory |

@@ -78,6 +78,10 @@ For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20p
 - Do products that report LoCoMo and LongMemEval handle the tasks a customer's agent actually repeats?
 - What deletion, retention and audit behaviour does each product document, and which of it can be checked?
 - Which products let a person inspect and correct stored memory, and how does that change trust?
+- [Residue of deletion requests](../Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.md). Cascading a delete over lineage removes copies, not facts that retained entries imply.
+- [Auth2State](../Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.md). Whether stores keep to each user's changing authorization; default ingestion and expiry leave residue.
+- [Memory is not permission](../Articles/2026-12-24%20-%20Cheng%20Liu%20et%20al%20-%20Memory%20is%20not%20permission.md). Argument-level authorization for tool calls driven by memory. Self-evaluated.
+- [Retrieval under a token budget](../Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.md). Reranking and pool size against Mem0 and full context.
 
 ## Record metadata
 
@@ -87,5 +91,5 @@ For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20p
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-24 |
+| updated | 2026-12-25 |
 | tags | agentic-memory; agentic-memory/product |

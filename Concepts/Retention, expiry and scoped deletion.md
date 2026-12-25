@@ -18,6 +18,8 @@ Interpretation. Retention is a procurement question for any regulated buyer, and
 
 ## Evidence ledger
 
+- 2026-12-25, measured: [Chen and Chen](../Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.md) find a complete lineage cascade removes every copy, yet a deleted city is recovered in 66 of 67 requests when one retained entry implies it. Templated synthetic data.
+- 2026-12-25, measured: [Auth2State](../Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.md) finds 88 to 92% of expired Mem0 facts remain readable by ID, and the history table keeps deleted text.
 - 2026-12-24, measured: [Santos-Grueiro](../Articles/2026-12-23%20-%20Igor%20Santos-Grueiro%20-%20The%20privacy%20cost%20of%20forgetting.md) finds deleting memory mid-way lets a linking service see 0.35 more of a user's acceptable options, and proposes keeping only a user-independent seed.
 - 2026-12-22, measured: [AgentForgetBench](../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.md) finds deletion granularity shifts outcomes more than forgetting policy, and that LLM edits of multi-fact Mem0 entries break after three updates unless told to update only changed facts.
 - 2026-12-22, vendor-claim: [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md) documents schema and per-record TTL, a purge job and cascading delete.
@@ -56,15 +58,15 @@ Delete one user's data and show every memory type, snapshot and derived summary 
 | mongodb_position | gap |
 | mongodb_position_source | https://www.mongodb.com/docs/agentengine/add-features/memory-types |
 | evidence_strength | strong |
-| independent_sources | 7 |
+| independent_sources | 9 |
 | content_types | paper; vendor |
 | product_action | Document a long-term TTL per memory type and a delete by user or scope that cascades to derived memories, with deletion granularity stated. |
 | first_seen | 2026-12-21 |
-| last_evidence | 2026-12-24 |
+| last_evidence | 2026-12-25 |
 | last_reviewed | 2026-12-22 |
 | owner_decision |  |
 | created | 2026-12-22 |
-| updated | 2026-12-24 |
+| updated | 2026-12-25 |
 | tags | agentic-memory; agentic-memory/concept |
 | resources | [Oracle AI Agent Memory](../Resources/Oracle%20AI%20Agent%20Memory.md); [Redis Iris Agent Memory](../Resources/Redis%20Iris%20Agent%20Memory.md); [SurrealDB Agent Memory](../Resources/SurrealDB%20Agent%20Memory.md); [Supermemory](../Resources/Supermemory.md); [Semvec](../Resources/Semvec.md); [MongoDB Agent Engine memory](../Resources/MongoDB%20Agent%20Engine%20memory.md) |
-| sources | [2026-12-20 - Qingchuan Lyu et al - AgentForgetBench](../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.md); [2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting](../Articles/2026-12-23%20-%20Igor%20Santos-Grueiro%20-%20The%20privacy%20cost%20of%20forgetting.md) |
+| sources | [2026-12-20 - Qingchuan Lyu et al - AgentForgetBench](../Articles/2026-12-20%20-%20Qingchuan%20Lyu%20et%20al%20-%20AgentForgetBench.md); [2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting](../Articles/2026-12-23%20-%20Igor%20Santos-Grueiro%20-%20The%20privacy%20cost%20of%20forgetting.md); [2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory](../Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.md); [2026-12-24 - Haotian Chen - Auth2State](../Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.md) |

@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "a2fbbf112029c006a434a58448783adb27528670",
+  "source_commit": "fd213b7280cb7b71682dd4cca044ecb79f937ce2",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4899,6 +4899,57 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md": {
+      "path": "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+        "author": [
+          "Cheng Liu",
+          "Xingyu Li",
+          "Xiaolei Liu"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "MAIVER, Shanghai",
+        "url": "https://arxiv.org/html/2612.40629v1",
+        "canonical_url": "https://arxiv.org/abs/2612.40629v1",
+        "publication_date": "2026-12-24",
+        "publication_date_basis": "arXiv v1 date on the HTML page; in the 2026-12-25 mailing.",
+        "accessed": "2026-12-25",
+        "created": "2026-12-25",
+        "updated": "2026-12-25",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.40629",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.40629v1",
+        "evidence_family": "arxiv-2612-40629",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Separates what memory says from what it authorizes, with argument-level receipts checked before tool calls",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/security"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Memory Is Not Permission": "memory-is-not-permission",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md": {
       "path": "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
       "meta": {
@@ -4938,6 +4989,156 @@
       "headings": {
         "cognee v1.6.19 release notes": "cognee-v1619-release-notes",
         "What the notes say": "what-the-notes-say",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-24 - Haotian Chen - Auth2State.md": {
+      "path": "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+        "author": [
+          "Haotian Chen"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "University of Science and Technology of China",
+        "url": "https://arxiv.org/html/2612.40465v1",
+        "canonical_url": "https://arxiv.org/abs/2612.40465v1",
+        "publication_date": "2026-12-24",
+        "publication_date_basis": "arXiv v1 date on the HTML page; in the 2026-12-25 mailing.",
+        "accessed": "2026-12-25",
+        "created": "2026-12-25",
+        "updated": "2026-12-25",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.40465",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.40465v1",
+        "evidence_family": "arxiv-2612-40465",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Shows default memory ingestion breaks user authorizations the model itself would follow, and expired facts stay readable by ID",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/security"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory": "auth2state-benchmarking-personalized-privacy-in-llm-agent-memory",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md": {
+      "path": "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+        "author": [
+          "Keerthi Koneru",
+          "Sheethal Kumar",
+          "Ramesh Radhakrishnan"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Center for Advanced AI, Accenture",
+        "url": "https://arxiv.org/html/2612.40094v1",
+        "canonical_url": "https://arxiv.org/abs/2612.40094v1",
+        "publication_date": "2026-12-24",
+        "publication_date_basis": "arXiv v1 date on the HTML page; in the 2026-12-25 mailing.",
+        "accessed": "2026-12-25",
+        "created": "2026-12-25",
+        "updated": "2026-12-25",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.40094",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.40094v1",
+        "evidence_family": "arxiv-2612-40094",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Measures reranking, candidate pool size and extracted memory against original turns under fixed token budgets",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "What Matters Under a Token Budget": "what-matters-under-a-token-budget",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md": {
+      "path": "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+        "author": [
+          "Zhimei Chen",
+          "Mu Chen"
+        ],
+        "site": "arXiv",
+        "affiliation_as_displayed": "Independent Researcher, China; Mohamed bin Zayed University of Artificial Intelligence",
+        "url": "https://arxiv.org/html/2612.41075v1",
+        "canonical_url": "https://arxiv.org/abs/2612.41075v1",
+        "publication_date": "2026-12-24",
+        "publication_date_basis": "arXiv v1 date on the HTML page; in the 2026-12-25 mailing.",
+        "accessed": "2026-12-25",
+        "created": "2026-12-25",
+        "updated": "2026-12-25",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "arxiv_id": "2612.41075",
+        "arxiv_version": "v1",
+        "research_status": "preprint",
+        "venue": null,
+        "source_format": "html",
+        "primary_source_url": "https://arxiv.org/html/2612.41075v1",
+        "evidence_family": "arxiv-2612-41075",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Separates what survives a deletion request into stale copies, missed lineage and facts inferable from retained entries",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/security"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Decomposing the Residue of Deletion Requests in Agent Memory": "decomposing-the-residue-of-deletion-requests-in-agent-memory",
+        "Method and evaluation": "method-and-evaluation",
+        "Results": "results",
+        "Limitations": "limitations",
         "Interpretation": "interpretation"
       }
     },
@@ -5302,7 +5503,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-22",
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5327,7 +5528,7 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 11,
+        "independent_sources": 12,
         "content_types": [
           "paper",
           "vendor",
@@ -5335,11 +5536,11 @@
         ],
         "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-24",
+        "last_evidence": "2026-12-25",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5363,7 +5564,8 @@
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
           "[[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]",
           "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]",
-          "[[Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2]]"
+          "[[Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2]]",
+          "[[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget]]"
         ]
       },
       "headings": {
@@ -5444,18 +5646,18 @@
         "mongodb_position": "have",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/sdk/python/packages/agent-engine-sdk-memory/",
         "evidence_strength": "strong",
-        "independent_sources": 10,
+        "independent_sources": 11,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Document the fusion method and weights behind memory hybrid retrieval, and make hybrid the default in build_context and the MCP search tool.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-24",
+        "last_evidence": "2026-12-25",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5473,7 +5675,8 @@
           "[[Articles/2026-12-18 - Zhang et al - IMPRINT retrieval for long-term agent memory]]",
           "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
           "[[Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2]]",
-          "[[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives]]"
+          "[[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives]]",
+          "[[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget]]"
         ]
       },
       "headings": {
@@ -5662,18 +5865,18 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 7,
+        "independent_sources": 9,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Document a long-term TTL per memory type and a delete by user or scope that cascades to derived memories, with deletion granularity stated.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-24",
+        "last_evidence": "2026-12-25",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5688,7 +5891,9 @@
         ],
         "sources": [
           "[[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench]]",
-          "[[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting]]"
+          "[[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting]]",
+          "[[Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory]]",
+          "[[Articles/2026-12-24 - Haotian Chen - Auth2State]]"
         ]
       },
       "headings": {
@@ -5713,18 +5918,18 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "moderate",
-        "independent_sources": 7,
+        "independent_sources": 9,
         "content_types": [
           "vendor",
           "paper"
         ],
         "product_action": "Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-24",
+        "last_evidence": "2026-12-25",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5744,7 +5949,9 @@
           "[[Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris]]",
           "[[Articles/2026-12-18 - Anant Nawalgaria et al - Self evolving AI in practice]]",
           "[[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent]]",
-          "[[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules]]"
+          "[[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules]]",
+          "[[Articles/2026-12-24 - Haotian Chen - Auth2State]]",
+          "[[Articles/2026-12-24 - Cheng Liu et al - Memory is not permission]]"
         ]
       },
       "headings": {
@@ -5882,7 +6089,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "tags": [
           "agentic-memory"
         ]
@@ -5998,6 +6205,30 @@
         "Sources and influencers": "sources-and-influencers"
       }
     },
+    "Memory scans/Daily/2026-12-25 scan.md": {
+      "path": "Memory scans/Daily/2026-12-25 scan.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "daily",
+        "scan_date": "2026-12-25",
+        "status": "reviewed",
+        "created": "2026-12-25",
+        "updated": "2026-12-25",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory scan 2026-12-25": "memory-scan-2026-12-25",
+        "Coverage": "coverage",
+        "Papers": "papers",
+        "Vendors and products": "vendors-and-products",
+        "Community": "community",
+        "Sources and influencers": "sources-and-influencers"
+      }
+    },
     "Memory scans/Sources and influencers.md": {
       "path": "Memory scans/Sources and influencers.md",
       "meta": {
@@ -6006,7 +6237,7 @@
         "scan_kind": "sources",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "tags": [
           "agentic-memory",
           "agentic-memory/scan"
@@ -8775,7 +9006,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-24",
+        "updated": "2026-12-25",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -11852,6 +12083,16 @@
       "source_blob": "69fb81c8314f338f4bfc45bfe25a762b31f5a8e8",
       "sha256": "db71374fff3f95ed0bfbecbca04ac1e7344f441cce927c8336dbd6c584eca824"
     },
+    "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "891506dbe704d5208d328748f87e993f576e716a",
+      "sha256": "da14f1fd9bb5f51f604aada9565588d7b364b8178b1f8b1c45b3b6b083a0e920"
+    },
     "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md": {
       "dependencies": {
         "Resources/Cognee": [
@@ -11865,6 +12106,36 @@
       },
       "source_blob": "187cab774afc91f153e07af16bd755b9ace7ce1c",
       "sha256": "5bc53f881e5815a3e74a1fac1d935c43cd2ba0c816aa5865a87bd3e04cd22b66"
+    },
+    "Articles/2026-12-24 - Haotian Chen - Auth2State.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "7e68d518f1361572cc950c56427cc0963eb94c9a",
+      "sha256": "78354bcb85feb548b2e1ca2ae76f1b2eda1608b068af432e7f31fd0c260f8dbf"
+    },
+    "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "0db1c64b25a359329bf89375e102a09bba3f5d38",
+      "sha256": "5b826e0a74b2ab7d033a754c665519e5d9ea55e79c2f0ddd4872e2ff9482cb12"
+    },
+    "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "9a12f060bad857beaa201b596c4a217d7d6a8647",
+      "sha256": "f72d09c6efb31b455f54e649ba4bd3ffd754a4f56dfbcc8aa091259e654cb541"
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
@@ -12295,7 +12566,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "b51551b31aa80b89b32267c47eb89919bdc5e82c33585069b888109aa32f7e85",
+        "base:Bases/Memory concepts.base": "03f4f28d76e505d675cd9e67c7983cd8f863ed50c81f8ac21c4182f2298cde80",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -12334,11 +12605,11 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "a5c9332b6833a408add7d970cb4f25d4e0ef6c2fe82993d0f72b9fb5ebce6561"
+      "sha256": "20bdf12e499f02b4991b21e42aee6937152705d1930bca13cf3dce2e7ad09ed5"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
-        "base:Bases/Memory scans.base": "135048ce085068dd27b211d0efc04439be1a8e151732a8498954e5f48e838fb4",
+        "base:Bases/Memory scans.base": "e7d9baff47da5589a6d501e89e64961728463744220e438bf025366237d55cd0",
         "Memory scans/Daily/2026-12-21 scan.md": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -12355,17 +12626,21 @@
           "Memory scans/Daily/2026-12-24 scan.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-25 scan.md": [
+          "Memory scans/Daily/2026-12-25 scan.md",
+          ""
+        ],
         "Memory scans/Sources and influencers.md": [
           "Memory scans/Sources and influencers.md",
           ""
         ]
       },
       "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
-      "sha256": "f6c719772739a5bd4aa3130ae096175464bba4ae8c25b703e44e503944b541bc"
+      "sha256": "69697d511d042bd37c068e19b56850f7542e06d799f987b85adb4b744379338f"
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "88693d1a70fb4811170960137d86dbf04df44cbcb74d3f4c7e92bf08493d7625",
+        "base:Bases/Memory sources.base": "d043f85f6553c5959c4b59728acbe3dbb0a22e06472c5242442f32afb04ad9ca",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -12534,8 +12809,24 @@
           "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
           ""
         ],
+        "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md": [
+          "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md",
+          ""
+        ],
         "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md": [
           "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Haotian Chen - Auth2State.md": [
+          "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md": [
+          "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md": [
+          "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
           ""
         ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
@@ -12556,7 +12847,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "d8565cdbdf9f3190c699e06d5c1725236bf31274a7e7992ca72754b4984a21d2"
+      "sha256": "9b2d727e42a49bcf4c800cc0d06b3cf36a756079c2bd8ae6fcf2836997aff91a"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -13585,8 +13876,8 @@
           ""
         ]
       },
-      "source_blob": "1ee05bd62566c3341aa378aa2e4909a0d6226ead",
-      "sha256": "300d2a201cebfe2a05ed4f68da460ec829bc8bc47835e5d36f6b39dddc882755"
+      "source_blob": "67cd809f56b055762403c1e49b51c0afd95e973a",
+      "sha256": "0f34b5f8eb7bd3307f3927a55f18dead938ff3ca0ddeffa7864ec70491065436"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -13608,6 +13899,10 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget": [
+          "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
           ""
         ],
         "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2": [
@@ -13659,8 +13954,8 @@
           ""
         ]
       },
-      "source_blob": "f769291a0a493448f1e142dfe5c2917bc1cb6e9f",
-      "sha256": "f4ba9760d4e0342da17165d7939811d16e14985ba0428b8c6fdaa89b6a3c5241"
+      "source_blob": "6fa567478c986ed11c91d7d4ae20c412031c2a25",
+      "sha256": "83f9ef26c6b049662c9bfbc8dce7e13e2082acc6a1321524e3ab1f8cac4b203a"
     },
     "Concepts/Database-native memory.md": {
       "dependencies": {
@@ -13754,6 +14049,10 @@
           "Resources/SurrealDB Agent Memory.md",
           ""
         ],
+        "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget": [
+          "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
+          ""
+        ],
         "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives": [
           "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
           ""
@@ -13775,8 +14074,8 @@
           ""
         ]
       },
-      "source_blob": "a2567cd86298cce73ee29debb588a25dab412afb",
-      "sha256": "0f7dfc9b7180c790860084703d401f92717bd70307ba569ee7ef5842be2557ef"
+      "source_blob": "9f343b431c41c09d56c14168733f15d0258168a6",
+      "sha256": "3728c07561593627cc6fec8b0b42ce63e177ee9fd1a609bc3b6353b84f10d4b6"
     },
     "Concepts/Offline consolidation and silent-loss checks.md": {
       "dependencies": {
@@ -13958,6 +14257,14 @@
           "Resources/Semvec.md",
           ""
         ],
+        "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory": [
+          "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Haotian Chen - Auth2State": [
+          "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
+          ""
+        ],
         "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting": [
           "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
           ""
@@ -13971,8 +14278,8 @@
           ""
         ]
       },
-      "source_blob": "d03aae6f5f186eb5abe157436c46607f9863c1d3",
-      "sha256": "b7ed6aa21b5e7cc61d8f22875b3fc87013aa58c91deead38cd7ddc7137623e6c"
+      "source_blob": "d8b46253f297598d437fb40480c05c7e05db809c",
+      "sha256": "33abf76c836a9e5d5d3467d81f2f0f6ee6de47065355bb232ef70436164c9ab3"
     },
     "Concepts/Security, tenancy and secrets in memory.md": {
       "dependencies": {
@@ -13994,6 +14301,14 @@
         ],
         "Resources/Mem0": [
           "Resources/Mem0.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Haotian Chen - Auth2State": [
+          "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission": [
+          "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md",
           ""
         ],
         "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules": [
@@ -14029,8 +14344,8 @@
           ""
         ]
       },
-      "source_blob": "aaf423326a44813b92d04762970385cb8668d4fd",
-      "sha256": "aff37a8e19870d781054a904365a2dd98a85cd30c8e2bbcfd0560d73c3f835e3"
+      "source_blob": "4a4a92e0e613d845bfa9553738fda8530946eb95",
+      "sha256": "4a6d96ee926b3f57b5ad5d17b59bfafab852044fe8a56c0a8ae05c7f87aa4f32"
     },
     "Concepts/Versioned memory and supersession.md": {
       "dependencies": {
@@ -14408,6 +14723,26 @@
           "Concepts.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-25 scan": [
+          "Memory scans/Daily/2026-12-25 scan.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory": [
+          "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Haotian Chen - Auth2State": [
+          "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission": [
+          "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget": [
+          "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
+          ""
+        ],
         "Memory scans/Daily/2026-12-24 scan": [
           "Memory scans/Daily/2026-12-24 scan.md",
           ""
@@ -14649,8 +14984,8 @@
           ""
         ]
       },
-      "source_blob": "86cd19ad804e227b34417bf1fcb25c0b135ad5db",
-      "sha256": "a3b9e533ccb5e3b23bc5ec7bbd9a2d67a5cad35d9341ea8d96e69268c2856a51"
+      "source_blob": "34e237280cf52aa6f2df818e18e308be32177dd2",
+      "sha256": "d5bbc949447accdc6e048d632d176b3013178a5e9ddc386c86afa94ea4030e4d"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -14836,10 +15171,40 @@
       "source_blob": "899a4f61833ab3ba477fcaa94e2ea9df0344380f",
       "sha256": "c3fa8980ac5ebb4842dbb81cca11a9ade3e4ce65f99c06bd3bba69df97531d6d"
     },
+    "Memory scans/Daily/2026-12-25 scan.md": {
+      "dependencies": {
+        "Concepts": [
+          "Concepts.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory": [
+          "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Haotian Chen - Auth2State": [
+          "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission": [
+          "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget": [
+          "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "f68a88362b25829ea0d75ea6b97b6a1857c5fedb",
+      "sha256": "e5190573a21883dfdecbc80be0703c39108ba4a90432b1d4079d159c6f6b3c05"
+    },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "daf7dc01fb298eea5be3376b404c8df6bb4fc900",
-      "sha256": "b9cc19fc40954346245b9e6e1d026c4b3b1809c19a83a9d643b84c5ede57b926"
+      "source_blob": "75d8422f9a61592266cfd4b5be6c2145a5b69c0b",
+      "sha256": "b482b3424ecbd66c94d711b6f979cda6b2074d03408746649b1e73e99e4a02d3"
     },
     "Operating models.md": {
       "dependencies": {
@@ -16703,10 +17068,26 @@
         "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory": [
           "Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory.md",
           ""
+        ],
+        "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory": [
+          "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Haotian Chen - Auth2State": [
+          "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission": [
+          "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget": [
+          "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
+          ""
         ]
       },
-      "source_blob": "25eb8a9099b94c36d57eb44257d0177c79f8072d",
-      "sha256": "e59aa53e36207646e0a1c722e1f9f0a9b2d2f38a9d94b798ecde2e9eefeba3d2"
+      "source_blob": "b0b640783de96e9f0e63de340b3acc71a70b6378",
+      "sha256": "7a36c6394a7c4c55be8a988ea1cb264b42efb176198be69b3e4451401ada47d0"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
