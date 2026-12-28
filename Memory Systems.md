@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-28
 tags:
   - agentic-memory
 ---
@@ -21,6 +21,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 [[Concepts]] keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.
 
 ## Recent changes
+
+2026-12-28: captured the daily scan ([[Memory scans/Daily/2026-12-28 scan]]). Five source records: [[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard|FrontierMemory v1.2]], [[Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform|MemoryCraft]], [[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs|a handoff-drift paper]], [[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0|Graphiti MCP 2.0.0]] and [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|a survey of 124 agents]]. Four concepts gained ledger entries. [[Resources/Graphiti]] governance cell extended for MCP 2.0.0. No matrix class changed.
 
 2026-12-25: added the [[Memory scans/Weekly/2026-12-25 roll-up|weekly roll-up]]. It proposes concept changes for the owner and changes some statuses in [[Memory scans/Sources and influencers]]. Three concept ledger entries added. No matrix cell or class changed.
 

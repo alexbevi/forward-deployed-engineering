@@ -6,17 +6,17 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-extraction
 evidence_strength: strong
-independent_sources: 11
+independent_sources: 13
 content_types:
   - paper
   - vendor
 product_action: Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable.
 first_seen: 2026-12-11
-last_evidence: 2026-12-24
+last_evidence: 2026-12-28
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-25
+updated: 2026-12-28
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -35,6 +35,8 @@ sources:
   - "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]"
   - "[[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory]]"
   - "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]"
+  - "[[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard]]"
+  - "[[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs]]"
 ---
 
 # Offline consolidation and silent-loss checks
@@ -53,6 +55,8 @@ Interpretation. Several vendors now ship consolidation, and none in the vault do
 
 ## Evidence ledger
 
+- 2026-12-28, measured: [[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard|FrontierMemory v1.2]] reports pass rates from 4.4% to 77.8% depending on the model that dreams over the same 800 trajectories. Vendor-run, 15 tasks.
+- 2026-12-28, measured: [[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs|Sun et al]] find claim status shifts in 16.8% of natural-language handoffs, a risk for any pass that rewrites memory as summaries. LLM-judged.
 - 2026-12-24, vendor-claim: [[Articles/2026-12-24 - Cognee - cognee v1.6.19 release|Cognee v1.6.19]] lists fixes to its improve pass, which revisits stored memory.
 - 2026-12-24, measured: [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]] (vendor-authored) reports write-time distillation of LoCoMo turns lowering QA accuracy from 81.5% to 59.9%.
 - 2026-12-24, measured: [[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory|Liang et al]] find revisions automated from one episode become patches that drop clauses which had not changed.

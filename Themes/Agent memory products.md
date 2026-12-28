@@ -3,7 +3,7 @@ type: theme
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-28
 tags:
   - agentic-memory
   - agentic-memory/product
@@ -73,6 +73,11 @@ Research and open projects, read as reported experiments:
 - [[Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2|The bitter lesson, part 2]]. Recursive retrieval over a raw log on Frontier Memory.
 - [[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules|Cisco Project Quarry]]. Detection rules for memory poisoning, no rates reported.
 - [[Articles/2026-12-24 - Cognee - cognee v1.6.19 release|Cognee v1.6.19]]. Release notes on conflict review.
+- [[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard|FrontierMemory v1.2]]. Vendor benchmark of memory by later task success.
+- [[Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform|MemoryCraft]]. Controlled comparison of five systems under two retrieval regimes.
+- [[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs|State in plain words]]. What natural-language handoffs change.
+- [[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0|Graphiti MCP 2.0.0]]. Required groups, no authentication.
+- [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|Does your agent need a memory product]]. Code reading of 124 agents.
 
 Scan logs and the watched-sources list live in [[Memory scans/Sources and influencers|Memory scans]].
 

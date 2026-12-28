@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-22
-updated: 2026-12-25
+updated: 2026-12-28
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -41,13 +41,13 @@ As of 2026-12-22: nine active, cap 10. All start as `watching`. No owner decisio
 | --- | --- | --- | --- | --- | --- |
 | [[Concepts/Ontology and controlled vocabulary]] | `ontology-vocabulary` | watching | gap | weak | 2026-12-24 |
 | [[Concepts/Versioned memory and supersession]] | `versioned-supersession` | watching | partial | strong | 2026-12-24 |
-| [[Concepts/Security, tenancy and secrets in memory]] | `memory-security-tenancy` | watching | partial | moderate | 2026-12-25 |
+| [[Concepts/Security, tenancy and secrets in memory]] | `memory-security-tenancy` | watching | partial | moderate | 2026-12-28 |
 | [[Concepts/Hybrid and lexical retrieval]] | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-25 |
 | [[Concepts/Provenance and as-of reads]] | `provenance-as-of-reads` | watching | gap | strong | 2026-12-24 |
-| [[Concepts/Benchmark divergence and own-task evaluation]] | `own-task-evaluation` | watching | gap | strong | 2026-12-25 |
-| [[Concepts/Database-native memory]] | `database-native-memory` | watching | have | strong | 2026-12-23 |
+| [[Concepts/Benchmark divergence and own-task evaluation]] | `own-task-evaluation` | watching | gap | strong | 2026-12-28 |
+| [[Concepts/Database-native memory]] | `database-native-memory` | watching | have | strong | 2026-12-28 |
 | [[Concepts/Retention, expiry and scoped deletion]] | `retention-deletion` | watching | gap | strong | 2026-12-25 |
-| [[Concepts/Offline consolidation and silent-loss checks]] | `offline-consolidation` | watching | partial | strong | 2026-12-24 |
+| [[Concepts/Offline consolidation and silent-loss checks]] | `offline-consolidation` | watching | partial | strong | 2026-12-28 |
 
 Two seeded concepts clear the bar only narrowly. In [[Concepts/Security, tenancy and secrets in memory]] and [[Concepts/Database-native memory]], every measured or product source is a vendor. Since 2026-12-23, database-native memory also has one non-vendor paper, which argues without measuring.
 
@@ -59,7 +59,7 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 - `graph-memory`: graph traversal over memories. [[Resources/Graphiti]], [[Resources/Zep]], [[Resources/SurrealDB Agent Memory]], Partenit's argument for graph stores. No concrete MongoDB product action yet beyond what `provenance-as-of-reads` and `ontology-vocabulary` cover.
 - `memory-portability`: export and import of memory between products. One family: [[Articles/2026-12-18 - Cognee - cognee v1.6.17 release|Cognee's COGX 1.0]] and [[Articles/2026-12-19 - Xavier Francuski - 8 cognee alternatives|its alternatives post]].
 - `code-memory`: memory of repository structure for coding agents. Two sources: [[Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents|Spanner code graphs]] and [[Articles/2026-12-20 - momonpya - Eggshell agent work cache|Eggshell]]. Added 2026-12-23: [[Articles/2026-12-22 - Cognee - cognee v1.6.18 release|Cognee v1.6.18]] extends its code graph, a third source. For the Friday roll-up to test against the bar.
-- `handoff-state-packets`: passing small deterministic state at agent or model handoffs instead of prose. One source: [[Articles/2026-12-17 - TJ Barton - Amnesic Orchestration|Amnesic Orchestration]].
+- `handoff-state-packets`: passing small deterministic state at agent or model handoffs instead of prose. One source: [[Articles/2026-12-17 - TJ Barton - Amnesic Orchestration|Amnesic Orchestration]]. Second source added 2026-12-28: [[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs|Sun et al]] on state lost across natural-language handoffs.
 - `executable-memory`: experience stored as programs or rules that decide actions, not as text the model reads. One source, abstract only: [Memory as Program](https://arxiv.org/abs/2612.38570) (2026-12-24 scan).
 
 ## How this is maintained
@@ -70,6 +70,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 - **Monthly pass.** Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.
 
 ## Change log
+
+2026-12-28: daily scan added ledger entries to four concepts and a second source to the `handoff-state-packets` candidate. Status, strength and owner decisions unchanged.
 
 2026-12-25: the [[Memory scans/Weekly/2026-12-25 roll-up|weekly roll-up]] added three ledger entries the daily scans had tagged but not recorded. It proposes admitting `cross-agent-shared-memory` and other changes, which await the owner. Status, strength and owner decisions unchanged.
 
