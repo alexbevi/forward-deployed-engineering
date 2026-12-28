@@ -18,6 +18,8 @@ For model economics, keep estimated token cost per attempt, cost per accepted de
 
 [Kimani](Articles/2026-10-12%20-%20Robert%20Kimani%20-%20Your%20engineering%20strategy%20has%20a%20new%20failure%20mode.md) adds a system-level question: does faster implementation increase accepted delivery, or move the constraint downstream? His assumption register is practitioner guidance, not a validated intervention.
 
+Review effort includes deciding whether a patch leaves the next change tractable. For a change to established domain logic, ask where the rule already lives and which paths a future maintainer would need to update together. [Smarr's Shopify example](Articles/2026-12-17%20-%20Joseph%20Smarr%20-%20My%20new%20job%20is%20figuring%20out%20my%20new%20job.md) illustrates this with a duplicated dependency traversal. It supports the review question as a candidate practice. The article does not measure whether a harness can catch this reliably.
+
 For agent-assisted optimisation, [Goedecke](Articles/2026-10-23%20-%20Sean%20Goedecke%20-%20Performance%20design%20before%20language%20rewrites.md) suggests measuring the workload before choosing a language rewrite. Treat this as a candidate workflow; benefits and correctness remain untested here.
 
 [EGM](Approaches/Elephant-Goldfish%20design%20and%20review.md) adds a proposed boundary between context-rich design and fresh-context review. Conversation isolation can expose unstated assumptions, but it does not establish independent correctness or replace acceptance evidence. Its essay and plugin share provenance.
@@ -60,5 +62,5 @@ No local experiments have been recorded for this collection yet. [Catalogue](Cat
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-22 |
+| updated | 2026-12-28 |
 | tags | agentic-development |

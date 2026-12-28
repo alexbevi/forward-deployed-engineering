@@ -4,6 +4,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 
 ## Catalogue
 
+- [Smarr, 2026](../Articles/2026-12-17%20-%20Joseph%20Smarr%20-%20My%20new%20job%20is%20figuring%20out%20my%20new%20job.md). Reported duplication of established domain logic and proposed harness support for review and ownership.
+
 - [AS1Bench](../Articles/2026-12-14%20-%20Zifei%20Shan%20et%20al%20-%20AS1Bench.md). Scores local agent decisions such as completion judgment independently of whole-workflow acceptance.
 - [AgentEval](../Articles/2026-10-15%20-%20Ruiqi%20Gao%20-%20AgentEval.md). Checks which obligations are established by recorded state and events, and distinguishes missing evidence from failure.
 - [LongMemEval-V2](../Articles/2026-05-12%20-%20Di%20Wu%20et%20al%20-%20LongMemEval-V2.md). A memory benchmark with a fixed reader. A separate downstream test is needed to show later work improved.
@@ -50,5 +52,5 @@ Return to [Agentic Development](../Agentic%20Development.md).
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-22 |
+| updated | 2026-12-28 |
 | tags | agentic-development; agentic-development/verification; agentic-development/harnesses |

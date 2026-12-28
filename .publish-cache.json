@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "76f04dd8d49a9a8bf3ea94ba143e52fa805166f6",
+  "source_commit": "e8bcd1bfa4dbda6fd38b71fa076e62372cc4b52a",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -24,7 +24,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-12-22",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-development"
         ]
@@ -3333,6 +3333,45 @@
         "The Forward-Deployed Engineering Model, Explained": "the-forward-deployed-engineering-model-explained",
         "Summary": "summary",
         "Evidence and limits": "evidence-and-limits"
+      }
+    },
+    "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job.md": {
+      "path": "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-development",
+        "title": "My new job is figuring out my new job",
+        "author": [
+          "Joseph Smarr"
+        ],
+        "site": "Joseph Smarr",
+        "url": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/",
+        "canonical_url": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/",
+        "publication_date": "2026-12-17",
+        "publication_date_basis": "Visible post date",
+        "accessed": "2026-12-28",
+        "created": "2026-12-28",
+        "updated": "2026-12-28",
+        "status": "reviewed",
+        "source_kind": "practitioner-essay",
+        "tags": [
+          "agentic-development",
+          "agentic-development/harnesses",
+          "agentic-development/verification"
+        ],
+        "themes": [
+          "[[Themes/Agent harnesses and verification]]"
+        ],
+        "evidence_family": "joseph-smarr-agentic-code-stewardship",
+        "evidence_basis": [
+          "reported-experience",
+          "practitioner-argument"
+        ],
+        "contribution": "Identifies duplicated domain logic as a maintainability cost that passing tests can leave invisible, and proposes surfacing it during agent-assisted review."
+      },
+      "headings": {
+        "My new job is figuring out my new job": "my-new-job-is-figuring-out-my-new-job",
+        "Decision and application": "decision-and-application"
       }
     },
     "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md": {
@@ -9021,7 +9060,7 @@
         "collection": "agentic-development",
         "status": "evolving",
         "created": "2026-10-21",
-        "updated": "2026-12-22",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-development",
           "agentic-development/verification",
@@ -9745,6 +9784,10 @@
           "Articles/2026-10-12 - Robert Kimani - Your engineering strategy has a new failure mode.md",
           ""
         ],
+        "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job": [
+          "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job.md",
+          ""
+        ],
         "Articles/2026-10-23 - Sean Goedecke - Performance design before language rewrites": [
           "Articles/2026-10-23 - Sean Goedecke - Performance design before language rewrites.md",
           ""
@@ -9802,8 +9845,8 @@
           ""
         ]
       },
-      "source_blob": "db6acbd3fe57d0ebaf822d42d64bae6af37aeae5",
-      "sha256": "5ac6bdbfcda25380075b277fc07176dec0fa61a190acac743c818d6b1e328323"
+      "source_blob": "998e5fa88de9c11acb1440c9547741d1ca5bf638",
+      "sha256": "f936c7f8077467b52ad8e6def0bc9d27f1504375f5a242aee9c14633ea75c0e6"
     },
     "Approaches.md": {
       "dependencies": {
@@ -11585,6 +11628,16 @@
       "source_blob": "de53e44e7ef2f0f5369fecd1f5fa01676fd67aa8",
       "sha256": "44498e71813d3924b4c9705f84636b65aaa3843020057b51cf4d4bf17dbdf605"
     },
+    "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job.md": {
+      "dependencies": {
+        "Themes/Agent harnesses and verification": [
+          "Themes/Agent harnesses and verification.md",
+          ""
+        ]
+      },
+      "source_blob": "4eda9d46a9d7d383ac856b0c6ecc24f5cb3dc1db",
+      "sha256": "c099abecc38fd23853bfbbc06c2113ff17bab9ac108c4538f8c48dd69b3bffa2"
+    },
     "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md": {
       "dependencies": {
         "Themes/Agent memory products": [
@@ -12484,7 +12537,7 @@
     },
     "Bases/Agentic sources.md": {
       "dependencies": {
-        "base:Bases/Agentic sources.base": "37911eeda1f6ce84f960efb2dc842c57685f05dd9f67f7aa0a852816ca3924f2",
+        "base:Bases/Agentic sources.base": "2eff817a3956ee0ed15383a52967d8a5bf968e689fa7dd84f5f240cf4c3b657f",
         "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md": [
           "Articles/2026-04-27 - Dave Rensin - Elephants Goldfish and software engineering.md",
           ""
@@ -12553,6 +12606,10 @@
           "Articles/2026-12-17 - Alex Burnos et al - Isolating observing and controlling AI agents.md",
           ""
         ],
+        "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job.md": [
+          "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job.md",
+          ""
+        ],
         "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md": [
           "Articles/2026-12-19 - Nikolay Sapunov - Agentic coding at team scale.md",
           ""
@@ -12563,7 +12620,7 @@
         ]
       },
       "source_blob": "b3f4258665d082ff63547b2867ca16fab98a4bf0",
-      "sha256": "7488f163a9dcd5d9639d9418785101726155c7e1b6f8f53be5b0c7f87161baa3"
+      "sha256": "32f55c9df8b0c76d7e2ab78ea69bf7f508c3a712bd850d91cc3fbf877de8874b"
     },
     "Bases/Approaches.md": {
       "dependencies": {
@@ -16949,6 +17006,10 @@
     },
     "Themes/Agent harnesses and verification.md": {
       "dependencies": {
+        "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job": [
+          "Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job.md",
+          ""
+        ],
         "Articles/2026-12-14 - Zifei Shan et al - AS1Bench": [
           "Articles/2026-12-14 - Zifei Shan et al - AS1Bench.md",
           ""
@@ -17042,8 +17103,8 @@
           ""
         ]
       },
-      "source_blob": "564eb5262f1c4fcc56f46b9969ecb5fd5e12bd8d",
-      "sha256": "dd08c14a98da0b72ebec8c93c836d4f35d427f7eac54ce901c8ba83e8086fd2c"
+      "source_blob": "692e2bd2039faae4dfba54e38a4c325e382ea985",
+      "sha256": "b9a2e5d122a32067a7c8873481efc011a00b8bf216d874cc9d7a4671416615a8"
     },
     "Themes/Agent memory products.md": {
       "dependencies": {
