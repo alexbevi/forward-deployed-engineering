@@ -4,7 +4,7 @@ People and publications worth watching for agent memory. An entry is a candidate
 
 | Name | Where | Why it matters | First seen | Times seen | Status |
 | --- | --- | --- | --- | --- | --- |
-| Zep and Graphiti blog | [getzep.com/blog](https://www.getzep.com/blog) | Posts on context graphs, security and the Graphiti 1.0 release | 2026-12-21 | 1 | tracked |
+| Zep and Graphiti blog | [getzep.com/blog](https://www.getzep.com/blog) | Posts on context graphs, security and the Graphiti 1.0 release | 2026-12-21 | 2 | tracked |
 | Sara Tilly | [Memgraph blog](https://memgraph.com/blog) | Argues for keeping raw agent history with graph-indexed memory. Seen again on 2026-12-19 only as a Hacker News repost of the same article, so it stays a candidate | 2026-12-21 | 2 | candidate |
 | Cognee blog (David Myriel and others) | [cognee.ai/blog](https://www.cognee.ai/blog) | Deep dives on ontology grounding, schema-guided extraction and competitor comparisons, the v1.6.17 release with COGX export the December 2026 alternatives post the v1.6.18 code-graph release and the v1.6.19 conflict-review release. Five relevant items across the scans | 2026-12-21 | 5 | tracked |
 | Iuliia Gorshkova (Partenit) | [partenit.io/news](https://partenit.io/news/), [Medium @yuliyagorshkova](https://medium.com/@yuliyagorshkova) | Robot-safety vendor writing conceptual pieces on ontological memory and AI governance. The Medium account is Partenit-branded and probably the same author; neither page confirms it | 2026-12-21 | 2 | candidate |
@@ -35,6 +35,10 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Haotian Chen (USTC) | [arXiv 2612.40465](https://arxiv.org/abs/2612.40465) | Auth2State, a benchmark of per-user memory authorization over time | 2026-12-25 | 1 | candidate |
 | MAIVER (Cheng Liu and co-authors) | [arXiv 2612.40629](https://arxiv.org/abs/2612.40629) | Authorization control for tool calls driven by memory. Vendor-affiliated | 2026-12-25 | 1 | candidate |
 | Keerthi Koneru and co-authors (Accenture) | [arXiv 2612.40094](https://arxiv.org/abs/2612.40094) | Budgeted conversational-memory retrieval with a Mem0 comparison | 2026-12-25 | 1 | candidate |
+| Letta Research (FrontierMemory) | [frontiermemory.com](https://www.frontiermemory.com/), [GitHub](https://github.com/letta-ai/frontiermemory) | Memory benchmark scored by later task success, with a dated changelog. Vendor-run | 2026-12-28 | 1 | candidate |
+| Cheng Deng and co-authors (Edinburgh) | [GitHub MemoryCraft-Team](https://github.com/MemoryCraft-Team/OpenMemorycraft) | Controlled comparison of memory systems with released results | 2026-12-28 | 1 | candidate |
+| Yiheng Sun and co-authors (Shenzhen University) | [arXiv 2612.40097](https://arxiv.org/abs/2612.40097) | Measures what agent handoffs change; cite earlier work of their own on constraint erosion | 2026-12-28 | 1 | candidate |
+| Sankeerthan Kasilingam | [Medium](https://medium.com/@sankeerthan.kasilingam) | Practitioner code survey of how agents store memory | 2026-12-28 | 1 | candidate |
 
 ## Record metadata
 
@@ -45,5 +49,5 @@ People and publications worth watching for agent memory. An entry is a candidate
 | scan_kind | sources |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-25 |
+| updated | 2026-12-28 |
 | tags | agentic-memory; agentic-memory/scan |

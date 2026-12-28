@@ -15,6 +15,10 @@ Marked `gap`. This is our reading. Temporal fact validity is the capability Mong
 
 Zep's release post describes the 1.0 API, group ID rules and named backends (Neo4j, Neptune, FalkorDB, an embedded driver), with no MongoDB mention: [2026-12-17 - Zep - Graphiti 1.0 stable API](../Articles/2026-12-17%20-%20Zep%20-%20Graphiti%201.0%20stable%20API.md). No cell changed, because the pinned README already shows 1.0.1 and the post adds no store or benchmark.
 
+## Update 2026-12-28: MCP server 2.0.0
+
+[Release notes](../Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.md) and the tagged MCP README: a group is now required on every graph tool, and the server still has no authentication or authorization. Governance cell extended; the pinned library revision is unchanged and no class changed.
+
 ## Limits
 
 The README's own comparison table sets Graphiti against GraphRAG, and its claims were not tested. Extraction cost and latency figures were not read.
@@ -27,13 +31,13 @@ The README's own comparison table sets Graphiti against GraphRAG, and its claims
 | collection | agentic-memory |
 | status | reviewed |
 | created | 2026-12-21 |
-| updated | 2026-12-21 |
+| updated | 2026-12-28 |
 | tags | agentic-memory; agentic-memory/product |
 | resource_kind | memory-product |
 | purpose | Inspect the open-source temporal knowledge-graph engine behind Zep. |
 | url | https://github.com/getzep/graphiti |
 | availability | Public GitHub repository |
-| last_verified | 2026-12-21 |
+| last_verified | 2026-12-28 |
 | reviewed_revision | 2019b9229f3a7a32ffe1d760da53235dc66ad4f4 |
 | reviewed_version | 1.0.1 |
 | license | Apache-2.0 |
@@ -58,7 +62,7 @@ The README's own comparison table sets Graphiti against GraphRAG, and its claims
 | benchmark_basis | author-reported |
 | scoping | group_id |
 | ttl |  |
-| governance | README warns the reference MCP and REST servers do not authenticate callers, so any caller can read, change or delete data in any group_id. |
+| governance | README warns the reference MCP and REST servers do not authenticate callers, so any caller can read, change or delete data in any group_id. MCP server 2.0.0 requires group_id on every graph tool and has no default group. |
 | backing_store | Neo4j 5.26; FalkorDB 1.1.2; Amazon Neptune plus OpenSearch; Relate (embedded) |
 | model_providers |  |
 | mongodb_backend |  |
@@ -68,5 +72,5 @@ The README's own comparison table sets Graphiti against GraphRAG, and its claims
 | mongodb_implication | gap |
 | mongodb_implication_why | Bi-temporal fact validity and as-of queries are documented here. MongoDB marks superseded versions but its docs describe no as-of query. |
 | themes | [Agent memory products](../Themes/Agent%20memory%20products.md) |
-| sources |  |
+| sources | [2026-12-27 - Zep - Graphiti MCP Server 2.0.0](../Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.md) |
 | local_observations |  |

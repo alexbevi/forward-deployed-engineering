@@ -62,6 +62,11 @@ Research and open projects, read as reported experiments:
 - [The bitter lesson, part 2](../Articles/2026-12-23%20-%20Arjun%20Kumar%20-%20The%20bitter%20lesson%20for%20agent%20memory%20part%202.md). Recursive retrieval over a raw log on Frontier Memory.
 - [Cisco Project Quarry](../Articles/2026-12-23%20-%20Idan%20Habler%20et%20al%20-%20Project%20Quarry%20memory%20poisoning%20rules.md). Detection rules for memory poisoning, no rates reported.
 - [Cognee v1.6.19](../Articles/2026-12-24%20-%20Cognee%20-%20cognee%20v1.6.19%20release.md). Release notes on conflict review.
+- [FrontierMemory v1.2](../Articles/2026-12-23%20-%20Letta%20Research%20-%20FrontierMemory%20v1.2%20leaderboard.md). Vendor benchmark of memory by later task success.
+- [MemoryCraft](../Articles/2026-12-25%20-%20Cheng%20Deng%20et%20al%20-%20MemoryCraft%20agent%20memory%20evaluation%20platform.md). Controlled comparison of five systems under two retrieval regimes.
+- [State in plain words](../Articles/2026-12-24%20-%20Yiheng%20Sun%20et%20al%20-%20State%20in%20plain%20words%20agent%20handoffs.md). What natural-language handoffs change.
+- [Graphiti MCP 2.0.0](../Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.md). Required groups, no authentication.
+- [Does your agent need a memory product](../Articles/2026-12-26%20-%20Sankeerthan%20Kasilingam%20-%20Does%20your%20AI%20agent%20need%20a%20memory%20product.md). Code reading of 124 agents.
 
 Scan logs and the watched-sources list live in [Memory scans](../Memory%20scans/Sources%20and%20influencers.md).
 
@@ -91,5 +96,5 @@ For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20p
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-25 |
+| updated | 2026-12-28 |
 | tags | agentic-memory; agentic-memory/product |

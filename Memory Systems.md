@@ -12,6 +12,8 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 ## Recent changes
 
+2026-12-28: captured the daily scan ([2026-12-28 scan](Memory%20scans/Daily/2026-12-28%20scan.md)). Five source records: [FrontierMemory v1.2](Articles/2026-12-23%20-%20Letta%20Research%20-%20FrontierMemory%20v1.2%20leaderboard.md), [MemoryCraft](Articles/2026-12-25%20-%20Cheng%20Deng%20et%20al%20-%20MemoryCraft%20agent%20memory%20evaluation%20platform.md), [a handoff-drift paper](Articles/2026-12-24%20-%20Yiheng%20Sun%20et%20al%20-%20State%20in%20plain%20words%20agent%20handoffs.md), [Graphiti MCP 2.0.0](Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.md) and [a survey of 124 agents](Articles/2026-12-26%20-%20Sankeerthan%20Kasilingam%20-%20Does%20your%20AI%20agent%20need%20a%20memory%20product.md). Four concepts gained ledger entries. [Graphiti](Resources/Graphiti.md) governance cell extended for MCP 2.0.0. No matrix class changed.
+
 2026-12-25: added the [weekly roll-up](Memory%20scans/Weekly/2026-12-25%20roll-up.md). It proposes concept changes for the owner and changes some statuses in [Sources and influencers](Memory%20scans/Sources%20and%20influencers.md). Three concept ledger entries added. No matrix cell or class changed.
 
 2026-12-25: captured the daily scan ([2026-12-25 scan](Memory%20scans/Daily/2026-12-25%20scan.md)). Four source records: [what survives a deletion request](Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.md), [Auth2State on memory authorization](Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.md), [authorization for memory-driven tool calls](Articles/2026-12-24%20-%20Cheng%20Liu%20et%20al%20-%20Memory%20is%20not%20permission.md) and [retrieval under a token budget](Articles/2026-12-24%20-%20Keerthi%20Koneru%20et%20al%20-%20Conversational%20memory%20retrieval%20under%20a%20token%20budget.md). Four concepts gained ledger entries. No matrix cell or class changed.
@@ -137,5 +139,5 @@ Next evidence step: the owner can check these against Agent Engine's own backlog
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-25 |
+| updated | 2026-12-28 |
 | tags | agentic-memory |

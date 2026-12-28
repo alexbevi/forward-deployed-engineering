@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "e8bcd1bfa4dbda6fd38b71fa076e62372cc4b52a",
+  "source_commit": "976efe7098245780d67fdc4642cd5999a085dce6",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -4837,6 +4837,48 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md": {
+      "path": "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "FrontierMemory v1.2: benchmarking continual learning through memory",
+        "author": [
+          "Letta Research"
+        ],
+        "site": "frontiermemory.com",
+        "url": "https://www.frontiermemory.com/",
+        "canonical_url": "https://www.frontiermemory.com/",
+        "publication_date": "2026-12-23",
+        "publication_date_basis": "Date of the latest leaderboard entry in the site changelog. The benchmark launched in October 2026.",
+        "accessed": "2026-12-28",
+        "created": "2026-12-28",
+        "updated": "2026-12-28",
+        "status": "reviewed",
+        "source_kind": "vendor-benchmark-page",
+        "evidence_family": "letta-frontiermemory",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Scores memory by whether a fresh agent solves later tasks, and shows the model that writes the memory moving pass rates from 4.4% to 77.8%",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/benchmarks"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "FrontierMemory v1.2": "frontiermemory-v12",
+        "Method": "method",
+        "Results as displayed on 2026-12-28": "results-as-displayed-on-2026-12-28",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md": {
       "path": "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
       "meta": {
@@ -5131,6 +5173,52 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md": {
+      "path": "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+        "author": [
+          "Yiheng Sun",
+          "Huifei Wang",
+          "Yancheng Zhu",
+          "Zhenyu Li",
+          "Zebin Zhao",
+          "Yifan Yuan"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/html/2612.40097v1",
+        "canonical_url": "https://arxiv.org/abs/2612.40097v1",
+        "publication_date": "2026-12-24",
+        "publication_date_basis": "arXiv v1 date on the HTML page; in the 2026-12-25 mailing.",
+        "accessed": "2026-12-28",
+        "created": "2026-12-28",
+        "updated": "2026-12-28",
+        "status": "reviewed",
+        "source_kind": "research-paper",
+        "evidence_family": "arxiv-2612-40097",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Measures claim-status drift and decision reversals when agents work from natural-language handoffs instead of the full record",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "State in Plain Words": "state-in-plain-words",
+        "Method and results": "method-and-results",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md": {
       "path": "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
       "meta": {
@@ -5178,6 +5266,135 @@
         "Method and evaluation": "method-and-evaluation",
         "Results": "results",
         "Limitations": "limitations",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md": {
+      "path": "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "MemoryCraft: how retrieval control reshapes agent memory performance and cost",
+        "author": [
+          "Cheng Deng",
+          "Eve Sauvage",
+          "Danna Zheng",
+          "Wenyu Huang",
+          "Luo Mai",
+          "Mirella Lapata",
+          "Jeff Z. Pan"
+        ],
+        "site": "GitHub",
+        "url": "https://github.com/MemoryCraft-Team/OpenMemorycraft",
+        "canonical_url": "https://github.com/MemoryCraft-Team/OpenMemorycraft",
+        "publication_date": "2026-12-25",
+        "publication_date_basis": "Date of the revision release commit cc0275e. Last commit read was 4dfaf35 on 2026-12-26.",
+        "accessed": "2026-12-28",
+        "created": "2026-12-28",
+        "updated": "2026-12-28",
+        "status": "partial",
+        "source_kind": "research-paper",
+        "evidence_family": "memorycraft-edinburgh",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A controlled comparison of five memory systems showing that who issues retrieval changes the spread and the cost, and listing 24 silent integration defects",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "MemoryCraft": "memorycraft",
+        "Method": "method",
+        "Results": "results",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md": {
+      "path": "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Does your AI agent need a memory product? I checked 124 agents",
+        "author": [
+          "Sankeerthan Kasilingam"
+        ],
+        "site": "Medium",
+        "url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
+        "canonical_url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
+        "publication_date": "2026-12-26",
+        "publication_date_basis": "Date of the Hacker News submission that surfaced the post.",
+        "accessed": "2026-12-28",
+        "created": "2026-12-28",
+        "updated": "2026-12-28",
+        "status": "reviewed",
+        "source_kind": "practitioner-article",
+        "evidence_family": "kasilingam-124-agents",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A code reading of 124 non-coding agents finding that most with long-term memory keep it in their own database or files",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/adoption"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Does your AI agent need a memory product?": "does-your-ai-agent-need-a-memory-product",
+        "What it reports": "what-it-reports",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md": {
+      "path": "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Graphiti MCP Server 2.0.0: explicit graph groups and Graphiti Core 1.0.1",
+        "author": [
+          "Zep AI"
+        ],
+        "site": "GitHub",
+        "url": "https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0",
+        "canonical_url": "https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0",
+        "publication_date": "2026-12-27",
+        "publication_date_basis": "Release date in the repository release feed.",
+        "accessed": "2026-12-28",
+        "created": "2026-12-28",
+        "updated": "2026-12-28",
+        "status": "reviewed",
+        "source_kind": "vendor-release-notes",
+        "evidence_family": "zep-graphiti",
+        "evidence_basis": [
+          "vendor-announcement"
+        ],
+        "contribution": "Makes the group ID a required argument on every MCP tool that reads or changes graph data, while stating the server has no authentication",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/security"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Graphiti MCP Server 2.0.0": "graphiti-mcp-server-200",
+        "What changed": "what-changed",
         "Interpretation": "interpretation"
       }
     },
@@ -5542,7 +5759,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-22",
-        "updated": "2026-12-25",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5567,7 +5784,7 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 12,
+        "independent_sources": 14,
         "content_types": [
           "paper",
           "vendor",
@@ -5575,11 +5792,11 @@
         ],
         "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-25",
+        "last_evidence": "2026-12-28",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-25",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5604,7 +5821,9 @@
           "[[Articles/2026-12-20 - momonpya - Eggshell agent work cache]]",
           "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]",
           "[[Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2]]",
-          "[[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget]]"
+          "[[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget]]",
+          "[[Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform]]",
+          "[[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard]]"
         ]
       },
       "headings": {
@@ -5629,18 +5848,19 @@
         "mongodb_position": "have",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 7,
+        "independent_sources": 8,
         "content_types": [
           "vendor",
-          "paper"
+          "paper",
+          "practitioner"
         ],
         "product_action": "Show that memory collections inherit Atlas operations (backup, encryption, access control, query) and compete on lifecycle controls, since \"memory in your database\" alone no longer separates vendors.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-23",
+        "last_evidence": "2026-12-28",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-23",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5660,7 +5880,8 @@
           "[[Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent]]",
           "[[Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents]]",
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
-          "[[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload]]"
+          "[[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload]]",
+          "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]"
         ]
       },
       "headings": {
@@ -5740,18 +5961,18 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
         "evidence_strength": "strong",
-        "independent_sources": 11,
+        "independent_sources": 13,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-24",
+        "last_evidence": "2026-12-28",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-25",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5771,7 +5992,9 @@
           "[[Articles/2026-12-02 - Arjun Kumar - The bitter lesson for agent memory]]",
           "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]",
           "[[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory]]",
-          "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]"
+          "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]",
+          "[[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard]]",
+          "[[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs]]"
         ]
       },
       "headings": {
@@ -5959,18 +6182,19 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "moderate",
-        "independent_sources": 9,
+        "independent_sources": 10,
         "content_types": [
           "vendor",
-          "paper"
+          "paper",
+          "practitioner"
         ],
         "product_action": "Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-25",
+        "last_evidence": "2026-12-28",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-25",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5992,7 +6216,9 @@
           "[[Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent]]",
           "[[Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules]]",
           "[[Articles/2026-12-24 - Haotian Chen - Auth2State]]",
-          "[[Articles/2026-12-24 - Cheng Liu et al - Memory is not permission]]"
+          "[[Articles/2026-12-24 - Cheng Liu et al - Memory is not permission]]",
+          "[[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0]]",
+          "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]"
         ]
       },
       "headings": {
@@ -6131,7 +6357,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-25",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory"
         ]
@@ -6271,6 +6497,30 @@
         "Sources and influencers": "sources-and-influencers"
       }
     },
+    "Memory scans/Daily/2026-12-28 scan.md": {
+      "path": "Memory scans/Daily/2026-12-28 scan.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "daily",
+        "scan_date": "2026-12-28",
+        "status": "reviewed",
+        "created": "2026-12-28",
+        "updated": "2026-12-28",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory scan 2026-12-28": "memory-scan-2026-12-28",
+        "Coverage": "coverage",
+        "Papers and benchmarks": "papers-and-benchmarks",
+        "Vendors and products": "vendors-and-products",
+        "Community and practitioners": "community-and-practitioners",
+        "Sources and influencers": "sources-and-influencers"
+      }
+    },
     "Memory scans/Sources and influencers.md": {
       "path": "Memory scans/Sources and influencers.md",
       "meta": {
@@ -6279,7 +6529,7 @@
         "scan_kind": "sources",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-25",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory",
           "agentic-memory/scan"
@@ -7687,7 +7937,7 @@
         "collection": "agentic-memory",
         "status": "reviewed",
         "created": "2026-12-21",
-        "updated": "2026-12-21",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -7696,7 +7946,7 @@
         "purpose": "Inspect the open-source temporal knowledge-graph engine behind Zep.",
         "url": "https://github.com/getzep/graphiti",
         "availability": "Public GitHub repository",
-        "last_verified": "2026-12-21",
+        "last_verified": "2026-12-28",
         "reviewed_revision": "2019b9229f3a7a32ffe1d760da53235dc66ad4f4",
         "reviewed_version": "1.0.1",
         "license": "Apache-2.0",
@@ -7738,7 +7988,7 @@
         "benchmark_basis": "author-reported",
         "scoping": "group_id",
         "ttl": null,
-        "governance": "README warns the reference MCP and REST servers do not authenticate callers, so any caller can read, change or delete data in any group_id.",
+        "governance": "README warns the reference MCP and REST servers do not authenticate callers, so any caller can read, change or delete data in any group_id. MCP server 2.0.0 requires group_id on every graph tool and has no default group.",
         "backing_store": [
           "Neo4j 5.26",
           "FalkorDB 1.1.2",
@@ -7755,7 +8005,9 @@
         "themes": [
           "[[Themes/Agent memory products]]"
         ],
-        "sources": [],
+        "sources": [
+          "[[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0]]"
+        ],
         "local_observations": []
       },
       "headings": {
@@ -7763,6 +8015,7 @@
         "Source map": "source-map",
         "Interpretation: MongoDB implication": "interpretation-mongodb-implication",
         "Update 2026-12-21: 1.0 announcement": "update-2026-12-21-10-announcement",
+        "Update 2026-12-28: MCP server 2.0.0": "update-2026-12-28-mcp-server-200",
         "Limits": "limits"
       }
     },
@@ -9081,7 +9334,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-25",
+        "updated": "2026-12-28",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -12148,6 +12401,24 @@
       "source_blob": "ecbf64b341221f5650568e006efe5b7c91d681e4",
       "sha256": "2ba6af1a43a4ac05be0e60d888d6d928033a046043459f74bab2508fd264e86a"
     },
+    "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md": {
+      "dependencies": {
+        "Playbooks/Choose and prove agent memory": [
+          "Playbooks/Choose and prove agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2": [
+          "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "1730174219fbbb7f5c4d465b18a38635c2ffbb12",
+      "sha256": "f9abda7555ccc8a2c2a934bee06be7b43ebc3dbba0618d6c3c5d9dde9fd36e85"
+    },
     "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md": {
       "dependencies": {
         "Themes/Agent memory products": [
@@ -12216,6 +12487,16 @@
       "source_blob": "0db1c64b25a359329bf89375e102a09bba3f5d38",
       "sha256": "5b826e0a74b2ab7d033a754c665519e5d9ea55e79c2f0ddd4872e2ff9482cb12"
     },
+    "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "e03ac26b7c3a321d90e4c32dc08d036352ccd87d",
+      "sha256": "6c3eb75950a903327e6d0074243011c340df18bee890756fb3b114987c89273a"
+    },
     "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md": {
       "dependencies": {
         "Themes/Agent memory products": [
@@ -12225,6 +12506,36 @@
       },
       "source_blob": "9a12f060bad857beaa201b596c4a217d7d6a8647",
       "sha256": "f72d09c6efb31b455f54e649ba4bd3ffd754a4f56dfbcc8aa091259e654cb541"
+    },
+    "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "8a5f445d7fe304897832ed3891382e875093704f",
+      "sha256": "5047514d6b85f2bd6204e61208d3e0ad7c27c8b317759ca01734bb652778151b"
+    },
+    "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "8b166c484d11767676e7b9bec6fc7508bb4d50e5",
+      "sha256": "e0e3ffd25c6d9f33e1826d950b6c44913c3febbb04365f545c84bb247fe2263c"
+    },
+    "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "1cd7c90518fbcb9bffdbe53310ee090273cce7b3",
+      "sha256": "7e8d99d47f72877c22576330657db55468e799523bec95d2fd924466baaf95e8"
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
@@ -12659,7 +12970,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "8dc0cb2fa310eb8195cb2ee76bceb0f3fcf6ad82198c43b73d0ea2f8ddcdc090",
+        "base:Bases/Memory concepts.base": "b702d6973b097d2f40e61e2a6def6231c6ef360b61c771902b5468f6c352da00",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -12698,11 +13009,11 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "756cc2eae5033bf58c8391a80a847bc439c1276a187c26723867d0d13b40a806"
+      "sha256": "c8ed14ce2801794cdc0a400f765d5f8ffffc318002b49601a3d315c1472e72aa"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
-        "base:Bases/Memory scans.base": "fefaa7052715131cd43df8932d6f33b154199abb19bd5079b49107ada284da53",
+        "base:Bases/Memory scans.base": "a02f2c13d01fcc342962992503e4b87cea46085c3d1e6d64894e03f1d2167c53",
         "Memory scans/Daily/2026-12-21 scan.md": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -12723,6 +13034,10 @@
           "Memory scans/Daily/2026-12-25 scan.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-28 scan.md": [
+          "Memory scans/Daily/2026-12-28 scan.md",
+          ""
+        ],
         "Memory scans/Sources and influencers.md": [
           "Memory scans/Sources and influencers.md",
           ""
@@ -12733,11 +13048,11 @@
         ]
       },
       "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
-      "sha256": "0448de02d4a532053df6eccd458b9523e5a6281dddb3125028f18d6280ac03f3"
+      "sha256": "7a881981c2a28fc014448e5ba02dab63cfc7aa54978f69200cf3c1170a2e79b9"
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "d043f85f6553c5959c4b59728acbe3dbb0a22e06472c5242442f32afb04ad9ca",
+        "base:Bases/Memory sources.base": "4e707ccb8d1666067c227479b887d910a48a60a9ba3968562ed0f3d6bce7eef7",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -12898,6 +13213,10 @@
           "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
           ""
         ],
+        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md": [
+          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
+          ""
+        ],
         "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md": [
           "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
           ""
@@ -12922,8 +13241,24 @@
           "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
           ""
         ],
+        "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md": [
+          "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
+          ""
+        ],
         "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md": [
           "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md": [
+          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
+          ""
+        ],
+        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md": [
+          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md": [
+          "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
           ""
         ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
@@ -12944,11 +13279,11 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "9b2d727e42a49bcf4c800cc0d06b3cf36a756079c2bd8ae6fcf2836997aff91a"
+      "sha256": "564c2102305a25ec494256cc514638cbb5cca3b7aec6d057e84f2834408ebc27"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
-        "base:Bases/Memory vendors.base": "99bd37b411ee0896735594db578c9f8182c3818c93929f6c079f522ee0df7107",
+        "base:Bases/Memory vendors.base": "6e493b40b4df3a1755a1e0870ce04b45b50df4b1ff442c306e125fc1be3e33cc",
         "Resources/Cognee.md": [
           "Resources/Cognee.md",
           ""
@@ -13031,7 +13366,7 @@
         ]
       },
       "source_blob": "17346661c1c40678f51defba4c756807549ebc14",
-      "sha256": "ff5b2ece5a2a3f7df7818f6f517c5b130ca3a8fa5c076275dd2c2593c41e3f9c"
+      "sha256": "a03d6fd5d7b16426cf73575947eb0df9c449db6792c20dcba3938c976cc604af"
     },
     "Bases/Operating models.md": {
       "dependencies": {
@@ -13968,6 +14303,10 @@
           "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md",
           ""
         ],
+        "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs": [
+          "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
+          ""
+        ],
         "Memory scans/Weekly/2026-12-25 roll-up": [
           "Memory scans/Weekly/2026-12-25 roll-up.md",
           ""
@@ -13977,8 +14316,8 @@
           ""
         ]
       },
-      "source_blob": "623df5c52f7e858d40b85df717078c514c47fcca",
-      "sha256": "c546de047c25ab136fe9a9a175d0f0be70f056aa1858918d25cbc3b110ac9981"
+      "source_blob": "0b88f2c6424a049d0c1affbfa9e06bed1d0a5774",
+      "sha256": "4eb91edc429852eaf2e79bb238bee7e8f5ea4126e63f7400993b321621ab03f1"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -14000,6 +14339,14 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
+          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
+          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
           ""
         ],
         "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget": [
@@ -14055,8 +14402,8 @@
           ""
         ]
       },
-      "source_blob": "6fa567478c986ed11c91d7d4ae20c412031c2a25",
-      "sha256": "83f9ef26c6b049662c9bfbc8dce7e13e2082acc6a1321524e3ab1f8cac4b203a"
+      "source_blob": "6946cba232e67dd282b5ca64b86d9037f915fbd2",
+      "sha256": "6ef6d6b07a618097aaf0f1f8a57141f013971b6a4da7aab6c6a386d4afbfe7e6"
     },
     "Concepts/Database-native memory.md": {
       "dependencies": {
@@ -14074,6 +14421,10 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
+          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
           ""
         ],
         "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload": [
@@ -14121,8 +14472,8 @@
           ""
         ]
       },
-      "source_blob": "30fff0477895650085d32e11df5ed75341aaedb1",
-      "sha256": "681670e61544ba9c3598daa64469b8b363717a00190a50d51a4d8e1f2cc7f018"
+      "source_blob": "841a7ff0b0a3807068ba633ba6e1728e8ec3abd1",
+      "sha256": "707db41cbf498a9fb6229138e24ce2f8a5c722335e4d625736505833403fb961"
     },
     "Concepts/Hybrid and lexical retrieval.md": {
       "dependencies": {
@@ -14196,6 +14547,14 @@
           "Resources/Hindsight.md",
           ""
         ],
+        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
+          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs": [
+          "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
+          ""
+        ],
         "Articles/2026-12-24 - Cognee - cognee v1.6.19 release": [
           "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
           ""
@@ -14233,8 +14592,8 @@
           ""
         ]
       },
-      "source_blob": "fe14b9ca7d9b1db26a768af1d81c1676dd479c0f",
-      "sha256": "d05a81b4014ee250c234f9856b0d0d8093500a9e1c79c7cc12647b567452c16f"
+      "source_blob": "8bddae83614b7255ea3623fd4a608fbc8ac1c022",
+      "sha256": "c31e24269fedf01bb70139a8539c54c5d0b5d220c0ed9fc03da271a03d52501b"
     },
     "Concepts/Ontology and controlled vocabulary.md": {
       "dependencies": {
@@ -14412,6 +14771,14 @@
           "Resources/Mem0.md",
           ""
         ],
+        "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0": [
+          "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
+          ""
+        ],
+        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
+          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
+          ""
+        ],
         "Articles/2026-12-24 - Haotian Chen - Auth2State": [
           "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
           ""
@@ -14453,8 +14820,8 @@
           ""
         ]
       },
-      "source_blob": "4a4a92e0e613d845bfa9553738fda8530946eb95",
-      "sha256": "4a6d96ee926b3f57b5ad5d17b59bfafab852044fe8a56c0a8ae05c7f87aa4f32"
+      "source_blob": "37e4bf1c98d9974d12a5ce0dbe730be70676743b",
+      "sha256": "95efeb95142d702a67cf5fbfaade705758880403be956c547379dfb977a54a17"
     },
     "Concepts/Versioned memory and supersession.md": {
       "dependencies": {
@@ -14836,6 +15203,34 @@
           "Concepts.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-28 scan": [
+          "Memory scans/Daily/2026-12-28 scan.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
+          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
+          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs": [
+          "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0": [
+          "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
+          ""
+        ],
+        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
+          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
         "Memory scans/Weekly/2026-12-25 roll-up": [
           "Memory scans/Weekly/2026-12-25 roll-up.md",
           ""
@@ -15076,10 +15471,6 @@
           "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
           ""
         ],
-        "Resources/Graphiti": [
-          "Resources/Graphiti.md",
-          ""
-        ],
         "Resources/LangMem": [
           "Resources/LangMem.md",
           ""
@@ -15105,8 +15496,8 @@
           ""
         ]
       },
-      "source_blob": "6eb476462492a37dcc7a409a512b04bcadef4514",
-      "sha256": "acecf18fc3e16b3b0d1d8daa6bebab12333ebf030b181cc850f71b978d48c6ab"
+      "source_blob": "59acdff32a97ed0be1afeb6fc064e843b57c52d1",
+      "sha256": "a0933f57066146be1bf80b903a19e39f04b8f7c60b7b0ad5217601b5a24dd0bc"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -15322,10 +15713,44 @@
       "source_blob": "f68a88362b25829ea0d75ea6b97b6a1857c5fedb",
       "sha256": "e5190573a21883dfdecbc80be0703c39108ba4a90432b1d4079d159c6f6b3c05"
     },
+    "Memory scans/Daily/2026-12-28 scan.md": {
+      "dependencies": {
+        "Concepts": [
+          "Concepts.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
+          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs": [
+          "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
+          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0": [
+          "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
+          ""
+        ],
+        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
+          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "1d97eb2577dfb5ac12e9fea16ed0697d04ff6051",
+      "sha256": "0b491b28227c575a7a8321b125d955742db476b4cb9b398f19506c5cd015011d"
+    },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "8660b128faa7ab37d8b54eadcc740e18a8cbd7d8",
-      "sha256": "c453c9c5d6fc5fa053a2517cc1911e21b79af7861141350a95f9e6a8a622d0ec"
+      "source_blob": "a01349d55f0173956ce610df1770fc28b3ee94a8",
+      "sha256": "d0d3bd53f6d3850eb8f1a344b638575d086be3a6b73a539164274e489fe9f45d"
     },
     "Memory scans/Weekly/2026-12-25 roll-up.md": {
       "dependencies": {
@@ -16662,6 +17087,10 @@
           "Articles/2026-12-17 - Zep - Graphiti 1.0 stable API.md",
           ""
         ],
+        "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0": [
+          "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
+          ""
+        ],
         "Resources/Zep": [
           "Resources/Zep.md",
           ""
@@ -16671,8 +17100,8 @@
           ""
         ]
       },
-      "source_blob": "5efa33316077ece51364af7e54bb8b37f42f6897",
-      "sha256": "c8d4afd951b68f6bf28ab2b71cc6e6ab50f2bc7444aa4bf999caa58d59261858"
+      "source_blob": "9a054362a1b14037ac9dbe099c361f0a444c90d8",
+      "sha256": "73c735c6980af528f9b88391f7eac40bc585fe842afd2e44e5008ce00ef13098"
     },
     "Resources/Hindsight.md": {
       "dependencies": {
@@ -17372,6 +17801,26 @@
           "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
           ""
         ],
+        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
+          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
+          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs": [
+          "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0": [
+          "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
+          ""
+        ],
+        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
+          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
+          ""
+        ],
         "Memory scans/Sources and influencers": [
           "Memory scans/Sources and influencers.md",
           ""
@@ -17417,8 +17866,8 @@
           ""
         ]
       },
-      "source_blob": "b0b640783de96e9f0e63de340b3acc71a70b6378",
-      "sha256": "7a36c6394a7c4c55be8a988ea1cb264b42efb176198be69b3e4451401ada47d0"
+      "source_blob": "8064bdd4b0cecb0f3ec9b361803684ef3d194f29",
+      "sha256": "866a530543a10b3b74437b866e9aa04317d6128f30fda58452e6040dee2a7230"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {
