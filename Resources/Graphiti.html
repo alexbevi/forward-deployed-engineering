@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-1ee0d22d.js";
+            window.path_to_searchindex_js = "../searchindex-d4409e99.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-4740deab.js"></script>
+        <script src="../toc-92c84884.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -185,6 +185,8 @@
 <p>Marked <code>gap</code>. This is our reading. Temporal fact validity is the capability MongoDB’s public page is silent on. It matters for questions such as “what did the user prefer in March”. Graphiti’s supported stores are all graph databases, which leaves document-model memory unaddressed.</p>
 <h2 id="update-2026-12-21-10-announcement"><a class="header" href="#update-2026-12-21-10-announcement">Update 2026-12-21: 1.0 announcement</a></h2>
 <p>Zep’s release post describes the 1.0 API, group ID rules and named backends (Neo4j, Neptune, FalkorDB, an embedded driver), with no MongoDB mention: <a href="../Articles/2026-12-17%20-%20Zep%20-%20Graphiti%201.0%20stable%20API.html">2026-12-17 - Zep - Graphiti 1.0 stable API</a>. No cell changed, because the pinned README already shows 1.0.1 and the post adds no store or benchmark.</p>
+<h2 id="update-2026-12-28-mcp-server-200"><a class="header" href="#update-2026-12-28-mcp-server-200">Update 2026-12-28: MCP server 2.0.0</a></h2>
+<p><a href="../Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.html">Release notes</a> and the tagged MCP README: a group is now required on every graph tool, and the server still has no authentication or authorization. Governance cell extended; the pinned library revision is unchanged and no class changed.</p>
 <h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
 <p>The README’s own comparison table sets Graphiti against GraphRAG, and its claims were not tested. Extraction cost and latency figures were not read.</p>
 <details>
@@ -199,13 +201,13 @@
 <tr><td>collection</td><td>agentic-memory</td></tr>
 <tr><td>status</td><td>reviewed</td></tr>
 <tr><td>created</td><td>2026-12-21</td></tr>
-<tr><td>updated</td><td>2026-12-21</td></tr>
+<tr><td>updated</td><td>2026-12-28</td></tr>
 <tr><td>tags</td><td>agentic-memory; agentic-memory/product</td></tr>
 <tr><td>resource_kind</td><td>memory-product</td></tr>
 <tr><td>purpose</td><td>Inspect the open-source temporal knowledge-graph engine behind Zep.</td></tr>
 <tr><td>url</td><td>https://github.com/getzep/graphiti</td></tr>
 <tr><td>availability</td><td>Public GitHub repository</td></tr>
-<tr><td>last_verified</td><td>2026-12-21</td></tr>
+<tr><td>last_verified</td><td>2026-12-28</td></tr>
 <tr><td>reviewed_revision</td><td>2019b9229f3a7a32ffe1d760da53235dc66ad4f4</td></tr>
 <tr><td>reviewed_version</td><td>1.0.1</td></tr>
 <tr><td>license</td><td>Apache-2.0</td></tr>
@@ -230,7 +232,7 @@
 <tr><td>benchmark_basis</td><td>author-reported</td></tr>
 <tr><td>scoping</td><td>group_id</td></tr>
 <tr><td>ttl</td><td></td></tr>
-<tr><td>governance</td><td>README warns the reference MCP and REST servers do not authenticate callers, so any caller can read, change or delete data in any group_id.</td></tr>
+<tr><td>governance</td><td>README warns the reference MCP and REST servers do not authenticate callers, so any caller can read, change or delete data in any group_id. MCP server 2.0.0 requires group_id on every graph tool and has no default group.</td></tr>
 <tr><td>backing_store</td><td>Neo4j 5.26; FalkorDB 1.1.2; Amazon Neptune plus OpenSearch; Relate (embedded)</td></tr>
 <tr><td>model_providers</td><td></td></tr>
 <tr><td>mongodb_backend</td><td></td></tr>
@@ -240,7 +242,7 @@
 <tr><td>mongodb_implication</td><td>gap</td></tr>
 <tr><td>mongodb_implication_why</td><td>Bi-temporal fact validity and as-of queries are documented here. MongoDB marks superseded versions but its docs describe no as-of query.</td></tr>
 <tr><td>themes</td><td><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></td></tr>
-<tr><td>sources</td><td></td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.html">2026-12-27 - Zep - Graphiti MCP Server 2.0.0</a></td></tr>
 <tr><td>local_observations</td><td></td></tr>
 </tbody>
 </table>
