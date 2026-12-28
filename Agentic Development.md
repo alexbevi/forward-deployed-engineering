@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-12-22
+updated: 2026-12-28
 tags:
   - agentic-development
 ---
@@ -27,6 +27,8 @@ When choosing an evaluator, separate local judgment from completed work. [[Artic
 For model economics, keep estimated token cost per attempt, cost per accepted delivery and spend per user distinct. [[Articles/2026-11-18 - Alan Yao et al - Cost per task for coding agents|Airbnb's case]] motivates checking task mix and acceptance after rollout.
 
 [[Articles/2026-10-12 - Robert Kimani - Your engineering strategy has a new failure mode|Kimani]] adds a system-level question: does faster implementation increase accepted delivery, or move the constraint downstream? His assumption register is practitioner guidance, not a validated intervention.
+
+Review effort includes deciding whether a patch leaves the next change tractable. For a change to established domain logic, ask where the rule already lives and which paths a future maintainer would need to update together. [[Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job|Smarr's Shopify example]] illustrates this with a duplicated dependency traversal. It supports the review question as a candidate practice. The article does not measure whether a harness can catch this reliably.
 
 For agent-assisted optimisation, [[Articles/2026-10-23 - Sean Goedecke - Performance design before language rewrites|Goedecke]] suggests measuring the workload before choosing a language rewrite. Treat this as a candidate workflow; benefits and correctness remain untested here.
 

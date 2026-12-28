@@ -3,7 +3,7 @@ type: theme
 collection: agentic-development
 status: evolving
 created: 2026-10-21
-updated: 2026-12-22
+updated: 2026-12-28
 tags:
   - agentic-development
   - agentic-development/verification
@@ -15,6 +15,8 @@ tags:
 Which feedback and acceptance mechanisms improve agent-produced software, under which task conditions and costs?
 
 ## Catalogue
+
+- [[Articles/2026-12-17 - Joseph Smarr - My new job is figuring out my new job|Smarr, 2026]]. Reported duplication of established domain logic and proposed harness support for review and ownership.
 
 - [[Articles/2026-12-14 - Zifei Shan et al - AS1Bench|AS1Bench]]. Scores local agent decisions such as completion judgment independently of whole-workflow acceptance.
 - [[Articles/2026-10-15 - Ruiqi Gao - AgentEval|AgentEval]]. Checks which obligations are established by recorded state and events, and distinguishes missing evidence from failure.
