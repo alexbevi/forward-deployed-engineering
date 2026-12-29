@@ -6,18 +6,18 @@ status: watching
 mongodb_position: have
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 8
+independent_sources: 9
 content_types:
   - vendor
   - paper
   - practitioner
 product_action: Show that memory collections inherit Atlas operations (backup, encryption, access control, query) and compete on lifecycle controls, since "memory in your database" alone no longer separates vendors.
 first_seen: 2026-12-21
-last_evidence: 2026-12-28
+last_evidence: 2026-12-29
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-29
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -37,6 +37,7 @@ sources:
   - "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]"
   - "[[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload]]"
   - "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]"
+  - "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
 ---
 
 # Database-native memory
@@ -55,6 +56,7 @@ Interpretation. It mostly no longer does. MongoDB, Redis, SurrealDB and Oracle a
 
 ## Evidence ledger
 
+- 2026-12-29, measured: [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|A small repository benchmark]] finds one MongoDB document per fact with vector search used 1,522 tokens per question at 5,000 facts against 8,981 for markdown search, at similar accuracy. Generated facts, one model.
 - 2026-12-28, measured: [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|Kasilingam]] reads 124 non-coding agents and finds 32 of 63 with long-term memory keep it in their own database and 17 in files. Convenience sample, AI-assisted reading.
 - 2026-12-23, opinion: [[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload|A database-research tutorial]] frames agent memory as a database workload and proposes five database paradigms, a polyglot design. No results in the text we read.
 - 2026-12-22, vendor-claim: [[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate|Oracle's report]] and [[Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory|launch post]] frame Oracle AI Database as the memory core for agents. One evidence family.

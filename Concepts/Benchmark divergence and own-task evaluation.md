@@ -6,18 +6,18 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 14
+independent_sources: 17
 content_types:
   - paper
   - vendor
   - practitioner
 product_action: Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.
 first_seen: 2026-12-11
-last_evidence: 2026-12-28
+last_evidence: 2026-12-29
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-29
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -43,6 +43,9 @@ sources:
   - "[[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget]]"
   - "[[Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform]]"
   - "[[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard]]"
+  - "[[Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations]]"
+  - "[[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory]]"
+  - "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
 ---
 
 # Benchmark divergence and own-task evaluation
@@ -61,6 +64,9 @@ Self-run benchmark claims: [[Resources/Oracle AI Agent Memory]], [[Resources/Hon
 
 ## Evidence ledger
 
+- 2026-12-29, measured: [[Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations|ProvGauge]] (vendor-authored) finds Mem0 14 to 16 points ahead of flat retrieval at equal evidence tokens on 400 LoCoMo questions, and 6 to 7 points behind once the baselines also get the tokens Mem0 spent writing memory.
+- 2026-12-29, measured: [[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory|Engram]] reports a shared memory 2.2% net positive over 33 live runs, with 24 of them net-negative after the memory's own token cost. Savings are the author's estimates.
+- 2026-12-29, measured: [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|A small repository benchmark]] finds markdown and MongoDB vector memory close on accuracy and 6 to 80 times apart on tokens at 5,000 generated facts, depending on whether an index file is read. One author, one model.
 - 2026-12-28, measured: [[Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform|MemoryCraft]] finds the spread between five memory systems narrows from 18.3 to 7.1 points when the agent issues retrieval, and lists 24 integration defects that changed scores or costs without an error. Paper not read.
 - 2026-12-28, measured: [[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard|FrontierMemory v1.2]] scores memory by later task success: 6.7% with search over raw logs, 91.1% with gold memory, 4.4% to 77.8% by the model writing the memory. Vendor-run, 15 tasks.
 - 2026-12-25, measured: [[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget|Koneru et al]] find Mem0 trails reranked original turns on LongMemEval (interval includes zero) and leads them by 11 to 19 points on LoCoMo, with one full-context comparison changing significance with the judge. Post hoc.

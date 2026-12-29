@@ -6,18 +6,18 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: moderate
-independent_sources: 10
+independent_sources: 11
 content_types:
   - vendor
   - paper
   - practitioner
 product_action: Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.
 first_seen: 2026-12-21
-last_evidence: 2026-12-28
+last_evidence: 2026-12-29
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-29
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -40,6 +40,7 @@ sources:
   - "[[Articles/2026-12-24 - Cheng Liu et al - Memory is not permission]]"
   - "[[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0]]"
   - "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]"
+  - "[[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory]]"
 ---
 
 # Security, tenancy and secrets in memory
@@ -62,6 +63,7 @@ Interpretation. Atlas already sells encryption, network isolation and access con
 
 ## Evidence ledger
 
+- 2026-12-29, measured: [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|TimingAttack]] poisons Graphiti memory through ordinary user messages, with post-repair attack success of 9.8% to 80.8% across three datasets and two defences.
 - 2026-12-28, vendor-claim: [[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0|Graphiti MCP 2.0.0]] requires a group on every graph tool and states the server has no authentication, so the caller chooses the scope.
 - 2026-12-28, opinion: [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|Kasilingam]] finds most memory products examined filter by an ID the caller supplies, and advises taking it from the login.
 - 2026-12-25, measured: [[Articles/2026-12-24 - Haotian Chen - Auth2State|Auth2State]] finds Mem0's default ingestion leaves stores 37 to 57 points less privacy-compliant than the same model's explicit decisions. Synthetic personas.

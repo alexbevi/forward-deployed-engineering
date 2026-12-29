@@ -6,17 +6,17 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 9
+independent_sources: 10
 content_types:
   - paper
   - vendor
 product_action: Document a long-term TTL per memory type and a delete by user or scope that cascades to derived memories, with deletion granularity stated.
 first_seen: 2026-12-21
-last_evidence: 2026-12-25
+last_evidence: 2026-12-29
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-25
+updated: 2026-12-29
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -32,6 +32,7 @@ sources:
   - "[[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting]]"
   - "[[Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory]]"
   - "[[Articles/2026-12-24 - Haotian Chen - Auth2State]]"
+  - "[[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting]]"
 ---
 
 # Retention, expiry and scoped deletion
@@ -54,6 +55,7 @@ Interpretation. Retention is a procurement question for any regulated buyer, and
 
 ## Evidence ledger
 
+- 2026-12-29, measured: [[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting|MEMFORGET]] finds no memory system meets every forgetting requirement; LangMem answers direct erasure probes correctly in 91.00% of cases and indirect ones in 39.00%.
 - 2026-12-25, measured: [[Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory|Chen and Chen]] find a complete lineage cascade removes every copy, yet a deleted city is recovered in 66 of 67 requests when one retained entry implies it. Templated synthetic data.
 - 2026-12-25, measured: [[Articles/2026-12-24 - Haotian Chen - Auth2State|Auth2State]] finds 88 to 92% of expired Mem0 facts remain readable by ID, and the history table keeps deleted text.
 - 2026-12-24, measured: [[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting|Santos-Grueiro]] finds deleting memory mid-way lets a linking service see 0.35 more of a user's acceptable options, and proposes keeping only a user-independent seed.

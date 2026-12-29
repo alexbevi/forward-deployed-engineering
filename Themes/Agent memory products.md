@@ -3,7 +3,7 @@ type: theme
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-28
+updated: 2026-12-29
 tags:
   - agentic-memory
   - agentic-memory/product
@@ -78,6 +78,11 @@ Research and open projects, read as reported experiments:
 - [[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs|State in plain words]]. What natural-language handoffs change.
 - [[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0|Graphiti MCP 2.0.0]]. Required groups, no authentication.
 - [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|Does your agent need a memory product]]. Code reading of 124 agents.
+- [[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory|Engram]]. Net token accounting for a shared memory in engineering agents.
+- [[Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations|ProvGauge]]. Vendor-authored audit method, with a Mem0 comparison under two token budgets.
+- [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|TimingAttack]]. Poisoning of graph memory that survives repair.
+- [[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting|MEMFORGET]]. Selective forgetting across six memory systems.
+- [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|Markdown files vs MongoDB]]. Small practitioner comparison of accuracy and tokens.
 
 Scan logs and the watched-sources list live in [[Memory scans/Sources and influencers|Memory scans]].
 

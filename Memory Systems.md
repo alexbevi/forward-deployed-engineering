@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-28
+updated: 2026-12-29
 tags:
   - agentic-memory
 ---
@@ -21,6 +21,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 [[Concepts]] keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.
 
 ## Recent changes
+
+2026-12-29: captured the daily scan ([[Memory scans/Daily/2026-12-29 scan]]). Five source records: [[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory|net cost of shared memory]], [[Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations|an evaluation audit of Mem0]], [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|poisoning of Graphiti]], [[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting|a selective-forgetting benchmark]] and [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|markdown against MongoDB memory]]. Six concepts gained ledger entries. No matrix cell or class changed.
 
 2026-12-28: captured the daily scan ([[Memory scans/Daily/2026-12-28 scan]]). Five source records: [[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard|FrontierMemory v1.2]], [[Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform|MemoryCraft]], [[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs|a handoff-drift paper]], [[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0|Graphiti MCP 2.0.0]] and [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|a survey of 124 agents]]. Four concepts gained ledger entries. [[Resources/Graphiti]] governance cell extended for MCP 2.0.0. No matrix class changed.
 

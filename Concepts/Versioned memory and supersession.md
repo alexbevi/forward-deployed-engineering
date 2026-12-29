@@ -6,17 +6,18 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-extraction
 evidence_strength: strong
-independent_sources: 13
+independent_sources: 16
 content_types:
   - paper
   - vendor
+  - practitioner
 product_action: Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.
 first_seen: 2026-12-21
-last_evidence: 2026-12-24
+last_evidence: 2026-12-29
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-25
+updated: 2026-12-29
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -38,6 +39,9 @@ sources:
   - "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]"
   - "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]"
   - "[[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload]]"
+  - "[[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting]]"
+  - "[[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory]]"
+  - "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
 ---
 
 # Versioned memory and supersession
@@ -59,6 +63,9 @@ Interpretation. Stale-as-current answers are the failure buyers notice first. Mo
 
 ## Evidence ledger
 
+- 2026-12-29, measured: [[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting|MEMFORGET]] finds six memory systems trail a full-context baseline on temporal updating, with LangMem best at 68.00 against 74.30.
+- 2026-12-29, measured: [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|TimingAttack]] shows that invalidating or removing the direct statements in Graphiti can leave indirect relations that still give the wrong answer.
+- 2026-12-29, measured: [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|A small repository benchmark]] finds a model-call step that retires outdated facts sometimes retired another person's facts (4 of 270 and 1 of 120 conversations), unseen by accuracy.
 - 2026-12-24, measured: [[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory|Liang et al]] find an unchanged memory card scores 0 of 48 after one rule changes, scoped revision scores 48 of 48, and unscoped edits take unaffected cases to 0 of 36.
 - 2026-12-24, measured: [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]] (vendor-authored) raises MEME v1.1 accuracy from 50.73% to 88.45% by withholding conclusions whose dependencies changed.
 - 2026-12-24, vendor-claim: [[Articles/2026-12-24 - Cognee - cognee v1.6.19 release|Cognee v1.6.19]] lists conflict-review settings and fixes in its improve pass.
