@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "976efe7098245780d67fdc4642cd5999a085dce6",
+  "source_commit": "7c16e82cc6fd36b8073b43501978244ae671604d",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -5317,6 +5317,48 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md": {
+      "path": "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents",
+        "author": [
+          "Jyoti Leeka"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41935",
+        "canonical_url": "https://arxiv.org/abs/2612.41935",
+        "publication_date": "2026-12-25",
+        "publication_date_basis": "arXiv v1 submission date; first seen in the 2026-12-29 listing.",
+        "accessed": "2026-12-29",
+        "created": "2026-12-29",
+        "updated": "2026-12-29",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "engram-leeka",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Deployment accounting for a shared agent memory that charges its own token cost, with most runs net-negative",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Engram": "engram",
+        "Method": "method",
+        "Results": "results",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md": {
       "path": "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
       "meta": {
@@ -5358,6 +5400,51 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md": {
+      "path": "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
+        "author": [
+          "Jason McInerney"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.43880",
+        "canonical_url": "https://arxiv.org/abs/2612.43880",
+        "publication_date": "2026-12-27",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2026-12-29",
+        "created": "2026-12-29",
+        "updated": "2026-12-29",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "provgauge-provsight",
+        "evidence_basis": [
+          "reported-experiment",
+          "reported-method"
+        ],
+        "contribution": "An audit method with measured error rates; counting Mem0's write-time tokens reverses its lead over flat retrieval",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Mem0]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "ProvGauge": "provgauge",
+        "Method": "method",
+        "Results": "results",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md": {
       "path": "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
       "meta": {
@@ -5395,6 +5482,141 @@
       "headings": {
         "Graphiti MCP Server 2.0.0": "graphiti-mcp-server-200",
         "What changed": "what-changed",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md": {
+      "path": "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+        "author": [
+          "Wenjing Tan",
+          "Xiaowen Huang",
+          "Jitao Sang"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.44150",
+        "canonical_url": "https://arxiv.org/abs/2612.44150",
+        "publication_date": "2026-12-28",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2026-12-29",
+        "created": "2026-12-29",
+        "updated": "2026-12-29",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "memforget-tan",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Six memory systems all trail a full-context baseline on temporal updating and targeted forgetting",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Mem0]]",
+          "[[Resources/LangMem]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "MEMFORGET": "memforget",
+        "Method": "method",
+        "Results": "results",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md": {
+      "path": "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+        "author": [
+          "Yanli Jiang",
+          "Changsheng Lu",
+          "Siyu Xia"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.45072",
+        "canonical_url": "https://arxiv.org/abs/2612.45072",
+        "publication_date": "2026-12-28",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2026-12-29",
+        "created": "2026-12-29",
+        "updated": "2026-12-29",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "timingattack-southeast",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Poisoning of Graphiti memory through ordinary user messages that survives two repair defences",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/security"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [
+          "[[Resources/Graphiti]]"
+        ],
+        "role_applications": []
+      },
+      "headings": {
+        "TimingAttack": "timingattack",
+        "Method": "method",
+        "Results": "results",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md": {
+      "path": "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Markdown files vs. MongoDB for agent memory",
+        "author": [
+          "lowbattery-dev"
+        ],
+        "site": "GitHub",
+        "url": "https://github.com/lowbattery-dev/markdown-vs-mongo-memory",
+        "canonical_url": "https://github.com/lowbattery-dev/markdown-vs-mongo-memory",
+        "publication_date": "2026-12-29",
+        "publication_date_basis": "Date of the only commit read, a4fe88d.",
+        "accessed": "2026-12-29",
+        "created": "2026-12-29",
+        "updated": "2026-12-29",
+        "status": "processed",
+        "source_kind": "practitioner-experiment",
+        "evidence_family": "lowbattery-dev",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A small agent-loop comparison where markdown and MongoDB vector memory tie on accuracy and differ on tokens",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Markdown files or MongoDB": "markdown-files-or-mongodb",
+        "Method": "method",
+        "Results": "results",
+        "Limits": "limits",
         "Interpretation": "interpretation"
       }
     },
@@ -5759,7 +5981,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-22",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5784,7 +6006,7 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 14,
+        "independent_sources": 17,
         "content_types": [
           "paper",
           "vendor",
@@ -5792,11 +6014,11 @@
         ],
         "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-28",
+        "last_evidence": "2026-12-29",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5823,7 +6045,10 @@
           "[[Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2]]",
           "[[Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget]]",
           "[[Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform]]",
-          "[[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard]]"
+          "[[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard]]",
+          "[[Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations]]",
+          "[[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory]]",
+          "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
         ]
       },
       "headings": {
@@ -5848,7 +6073,7 @@
         "mongodb_position": "have",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 8,
+        "independent_sources": 9,
         "content_types": [
           "vendor",
           "paper",
@@ -5856,11 +6081,11 @@
         ],
         "product_action": "Show that memory collections inherit Atlas operations (backup, encryption, access control, query) and compete on lifecycle controls, since \"memory in your database\" alone no longer separates vendors.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-28",
+        "last_evidence": "2026-12-29",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -5881,7 +6106,8 @@
           "[[Articles/2026-12-19 - Charlie Qian and Piyush Mathur - Spanner Graph code graphs for coding agents]]",
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
           "[[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload]]",
-          "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]"
+          "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]",
+          "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
         ]
       },
       "headings": {
@@ -6073,18 +6299,18 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 10,
+        "independent_sources": 11,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Return the source turn or snapshot with each memory, and accept an as-of time on memory search.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-24",
+        "last_evidence": "2026-12-29",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-25",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -6104,7 +6330,8 @@
           "[[Articles/2026-12-04 - Sara Tilly - Why AI memory should keep agent history]]",
           "[[Articles/2026-12-19 - Nathan Drezner - Patterns for building persistent agents]]",
           "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]",
-          "[[Articles/2026-12-22 - Cognee - cognee v1.6.18 release]]"
+          "[[Articles/2026-12-22 - Cognee - cognee v1.6.18 release]]",
+          "[[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory]]"
         ]
       },
       "headings": {
@@ -6129,18 +6356,18 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 9,
+        "independent_sources": 10,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Document a long-term TTL per memory type and a delete by user or scope that cascades to derived memories, with deletion granularity stated.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-25",
+        "last_evidence": "2026-12-29",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-25",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -6157,7 +6384,8 @@
           "[[Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench]]",
           "[[Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting]]",
           "[[Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory]]",
-          "[[Articles/2026-12-24 - Haotian Chen - Auth2State]]"
+          "[[Articles/2026-12-24 - Haotian Chen - Auth2State]]",
+          "[[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting]]"
         ]
       },
       "headings": {
@@ -6182,7 +6410,7 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "moderate",
-        "independent_sources": 10,
+        "independent_sources": 11,
         "content_types": [
           "vendor",
           "paper",
@@ -6190,11 +6418,11 @@
         ],
         "product_action": "Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-28",
+        "last_evidence": "2026-12-29",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -6218,7 +6446,8 @@
           "[[Articles/2026-12-24 - Haotian Chen - Auth2State]]",
           "[[Articles/2026-12-24 - Cheng Liu et al - Memory is not permission]]",
           "[[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0]]",
-          "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]"
+          "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]",
+          "[[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory]]"
         ]
       },
       "headings": {
@@ -6243,18 +6472,19 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
         "evidence_strength": "strong",
-        "independent_sources": 13,
+        "independent_sources": 16,
         "content_types": [
           "paper",
-          "vendor"
+          "vendor",
+          "practitioner"
         ],
         "product_action": "Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-24",
+        "last_evidence": "2026-12-29",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-25",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -6277,7 +6507,10 @@
           "[[Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory]]",
           "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]",
           "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]",
-          "[[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload]]"
+          "[[Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload]]",
+          "[[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting]]",
+          "[[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory]]",
+          "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
         ]
       },
       "headings": {
@@ -6357,7 +6590,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory"
         ]
@@ -6521,6 +6754,30 @@
         "Sources and influencers": "sources-and-influencers"
       }
     },
+    "Memory scans/Daily/2026-12-29 scan.md": {
+      "path": "Memory scans/Daily/2026-12-29 scan.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "daily",
+        "scan_date": "2026-12-29",
+        "status": "reviewed",
+        "created": "2026-12-29",
+        "updated": "2026-12-29",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory scan 2026-12-29": "memory-scan-2026-12-29",
+        "Coverage": "coverage",
+        "Papers": "papers",
+        "Vendors and products": "vendors-and-products",
+        "Community and practitioners": "community-and-practitioners",
+        "Sources and influencers": "sources-and-influencers"
+      }
+    },
     "Memory scans/Sources and influencers.md": {
       "path": "Memory scans/Sources and influencers.md",
       "meta": {
@@ -6529,7 +6786,7 @@
         "scan_kind": "sources",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/scan"
@@ -9334,7 +9591,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -12517,6 +12774,16 @@
       "source_blob": "8a5f445d7fe304897832ed3891382e875093704f",
       "sha256": "5047514d6b85f2bd6204e61208d3e0ad7c27c8b317759ca01734bb652778151b"
     },
+    "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "5d8a8be64b06e78e80d059111aaac64740a4c63a",
+      "sha256": "1327b4fdfc1243ca4ff565ae652a6b9421b69a3b630d180e02aa29c4e38ef12f"
+    },
     "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md": {
       "dependencies": {
         "Themes/Agent memory products": [
@@ -12527,6 +12794,20 @@
       "source_blob": "8b166c484d11767676e7b9bec6fc7508bb4d50e5",
       "sha256": "e0e3ffd25c6d9f33e1826d950b6c44913c3febbb04365f545c84bb247fe2263c"
     },
+    "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ]
+      },
+      "source_blob": "ee09bea1b1f21110e1e27b348455c3942c9e8bab",
+      "sha256": "489aea3c0409818aa9e612241982cfdfdc1afb9ea670435f9231c952ac372b50"
+    },
     "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md": {
       "dependencies": {
         "Themes/Agent memory products": [
@@ -12536,6 +12817,48 @@
       },
       "source_blob": "1cd7c90518fbcb9bffdbe53310ee090273cce7b3",
       "sha256": "7e8d99d47f72877c22576330657db55468e799523bec95d2fd924466baaf95e8"
+    },
+    "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/LangMem": [
+          "Resources/LangMem.md",
+          ""
+        ]
+      },
+      "source_blob": "5e6915de584903f0f54aac36c3f929f436e60421",
+      "sha256": "be1e18e835487f6e5cf14e6d13d2278f165e4a98fdad8e0f11c5235c25c2a9a3"
+    },
+    "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ]
+      },
+      "source_blob": "5190dcb693f118bc3816bb0aee920011d134f8ef",
+      "sha256": "b819be8c1bdd65dcfb127b9a2d69d17f4c995bb1b72d74606dd98e94258dd9e5"
+    },
+    "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "76407a9c6c96d29eeb19770138597fe80858e956",
+      "sha256": "366acabfaaee965b0dea3bd19f5a0b7e106197aa4637dc293ab3b1820bc2a535"
     },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
@@ -12970,7 +13293,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "b702d6973b097d2f40e61e2a6def6231c6ef360b61c771902b5468f6c352da00",
+        "base:Bases/Memory concepts.base": "d03c7272e97ab2e9b0c9f4628dd60f8ea5b080334f1b04059f1aff9a5289fb19",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -13009,11 +13332,11 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "c8ed14ce2801794cdc0a400f765d5f8ffffc318002b49601a3d315c1472e72aa"
+      "sha256": "60067b39bd778d94f56979f4eb6eeb844fe7d592bb0e489b05d632f4f0f88185"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
-        "base:Bases/Memory scans.base": "a02f2c13d01fcc342962992503e4b87cea46085c3d1e6d64894e03f1d2167c53",
+        "base:Bases/Memory scans.base": "615f16b1edbcfc3f24bca9e205796409f157e0e165c2954a8c623ac5bffda1ec",
         "Memory scans/Daily/2026-12-21 scan.md": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -13038,6 +13361,10 @@
           "Memory scans/Daily/2026-12-28 scan.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-29 scan.md": [
+          "Memory scans/Daily/2026-12-29 scan.md",
+          ""
+        ],
         "Memory scans/Sources and influencers.md": [
           "Memory scans/Sources and influencers.md",
           ""
@@ -13048,11 +13375,11 @@
         ]
       },
       "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
-      "sha256": "7a881981c2a28fc014448e5ba02dab63cfc7aa54978f69200cf3c1170a2e79b9"
+      "sha256": "b628a90f35bccf77e7e27da08687dd640f8882b77ef5e3208c7adde1e2d2c03d"
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "4e707ccb8d1666067c227479b887d910a48a60a9ba3968562ed0f3d6bce7eef7",
+        "base:Bases/Memory sources.base": "c6aa42c72f8835ae14ed05f90ce276943d32371bb106db2df02a6c306d9f2bb4",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -13253,12 +13580,32 @@
           "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
           ""
         ],
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+          ""
+        ],
         "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md": [
           "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
           ""
         ],
+        "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md": [
+          "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
+          ""
+        ],
         "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md": [
           "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md": [
+          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md": [
+          "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
           ""
         ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
@@ -13279,7 +13626,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "564c2102305a25ec494256cc514638cbb5cca3b7aec6d057e84f2834408ebc27"
+      "sha256": "7b049bfebe7856393b9c1be81b6324b27dce00bad353413259f03d490689cb1c"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -14271,6 +14618,10 @@
           "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
           ""
         ],
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+          ""
+        ],
         "Resources/Graphiti": [
           "Resources/Graphiti.md",
           ""
@@ -14316,8 +14667,8 @@
           ""
         ]
       },
-      "source_blob": "0b88f2c6424a049d0c1affbfa9e06bed1d0a5774",
-      "sha256": "4eb91edc429852eaf2e79bb238bee7e8f5ea4126e63f7400993b321621ab03f1"
+      "source_blob": "6e1cd5417ae3f8a56f179fef33072675313c2e37",
+      "sha256": "b48075c8d871de212f86ebe33f00b3f8196431ee18548520e0cadb987015d8f2"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -14339,6 +14690,18 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations": [
+          "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+          ""
+        ],
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
           ""
         ],
         "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
@@ -14402,8 +14765,8 @@
           ""
         ]
       },
-      "source_blob": "6946cba232e67dd282b5ca64b86d9037f915fbd2",
-      "sha256": "6ef6d6b07a618097aaf0f1f8a57141f013971b6a4da7aab6c6a386d4afbfe7e6"
+      "source_blob": "95b58d89fcfa9c67713bd4ab3502bb90b722585e",
+      "sha256": "e1f34c0807665ad8aae41f2f4e123d43dc651f1b3d53ae64152ce9f763d66484"
     },
     "Concepts/Database-native memory.md": {
       "dependencies": {
@@ -14421,6 +14784,10 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
           ""
         ],
         "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
@@ -14472,8 +14839,8 @@
           ""
         ]
       },
-      "source_blob": "841a7ff0b0a3807068ba633ba6e1728e8ec3abd1",
-      "sha256": "707db41cbf498a9fb6229138e24ce2f8a5c722335e4d625736505833403fb961"
+      "source_blob": "616d1d1d9711ebbf19e57343300b32e7b6c5c397",
+      "sha256": "18d6ebd07639335cfc42e0dcdf860ccf7f571baf88f236007c1e34d2dd6019d6"
     },
     "Concepts/Hybrid and lexical retrieval.md": {
       "dependencies": {
@@ -14667,6 +15034,10 @@
           "Resources/Oracle AI Agent Memory.md",
           ""
         ],
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+          ""
+        ],
         "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory": [
           "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
           ""
@@ -14700,8 +15071,8 @@
           ""
         ]
       },
-      "source_blob": "8e3e13e6a58a02e5f944b6918fa29a74d720fd11",
-      "sha256": "4ad2d5169a6f009a962a0219f5d253099fa5f5b2402cda7af1857feec5edfeb6"
+      "source_blob": "4d33eec064dcc4a604a44ef7187f6a9174d4eefb",
+      "sha256": "d2b2506fabd82ef05634079be358da8b56c2f5c78d6302b8d57a42b18e1400b3"
     },
     "Concepts/Retention, expiry and scoped deletion.md": {
       "dependencies": {
@@ -14725,6 +15096,10 @@
           "Resources/Semvec.md",
           ""
         ],
+        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting": [
+          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
+          ""
+        ],
         "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory": [
           "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory.md",
           ""
@@ -14746,8 +15121,8 @@
           ""
         ]
       },
-      "source_blob": "d8b46253f297598d437fb40480c05c7e05db809c",
-      "sha256": "33abf76c836a9e5d5d3467d81f2f0f6ee6de47065355bb232ef70436164c9ab3"
+      "source_blob": "4b80a0b31679c2791d9b0b6f4efeeacdf819b396",
+      "sha256": "0033d44f2e2b11e50a302564eb41e623a915389631975d56a55a176bb5e947a6"
     },
     "Concepts/Security, tenancy and secrets in memory.md": {
       "dependencies": {
@@ -14769,6 +15144,10 @@
         ],
         "Resources/Mem0": [
           "Resources/Mem0.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory": [
+          "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
           ""
         ],
         "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0": [
@@ -14820,8 +15199,8 @@
           ""
         ]
       },
-      "source_blob": "37e4bf1c98d9974d12a5ce0dbe730be70676743b",
-      "sha256": "95efeb95142d702a67cf5fbfaade705758880403be956c547379dfb977a54a17"
+      "source_blob": "c5c36a55d7a35c8a169b21db59af9118464efa94",
+      "sha256": "3db1b925b8ceb1c6d4da43045f99ece99491396d05a744c976de1f0e28684945"
     },
     "Concepts/Versioned memory and supersession.md": {
       "dependencies": {
@@ -14843,6 +15222,18 @@
         ],
         "Resources/Oracle AI Agent Memory": [
           "Resources/Oracle AI Agent Memory.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting": [
+          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory": [
+          "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
           ""
         ],
         "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory": [
@@ -14890,8 +15281,8 @@
           ""
         ]
       },
-      "source_blob": "96ae506eadf667507daca3855783129bcaf1c8a0",
-      "sha256": "a0b99ec15f30d4e4caa59d593c0a5f36215da724b5cfa415cafbcba016d2573b"
+      "source_blob": "7773da63e1f8fe2e9225d5dba75c6307789944d8",
+      "sha256": "6ffc266b339d21a330761fe7508e63816387c8f7c236ce7c5f382052af5130d3"
     },
     "Database vendor memory comparison.md": {
       "dependencies": {
@@ -15203,6 +15594,30 @@
           "Concepts.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-29 scan": [
+          "Memory scans/Daily/2026-12-29 scan.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations": [
+          "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory": [
+          "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting": [
+          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
+          ""
+        ],
         "Memory scans/Daily/2026-12-28 scan": [
           "Memory scans/Daily/2026-12-28 scan.md",
           ""
@@ -15496,8 +15911,8 @@
           ""
         ]
       },
-      "source_blob": "59acdff32a97ed0be1afeb6fc064e843b57c52d1",
-      "sha256": "a0933f57066146be1bf80b903a19e39f04b8f7c60b7b0ad5217601b5a24dd0bc"
+      "source_blob": "782b304444ea4836cf21d7c69981a8db35189526",
+      "sha256": "dbb7c7abd38e8f39429996d68440bfe23c38b370aaff2ccbcef749421be399d3"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -15747,10 +16162,44 @@
       "source_blob": "1d97eb2577dfb5ac12e9fea16ed0697d04ff6051",
       "sha256": "0b491b28227c575a7a8321b125d955742db476b4cb9b398f19506c5cd015011d"
     },
+    "Memory scans/Daily/2026-12-29 scan.md": {
+      "dependencies": {
+        "Concepts": [
+          "Concepts.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations": [
+          "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory": [
+          "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting": [
+          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "746286aa3c24c392a98ff5ba02d6a48363bef35c",
+      "sha256": "056c205b662c435e534fe1dfee933fcbafce14f93b6075676e31c5d6f9fe82c5"
+    },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "a01349d55f0173956ce610df1770fc28b3ee94a8",
-      "sha256": "d0d3bd53f6d3850eb8f1a344b638575d086be3a6b73a539164274e489fe9f45d"
+      "source_blob": "b6e1b42048fde2faa99103fa249aa5919995a975",
+      "sha256": "b1bb79c58de360dd4411982f26cc6b1e1fd95b4d444d335b158f287fd39b43a9"
     },
     "Memory scans/Weekly/2026-12-25 roll-up.md": {
       "dependencies": {
@@ -17821,6 +18270,26 @@
           "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
           ""
         ],
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations": [
+          "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory": [
+          "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting": [
+          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
+          ""
+        ],
         "Memory scans/Sources and influencers": [
           "Memory scans/Sources and influencers.md",
           ""
@@ -17866,8 +18335,8 @@
           ""
         ]
       },
-      "source_blob": "8064bdd4b0cecb0f3ec9b361803684ef3d194f29",
-      "sha256": "866a530543a10b3b74437b866e9aa04317d6128f30fda58452e6040dee2a7230"
+      "source_blob": "1be0f33cf8c029f764a59919cde2dc3d4fcdfc07",
+      "sha256": "72363006313aed510918ea02ac8d7bf47d7d00b179d702227cbdbac661526f28"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

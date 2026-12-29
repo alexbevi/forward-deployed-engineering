@@ -39,6 +39,11 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Cheng Deng and co-authors (Edinburgh) | [GitHub MemoryCraft-Team](https://github.com/MemoryCraft-Team/OpenMemorycraft) | Controlled comparison of memory systems with released results | 2026-12-28 | 1 | candidate |
 | Yiheng Sun and co-authors (Shenzhen University) | [arXiv 2612.40097](https://arxiv.org/abs/2612.40097) | Measures what agent handoffs change; cite earlier work of their own on constraint erosion | 2026-12-28 | 1 | candidate |
 | Sankeerthan Kasilingam | [Medium](https://medium.com/@sankeerthan.kasilingam) | Practitioner code survey of how agents store memory | 2026-12-28 | 1 | candidate |
+| Jyoti Leeka (Microsoft) | [arXiv 2612.41935](https://arxiv.org/abs/2612.41935) | Engram, net cost accounting for memory shared between engineering agents. Vendor-affiliated | 2026-12-29 | 1 | candidate |
+| Jason McInerney (ProvSight) | [arXiv 2612.43880](https://arxiv.org/abs/2612.43880) | ProvGauge, an evaluation audit with measured error rates. Sells in the area it measures | 2026-12-29 | 1 | candidate |
+| Yanli Jiang and co-authors (Southeast University) | [arXiv 2612.45072](https://arxiv.org/abs/2612.45072) | Poisoning of graph agent memory that survives repair | 2026-12-29 | 1 | candidate |
+| Wenjing Tan and co-authors | [arXiv 2612.44150](https://arxiv.org/abs/2612.44150) | MEMFORGET selective-forgetting benchmark | 2026-12-29 | 1 | candidate |
+| lowbattery-dev | [GitHub](https://github.com/lowbattery-dev/markdown-vs-mongo-memory) | Reproducible markdown versus MongoDB memory comparison | 2026-12-29 | 1 | candidate |
 
 ## Record metadata
 
@@ -49,5 +54,5 @@ People and publications worth watching for agent memory. An entry is a candidate
 | scan_kind | sources |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-28 |
+| updated | 2026-12-29 |
 | tags | agentic-memory; agentic-memory/scan |

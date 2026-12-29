@@ -67,6 +67,11 @@ Research and open projects, read as reported experiments:
 - [State in plain words](../Articles/2026-12-24%20-%20Yiheng%20Sun%20et%20al%20-%20State%20in%20plain%20words%20agent%20handoffs.md). What natural-language handoffs change.
 - [Graphiti MCP 2.0.0](../Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.md). Required groups, no authentication.
 - [Does your agent need a memory product](../Articles/2026-12-26%20-%20Sankeerthan%20Kasilingam%20-%20Does%20your%20AI%20agent%20need%20a%20memory%20product.md). Code reading of 124 agents.
+- [Engram](../Articles/2026-12-25%20-%20Jyoti%20Leeka%20-%20Engram%20verified%20shared%20memory.md). Net token accounting for a shared memory in engineering agents.
+- [ProvGauge](../Articles/2026-12-27%20-%20Jason%20McInerney%20-%20ProvGauge%20audit%20of%20memory%20evaluations.md). Vendor-authored audit method, with a Mem0 comparison under two token budgets.
+- [TimingAttack](../Articles/2026-12-28%20-%20Yanli%20Jiang%20et%20al%20-%20TimingAttack%20on%20graph%20agent%20memory.md). Poisoning of graph memory that survives repair.
+- [MEMFORGET](../Articles/2026-12-28%20-%20Wenjing%20Tan%20et%20al%20-%20MEMFORGET%20selective%20forgetting.md). Selective forgetting across six memory systems.
+- [Markdown files vs MongoDB](../Articles/2026-12-29%20-%20lowbattery-dev%20-%20Markdown%20files%20vs%20MongoDB%20for%20agent%20memory.md). Small practitioner comparison of accuracy and tokens.
 
 Scan logs and the watched-sources list live in [Memory scans](../Memory%20scans/Sources%20and%20influencers.md).
 
@@ -96,5 +101,5 @@ For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20p
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-28 |
+| updated | 2026-12-29 |
 | tags | agentic-memory; agentic-memory/product |
