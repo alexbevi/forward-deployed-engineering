@@ -6,17 +6,17 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 11
+independent_sources: 12
 content_types:
   - paper
   - vendor
 product_action: Return the source turn or snapshot with each memory, and accept an as-of time on memory search.
 first_seen: 2026-12-21
-last_evidence: 2026-12-29
+last_evidence: 2026-12-30
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -36,6 +36,8 @@ sources:
   - "[[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory]]"
   - "[[Articles/2026-12-22 - Cognee - cognee v1.6.18 release]]"
   - "[[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory]]"
+  - "[[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall]]"
+  - "[[Articles/2026-12-28 - Redis - Agent Memory node for n8n]]"
 ---
 
 # Provenance and as-of reads
@@ -57,6 +59,8 @@ Interpretation. Agents that act on memory need to justify an answer and to recon
 
 ## Evidence ledger
 
+- 2026-12-30, measured: [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|MnemBound]] finds that opaque provenance handles cannot detect cross-tenant composition; verification needed a trusted same-boundary signal.
+- 2026-12-30, vendor-claim: [[Articles/2026-12-28 - Redis - Agent Memory node for n8n|Redis's n8n node]] returns session, event or document revision references with each extracted memory.
 - 2026-12-29, measured: [[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory|Engram]] keeps provenance and validity on each memory and checks claims against current evidence before acting; its gates blocked 7 of 7 misleading actions in a three-episode replay.
 - 2026-12-24, measured: [[Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory|SMASH]] (vendor-authored) keeps raw logs unchanged and links derived conclusions to the records they rest on, so a revoked record withholds what depended on it.
 - 2026-12-23, vendor-claim: [[Articles/2026-12-22 - Cognee - cognee v1.6.18 release|Cognee v1.6.18]] says an answer about code now states which file content it was computed from.

@@ -6,18 +6,18 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-extraction
 evidence_strength: strong
-independent_sources: 16
+independent_sources: 17
 content_types:
   - paper
   - vendor
   - practitioner
 product_action: Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.
 first_seen: 2026-12-21
-last_evidence: 2026-12-29
+last_evidence: 2026-12-30
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -42,6 +42,7 @@ sources:
   - "[[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting]]"
   - "[[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory]]"
   - "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
+  - "[[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas]]"
 ---
 
 # Versioned memory and supersession
@@ -63,6 +64,7 @@ Interpretation. Stale-as-current answers are the failure buyers notice first. Mo
 
 ## Evidence ledger
 
+- 2026-12-30, measured: [[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas|Cost of incomplete schemas]] shows a same-slot replacement rule clearing stale values in 200 of 200 scripted updates but removing valid list items in 600 of 800 cases when names drift.
 - 2026-12-29, measured: [[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting|MEMFORGET]] finds six memory systems trail a full-context baseline on temporal updating, with LangMem best at 68.00 against 74.30.
 - 2026-12-29, measured: [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|TimingAttack]] shows that invalidating or removing the direct statements in Graphiti can leave indirect relations that still give the wrong answer.
 - 2026-12-29, measured: [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|A small repository benchmark]] finds a model-call step that retires outdated facts sometimes retired another person's facts (4 of 270 and 1 of 120 conversations), unseen by accuracy.

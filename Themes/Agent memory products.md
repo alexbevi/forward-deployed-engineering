@@ -78,6 +78,12 @@ Research and open projects, read as reported experiments:
 - [[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs|State in plain words]]. What natural-language handoffs change.
 - [[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0|Graphiti MCP 2.0.0]]. Required groups, no authentication.
 - [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|Does your agent need a memory product]]. Code reading of 124 agents.
+- [[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas|Cost of incomplete schemas]]. Supersession by slot can drop true list items. Author built the system.
+- [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|MnemBound]]. Cross-tenant fragments compose into false events.
+- [[Articles/2026-12-29 - Jingxian Shuai et al - MemResidue|MemResidue]]. Risk retained in stored memory behind safe outputs.
+- [[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents|Zeta]]. Database-native agent memory, architecture only.
+- [[Articles/2026-12-28 - Redis - Agent Memory node for n8n|Redis Agent Memory for n8n]]. Source references and filter-only ownership.
+- [[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026|Mem0 state of AI memory 2026]]. Vendor year review and predictions.
 - [[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory|Engram]]. Net token accounting for a shared memory in engineering agents.
 - [[Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations|ProvGauge]]. Vendor-authored audit method, with a Mem0 comparison under two token budgets.
 - [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|TimingAttack]]. Poisoning of graph memory that survives repair.

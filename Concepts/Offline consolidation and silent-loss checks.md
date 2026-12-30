@@ -12,11 +12,11 @@ content_types:
   - vendor
 product_action: Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable.
 first_seen: 2026-12-11
-last_evidence: 2026-12-28
+last_evidence: 2026-12-30
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-28
+updated: 2026-12-30
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -37,6 +37,7 @@ sources:
   - "[[Articles/2026-12-24 - Cognee - cognee v1.6.19 release]]"
   - "[[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard]]"
   - "[[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs]]"
+  - "[[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026]]"
 ---
 
 # Offline consolidation and silent-loss checks
@@ -55,6 +56,7 @@ Interpretation. Several vendors now ship consolidation, and none in the vault do
 
 ## Evidence ledger
 
+- 2026-12-30, opinion: [[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026|Mem0's year review]] reports that background consolidation shipped across the large assistant vendors and expects buyers to compare change histories and review of edits.
 - 2026-12-28, measured: [[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard|FrontierMemory v1.2]] reports pass rates from 4.4% to 77.8% depending on the model that dreams over the same 800 trajectories. Vendor-run, 15 tasks.
 - 2026-12-28, measured: [[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs|Sun et al]] find claim status shifts in 16.8% of natural-language handoffs, a risk for any pass that rewrites memory as summaries. LLM-judged.
 - 2026-12-24, vendor-claim: [[Articles/2026-12-24 - Cognee - cognee v1.6.19 release|Cognee v1.6.19]] lists fixes to its improve pass, which revisits stored memory.

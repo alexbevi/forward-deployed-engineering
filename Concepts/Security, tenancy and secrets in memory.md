@@ -6,18 +6,18 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: moderate
-independent_sources: 11
+independent_sources: 13
 content_types:
   - vendor
   - paper
   - practitioner
 product_action: Screen secrets and PII before a memory is saved, document the authorization boundary for memory reads, and log memory access for audit.
 first_seen: 2026-12-21
-last_evidence: 2026-12-29
+last_evidence: 2026-12-30
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-29
+updated: 2026-12-30
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -41,6 +41,9 @@ sources:
   - "[[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0]]"
   - "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]"
   - "[[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory]]"
+  - "[[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall]]"
+  - "[[Articles/2026-12-29 - Jingxian Shuai et al - MemResidue]]"
+  - "[[Articles/2026-12-28 - Redis - Agent Memory node for n8n]]"
 ---
 
 # Security, tenancy and secrets in memory
@@ -63,6 +66,9 @@ Interpretation. Atlas already sells encryption, network isolation and access con
 
 ## Evidence ledger
 
+- 2026-12-30, measured: [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|MnemBound]] finds boundary-invalid recall in 2,378 of 2,400 responses once fragments from several tenants share a context, and 0 of 2,400 when retrieval keeps boundaries. Synthetic corpus.
+- 2026-12-30, measured: [[Articles/2026-12-29 - Jingxian Shuai et al - MemResidue|MemResidue]] finds that keeping a generated memory raises source-related residue in the next memory by 12.2 and 5.8 points, behind outputs that can look safe.
+- 2026-12-30, vendor-claim: [[Articles/2026-12-28 - Redis - Agent Memory node for n8n|Redis's n8n node]] documents that memory ownership is a filter, not access control.
 - 2026-12-29, measured: [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|TimingAttack]] poisons Graphiti memory through ordinary user messages, with post-repair attack success of 9.8% to 80.8% across three datasets and two defences.
 - 2026-12-28, vendor-claim: [[Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0|Graphiti MCP 2.0.0]] requires a group on every graph tool and states the server has no authentication, so the caller chooses the scope.
 - 2026-12-28, opinion: [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|Kasilingam]] finds most memory products examined filter by an ID the caller supplies, and advises taking it from the login.

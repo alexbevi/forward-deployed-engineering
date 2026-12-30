@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-29
+updated: 2026-12-30
 tags:
   - agentic-memory
 ---
@@ -21,6 +21,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 [[Concepts]] keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.
 
 ## Recent changes
+
+2026-12-30: captured the daily scan ([[Memory scans/Daily/2026-12-30 scan]]). Six source records: [[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas|supersession under incomplete schemas]], [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|cross-tenant composed recall]], [[Articles/2026-12-29 - Jingxian Shuai et al - MemResidue|risk retained in stored memory]], [[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents|a database with an agent memory layer]], [[Articles/2026-12-28 - Redis - Agent Memory node for n8n|Redis memory for n8n]] and [[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026|a Mem0 year review]]. Six concepts gained ledger entries. No matrix cell or class changed.
 
 2026-12-29: captured the daily scan ([[Memory scans/Daily/2026-12-29 scan]]). Five source records: [[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory|net cost of shared memory]], [[Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations|an evaluation audit of Mem0]], [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|poisoning of Graphiti]], [[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting|a selective-forgetting benchmark]] and [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|markdown against MongoDB memory]]. Six concepts gained ledger entries. No matrix cell or class changed.
 
