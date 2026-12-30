@@ -10,7 +10,7 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Iuliia Gorshkova (Partenit) | [partenit.io/news](https://partenit.io/news/), [Medium @yuliyagorshkova](https://medium.com/@yuliyagorshkova) | Robot-safety vendor writing conceptual pieces on ontological memory and AI governance. The Medium account is Partenit-branded and probably the same author; neither page confirms it | 2026-12-21 | 2 | candidate |
 | Sriram Narasimhan | [sriram-narasim.medium.com](https://sriram-narasim.medium.com/) | Procurement engineering lead writing a series on RDF/OWL, multi-agent failures and ontology for agent memory (part 3 published in Towards AI) | 2026-12-21 | 1 | candidate |
 | SurrealDB blog (Jon Aiken, writing for Pivot) | [surrealdb.com/blog](https://surrealdb.com/blog) | Database vendor blog with agent-memory posts; the 2026-10-29 Pivot post shows an attributed-assertion ontology beside SurrealDB Agent Memory | 2026-12-21 | 1 | candidate |
-| Mem0 blog | [mem0.ai/blog](https://mem0.ai/blog) | Frequent research and product posts, and the December 2026 incident postmortem | 2026-12-21 | 1 | tracked |
+| Mem0 blog | [mem0.ai/blog](https://mem0.ai/blog) | Frequent research and product posts, and the December 2026 incident postmortem | 2026-12-21 | 2 | tracked |
 | Anant Nawalgaria (Google) | [Google Developers Blog](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/) | Co-author of the 2026-12-18 post on self-evolving agents that treats memory as part of the harness | 2026-12-21 | 1 | candidate |
 | LangChain blog (Nathan Drezner, Ishaan Lal) | [persistent agents](https://www.langchain.com/blog/patterns-for-building-persistent-agents), [company coding agent](https://www.langchain.com/blog/how-to-build-a-company-coding-agent) | Concrete memory designs: a buffer with dreaming, and shared plus per-user layers. Vendor-affiliated | 2026-12-21 | 2 | tracked |
 | Jinhu Qi and Irwin King (CUHK) | [arXiv 2612.30091](https://arxiv.org/abs/2612.30091) | Authors of the date-swap evaluation of reranking over conflicting conversational memory | 2026-12-21 | 1 | candidate |
@@ -44,6 +44,12 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Yanli Jiang and co-authors (Southeast University) | [arXiv 2612.45072](https://arxiv.org/abs/2612.45072) | Poisoning of graph agent memory that survives repair | 2026-12-29 | 1 | candidate |
 | Wenjing Tan and co-authors | [arXiv 2612.44150](https://arxiv.org/abs/2612.44150) | MEMFORGET selective-forgetting benchmark | 2026-12-29 | 1 | candidate |
 | lowbattery-dev | [GitHub](https://github.com/lowbattery-dev/markdown-vs-mongo-memory) | Reproducible markdown versus MongoDB memory comparison | 2026-12-29 | 1 | candidate |
+| Abhishek Chauhan | [arXiv 2612.46553](https://arxiv.org/abs/2612.46553) | Measured when a same-slot supersession rule deletes true facts. Built the system studied | 2026-12-30 | 1 | candidate |
+| Aditya Jain and co-authors (Warwick) | [arXiv 2612.46914](https://arxiv.org/abs/2612.46914) | MnemBound, cross-tenant composition in agent memory | 2026-12-30 | 1 | candidate |
+| Jingxian Shuai and co-authors (USTC) | [arXiv 2612.47006](https://arxiv.org/abs/2612.47006) | MemResidue, risk carried through evolving memory | 2026-12-30 | 1 | candidate |
+| Gene Zhang | [arXiv 2612.45476](https://arxiv.org/abs/2612.45476) | Zeta database with an agent memory layer | 2026-12-30 | 1 | candidate |
+| Paulo Kunzel | [Medium](https://medium.com/@paulo.kunzel) | Practitioner notes on long-term memory for chat assistants | 2026-12-30 | 1 | candidate |
+| Redis blog | [redis.io/blog](https://redis.io/blog/) | Frequent agent-memory posts and product releases. Vendor-affiliated | 2026-12-30 | 1 | candidate |
 
 ## Record metadata
 
@@ -54,5 +60,5 @@ People and publications worth watching for agent memory. An entry is a candidate
 | scan_kind | sources |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-29 |
+| updated | 2026-12-30 |
 | tags | agentic-memory; agentic-memory/scan |

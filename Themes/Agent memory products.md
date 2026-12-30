@@ -67,6 +67,12 @@ Research and open projects, read as reported experiments:
 - [State in plain words](../Articles/2026-12-24%20-%20Yiheng%20Sun%20et%20al%20-%20State%20in%20plain%20words%20agent%20handoffs.md). What natural-language handoffs change.
 - [Graphiti MCP 2.0.0](../Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.md). Required groups, no authentication.
 - [Does your agent need a memory product](../Articles/2026-12-26%20-%20Sankeerthan%20Kasilingam%20-%20Does%20your%20AI%20agent%20need%20a%20memory%20product.md). Code reading of 124 agents.
+- [Cost of incomplete schemas](../Articles/2026-12-29%20-%20Abhishek%20Chauhan%20and%20Jawid%20Baktash%20-%20Cost%20of%20incomplete%20memory%20schemas.md). Supersession by slot can drop true list items. Author built the system.
+- [MnemBound](../Articles/2026-12-29%20-%20Aditya%20Jain%20et%20al%20-%20MnemBound%20multi-tenant%20memory%20recall.md). Cross-tenant fragments compose into false events.
+- [MemResidue](../Articles/2026-12-29%20-%20Jingxian%20Shuai%20et%20al%20-%20MemResidue.md). Risk retained in stored memory behind safe outputs.
+- [Zeta](../Articles/2026-12-28%20-%20Gene%20Zhang%20-%20Zeta%20databases%20for%20AI%20agents.md). Database-native agent memory, architecture only.
+- [Redis Agent Memory for n8n](../Articles/2026-12-28%20-%20Redis%20-%20Agent%20Memory%20node%20for%20n8n.md). Source references and filter-only ownership.
+- [Mem0 state of AI memory 2026](../Articles/2026-12-29%20-%20Rudraj%20Mehta%20-%20State%20of%20AI%20Memory%202026.md). Vendor year review and predictions.
 - [Engram](../Articles/2026-12-25%20-%20Jyoti%20Leeka%20-%20Engram%20verified%20shared%20memory.md). Net token accounting for a shared memory in engineering agents.
 - [ProvGauge](../Articles/2026-12-27%20-%20Jason%20McInerney%20-%20ProvGauge%20audit%20of%20memory%20evaluations.md). Vendor-authored audit method, with a Mem0 comparison under two token budgets.
 - [TimingAttack](../Articles/2026-12-28%20-%20Yanli%20Jiang%20et%20al%20-%20TimingAttack%20on%20graph%20agent%20memory.md). Poisoning of graph memory that survives repair.

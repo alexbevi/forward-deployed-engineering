@@ -12,6 +12,8 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 ## Recent changes
 
+2026-12-30: captured the daily scan ([2026-12-30 scan](Memory%20scans/Daily/2026-12-30%20scan.md)). Six source records: [supersession under incomplete schemas](Articles/2026-12-29%20-%20Abhishek%20Chauhan%20and%20Jawid%20Baktash%20-%20Cost%20of%20incomplete%20memory%20schemas.md), [cross-tenant composed recall](Articles/2026-12-29%20-%20Aditya%20Jain%20et%20al%20-%20MnemBound%20multi-tenant%20memory%20recall.md), [risk retained in stored memory](Articles/2026-12-29%20-%20Jingxian%20Shuai%20et%20al%20-%20MemResidue.md), [a database with an agent memory layer](Articles/2026-12-28%20-%20Gene%20Zhang%20-%20Zeta%20databases%20for%20AI%20agents.md), [Redis memory for n8n](Articles/2026-12-28%20-%20Redis%20-%20Agent%20Memory%20node%20for%20n8n.md) and [a Mem0 year review](Articles/2026-12-29%20-%20Rudraj%20Mehta%20-%20State%20of%20AI%20Memory%202026.md). Six concepts gained ledger entries. No matrix cell or class changed.
+
 2026-12-29: captured the daily scan ([2026-12-29 scan](Memory%20scans/Daily/2026-12-29%20scan.md)). Five source records: [net cost of shared memory](Articles/2026-12-25%20-%20Jyoti%20Leeka%20-%20Engram%20verified%20shared%20memory.md), [an evaluation audit of Mem0](Articles/2026-12-27%20-%20Jason%20McInerney%20-%20ProvGauge%20audit%20of%20memory%20evaluations.md), [poisoning of Graphiti](Articles/2026-12-28%20-%20Yanli%20Jiang%20et%20al%20-%20TimingAttack%20on%20graph%20agent%20memory.md), [a selective-forgetting benchmark](Articles/2026-12-28%20-%20Wenjing%20Tan%20et%20al%20-%20MEMFORGET%20selective%20forgetting.md) and [markdown against MongoDB memory](Articles/2026-12-29%20-%20lowbattery-dev%20-%20Markdown%20files%20vs%20MongoDB%20for%20agent%20memory.md). Six concepts gained ledger entries. No matrix cell or class changed.
 
 2026-12-28: captured the daily scan ([2026-12-28 scan](Memory%20scans/Daily/2026-12-28%20scan.md)). Five source records: [FrontierMemory v1.2](Articles/2026-12-23%20-%20Letta%20Research%20-%20FrontierMemory%20v1.2%20leaderboard.md), [MemoryCraft](Articles/2026-12-25%20-%20Cheng%20Deng%20et%20al%20-%20MemoryCraft%20agent%20memory%20evaluation%20platform.md), [a handoff-drift paper](Articles/2026-12-24%20-%20Yiheng%20Sun%20et%20al%20-%20State%20in%20plain%20words%20agent%20handoffs.md), [Graphiti MCP 2.0.0](Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.md) and [a survey of 124 agents](Articles/2026-12-26%20-%20Sankeerthan%20Kasilingam%20-%20Does%20your%20AI%20agent%20need%20a%20memory%20product.md). Four concepts gained ledger entries. [Graphiti](Resources/Graphiti.md) governance cell extended for MCP 2.0.0. No matrix class changed.
@@ -141,5 +143,5 @@ Next evidence step: the owner can check these against Agent Engine's own backlog
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-29 |
+| updated | 2026-12-30 |
 | tags | agentic-memory |
