@@ -4,6 +4,7 @@ How should FDE responsibilities connect to the organisation's product and engine
 
 ## Catalogue
 
+- [Khan et al., AWS, 2026](../Articles/2026-12-29%20-%20Sabine%20Khan%20et%20al%20-%20AWS%20Reuse%20Layer.md). Governed discovery of reviewed delivery assets and an upstream path for fixes from later engagements.
 - [Gaul, Serval interview, 2026](../Articles/2026-12-06%20-%20Lenny%20Rachitsky%20-%20Jack%20Gaul%20on%20deployment%20at%20Serval.md). Product decisions shared across deployment strategists, field engineers and core product owners.
 - [Sharps, Encord interview, 2026](../Articles/2026-11-09%20-%20Joe%20O%27Meara%20and%20Gabor%20Soter%20-%20Running%20FDE%20at%20Encord.md). Mandate exceptions and pod debt ownership.
 - [Kupczyk, Brival, 2026](../Articles/2026-11-05%20-%20Mat%20Kupczyk%20-%20Three%20roles%20in%20one%20engineer.md). Consolidated responsibility within a supported team.
@@ -48,5 +49,5 @@ Compare [Operating models](../Operating%20models.md) and use [Evaluate outcomes 
 | collection | fde |
 | status | evolving |
 | created | 2026-10-05 |
-| updated | 2026-12-08 |
+| updated | 2026-12-31 |
 | tags | fde; fde/role; fde/product-feedback |

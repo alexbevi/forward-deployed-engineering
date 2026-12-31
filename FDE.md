@@ -37,6 +37,8 @@ Keep agent correctness, workflow improvement, and reuse evidence separate. A sys
 
 Agent-assisted discovery needs review for omissions and unresolved decisions. [One text-to-SQL case study](Articles/2026-11-02%20-%20Marianne%20Menglin%20Liu%20et%20al%20-%20FDE%20agent%20requirement%20discovery%20and%20delivery.md) motivates this proposed check.
 
+For a candidate shared asset, check whether an engineer on the next engagement can find it, verify its review scope, and record what they had to adapt. [AWS's catalogue account](Articles/2026-12-29%20-%20Sabine%20Khan%20et%20al%20-%20AWS%20Reuse%20Layer.md) describes how review and maintenance information supports that decision and how fixes make it back to a shared baseline. Its deployment examples support trying the practice, while delivery savings still need a baseline.
+
 [SAP's account](Articles/2026-10-13%20-%20Dominik%20Metzger%20-%20Industry%20AI%20and%20measurable%20value.md) illustrates why reported customer benefit, future capability, and claimed product reuse need separate evidence.
 
 [Canale's synthetic governance study](Articles/2026-09-24%20-%20Jeremy%20Canale%20-%20The%20Last%20Human%20Gate.md) adds another separation: acceptance of a bounded task, dependable execution of its whole route, and reduction in total human work are different claims. High automated coverage does not establish labor reduction when exceptions, verification, correction, and recurring support retain substantial effort.
@@ -123,5 +125,5 @@ The view below is generated from article frontmatter. Theme notes retain curated
 | collection | fde |
 | status | evolving |
 | created | 2026-10-05 |
-| updated | 2026-12-22 |
+| updated | 2026-12-31 |
 | tags | fde |
