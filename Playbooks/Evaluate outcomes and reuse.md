@@ -19,6 +19,7 @@ sources:
   - "[[Articles/2026-09-24 - Jeremy Canale - The Last Human Gate]]"
   - "[[Articles/2026-10-06 - Jove Zhong - Building a world-class FDE team]]"
   - "[[Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer]]"
+  - "[[Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets]]"
 local_observations: []
 ---
 
@@ -54,6 +55,8 @@ The proposed cost check adapts [[Articles/2026-11-16 - Manju George - Systems th
 Adapt [[Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer|AWS's catalogue practice]] by listing one candidate in an existing searchable registry. Record its version, maintainer, prerequisites, and security review scope and date. Give an engineer from the next engagement its requirements and ask them to find and assess a starting point through the usual workflow. Record what they adopt, what needs review or adaptation, and the effort involved against the available baseline. Route general fixes to the shared maintainer through the agreed review process and keep customer-specific code and data within their authorised boundary. This trial remains proposed.
 
 ## Artifact to leave
+
+For a reused starter, break effort into baseline setup, customer integration, and validation. Track continuing support costs and workflow results separately. The [[Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets|AWS walkthrough and Ricoh case]] illustrate why these measures need their own baselines.
 
 For agent launches, a proposed adaptation of [[Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle|Anthropic's process]] adds held-out evaluation and shadow-operation evidence to the release record, alongside an operational owner and actionable rollback criteria. This extension remains untested locally.
 

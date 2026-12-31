@@ -44,6 +44,6 @@ The authors describe engineers adapting a shared template for an engagement and 
 
 The examples establish the shape of AWS's reported practice. The post gives no reuse-rate denominator, recommendation scores or baseline, comparative delivery effort, or method for estimating incremental revenue. Agreement with an engineer's choice measures alignment with that choice. Engagement revenue linked to an asset records exposure to reuse.
 
-[[Playbooks/Evaluate outcomes and reuse]] adapts the searchable registry and adds a second-engagement check. Start with one reviewed asset and record what another engineer actually adopts, adapts, and contributes upstream. The AWS companion post and cited customer stories overlap with the examples here and were outside this review.
+[[Playbooks/Evaluate outcomes and reuse]] adapts the searchable registry and adds a second-engagement check. Start with one reviewed asset and record what another engineer actually adopts, adapts, and contributes upstream. [[Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets|The AWS companion post]] documents starter contents and adoption steps. Its Ricoh case and template examples share provenance with this account.
 
 [Primary article](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/).

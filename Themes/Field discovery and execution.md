@@ -3,7 +3,7 @@ type: theme
 collection: fde
 status: evolving
 created: 2026-10-05
-updated: 2026-12-23
+updated: 2026-12-31
 tags:
   - fde
   - fde/discovery
@@ -25,6 +25,7 @@ How do FDEs understand a customer's problem and deliver a solution that works in
 - [[Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle|Sticha, Anthropic, 2026]]. Evaluation and operational readiness gates.
 - [[Articles/2026-12-06 - Lenny Rachitsky - Jack Gaul on deployment at Serval|Gaul, Serval interview, 2026]]. Sandbox pilots, customer-led demos and escalation to the owner of a core system.
 - [[Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app|Lopez, 2026]]. A PHP maintenance guide with a proposed application to debt from field exceptions.
+- [[Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets|Khan et al., AWS, 2026]]. Starter deployment walkthrough and customer cases that illustrate the difference between setup time, onboarding effort, and production outcomes.
 - [[Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord|Sharps, Encord interview, 2026]]. Scoping around capabilities and dependencies.
 - [[Articles/2026-11-05 - Mat Kupczyk - Three roles in one engineer|Kupczyk, Brival, 2026]]. Prototype reviews with specialist and QA support.
 - [[Articles/2026-11-02 - Marianne Menglin Liu et al - FDE agent requirement discovery and delivery|Liu et al., 2026]]. Simulated discovery and delivery.
