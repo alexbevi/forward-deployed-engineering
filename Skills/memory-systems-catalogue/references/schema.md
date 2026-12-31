@@ -72,4 +72,4 @@ Validator rules: the admission-bar fields (`independent_sources` of 3 or more, t
 
 ## Dashboard
 
-`Memory Systems.md` is `type: synthesis`. It carries a dated recent-changes list, open questions and MongoDB positioning gaps. It cites records for every claim and labels interpretation.
+`Memory Systems.md` is `type: synthesis`. It carries a "This week's trends" section (3 to 5 trends, rewritten in place, with history kept in the weekly roll-ups rather than on the page), open questions and MongoDB positioning gaps. It cites records for every claim and labels interpretation.

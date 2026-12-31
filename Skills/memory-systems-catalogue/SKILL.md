@@ -63,7 +63,11 @@ This collection serves the FDE path. When a capture changes a matrix cell or a c
 
 ## Maintain the dashboard
 
-`Memory Systems.md` holds what is moving, new entries, open questions and MongoDB positioning gaps. After each ingest, update the dated "Recent changes" list, reconcile the gaps section with the matrix, and move closed questions out. Add a theme only when a recurring question needs one.
+`Memory Systems.md` holds this week's trends, what is moving, new entries, open questions and MongoDB positioning gaps. It is not a change log: do not append dated "captured X" entries. Git history, the daily scan notes and the weekly roll-ups in `Memory scans/Weekly/` record what changed.
+
+"This week's trends" is a short summary of the 3 to 5 most important trends of the current week, showing how the view of the landscape is shifting. For each trend, say what is happening or has shifted, link the supporting source records or scan notes, and say what it means for Agent Engine memory, labelled as interpretation. Mark each trend as new this week or carried over. Rewrite the section in place when a daily scan lands: merge, reorder or replace trends rather than adding lines. On the first scan of a new week (Monday), start fresh. Carry over only trends that still hold, and point to the previous Friday roll-up for history. The Friday roll-up keeps that week's trends as the permanent record.
+
+After each ingest, also reconcile the gaps section with the matrix and move closed questions out. Add a theme only when a recurring question needs one.
 
 ## Maintain the concepts list
 
