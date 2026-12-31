@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "cfb0371883e538faf9158a8c6327b2c86c31b308",
+  "source_commit": "887eef3b7b8b7adae85ac5555847f5738e4bbb18",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -2694,6 +2694,53 @@
       "headings": {
         "How an experienced Staff engineer works": "how-an-experienced-staff-engineer-works",
         "Access and connections": "access-and-connections"
+      }
+    },
+    "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md": {
+      "path": "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md",
+      "meta": {
+        "type": "article",
+        "collection": "fde",
+        "title": "Accelerating generative AI delivery with reusable assets",
+        "author": [
+          "Sabine Khan",
+          "Harshit Gupta",
+          "Sanchita Basak"
+        ],
+        "site": "AWS Artificial Intelligence Blog",
+        "url": "https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets/",
+        "canonical_url": "https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets/",
+        "publication_date": "2026-11-11",
+        "publication_date_basis": "Visible byline and matching article:published_time metadata. The modification timestamp matches publication.",
+        "accessed": "2026-12-31",
+        "created": "2026-12-31",
+        "updated": "2026-12-31",
+        "status": "reviewed",
+        "source_kind": "practitioner-article",
+        "evidence_family": "aws-generative-ai-reusable-assets",
+        "evidence_basis": [
+          "reported-experience",
+          "practitioner-argument"
+        ],
+        "contribution": "Shows what an AWS delivery starter includes and which adoption costs and outcomes to measure separately.",
+        "tags": [
+          "fde",
+          "fde/execution",
+          "fde/product-feedback"
+        ],
+        "themes": [
+          "[[Themes/Field discovery and execution]]"
+        ],
+        "people": [],
+        "models": [],
+        "playbooks": [
+          "[[Playbooks/Evaluate outcomes and reuse]]"
+        ],
+        "resources": []
+      },
+      "headings": {
+        "AWS reusable AI delivery assets": "aws-reusable-ai-delivery-assets",
+        "Evidence and application": "evidence-and-application"
       }
     },
     "Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks.md": {
@@ -7890,7 +7937,8 @@
           "[[Articles/undated - Atlassian - Forward deployed engineering playbook]]",
           "[[Articles/2026-09-24 - Jeremy Canale - The Last Human Gate]]",
           "[[Articles/2026-10-06 - Jove Zhong - Building a world-class FDE team]]",
-          "[[Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer]]"
+          "[[Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer]]",
+          "[[Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets]]"
         ],
         "local_observations": []
       },
@@ -9975,7 +10023,7 @@
         "collection": "fde",
         "status": "evolving",
         "created": "2026-10-05",
-        "updated": "2026-12-23",
+        "updated": "2026-12-31",
         "tags": [
           "fde",
           "fde/discovery",
@@ -12252,6 +12300,24 @@
       "source_blob": "79357a1cb475192f70531bdf16aec795da1076bb",
       "sha256": "519024f1b471d3043e743ddc0f81bf9ffdefea500d779ebcb63f7d944cf1bf7b"
     },
+    "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md": {
+      "dependencies": {
+        "Playbooks/Evaluate outcomes and reuse": [
+          "Playbooks/Evaluate outcomes and reuse.md",
+          ""
+        ],
+        "Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer": [
+          "Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer.md",
+          ""
+        ],
+        "Themes/Field discovery and execution": [
+          "Themes/Field discovery and execution.md",
+          ""
+        ]
+      },
+      "source_blob": "7d5d4fff98045b995cb7e58679bbea1cd238d1cd",
+      "sha256": "094f278751cfa2c751ebc69c48a352a582dbd5c1d7d7dd7c1e8d92a0e0c4eb9b"
+    },
     "Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks.md": {
       "dependencies": {
         "Staff Engineer#Shape the problem before scaling the solution": [
@@ -13272,13 +13338,17 @@
           "Playbooks/Evaluate outcomes and reuse.md",
           ""
         ],
+        "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets": [
+          "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md",
+          ""
+        ],
         "Themes/Role and product feedback": [
           "Themes/Role and product feedback.md",
           ""
         ]
       },
-      "source_blob": "de1368f5df5ee04c8b0215fd3f0528b770ee2779",
-      "sha256": "f2a7057da15ab0a21240dd0eacbaabbbc14b51ccadc05d7cea2c233944c96887"
+      "source_blob": "e0b55e3e192d22c92fc6f044bc741f809deb3c13",
+      "sha256": "4d59da8b88eb2be4dd2098cf72be986d3932ee98643d41cf1b08b192cfcc1580"
     },
     "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md": {
       "dependencies": {
@@ -14445,7 +14515,7 @@
     },
     "Bases/Playbooks.md": {
       "dependencies": {
-        "base:Bases/Playbooks.base": "2f3adaaa2fe54b7c141a31a45ae22014472c3dd24743da448cc5cfda74cd080a",
+        "base:Bases/Playbooks.base": "0c6ff14ff1906342a3adfc4f121be7ef16c025e2060f31866b2fc99d7330b6d6",
         "Playbooks/Build and review safely.md": [
           "Playbooks/Build and review safely.md",
           ""
@@ -14542,6 +14612,10 @@
           "Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer.md",
           ""
         ],
+        "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets": [
+          "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md",
+          ""
+        ],
         "Playbooks/Prove a handover.md": [
           "Playbooks/Prove a handover.md",
           ""
@@ -14612,7 +14686,7 @@
         ]
       },
       "source_blob": "68cc8706522ff3e1ad8660172d56d7053ee8b215",
-      "sha256": "efd3a8db99ce9a9dc8cec04737785372dfc83826ba516a048df5aad334ac72ee"
+      "sha256": "110dbdc986ff6adc2d361c2082af5042070ffdd2e2e792f4ad675d131197962c"
     },
     "Bases/Resources.md": {
       "dependencies": {
@@ -14687,7 +14761,7 @@
     },
     "Bases/Sources.md": {
       "dependencies": {
-        "base:Bases/Sources.base": "92df280f0acf62e182d1092c8d00589b5c2d954ce02627721b72579817da3881",
+        "base:Bases/Sources.base": "e8a3a0f56f7d04cb1b3575af3d02a3a29112809a15d228d7f0ac2d9d08c7189a",
         "Articles/2020-09-04 - Will Larson - Work on what matters.md": [
           "Articles/2020-09-04 - Will Larson - Work on what matters.md",
           ""
@@ -14884,6 +14958,10 @@
           "People/Simone van Buuren.md",
           ""
         ],
+        "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md": [
+          "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md",
+          ""
+        ],
         "Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks.md": [
           "Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks.md",
           ""
@@ -14950,7 +15028,7 @@
         ]
       },
       "source_blob": "fe01b99ce28b7a1e9dee85cdd07bf1a05aeae470",
-      "sha256": "9727929ef46094d82ceeba299b377b7e984a65f3dcfb5a9401f6267a6ff23361"
+      "sha256": "bbb51c4651620d74e73626cdc98d63a37fc521180ac8653f682b1955dc8874ab"
     },
     "Catalogue.md": {
       "dependencies": {
@@ -17701,6 +17779,10 @@
           "Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer.md",
           ""
         ],
+        "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets": [
+          "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md",
+          ""
+        ],
         "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle": [
           "Articles/2026-12-07 - Abby Sticha - Anthropic agent delivery lifecycle.md",
           ""
@@ -17730,8 +17812,8 @@
           ""
         ]
       },
-      "source_blob": "776f010a85796f29135f7b75eb153085033746a6",
-      "sha256": "80c8ec5d96590340d3e454293e906b8d4e533790566c339460c801616687d259"
+      "source_blob": "7a3906211096218fc00825d045cd580608d1157f",
+      "sha256": "14eaebfdfb9d87f5089d9a0d15e0118ad4ba5c1abbd4857a4fb68dbe1328db45"
     },
     "Playbooks/Prove a handover.md": {
       "dependencies": {
@@ -18994,6 +19076,10 @@
           "Articles/2026-11-22 - Mike Lopez - Prioritising technical debt in a business-critical PHP app.md",
           ""
         ],
+        "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets": [
+          "Articles/2026-11-11 - Sabine Khan et al - AWS reusable AI delivery assets.md",
+          ""
+        ],
         "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord": [
           "Articles/2026-11-09 - Joe O'Meara and Gabor Soter - Running FDE at Encord.md",
           ""
@@ -19119,8 +19205,8 @@
           ""
         ]
       },
-      "source_blob": "9d852ccc953c1aaade90175d7d7f06769f79aa16",
-      "sha256": "1bd2fa9b1f381c77b7d0106e84f4bbfd932f35dc5a39b00b6cc89f1fd8dd820c"
+      "source_blob": "342cc4f08774b4e0b0b3e10941af8144c1caf9e5",
+      "sha256": "04c886355d1e0da02e9e01164368df6216400880b8ca13ce29493e9cb46dd361"
     },
     "Themes/Ownership and sustainable delivery.md": {
       "dependencies": {
