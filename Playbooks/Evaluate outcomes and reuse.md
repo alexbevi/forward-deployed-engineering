@@ -2,7 +2,7 @@
 type: playbook
 collection: fde
 created: 2026-10-05
-updated: 2026-12-11
+updated: 2026-12-31
 tags:
   - fde
 status: draft
@@ -18,6 +18,7 @@ sources:
   - "[[Articles/undated - Atlassian - Forward deployed engineering playbook]]"
   - "[[Articles/2026-09-24 - Jeremy Canale - The Last Human Gate]]"
   - "[[Articles/2026-10-06 - Jove Zhong - Building a world-class FDE team]]"
+  - "[[Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer]]"
 local_observations: []
 ---
 
@@ -47,6 +48,10 @@ The [[Articles/undated - Atlassian - Forward deployed engineering playbook|Atlas
 [[Articles/2026-10-06 - Jove Zhong - Building a world-class FDE team|Cresta]] reports creating evaluation sets from real conversations and moving recurring patterns, connectors, and workflow improvements into a shared platform. This supports linking evaluation findings to reuse decisions while keeping their evidence separate: the article does not show evaluation results or demonstrate that a shared capability succeeds under another customer's conditions.
 
 The proposed cost check adapts [[Articles/2026-11-16 - Manju George - Systems thinking outlasts frameworks|George's internal library account]].
+
+### Trial reuse on a second engagement
+
+Adapt [[Articles/2026-12-29 - Sabine Khan et al - AWS Reuse Layer|AWS's catalogue practice]] by listing one candidate in an existing searchable registry. Record its version, maintainer, prerequisites, and security review scope and date. Give an engineer from the next engagement its requirements and ask them to find and assess a starting point through the usual workflow. Record what they adopt, what needs review or adaptation, and the effort involved against the available baseline. Route general fixes to the shared maintainer through the agreed review process and keep customer-specific code and data within their authorised boundary. This trial remains proposed.
 
 ## Artifact to leave
 
