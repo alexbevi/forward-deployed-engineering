@@ -6,17 +6,17 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 12
+independent_sources: 13
 content_types:
   - paper
   - vendor
 product_action: Return the source turn or snapshot with each memory, and accept an as-of time on memory search.
 first_seen: 2026-12-21
-last_evidence: 2026-12-30
+last_evidence: 2026-12-31
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -27,6 +27,7 @@ resources:
   - "[[Resources/SurrealDB Agent Memory]]"
   - "[[Resources/Redis Iris Agent Memory]]"
   - "[[Resources/MongoDB Agent Engine memory]]"
+  - "[[Resources/NeptuneMemory]]"
 sources:
   - "[[Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval]]"
   - "[[Articles/2026-12-18 - Rui Zhang - AffectLedger longitudinal evidence ledger]]"
@@ -38,6 +39,8 @@ sources:
   - "[[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory]]"
   - "[[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall]]"
   - "[[Articles/2026-12-28 - Redis - Agent Memory node for n8n]]"
+  - "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]"
+  - "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]"
 ---
 
 # Provenance and as-of reads
@@ -59,6 +62,8 @@ Interpretation. Agents that act on memory need to justify an answer and to recon
 
 ## Evidence ledger
 
+- 2026-12-31, vendor-claim: [[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL|Redis MemoryETL]] names the source document and revision on each extracted record and checks source and memory access separately.
+- 2026-12-31, vendor-claim: [[Articles/2026-12-10 - AWS - NeptuneMemory announcement|NeptuneMemory]] keeps decisions with reasons and evidence; its repository records agent, session and time on every graph write.
 - 2026-12-30, measured: [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|MnemBound]] finds that opaque provenance handles cannot detect cross-tenant composition; verification needed a trusted same-boundary signal.
 - 2026-12-30, vendor-claim: [[Articles/2026-12-28 - Redis - Agent Memory node for n8n|Redis's n8n node]] returns session, event or document revision references with each extracted memory.
 - 2026-12-29, measured: [[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory|Engram]] keeps provenance and validity on each memory and checks claims against current evidence before acting; its gates blocked 7 of 7 misleading actions in a three-episode replay.

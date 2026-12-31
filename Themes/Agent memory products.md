@@ -3,7 +3,7 @@ type: theme
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-29
+updated: 2026-12-31
 tags:
   - agentic-memory
   - agentic-memory/product
@@ -89,6 +89,15 @@ Research and open projects, read as reported experiments:
 - [[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory|TimingAttack]]. Poisoning of graph memory that survives repair.
 - [[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting|MEMFORGET]]. Selective forgetting across six memory systems.
 - [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|Markdown files vs MongoDB]]. Small practitioner comparison of accuracy and tokens.
+- [[Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks|MemProp]]. Injected payloads travel between agents through memory.
+- [[Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem|SparseMem]]. Sparse retrieval with no model calls on write.
+- [[Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory|EviMap]]. Apparent fixes stored as memory are often not repeatable.
+- [[Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention|SAVOR]]. Learned retention under a fixed memory budget.
+- [[Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization|MemOrch]]. Right memory in context, wrong use of it.
+- [[Articles/2026-12-29 - Letta - Studying swarm architectures|Letta swarm architectures]]. How agent swarms share context and build memory.
+- [[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL|Redis MemoryETL]]. Typed records from documents with revision provenance.
+- [[Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release|Honcho v3.10.0]]. Cascading delete over derived conclusions.
+- [[Articles/2026-12-10 - AWS - NeptuneMemory announcement|NeptuneMemory]]. AWS team memory for coding agents on a graph store.
 
 Scan logs and the watched-sources list live in [[Memory scans/Sources and influencers|Memory scans]].
 

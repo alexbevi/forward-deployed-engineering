@@ -6,18 +6,18 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: weak
-independent_sources: 7
+independent_sources: 8
 content_types:
   - paper
   - vendor
   - practitioner
 product_action: Let a project import a controlled vocabulary (terms, aliases, allowed relations) and canonicalise extracted memories against it, flagging unmatched terms.
 first_seen: 2026-12-21
-last_evidence: 2026-12-30
+last_evidence: 2026-12-31
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -34,6 +34,7 @@ sources:
   - "[[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph]]"
   - "[[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives]]"
   - "[[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas]]"
+  - "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]"
 ---
 
 # Ontology and controlled vocabulary
@@ -53,6 +54,7 @@ Interpretation. Regulated buyers often already own a vocabulary (SNOMED CT, FIBO
 
 ## Evidence ledger
 
+- 2026-12-31, vendor-claim: [[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL|Redis MemoryETL]] extracts documents into user-defined typed memory records.
 - 2026-12-30, measured: [[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas|Cost of incomplete schemas]] finds that a schema of slot names alone loses more valid list items than none (38.3% against 0.6% for one extractor), while names, aliases and multiplicity lose at most 1.7%. Constructed conversations; the author built the system.
 - 2026-12-24, measured: [[Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives|Yamaguchi et al]] find tags typed by a fixed schema beat untyped tags for precedent retrieval, on 28 queries; plain summaries led for broad evidence gathering under dense retrieval.
 - 2026-12-23, measured: [[Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph|BeliefGraph]] traces conflict detection to facts landing on a curated set of topic pages and tags: its governed arms detect 29 of 30 and a stock personal-assistant schema detects none. One single-run control arm on an authored benchmark, so it is weak support.

@@ -6,18 +6,18 @@ status: watching
 mongodb_position: have
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 10
+independent_sources: 11
 content_types:
   - vendor
   - paper
   - practitioner
 product_action: Show that memory collections inherit Atlas operations (backup, encryption, access control, query) and compete on lifecycle controls, since "memory in your database" alone no longer separates vendors.
 first_seen: 2026-12-21
-last_evidence: 2026-12-30
+last_evidence: 2026-12-31
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -27,6 +27,7 @@ resources:
   - "[[Resources/SurrealDB Agent Memory]]"
   - "[[Resources/Databricks Agent Bricks Memory]]"
   - "[[Resources/MongoDB Agent Engine memory]]"
+  - "[[Resources/NeptuneMemory]]"
 sources:
   - "[[Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate]]"
   - "[[Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory]]"
@@ -39,6 +40,7 @@ sources:
   - "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]"
   - "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
   - "[[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents]]"
+  - "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]"
 ---
 
 # Database-native memory
@@ -57,6 +59,7 @@ Interpretation. It mostly no longer does. MongoDB, Redis, SurrealDB and Oracle a
 
 ## Evidence ledger
 
+- 2026-12-31, vendor-claim: [[Articles/2026-12-10 - AWS - NeptuneMemory announcement|NeptuneMemory]] puts shared team memory for coding agents in the customer's Neptune graph.
 - 2026-12-30, opinion: [[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents|Zeta]] argues for turns, extracted facts and recall in one transactional engine with versioned reads. Architecture report with no memory measurement.
 - 2026-12-29, measured: [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|A small repository benchmark]] finds one MongoDB document per fact with vector search used 1,522 tokens per question at 5,000 facts against 8,981 for markdown search, at similar accuracy. Generated facts, one model.
 - 2026-12-28, measured: [[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product|Kasilingam]] reads 124 non-coding agents and finds 32 of 63 with long-term memory keep it in their own database and 17 in files. Convenience sample, AI-assisted reading.

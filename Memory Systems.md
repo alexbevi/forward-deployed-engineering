@@ -3,7 +3,7 @@ type: synthesis
 collection: agentic-memory
 status: evolving
 created: 2026-12-21
-updated: 2026-12-30
+updated: 2026-12-31
 tags:
   - agentic-memory
 ---
@@ -21,6 +21,8 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 [[Concepts]] keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.
 
 ## Recent changes
+
+2026-12-31: captured the daily scan ([[Memory scans/Daily/2026-12-31 scan]]). Added [[Resources/NeptuneMemory]], AWS's open-source team memory server on Neptune (launched 2026-12-10, classed `threat`). [[Resources/Honcho]] forgetting cell filled: deletes cascade to derived conclusions. Nine source records: [[Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks|memory propagation attacks]], [[Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem|sparse retrieval]], [[Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory|evidence-based agent memory]], [[Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention|retention under a budget]], [[Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization|memory utilization]], [[Articles/2026-12-29 - Letta - Studying swarm architectures|a Letta swarm experiment]], [[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL|Redis MemoryETL]], [[Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release|Honcho v3.10.0]] and [[Articles/2026-12-10 - AWS - NeptuneMemory announcement|the NeptuneMemory launch]]. Nine concepts gained ledger entries. No existing class changed.
 
 2026-12-30: captured the daily scan ([[Memory scans/Daily/2026-12-30 scan]]). Six source records: [[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas|supersession under incomplete schemas]], [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|cross-tenant composed recall]], [[Articles/2026-12-29 - Jingxian Shuai et al - MemResidue|risk retained in stored memory]], [[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents|a database with an agent memory layer]], [[Articles/2026-12-28 - Redis - Agent Memory node for n8n|Redis memory for n8n]] and [[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026|a Mem0 year review]]. Six concepts gained ledger entries. No matrix cell or class changed.
 
@@ -72,6 +74,7 @@ This dashboard supports the FDE path: [[FDE]] links it from execution guidance, 
 
 These are observations from the pages read. They show direction in the vendor material, not market trends.
 
+- AWS also ships [[Resources/NeptuneMemory]], an open-source MCP server that keeps shared team memory for coding agents in the customer's Neptune graph, with versioned procedures and write provenance.
 - Database vendors are now a cluster. Four sell or ship memory on their own engine: MongoDB, [[Resources/Redis Iris Agent Memory]], [[Resources/SurrealDB Agent Memory]] and [[Resources/Oracle AI Agent Memory]]. All four argue that memory belongs next to operational data under the database's own governance. They differ in shape: Redis and SurrealDB run managed services, Oracle ships a client library that writes into the customer's schema, and MongoDB runs a service in Atlas. Our reading of what this means for positioning: "memory in your database" is no longer a differentiator, because every database vendor in the matrix now makes the same argument. Buyers will compare on lifecycle controls, enforced isolation, published evaluation and fit with the database they already run. Oracle's pitch targets the same installed-base argument MongoDB uses, from the customer's existing Oracle estate. See observation 6.
 - Oracle AI Agent Memory is a library, not a service. It stores threads, extracted memories, profiles and typed links (supersedes, refines, duplicates, supports, contradicts) in Oracle AI Database tables with vector, keyword or hybrid search. Deep Data Security enforces per-user isolation inside the database from OCI IAM tokens. Schema and per-record TTL, cascading delete and filtered purge are documented. Oracle reports 94.4% on full LongMemEval and 65.6% on BEAM 1M with GPT-5.5 as reader, all self-run. See [[Resources/Oracle AI Agent Memory]].
 - A third database vendor sells managed memory on its own engine. SurrealDB Agent Memory extracts facts into a SurrealDB graph, keeps superseded values readable by time, records uncertainty when different kinds of source disagree, and gates reads by hierarchical scope grants that fail closed. Its docs name no models, price or release status, and self-hosting is in development. See [[Resources/SurrealDB Agent Memory]].

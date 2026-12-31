@@ -1,6 +1,6 @@
 ---
 created: "2026-12-22"
-updated: "2026-12-22"
+updated: "2026-12-31"
 type: "resource"
 collection: "agentic-memory"
 status: "reviewed"
@@ -8,12 +8,12 @@ tags: ["agentic-memory", "agentic-memory/product"]
 resource_kind: "memory-product"
 purpose: "Assess memory representations for multiple people and agents that share a workflow."
 url: "https://github.com/plastic-labs/honcho"
-sources: []
-last_verified: "2026-12-22"
+sources: ["[[Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release]]"]
+last_verified: "2026-12-31"
 reviewed_revision: "4394fd4f6f0812974f31756ac77da3130bcc4d87"
 reviewed_version: "3.9.0"
 license: "AGPL-3.0"
-review_scope: "Pinned README, root manifest, repository license metadata and vendor eval page. Version is the manifest value."
+review_scope: "Pinned README, root manifest, repository license metadata and vendor eval page. Version is the manifest value. On 2026-12-31 only the forgetting cell was re-read, from the changelog at tag v3.10.0."
 local_observations: []
 mem_working: null
 mem_episodic: null
@@ -22,7 +22,7 @@ mem_procedural: null
 mem_shared: null
 write_extraction: "A background worker reasons over session messages and derives peer conclusions."
 write_consolidation: null
-write_forgetting: null
+write_forgetting: "Deleting a conclusion or session cascades to derived conclusions, with a dry run (changelog at v3.10.0)."
 retrieval: ["hybrid"]
 retrieval_note: "BM25 and vector search as documented for peer and session search."
 mcp: null
@@ -55,7 +55,13 @@ Honcho makes peer-specific views a product concept. This is a comparison lead fo
 
 The [root manifest](https://github.com/plastic-labs/honcho/blob/4394fd4f6f0812974f31756ac77da3130bcc4d87/pyproject.toml) declares 3.9.0. The [vendor eval page](https://honcho.dev/evals/) supplies the benchmark cells. Its default setup names Gemini 2.5 Flash-Lite for derivation and Claude Haiku 4.5 for dreaming and dialectic. The BEAM baseline is 0.533 in the table and 52.9 in the detailed view, so the table figure is recorded explicitly as such. The results were not tied to the pinned release or reproduced.
 
+## Changes
+
+2026-12-31: `write_forgetting` filled from the [v3.10.0 changelog](https://github.com/plastic-labs/honcho/blob/598a1c7506a834e1c3c0df873af97e012ed1f0eb/CHANGELOG.md). The other cells still describe 3.9.0 at the pinned revision.
+
 ## Source map
+
+- [Changelog at v3.10.0](https://github.com/plastic-labs/honcho/blob/598a1c7506a834e1c3c0df873af97e012ed1f0eb/CHANGELOG.md) supports the forgetting cell.
 
 - [Pinned README](https://github.com/plastic-labs/honcho/blob/4394fd4f6f0812974f31756ac77da3130bcc4d87/README.md) supports the product, deployment, architecture and integration fields above except where another source is specified.
 - [Repository license](https://github.com/plastic-labs/honcho/blob/4394fd4f6f0812974f31756ac77da3130bcc4d87/LICENSE) supports the license field.
