@@ -35,10 +35,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-5edc5221.js";
+            window.path_to_searchindex_js = "../searchindex-75585ebe.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-45ffde46.js"></script>
+        <script src="../toc-1edce890.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -179,10 +179,19 @@
 <h2 id="mongodb-comparison"><a class="header" href="#mongodb-comparison">MongoDB comparison</a></h2>
 <p>Honcho makes peer-specific views a product concept. This is a comparison lead for shared workflows. Scope names alone do not establish how permissions, source attribution or deletion of derived conclusions behave.</p>
 <p>The <a href="https://github.com/plastic-labs/honcho/blob/4394fd4f6f0812974f31756ac77da3130bcc4d87/pyproject.toml">root manifest</a> declares 3.9.0. The <a href="https://honcho.dev/evals/">vendor eval page</a> supplies the benchmark cells. Its default setup names Gemini 2.5 Flash-Lite for derivation and Claude Haiku 4.5 for dreaming and dialectic. The BEAM baseline is 0.533 in the table and 52.9 in the detailed view, so the table figure is recorded explicitly as such. The results were not tied to the pinned release or reproduced.</p>
+<h2 id="changes"><a class="header" href="#changes">Changes</a></h2>
+<p>2026-12-31: <code>write_forgetting</code> filled from the <a href="https://github.com/plastic-labs/honcho/blob/598a1c7506a834e1c3c0df873af97e012ed1f0eb/CHANGELOG.md">v3.10.0 changelog</a>. The other cells still describe 3.9.0 at the pinned revision.</p>
 <h2 id="source-map"><a class="header" href="#source-map">Source map</a></h2>
 <ul>
-<li><a href="https://github.com/plastic-labs/honcho/blob/4394fd4f6f0812974f31756ac77da3130bcc4d87/README.md">Pinned README</a> supports the product, deployment, architecture and integration fields above except where another source is specified.</li>
-<li><a href="https://github.com/plastic-labs/honcho/blob/4394fd4f6f0812974f31756ac77da3130bcc4d87/LICENSE">Repository license</a> supports the license field.</li>
+<li>
+<p><a href="https://github.com/plastic-labs/honcho/blob/598a1c7506a834e1c3c0df873af97e012ed1f0eb/CHANGELOG.md">Changelog at v3.10.0</a> supports the forgetting cell.</p>
+</li>
+<li>
+<p><a href="https://github.com/plastic-labs/honcho/blob/4394fd4f6f0812974f31756ac77da3130bcc4d87/README.md">Pinned README</a> supports the product, deployment, architecture and integration fields above except where another source is specified.</p>
+</li>
+<li>
+<p><a href="https://github.com/plastic-labs/honcho/blob/4394fd4f6f0812974f31756ac77da3130bcc4d87/LICENSE">Repository license</a> supports the license field.</p>
+</li>
 </ul>
 <h2 id="limits"><a class="header" href="#limits">Limits</a></h2>
 <p>No installation, benchmark run or lifecycle test was performed. Null fields reflect the material inspected. Glean Jira access was unavailable, so backlog status is unverified.</p>
@@ -195,7 +204,7 @@
 </thead>
 <tbody>
 <tr><td>created</td><td>2026-12-22</td></tr>
-<tr><td>updated</td><td>2026-12-22</td></tr>
+<tr><td>updated</td><td>2026-12-31</td></tr>
 <tr><td>type</td><td>resource</td></tr>
 <tr><td>collection</td><td>agentic-memory</td></tr>
 <tr><td>status</td><td>reviewed</td></tr>
@@ -203,12 +212,12 @@
 <tr><td>resource_kind</td><td>memory-product</td></tr>
 <tr><td>purpose</td><td>Assess memory representations for multiple people and agents that share a workflow.</td></tr>
 <tr><td>url</td><td>https://github.com/plastic-labs/honcho</td></tr>
-<tr><td>sources</td><td></td></tr>
-<tr><td>last_verified</td><td>2026-12-22</td></tr>
+<tr><td>sources</td><td><a href="../Articles/2026-12-30%20-%20Plastic%20Labs%20-%20Honcho%20v3.10.0%20release.html">2026-12-30 - Plastic Labs - Honcho v3.10.0 release</a></td></tr>
+<tr><td>last_verified</td><td>2026-12-31</td></tr>
 <tr><td>reviewed_revision</td><td>4394fd4f6f0812974f31756ac77da3130bcc4d87</td></tr>
 <tr><td>reviewed_version</td><td>3.9.0</td></tr>
 <tr><td>license</td><td>AGPL-3.0</td></tr>
-<tr><td>review_scope</td><td>Pinned README, root manifest, repository license metadata and vendor eval page. Version is the manifest value.</td></tr>
+<tr><td>review_scope</td><td>Pinned README, root manifest, repository license metadata and vendor eval page. Version is the manifest value. On 2026-12-31 only the forgetting cell was re-read, from the changelog at tag v3.10.0.</td></tr>
 <tr><td>local_observations</td><td></td></tr>
 <tr><td>mem_working</td><td></td></tr>
 <tr><td>mem_episodic</td><td></td></tr>
@@ -217,7 +226,7 @@
 <tr><td>mem_shared</td><td></td></tr>
 <tr><td>write_extraction</td><td>A background worker reasons over session messages and derives peer conclusions.</td></tr>
 <tr><td>write_consolidation</td><td></td></tr>
-<tr><td>write_forgetting</td><td></td></tr>
+<tr><td>write_forgetting</td><td>Deleting a conclusion or session cascades to derived conclusions, with a dry run (changelog at v3.10.0).</td></tr>
 <tr><td>retrieval</td><td>hybrid</td></tr>
 <tr><td>retrieval_note</td><td>BM25 and vector search as documented for peer and session search.</td></tr>
 <tr><td>mcp</td><td></td></tr>
@@ -243,11 +252,13 @@
 </div>
 </details>
 <details class="backlinks">
-<summary>Referenced by (6)</summary>
+<summary>Referenced by (8)</summary>
 <ul>
+<li><a href="../Articles/2026-12-30%20-%20Plastic%20Labs%20-%20Honcho%20v3.10.0%20release.html">Plastic Labs - Honcho v3.10.0 release</a></li>
 <li><a href="../Concepts.html">Memory concepts</a></li>
 <li><a href="../Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.html">Benchmark divergence and own-task evaluation</a></li>
 <li><a href="../Concepts/Hybrid%20and%20lexical%20retrieval.html">Hybrid and lexical retrieval</a></li>
+<li><a href="../Concepts/Retention%2C%20expiry%20and%20scoped%20deletion.html">Retention, expiry and scoped deletion</a></li>
 <li><a href="../Memory%20scans/Daily/2026-12-30%20scan.html">Memory scan 2026-12-30</a></li>
 <li><a href="../Memory%20Systems.html">Memory systems</a></li>
 <li><a href="../Themes/Agent%20memory%20products.html">Agent memory products</a></li>
