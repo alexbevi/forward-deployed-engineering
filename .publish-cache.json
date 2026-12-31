@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "0b08025ebbc06a4204387e702e1a694e97eaffae",
+  "source_commit": "ea13f6ac476800f39ccab7529fb06dda0c883c60",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -7372,7 +7372,7 @@
       },
       "headings": {
         "Memory systems": "memory-systems",
-        "Recent changes": "recent-changes",
+        "This week's trends": "this-weeks-trends",
         "What is moving": "what-is-moving",
         "New entries": "new-entries",
         "Hard to verify": "hard-to-verify",
@@ -16927,60 +16927,16 @@
           "Concepts.md",
           ""
         ],
+        "Memory scans/Daily/2026-12-28 scan": [
+          "Memory scans/Daily/2026-12-28 scan.md",
+          ""
+        ],
         "Memory scans/Daily/2026-12-31 scan": [
           "Memory scans/Daily/2026-12-31 scan.md",
           ""
         ],
-        "Resources/NeptuneMemory": [
-          "Resources/NeptuneMemory.md",
-          ""
-        ],
-        "Resources/Honcho": [
-          "Resources/Honcho.md",
-          ""
-        ],
-        "Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks": [
-          "Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks.md",
-          ""
-        ],
-        "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem": [
-          "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem.md",
-          ""
-        ],
-        "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory": [
-          "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory.md",
-          ""
-        ],
-        "Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention": [
-          "Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention.md",
-          ""
-        ],
-        "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization": [
-          "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization.md",
-          ""
-        ],
-        "Articles/2026-12-29 - Letta - Studying swarm architectures": [
-          "Articles/2026-12-29 - Letta - Studying swarm architectures.md",
-          ""
-        ],
-        "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL": [
-          "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL.md",
-          ""
-        ],
-        "Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release": [
-          "Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release.md",
-          ""
-        ],
-        "Articles/2026-12-10 - AWS - NeptuneMemory announcement": [
-          "Articles/2026-12-10 - AWS - NeptuneMemory announcement.md",
-          ""
-        ],
-        "Memory scans/Daily/2026-12-30 scan": [
-          "Memory scans/Daily/2026-12-30 scan.md",
-          ""
-        ],
-        "Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas": [
-          "Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas.md",
+        "Memory scans/Weekly/2026-12-25 roll-up": [
+          "Memory scans/Weekly/2026-12-25 roll-up.md",
           ""
         ],
         "Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall": [
@@ -16991,80 +16947,28 @@
           "Articles/2026-12-29 - Jingxian Shuai et al - MemResidue.md",
           ""
         ],
-        "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents": [
-          "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents.md",
-          ""
-        ],
-        "Articles/2026-12-28 - Redis - Agent Memory node for n8n": [
-          "Articles/2026-12-28 - Redis - Agent Memory node for n8n.md",
-          ""
-        ],
-        "Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026": [
-          "Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026.md",
-          ""
-        ],
-        "Memory scans/Daily/2026-12-29 scan": [
-          "Memory scans/Daily/2026-12-29 scan.md",
-          ""
-        ],
-        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
-          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
-          ""
-        ],
-        "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations": [
-          "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
+        "Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks": [
+          "Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks.md",
           ""
         ],
         "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory": [
           "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
           ""
         ],
-        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting": [
-          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
-          ""
-        ],
-        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
-          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
-          ""
-        ],
-        "Memory scans/Daily/2026-12-28 scan": [
-          "Memory scans/Daily/2026-12-28 scan.md",
-          ""
-        ],
-        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
-          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
-          ""
-        ],
-        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
-          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
-          ""
-        ],
-        "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs": [
-          "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
-          ""
-        ],
         "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0": [
           "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
           ""
         ],
-        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
-          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
+        "Articles/2026-12-28 - Redis - Agent Memory node for n8n": [
+          "Articles/2026-12-28 - Redis - Agent Memory node for n8n.md",
           ""
         ],
-        "Resources/Graphiti": [
-          "Resources/Graphiti.md",
+        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting": [
+          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
           ""
         ],
-        "Memory scans/Weekly/2026-12-25 roll-up": [
-          "Memory scans/Weekly/2026-12-25 roll-up.md",
-          ""
-        ],
-        "Memory scans/Sources and influencers": [
-          "Memory scans/Sources and influencers.md",
-          ""
-        ],
-        "Memory scans/Daily/2026-12-25 scan": [
-          "Memory scans/Daily/2026-12-25 scan.md",
+        "Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release": [
+          "Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release.md",
           ""
         ],
         "Articles/2026-12-24 - Zhimei Chen and Mu Chen - Residue of deletion requests in agent memory": [
@@ -17075,176 +16979,76 @@
           "Articles/2026-12-24 - Haotian Chen - Auth2State.md",
           ""
         ],
-        "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission": [
-          "Articles/2026-12-24 - Cheng Liu et al - Memory is not permission.md",
+        "Resources/NeptuneMemory": [
+          "Resources/NeptuneMemory.md",
           ""
         ],
-        "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget": [
-          "Articles/2026-12-24 - Keerthi Koneru et al - Conversational memory retrieval under a token budget.md",
+        "Articles/2026-12-10 - AWS - NeptuneMemory announcement": [
+          "Articles/2026-12-10 - AWS - NeptuneMemory announcement.md",
           ""
         ],
-        "Memory scans/Daily/2026-12-24 scan": [
-          "Memory scans/Daily/2026-12-24 scan.md",
+        "Articles/2026-12-29 - Letta - Studying swarm architectures": [
+          "Articles/2026-12-29 - Letta - Studying swarm architectures.md",
           ""
         ],
-        "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory": [
-          "Articles/2026-12-23 - Yunhao Liang et al - Applicability boundaries in agent memory.md",
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
           ""
         ],
-        "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting": [
-          "Articles/2026-12-23 - Igor Santos-Grueiro - The privacy cost of forgetting.md",
+        "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations": [
+          "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
           ""
         ],
-        "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives": [
-          "Articles/2026-12-23 - Takumi Yamaguchi et al - STAR memory for meeting archives.md",
+        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
+          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
           ""
         ],
-        "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory": [
-          "Articles/2026-12-22 - Yi Lin et al - SMASH session hypergraph memory.md",
+        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
+          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
           ""
         ],
-        "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2": [
-          "Articles/2026-12-23 - Arjun Kumar - The bitter lesson for agent memory part 2.md",
+        "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory": [
+          "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory.md",
           ""
         ],
-        "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules": [
-          "Articles/2026-12-23 - Idan Habler et al - Project Quarry memory poisoning rules.md",
+        "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization": [
+          "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization.md",
           ""
         ],
-        "Articles/2026-12-24 - Cognee - cognee v1.6.19 release": [
-          "Articles/2026-12-24 - Cognee - cognee v1.6.19 release.md",
+        "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem": [
+          "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem.md",
           ""
         ],
-        "Memory scans/Daily/2026-12-23 scan": [
-          "Memory scans/Daily/2026-12-23 scan.md",
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
           ""
         ],
-        "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph": [
-          "Articles/2026-12-22 - Jianhong Xin et al - BeliefGraph.md",
+        "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents": [
+          "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents.md",
           ""
         ],
-        "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2": [
-          "Articles/2026-12-22 - Yu-Shu Chen et al - TagGraph v2.md",
+        "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL": [
+          "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL.md",
           ""
         ],
-        "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload": [
-          "Articles/2026-12-22 - Yu Wang et al - Long-term memory as a database workload.md",
+        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
+          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
           ""
         ],
-        "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent": [
-          "Articles/2026-12-22 - Ishaan Lal - How to build a company coding agent.md",
-          ""
-        ],
-        "Articles/2026-12-22 - Cognee - cognee v1.6.18 release": [
-          "Articles/2026-12-22 - Cognee - cognee v1.6.18 release.md",
-          ""
-        ],
-        "Resources/MongoDB Agent Engine memory": [
-          "Resources/MongoDB Agent Engine memory.md",
-          ""
-        ],
-        "Resources/Oracle AI Agent Memory": [
-          "Resources/Oracle AI Agent Memory.md",
-          ""
-        ],
-        "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory": [
-          "Articles/2026-03-23 - Rhicheek Patra and Sanjay Goil - Introducing Oracle AI Agent Memory.md",
-          ""
-        ],
-        "Articles/undated - Oracle - Oracle Agent Memory product page": [
-          "Articles/undated - Oracle - Oracle Agent Memory product page.md",
-          ""
-        ],
-        "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate": [
-          "Articles/2026-07-14 - Richmond Alake et al - Oracle Agent Memory as an enterprise memory substrate.md",
-          ""
-        ],
-        "Memory scans/Daily/2026-12-22 scan": [
-          "Memory scans/Daily/2026-12-22 scan.md",
-          ""
-        ],
-        "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall": [
-          "Articles/2026-12-21 - Deepesh Sonar - Rashomon Recall.md",
-          ""
-        ],
-        "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench": [
-          "Articles/2026-12-20 - Qingchuan Lyu et al - AgentForgetBench.md",
-          ""
-        ],
-        "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval": [
-          "Articles/2026-12-21 - Jinying Xiao et al - T-MEM version-aware retrieval.md",
-          ""
-        ],
-        "Resources/EverOS": [
-          "Resources/EverOS.md",
-          ""
-        ],
-        "Resources/MemMachine": [
-          "Resources/MemMachine.md",
-          ""
-        ],
-        "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2": [
-          "Articles/2026-05-12 - Di Wu et al - LongMemEval-V2.md",
-          ""
-        ],
-        "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology": [
-          "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
-          ""
-        ],
-        "Articles/2025-07-25 - Partenit - Ontological memory in AI": [
-          "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
-          ""
-        ],
-        "Resources/SurrealDB Agent Memory": [
-          "Resources/SurrealDB Agent Memory.md",
-          ""
-        ],
-        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
-          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
-          ""
-        ],
-        "Memory scans/Daily/2026-12-21 scan": [
-          "Memory scans/Daily/2026-12-21 scan.md",
-          ""
-        ],
-        "Themes/Agent memory products": [
-          "Themes/Agent memory products.md",
+        "Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas": [
+          "Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas.md",
           ""
         ],
         "Resources/Redis Iris Agent Memory": [
           "Resources/Redis Iris Agent Memory.md",
           ""
         ],
-        "Articles/2026-05-18 - Rowan Trollope - Context is all you need": [
-          "Articles/2026-05-18 - Rowan Trollope - Context is all you need.md",
+        "Resources/SurrealDB Agent Memory": [
+          "Resources/SurrealDB Agent Memory.md",
           ""
         ],
-        "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris": [
-          "Articles/2026-11-04 - Simba Khadder - The next chapter of Redis Iris.md",
-          ""
-        ],
-        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
-          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
-          ""
-        ],
-        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
-          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
-          ""
-        ],
-        "Resources/Cognee": [
-          "Resources/Cognee.md",
-          ""
-        ],
-        "Resources/Mem0": [
-          "Resources/Mem0.md",
-          ""
-        ],
-        "Resources/Databricks Agent Bricks Memory": [
-          "Resources/Databricks Agent Bricks Memory.md",
-          ""
-        ],
-        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
-          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
+        "Resources/Oracle AI Agent Memory": [
+          "Resources/Oracle AI Agent Memory.md",
           ""
         ],
         "Resources/Letta": [
@@ -17253,6 +17057,34 @@
         ],
         "Resources/Zep": [
           "Resources/Zep.md",
+          ""
+        ],
+        "Resources/Mem0": [
+          "Resources/Mem0.md",
+          ""
+        ],
+        "Resources/Cognee": [
+          "Resources/Cognee.md",
+          ""
+        ],
+        "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies": [
+          "Articles/2026-03-17 - David Myriel - Grounding AI memory with ontologies.md",
+          ""
+        ],
+        "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems": [
+          "Articles/2025-11-24 - Iuliia Gorshkova - What is ontological memory in AI systems.md",
+          ""
+        ],
+        "Articles/2025-07-25 - Partenit - Ontological memory in AI": [
+          "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
+          ""
+        ],
+        "Articles/2026-10-29 - Jon Aiken - Remembering the correction": [
+          "Articles/2026-10-29 - Jon Aiken - Remembering the correction.md",
+          ""
+        ],
+        "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology": [
+          "Articles/2026-06-23 - Sriram Narasimhan - Your agent memory probably needs an ontology.md",
           ""
         ],
         "Resources/Memori": [
@@ -17291,6 +17123,10 @@
           "Articles/2026-12-20 - momonpya - Eggshell agent work cache.md",
           ""
         ],
+        "Resources/Graphiti": [
+          "Resources/Graphiti.md",
+          ""
+        ],
         "Resources/LangMem": [
           "Resources/LangMem.md",
           ""
@@ -17301,6 +17137,22 @@
         ],
         "Resources/Hindsight": [
           "Resources/Hindsight.md",
+          ""
+        ],
+        "Resources/Databricks Agent Bricks Memory": [
+          "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Resources/MongoDB Agent Engine memory": [
+          "Resources/MongoDB Agent Engine memory.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ],
+        "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent": [
+          "Articles/2026-10-20 - The Databricks AI Research Team - MemCurrent.md",
           ""
         ],
         "Articles/undated - Memori Labs - LoCoMo benchmark": [
@@ -17316,8 +17168,8 @@
           ""
         ]
       },
-      "source_blob": "e9d1cd0d2897c2bd2defd20cd337cbb0c2441265",
-      "sha256": "653ea88de0ae1674e980975156b5f358af14ba051ba77550d57671132ba58f0f"
+      "source_blob": "1e50b2e9c9dcb52087ca08338e1176031bdef47e",
+      "sha256": "c63e0d3329d38dc3ad527816e3faf0250f76fc49dead6ad2cc9985352c2b1e22"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
