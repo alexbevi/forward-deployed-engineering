@@ -35,7 +35,7 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Haotian Chen (USTC) | [arXiv 2612.40465](https://arxiv.org/abs/2612.40465) | Auth2State, a benchmark of per-user memory authorization over time | 2026-12-25 | 1 | candidate |
 | MAIVER (Cheng Liu and co-authors) | [arXiv 2612.40629](https://arxiv.org/abs/2612.40629) | Authorization control for tool calls driven by memory. Vendor-affiliated | 2026-12-25 | 1 | candidate |
 | Keerthi Koneru and co-authors (Accenture) | [arXiv 2612.40094](https://arxiv.org/abs/2612.40094) | Budgeted conversational-memory retrieval with a Mem0 comparison | 2026-12-25 | 1 | candidate |
-| Letta Research (FrontierMemory) | [frontiermemory.com](https://www.frontiermemory.com/), [GitHub](https://github.com/letta-ai/frontiermemory) | Memory benchmark scored by later task success, with a dated changelog. Vendor-run | 2026-12-28 | 1 | candidate |
+| Letta Research (FrontierMemory) | [frontiermemory.com](https://www.frontiermemory.com/), [GitHub](https://github.com/letta-ai/frontiermemory) | Memory benchmark scored by later task success, with a dated changelog. Vendor-run | 2026-12-28 | 2 | tracked |
 | Cheng Deng and co-authors (Edinburgh) | [GitHub MemoryCraft-Team](https://github.com/MemoryCraft-Team/OpenMemorycraft) | Controlled comparison of memory systems with released results | 2026-12-28 | 1 | candidate |
 | Yiheng Sun and co-authors (Shenzhen University) | [arXiv 2612.40097](https://arxiv.org/abs/2612.40097) | Measures what agent handoffs change; cite earlier work of their own on constraint erosion | 2026-12-28 | 1 | candidate |
 | Sankeerthan Kasilingam | [Medium](https://medium.com/@sankeerthan.kasilingam) | Practitioner code survey of how agents store memory | 2026-12-28 | 1 | candidate |
@@ -49,7 +49,14 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Jingxian Shuai and co-authors (USTC) | [arXiv 2612.47006](https://arxiv.org/abs/2612.47006) | MemResidue, risk carried through evolving memory | 2026-12-30 | 1 | candidate |
 | Gene Zhang | [arXiv 2612.45476](https://arxiv.org/abs/2612.45476) | Zeta database with an agent memory layer | 2026-12-30 | 1 | candidate |
 | Paulo Kunzel | [Medium](https://medium.com/@paulo.kunzel) | Practitioner notes on long-term memory for chat assistants | 2026-12-30 | 1 | candidate |
-| Redis blog | [redis.io/blog](https://redis.io/blog/) | Frequent agent-memory posts and product releases. Vendor-affiliated | 2026-12-30 | 1 | candidate |
+| Redis blog | [redis.io/blog](https://redis.io/blog/) | Frequent agent-memory posts and product releases. Vendor-affiliated | 2026-12-30 | 2 | tracked |
+| Plastic Labs (Honcho) | [GitHub](https://github.com/plastic-labs/honcho) | Memory vendor shipping cascading deletion and ingest features; detailed changelog | 2026-12-31 | 1 | candidate |
+| AWS Neptune (NeptuneMemory) | [GitHub](https://github.com/aws/neptune-memory) | Database vendor's open-source team memory server. Vendor-affiliated | 2026-12-31 | 1 | candidate |
+| Ocean Monjur, Anshuman Chhabra and co-authors (South Florida) | [arXiv 2612.47304](https://arxiv.org/abs/2612.47304) | Memory propagation attacks between agents | 2026-12-31 | 1 | candidate |
+| Zhizhuo Yin and co-authors (HKUST Guangzhou) | [arXiv 2612.47959](https://arxiv.org/abs/2612.47959) | SparseMem, retrieval without model calls | 2026-12-31 | 1 | candidate |
+| Zhijun Gao group (Peking University) | [arXiv 2612.48915](https://arxiv.org/abs/2612.48915) | Evidence-based memory of agent harness edits | 2026-12-31 | 1 | candidate |
+| William Watson and Nicole Cho | [arXiv 2612.48925](https://arxiv.org/abs/2612.48925) | Retention under a fixed memory budget | 2026-12-31 | 1 | candidate |
+| Ivaxi Sheth and co-authors | [arXiv 2612.45291](https://arxiv.org/abs/2612.45291) | How retrieved memories are used, not only retrieved | 2026-12-31 | 1 | candidate |
 
 ## Record metadata
 
@@ -60,5 +67,5 @@ People and publications worth watching for agent memory. An entry is a candidate
 | scan_kind | sources |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-30 |
+| updated | 2026-12-31 |
 | tags | agentic-memory; agentic-memory/scan |

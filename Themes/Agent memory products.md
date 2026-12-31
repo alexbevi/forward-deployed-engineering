@@ -78,6 +78,15 @@ Research and open projects, read as reported experiments:
 - [TimingAttack](../Articles/2026-12-28%20-%20Yanli%20Jiang%20et%20al%20-%20TimingAttack%20on%20graph%20agent%20memory.md). Poisoning of graph memory that survives repair.
 - [MEMFORGET](../Articles/2026-12-28%20-%20Wenjing%20Tan%20et%20al%20-%20MEMFORGET%20selective%20forgetting.md). Selective forgetting across six memory systems.
 - [Markdown files vs MongoDB](../Articles/2026-12-29%20-%20lowbattery-dev%20-%20Markdown%20files%20vs%20MongoDB%20for%20agent%20memory.md). Small practitioner comparison of accuracy and tokens.
+- [MemProp](../Articles/2026-12-29%20-%20Ocean%20Monjur%20et%20al%20-%20MemProp%20memory%20propagation%20attacks.md). Injected payloads travel between agents through memory.
+- [SparseMem](../Articles/2026-12-30%20-%20Zhizhuo%20Yin%20et%20al%20-%20SparseMem.md). Sparse retrieval with no model calls on write.
+- [EviMap](../Articles/2026-12-30%20-%20Yan%20Zhan%20et%20al%20-%20EviMap%20measured%20evidence%20as%20agent%20memory.md). Apparent fixes stored as memory are often not repeatable.
+- [SAVOR](../Articles/2026-12-30%20-%20William%20Watson%20and%20Nicole%20Cho%20-%20SAVOR%20online%20memory%20retention.md). Learned retention under a fixed memory budget.
+- [MemOrch](../Articles/2026-12-28%20-%20Ivaxi%20Sheth%20et%20al%20-%20MemOrch%20memory%20utilization.md). Right memory in context, wrong use of it.
+- [Letta swarm architectures](../Articles/2026-12-29%20-%20Letta%20-%20Studying%20swarm%20architectures.md). How agent swarms share context and build memory.
+- [Redis MemoryETL](../Articles/2026-12-29%20-%20Ashwin%20Hariharan%20-%20Redis%20Agent%20Memory%20MemoryETL.md). Typed records from documents with revision provenance.
+- [Honcho v3.10.0](../Articles/2026-12-30%20-%20Plastic%20Labs%20-%20Honcho%20v3.10.0%20release.md). Cascading delete over derived conclusions.
+- [NeptuneMemory](../Articles/2026-12-10%20-%20AWS%20-%20NeptuneMemory%20announcement.md). AWS team memory for coding agents on a graph store.
 
 Scan logs and the watched-sources list live in [Memory scans](../Memory%20scans/Sources%20and%20influencers.md).
 
@@ -107,5 +116,5 @@ For field use, see [Choose and prove agent memory](../Playbooks/Choose%20and%20p
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-29 |
+| updated | 2026-12-31 |
 | tags | agentic-memory; agentic-memory/product |
