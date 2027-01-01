@@ -19,6 +19,8 @@ All paths are under `content/agentengine/source/` in the Agent Engine docs check
 
 2026-12-22: re-checked the live pages and the Python memory SDK reference. `retrieval` moved from `[vector]` to `[vector, keyword, hybrid]` because the SDK documents text and hybrid modes. The governance cell now records identity enforcement, the facade has no public delete method, and custom types are documented. No implication class applies to this row. See [Database vendor memory comparison](../Database%20vendor%20memory%20comparison.md).
 
+2027-01-01: re-read the public SDK and API pages in part. Direct writes (`save_semantic` and others) accept an `agent_id` and, for semantic facts, a `source` string, and `agent_id` is filterable. The `Memory` facade still lists no delete method, though the SDK page says a project owner may delete another user's record. No cell changed class.
+
 ## Backlog
 
 Backlog tracking for this area is in `Internal/Memory backlog.md` on the owner's device. It is not published.
@@ -39,7 +41,7 @@ The config sample's `ttl_days` and `delete_promoted` have no prose definition in
 | collection | agentic-memory |
 | status | reviewed |
 | created | 2026-12-21 |
-| updated | 2026-12-22 |
+| updated | 2027-01-01 |
 | tags | agentic-memory; agentic-memory/product |
 | resource_kind | memory-product |
 | purpose | Reference row for comparison: MongoDB Atlas Agent Engine memory as described in the published Agent Engine documentation. |

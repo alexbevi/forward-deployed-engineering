@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "9234a9bcbce38d223505cc8108eb5bb715502463",
+  "source_commit": "54bdc3b49d372db37969fe82b42430fc7d0d5e37",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -7137,7 +7137,7 @@
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -7162,7 +7162,8 @@
           "[[Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product]]",
           "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]",
           "[[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents]]",
-          "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]"
+          "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]",
+          "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]"
         ]
       },
       "headings": {
@@ -7361,7 +7362,7 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 14,
+        "independent_sources": 16,
         "content_types": [
           "paper",
           "vendor"
@@ -7399,7 +7400,9 @@
           "[[Articles/2026-12-28 - Redis - Agent Memory node for n8n]]",
           "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]",
           "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]",
-          "[[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit]]"
+          "[[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit]]",
+          "[[Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release]]",
+          "[[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents]]"
         ]
       },
       "headings": {
@@ -7492,7 +7495,7 @@
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -7521,7 +7524,8 @@
           "[[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall]]",
           "[[Articles/2026-12-29 - Jingxian Shuai et al - MemResidue]]",
           "[[Articles/2026-12-28 - Redis - Agent Memory node for n8n]]",
-          "[[Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks]]"
+          "[[Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks]]",
+          "[[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026]]"
         ]
       },
       "headings": {
@@ -7964,6 +7968,39 @@
       },
       "headings": {
         "Memory roll-up, week of 2026-12-21": "memory-roll-up-week-of-2026-12-21",
+        "Coverage": "coverage",
+        "arXiv papers": "arxiv-papers",
+        "Vendor, blog and product announcements": "vendor-blog-and-product-announcements",
+        "Influencer and practitioner content": "influencer-and-practitioner-content",
+        "Concepts": "concepts",
+        "1. Candidates against the admission bar": "1-candidates-against-the-admission-bar",
+        "2. Stale concepts": "2-stale-concepts",
+        "3. Proposed changes (owner decides)": "3-proposed-changes-owner-decides",
+        "4. Cap": "4-cap",
+        "Top trends": "top-trends",
+        "Gaps and risks for Agent Engine memory": "gaps-and-risks-for-agent-engine-memory",
+        "Suggested moves": "suggested-moves",
+        "Worth demoing": "worth-demoing",
+        "Influencer list changes": "influencer-list-changes"
+      }
+    },
+    "Memory scans/Weekly/2027-01-01 roll-up.md": {
+      "path": "Memory scans/Weekly/2027-01-01 roll-up.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "weekly",
+        "scan_date": "2027-01-01",
+        "status": "reviewed",
+        "created": "2027-01-01",
+        "updated": "2027-01-01",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory roll-up, week of 2026-12-28": "memory-roll-up-week-of-2026-12-28",
         "Coverage": "coverage",
         "arXiv papers": "arxiv-papers",
         "Vendor, blog and product announcements": "vendor-blog-and-product-announcements",
@@ -10011,7 +10048,7 @@
         "collection": "agentic-memory",
         "status": "reviewed",
         "created": "2026-12-21",
-        "updated": "2026-12-22",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/product"
@@ -14824,7 +14861,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "49a7846ecbd3d8ad3271be2f1edada672a7b8aa7c0a2e5c230a392e86b9d4d55",
+        "base:Bases/Memory concepts.base": "666901c71dc1afe2c0e61134350cdd5f7658abd293a2be086a0450b13bf92c66",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -14863,11 +14900,11 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "ac861a5ac728c12865e9da7bb9ba4af50b44a085fc29d529eeb266ce09ecab68"
+      "sha256": "ffbd92a1174a422db160dbeead84c7dc2e55bfd3b90bb643006c7e2ca9c30a2e"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
-        "base:Bases/Memory scans.base": "45bf84fbb12f551674dfe7f1fa6be6a9ef509c740d6ce29cf3565ae9e9a451dc",
+        "base:Bases/Memory scans.base": "36e9e6859002073b757f9b480db3a6745db789317c19bfbc964519a79da96e9f",
         "Memory scans/Daily/2026-12-21 scan.md": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -14915,10 +14952,14 @@
         "Memory scans/Weekly/2026-12-25 roll-up.md": [
           "Memory scans/Weekly/2026-12-25 roll-up.md",
           ""
+        ],
+        "Memory scans/Weekly/2027-01-01 roll-up.md": [
+          "Memory scans/Weekly/2027-01-01 roll-up.md",
+          ""
         ]
       },
       "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
-      "sha256": "c48e6107363c21a533c724976f44e66b715ac235627c378a2f7ec53b0c38ccd8"
+      "sha256": "b934af40925271ac17fe4c2345f35014d0bc1a8fae830f274e0e60ad24954f1b"
     },
     "Bases/Memory sources.md": {
       "dependencies": {
@@ -16333,6 +16374,10 @@
           "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md",
           ""
         ],
+        "Memory scans/Weekly/2027-01-01 roll-up": [
+          "Memory scans/Weekly/2027-01-01 roll-up.md",
+          ""
+        ],
         "Memory scans/Weekly/2026-12-25 roll-up": [
           "Memory scans/Weekly/2026-12-25 roll-up.md",
           ""
@@ -16342,8 +16387,8 @@
           ""
         ]
       },
-      "source_blob": "a0a0743ec9103aec2f85aa33b870a34b35c9814a",
-      "sha256": "4ad5cdc1d78967beee7aa33be241210664da8520d91443b6e6a2cdd5f2c80d6b"
+      "source_blob": "cc796ed1aa5369f1547a414373f1e9873ecc99d4",
+      "sha256": "40431e5b201e643377532875d39bc51cf9febe63c114fba7fb301721dbdf2488"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -16485,6 +16530,10 @@
           "Resources/Databricks Agent Bricks Memory.md",
           ""
         ],
+        "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL": [
+          "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL.md",
+          ""
+        ],
         "Articles/2026-12-10 - AWS - NeptuneMemory announcement": [
           "Articles/2026-12-10 - AWS - NeptuneMemory announcement.md",
           ""
@@ -16550,8 +16599,8 @@
           ""
         ]
       },
-      "source_blob": "7f2564cf901dd0b728f23b67255526ef23e8e262",
-      "sha256": "437a6e0236979e9a9034253a9e86b1fb0c2c2a0ff944adc0b5ec5ab956520d0d"
+      "source_blob": "aca0a196b11257ff02d364ca5b9c7eb5e4ba6f16",
+      "sha256": "f62e25c81f6b61abb0f1e96f951af9eb6ba1707b49617a4f828a2a9411354fe0"
     },
     "Concepts/Hybrid and lexical retrieval.md": {
       "dependencies": {
@@ -16777,12 +16826,20 @@
           "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
           ""
         ],
+        "Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release": [
+          "Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release.md",
+          ""
+        ],
         "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL": [
           "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL.md",
           ""
         ],
         "Articles/2026-12-10 - AWS - NeptuneMemory announcement": [
           "Articles/2026-12-10 - AWS - NeptuneMemory announcement.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents": [
+          "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents.md",
           ""
         ],
         "Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall": [
@@ -16834,8 +16891,8 @@
           ""
         ]
       },
-      "source_blob": "86dff3567527983119444cc45526f2003c4570cf",
-      "sha256": "b1607cfa2b71f74206ee1cc638c8a991019f1645a7994b842e0eab784ecbab79"
+      "source_blob": "2c3cf6cd5966a73b9d82d87084eb7da7f37c433e",
+      "sha256": "20d5d73e7683d7d9a9831ccd026ef3d911f5c23130209b7701f8e42848a54f0d"
     },
     "Concepts/Retention, expiry and scoped deletion.md": {
       "dependencies": {
@@ -16921,6 +16978,10 @@
           "Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks.md",
           ""
         ],
+        "Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026": [
+          "Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026.md",
+          ""
+        ],
         "Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall": [
           "Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall.md",
           ""
@@ -16986,8 +17047,8 @@
           ""
         ]
       },
-      "source_blob": "092f93cc5e812158b0d538039969ba2dc64fb736",
-      "sha256": "2245fc6b2e05ad44b7b60f9210708e9488a8d3eecceac5de6cb0e33b2eb769a9"
+      "source_blob": "b4e16b74d15f9ac931c2f0a5fe3fd03271d0fa55",
+      "sha256": "118b628d36b81f98bc8312345c4294a0e145aa263dcb4c52269e0e6c7c791470"
     },
     "Concepts/Versioned memory and supersession.md": {
       "dependencies": {
@@ -17405,6 +17466,10 @@
           "Concepts.md",
           ""
         ],
+        "Memory scans/Weekly/2027-01-01 roll-up": [
+          "Memory scans/Weekly/2027-01-01 roll-up.md",
+          ""
+        ],
         "Memory scans/Daily/2026-12-28 scan": [
           "Memory scans/Daily/2026-12-28 scan.md",
           ""
@@ -17638,8 +17703,8 @@
           ""
         ]
       },
-      "source_blob": "fc44d3b658a80575dec1629ab60032150b468c06",
-      "sha256": "f7f9b2c8325fb2b8c6299f0a656ab6bf4b91646ea7b5a4f706f5e956756ce4f4"
+      "source_blob": "b8894be77637c6d06cbde46beafb0523bcc23858",
+      "sha256": "6a4f0e9ee8ff54c94e698be7fe00e88c7ff352f0cedb4df307a0d12b52bfadf0"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -18059,8 +18124,8 @@
     },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "f51a15b4e912b89c26de9e398201c4989d92a46c",
-      "sha256": "e2827c5755676bf7a5387f6eee38a2cb942136fbd26e8c9ccd35e074d7d04101"
+      "source_blob": "bac331a17851de661483f7c8f66b9e1b066b5d23",
+      "sha256": "52825cd63cb7fb1a8e000616b61a3defd5acadc7277d30e259c7180021ffba54"
     },
     "Memory scans/Weekly/2026-12-25 roll-up.md": {
       "dependencies": {
@@ -18267,6 +18332,156 @@
       },
       "source_blob": "505e6f4217622206b67c3c237449776b09dff24c",
       "sha256": "6d39049f684a04a66af66d4142a60768c10c336cd4adcd1bffbcfd811f24d4a1"
+    },
+    "Memory scans/Weekly/2027-01-01 roll-up.md": {
+      "dependencies": {
+        "Memory scans/Daily/2026-12-28 scan": [
+          "Memory scans/Daily/2026-12-28 scan.md",
+          ""
+        ],
+        "Memory scans/Daily/2027-01-01 scan": [
+          "Memory scans/Daily/2027-01-01 scan.md",
+          ""
+        ],
+        "Articles/2026-12-10 - AWS - NeptuneMemory announcement": [
+          "Articles/2026-12-10 - AWS - NeptuneMemory announcement.md",
+          ""
+        ],
+        "Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall": [
+          "Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall.md",
+          ""
+        ],
+        "Articles/2026-12-29 - Jingxian Shuai et al - MemResidue": [
+          "Articles/2026-12-29 - Jingxian Shuai et al - MemResidue.md",
+          ""
+        ],
+        "Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks": [
+          "Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory": [
+          "Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting": [
+          "Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting.md",
+          ""
+        ],
+        "Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention": [
+          "Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory": [
+          "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit": [
+          "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models": [
+          "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md",
+          ""
+        ],
+        "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs": [
+          "Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access": [
+          "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization": [
+          "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability": [
+          "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md",
+          ""
+        ],
+        "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem": [
+          "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem.md",
+          ""
+        ],
+        "Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas": [
+          "Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory": [
+          "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations": [
+          "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
+          ""
+        ],
+        "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory": [
+          "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents": [
+          "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents.md",
+          ""
+        ],
+        "Resources/NeptuneMemory": [
+          "Resources/NeptuneMemory.md",
+          ""
+        ],
+        "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL": [
+          "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL.md",
+          ""
+        ],
+        "Articles/2026-12-28 - Redis - Agent Memory node for n8n": [
+          "Articles/2026-12-28 - Redis - Agent Memory node for n8n.md",
+          ""
+        ],
+        "Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release": [
+          "Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release.md",
+          ""
+        ],
+        "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0": [
+          "Articles/2026-12-27 - Zep - Graphiti MCP Server 2.0.0.md",
+          ""
+        ],
+        "Articles/2026-12-29 - Letta - Studying swarm architectures": [
+          "Articles/2026-12-29 - Letta - Studying swarm architectures.md",
+          ""
+        ],
+        "Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026": [
+          "Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026.md",
+          ""
+        ],
+        "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
+          "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
+          ""
+        ],
+        "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product": [
+          "Articles/2026-12-26 - Sankeerthan Kasilingam - Does your AI agent need a memory product.md",
+          ""
+        ],
+        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
+          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks": [
+          "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md",
+          ""
+        ],
+        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
+          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
+          ""
+        ],
+        "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration": [
+          "Articles/2026-12-17 - TJ Barton - Amnesic Orchestration.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "995c77d7d549c5fbd2c798bd98d4328111d09e50",
+      "sha256": "3241325582980b5d88c29c836215dbadd964987d81dcd200340f3de7361b4385"
     },
     "Operating models.md": {
       "dependencies": {
@@ -19517,8 +19732,8 @@
           ""
         ]
       },
-      "source_blob": "fab73fae021b90c02a6895b282a4d2e5a65e95ae",
-      "sha256": "f41cd5e7071f91e00efffc36567dade14d5696e2525d3708c2955c38ea82869d"
+      "source_blob": "13d9b7b9646f723dcbfde9b5fe573197786bb55a",
+      "sha256": "f0c03d69c3379f2247eb20f7ede4345c08aa837a46d99b8328f95d6a83e1c6e2"
     },
     "Resources/NeptuneMemory.md": {
       "dependencies": {

@@ -16,3 +16,4 @@
 | [2027-01-01 scan](../Memory%20scans/Daily/2027-01-01%20scan.md) | daily | 2027-01-01 | reviewed | 2027-01-01 |
 | [Sources and influencers](../Memory%20scans/Sources%20and%20influencers.md) | sources |  | evolving | 2027-01-01 |
 | [2026-12-25 roll-up](../Memory%20scans/Weekly/2026-12-25%20roll-up.md) | weekly | 2026-12-25 | reviewed | 2026-12-25 |
+| [2027-01-01 roll-up](../Memory%20scans/Weekly/2027-01-01%20roll-up.md) | weekly | 2027-01-01 | reviewed | 2027-01-01 |

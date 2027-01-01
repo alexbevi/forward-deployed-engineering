@@ -50,15 +50,15 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Gene Zhang | [arXiv 2612.45476](https://arxiv.org/abs/2612.45476) | Zeta database with an agent memory layer | 2026-12-30 | 1 | candidate |
 | Paulo Kunzel | [Medium](https://medium.com/@paulo.kunzel) | Practitioner notes on long-term memory for chat assistants | 2026-12-30 | 1 | candidate |
 | Redis blog | [redis.io/blog](https://redis.io/blog/) | Frequent agent-memory posts and product releases. Vendor-affiliated | 2026-12-30 | 2 | tracked |
-| Plastic Labs (Honcho) | [GitHub](https://github.com/plastic-labs/honcho) | Memory vendor shipping cascading deletion and ingest features; detailed changelog | 2026-12-31 | 1 | candidate |
-| AWS Neptune (NeptuneMemory) | [GitHub](https://github.com/aws/neptune-memory) | Database vendor's open-source team memory server. Vendor-affiliated | 2026-12-31 | 1 | candidate |
+| Plastic Labs (Honcho) | [GitHub](https://github.com/plastic-labs/honcho) | Memory vendor shipping cascading deletion and ingest features; detailed changelog. Also in the news for a funding round (headline only) | 2026-12-31 | 2 | tracked |
+| AWS Neptune (NeptuneMemory) | [GitHub](https://github.com/aws/neptune-memory) | Database vendor's open-source team memory server, seen in the launch announcement and the re:Invent recap. Vendor-affiliated | 2026-12-31 | 2 | tracked |
 | Ocean Monjur, Anshuman Chhabra and co-authors (South Florida) | [arXiv 2612.47304](https://arxiv.org/abs/2612.47304) | Memory propagation attacks between agents | 2026-12-31 | 1 | candidate |
 | Zhizhuo Yin and co-authors (HKUST Guangzhou) | [arXiv 2612.47959](https://arxiv.org/abs/2612.47959) | SparseMem, retrieval without model calls | 2026-12-31 | 1 | candidate |
 | Zhijun Gao group (Peking University) | [arXiv 2612.48915](https://arxiv.org/abs/2612.48915) | Evidence-based memory of agent harness edits | 2026-12-31 | 1 | candidate |
 | William Watson and Nicole Cho | [arXiv 2612.48925](https://arxiv.org/abs/2612.48925) | Retention under a fixed memory budget | 2026-12-31 | 1 | candidate |
 | Ivaxi Sheth and co-authors | [arXiv 2612.45291](https://arxiv.org/abs/2612.45291) | How retrieved memories are used, not only retrieved | 2026-12-31 | 1 | candidate |
 | Unmesa Ray and JeeWoong Park (UNLV) | [arXiv 2612.49782](https://arxiv.org/abs/2612.49782) | Decision-level test of memory consolidation | 2027-01-01 | 1 | candidate |
-| Beichen Huang, Zongxi Li and Haoran Xie (Lingnan) | [arXiv 2612.50633](https://arxiv.org/abs/2612.50633), [GitHub Beichen-Hg](https://github.com/Beichen-Hg/EasyMem) | Two measured memory papers on 2026-12-31 with code | 2027-01-01 | 1 | candidate |
+| Beichen Huang, Zongxi Li and Haoran Xie (Lingnan) | [arXiv 2612.50633](https://arxiv.org/abs/2612.50633), [GitHub Beichen-Hg](https://github.com/Beichen-Hg/EasyMem) | Two measured memory papers on 2026-12-31 with code | 2027-01-01 | 2 | tracked |
 | Achira Lin and Chao Zhang (Tsinghua) | [arXiv 2612.51072](https://arxiv.org/abs/2612.51072) | Stage-level evaluation of memory access | 2027-01-01 | 1 | candidate |
 | Zijun Long group (Hunan University) | [arXiv 2612.50504](https://arxiv.org/abs/2612.50504) | Audit of multimodal agent memory | 2027-01-01 | 1 | candidate |
 | Malik Chohra | [Medium, CodeToDeploy](https://medium.com/codetodeploy/after-7-months-this-is-the-easiest-way-to-give-a-memory-to-your-ai-agents-4b2c8c147507) | Practitioner test of agent memory writes. Promotes own starter kit | 2027-01-01 | 1 | candidate |

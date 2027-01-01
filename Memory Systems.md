@@ -12,7 +12,7 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 ## This week's trends
 
-Week of 2026-12-28, updated 2027-01-01 from the daily scans for [Monday](Memory%20scans/Daily/2026-12-28%20scan.md) to [Friday](Memory%20scans/Daily/2027-01-01%20scan.md). Rewritten in place as each daily scan arrives. A new week starts fresh and carries over trends that still hold. Earlier weeks are in `Memory scans/Weekly`, starting with the [2026-12-25 roll-up](Memory%20scans/Weekly/2026-12-25%20roll-up.md). What each trend means for Agent Engine is our interpretation, judged from public docs only.
+Week of 2026-12-28, from the [2027-01-01 roll-up](Memory%20scans/Weekly/2027-01-01%20roll-up.md) of the daily scans for [Monday](Memory%20scans/Daily/2026-12-28%20scan.md) to [Friday](Memory%20scans/Daily/2027-01-01%20scan.md). Rewritten in place as each daily scan arrives. A new week starts fresh and carries over trends that still hold. Earlier weeks are in `Memory scans/Weekly`, starting with the [2026-12-25 roll-up](Memory%20scans/Weekly/2026-12-25%20roll-up.md). What each trend means for Agent Engine is our interpretation, judged from public docs only.
 
 1. **Memory attacks moved from stolen access to poisoned content.** *New this week.* Last week's security evidence was about who can read a store. This week's papers show harm carried inside the stored memories:
    - [MnemBound](Articles/2026-12-29%20-%20Aditya%20Jain%20et%20al%20-%20MnemBound%20multi-tenant%20memory%20recall.md): real, cited fragments from different tenants combine into false events.
@@ -21,21 +21,21 @@ Week of 2026-12-28, updated 2027-01-01 from the daily scans for [Monday](Memory%
    - [TimingAttack](Articles/2026-12-28%20-%20Yanli%20Jiang%20et%20al%20-%20TimingAttack%20on%20graph%20agent%20memory.md): poisoning Graphiti through ordinary messages survives two repair defences.
    - [Graphiti MCP 2.0](Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.md) still ships without authentication, and [Redis's n8n node](Articles/2026-12-28%20-%20Redis%20-%20Agent%20Memory%20node%20for%20n8n.md) treats ownership as a filter, not access control.
 
-   *For Agent Engine:* applying user scope inside the database query is the defence MnemBound calls for, and the docs can claim it now. Nothing public screens what gets written or traces a bad memory to its descendants. Write-time screening and lineage are the next asks. Concept: `memory-security-tenancy`.
+   *For Agent Engine:* applying user scope inside the database query is the defence MnemBound calls for, and the docs can claim it now. Nothing public screens memory content for injections or traces a bad memory to its descendants. Write-time screening and lineage are the next asks. Concept: `memory-security-tenancy`.
 
 2. **Deletion is judged on derived data, not on the delete call.** *Carried over*, last week's "forgetting became testable", now stronger.
    - [MEMFORGET](Articles/2026-12-28%20-%20Wenjing%20Tan%20et%20al%20-%20MEMFORGET%20selective%20forgetting.md) finds no memory system meets every forgetting requirement. LangMem answers 91% of direct erasure probes correctly and only 39% of indirect ones.
    - [Honcho v3.10.0](Articles/2026-12-30%20-%20Plastic%20Labs%20-%20Honcho%20v3.10.0%20release.md) now cascades deletes to derived conclusions and previews the counts with a dry run.
    - Last week's [Chen and Chen](Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.md) and [Auth2State](Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.md) still frame the bar.
 
-   *For Agent Engine:* a small vendor now documents cascading deletion and Agent Engine's public SDK has no delete method. The gap is widening, and an erase-one-user demo that probes derived memories and superseded versions is the test to pass. Concept: `retention-deletion`.
+   *For Agent Engine:* a small vendor now documents cascading deletion, while Agent Engine's public `Memory` facade lists no delete method and documents no cascade. The gap is widening, and an erase-one-user demo that probes derived memories and superseded versions is the test to pass. Concept: `retention-deletion`.
 
 3. **Shared and team memory is shipping, and its payoff is contested.** *Carried over*, last week's "memory is becoming shared".
    - [NeptuneMemory](Resources/NeptuneMemory.md) (AWS, [announcement](Articles/2026-12-10%20-%20AWS%20-%20NeptuneMemory%20announcement.md)) is open-source team memory on Neptune, with versioned procedures and provenance.
    - [Letta's swarm study](Articles/2026-12-29%20-%20Letta%20-%20Studying%20swarm%20architectures.md) finds coordination design changes what a swarm writes to shared memory.
    - [Engram](Articles/2026-12-25%20-%20Jyoti%20Leeka%20-%20Engram%20verified%20shared%20memory.md) nets only 2.2% after its own token cost, and 24 of 33 runs lost. MemProp shows sharing also spreads attacks.
 
-   *For Agent Engine:* org visibility already gives a project-wide shared scope. It should come with per-writer attribution and write screening, and not be sold as an automatic win. Candidate concept: `cross-agent-shared-memory`.
+   *For Agent Engine:* org visibility already gives a project-wide shared scope. Direct writes already accept an `agent_id`. Extracted memories should carry writer attribution too, with write screening, and sharing should not be sold as an automatic win. Candidate concept: `cross-agent-shared-memory`.
 
 4. **Average scores hide what memory processing changes.** *Carried over*, last week's "simple baselines keep winning", now sharper: summaries and consolidation can move answers while the headline number holds.
    - [Ray and Park](Articles/2026-12-31%20-%20Unmesa%20Ray%20and%20JeeWoong%20Park%20-%20Decision%20instability%20in%20consolidated%20memory.md): consolidation left Hit@3 unchanged and changed decisions beyond repeat noise (one domain).
