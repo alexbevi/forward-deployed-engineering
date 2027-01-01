@@ -22,6 +22,8 @@ Review effort includes deciding whether a patch leaves the next change tractable
 
 For agent-assisted optimisation, [Goedecke](Articles/2026-10-23%20-%20Sean%20Goedecke%20-%20Performance%20design%20before%20language%20rewrites.md) suggests measuring the workload before choosing a language rewrite. Treat this as a candidate workflow; benefits and correctness remain untested here.
 
+When assessing an agent-heavy workflow for a critical subsystem, check whether a maintainer can trace a behaviour and verify a small follow-up change without the original agent session. [McBride's self-assessment](Articles/2026-12-29%20-%20John%20McBride%20-%20The%20great%20de-skilling%20of%20tech%20workers.md) motivates this proposed maintenance check. Skill retention would require repeated observations over time.
+
 [EGM](Approaches/Elephant-Goldfish%20design%20and%20review.md) adds a proposed boundary between context-rich design and fresh-context review. Conversation isolation can expose unstated assumptions, but it does not establish independent correctness or replace acceptance evidence. Its essay and plugin share provenance.
 
 Procedural memory needs an evaluation for the model and workflow receiving it. [Jayaram et al.](Articles/2026-11-19%20-%20K%20R%20Jayaram%20et%20al%20-%20How%20much%20should%20an%20agent%20remember.md) report gains for different guideline sets across models and a regression from a frequently derived rule. Keep the evidence behind each rule and compare full and selective delivery on the same agent setup before changing the default.
@@ -62,5 +64,5 @@ No local experiments have been recorded for this collection yet. [Catalogue](Cat
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-28 |
+| updated | 2027-01-01 |
 | tags | agentic-development |

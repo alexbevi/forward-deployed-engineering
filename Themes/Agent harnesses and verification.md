@@ -4,6 +4,8 @@ Which feedback and acceptance mechanisms improve agent-produced software, under 
 
 ## Catalogue
 
+- [McBride, 2026](../Articles/2026-12-29%20-%20John%20McBride%20-%20The%20great%20de-skilling%20of%20tech%20workers.md). First-person account of faster delivery alongside lower confidence in implementation details and language skills.
+
 - [Smarr, 2026](../Articles/2026-12-17%20-%20Joseph%20Smarr%20-%20My%20new%20job%20is%20figuring%20out%20my%20new%20job.md). Reported duplication of established domain logic and proposed harness support for review and ownership.
 
 - [AS1Bench](../Articles/2026-12-14%20-%20Zifei%20Shan%20et%20al%20-%20AS1Bench.md). Scores local agent decisions such as completion judgment independently of whole-workflow acceptance.
@@ -52,5 +54,5 @@ Return to [Agentic Development](../Agentic%20Development.md).
 | collection | agentic-development |
 | status | evolving |
 | created | 2026-10-21 |
-| updated | 2026-12-28 |
+| updated | 2027-01-01 |
 | tags | agentic-development; agentic-development/verification; agentic-development/harnesses |
