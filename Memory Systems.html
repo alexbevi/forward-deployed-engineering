@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-cda7724e.js";
+            window.path_to_searchindex_js = "searchindex-37854d24.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-e008c4d8.js"></script>
+        <script src="toc-407d7f21.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -181,7 +181,7 @@
 <p><a href="Database%20vendor%20memory%20comparison.html">Database vendor memory comparison</a> sets MongoDB beside Redis, SurrealDB and Oracle capability by capability, with ranked gaps.</p>
 <p><a href="Concepts.html">Concepts</a> keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.</p>
 <h2 id="this-weeks-trends"><a class="header" href="#this-weeks-trends">This week’s trends</a></h2>
-<p>Week of 2026-12-28, updated 2026-12-31 from the daily scans for <a href="Memory%20scans/Daily/2026-12-28%20scan.html">Monday</a> to <a href="Memory%20scans/Daily/2026-12-31%20scan.html">Thursday</a>. Rewritten in place as each daily scan arrives. A new week starts fresh and carries over trends that still hold. Earlier weeks are in <code>Memory scans/Weekly</code>, starting with the <a href="Memory%20scans/Weekly/2026-12-25%20roll-up.html">2026-12-25 roll-up</a>. What each trend means for Agent Engine is our interpretation, judged from public docs only.</p>
+<p>Week of 2026-12-28, updated 2027-01-01 from the daily scans for <a href="Memory%20scans/Daily/2026-12-28%20scan.html">Monday</a> to <a href="Memory%20scans/Daily/2027-01-01%20scan.html">Friday</a>. Rewritten in place as each daily scan arrives. A new week starts fresh and carries over trends that still hold. Earlier weeks are in <code>Memory scans/Weekly</code>, starting with the <a href="Memory%20scans/Weekly/2026-12-25%20roll-up.html">2026-12-25 roll-up</a>. What each trend means for Agent Engine is our interpretation, judged from public docs only.</p>
 <ol>
 <li>
 <p><strong>Memory attacks moved from stolen access to poisoned content.</strong> <em>New this week.</em> Last week’s security evidence was about who can read a store. This week’s papers show harm carried inside the stored memories:</p>
@@ -213,15 +213,14 @@
 <p><em>For Agent Engine:</em> org visibility already gives a project-wide shared scope. It should come with per-writer attribution and write screening, and not be sold as an automatic win. Candidate concept: <code>cross-agent-shared-memory</code>.</p>
 </li>
 <li>
-<p><strong>Evaluation now counts write cost and later outcomes.</strong> <em>Carried over</em>, last week’s “simple baselines keep winning”, now sharper about cost.</p>
+<p><strong>Average scores hide what memory processing changes.</strong> <em>Carried over</em>, last week’s “simple baselines keep winning”, now sharper: summaries and consolidation can move answers while the headline number holds.</p>
 <ul>
-<li><a href="Articles/2026-12-27%20-%20Jason%20McInerney%20-%20ProvGauge%20audit%20of%20memory%20evaluations.html">ProvGauge</a>: Mem0 beats flat retrieval at equal evidence tokens and trails once write tokens are counted.</li>
-<li><a href="Articles/2026-12-23%20-%20Letta%20Research%20-%20FrontierMemory%20v1.2%20leaderboard.html">FrontierMemory v1.2</a>: the model that writes memory moves later-task pass rates from 4.4% to 77.8%.</li>
-<li><a href="Articles/2026-12-25%20-%20Cheng%20Deng%20et%20al%20-%20MemoryCraft%20agent%20memory%20evaluation%20platform.html">MemoryCraft</a> finds 24 silent integration defects. <a href="Articles/2026-12-30%20-%20Yan%20Zhan%20et%20al%20-%20EviMap%20measured%20evidence%20as%20agent%20memory.html">EviMap</a> and <a href="Articles/2026-12-28%20-%20Ivaxi%20Sheth%20et%20al%20-%20MemOrch%20memory%20utilization.html">MemOrch</a> find stored fixes that do not repeat and correct memories that get misused.</li>
-<li><a href="Articles/2026-12-30%20-%20Zhizhuo%20Yin%20et%20al%20-%20SparseMem.html">SparseMem</a> matches compared systems with no model calls on write.</li>
-<li>One practitioner’s <a href="Articles/2026-12-29%20-%20lowbattery-dev%20-%20Markdown%20files%20vs%20MongoDB%20for%20agent%20memory.html">Markdown-versus-MongoDB test</a> found accuracy close to a tie and far fewer tokens on MongoDB (one author, one model).</li>
+<li><a href="Articles/2026-12-31%20-%20Unmesa%20Ray%20and%20JeeWoong%20Park%20-%20Decision%20instability%20in%20consolidated%20memory.html">Ray and Park</a>: consolidation left Hit@3 unchanged and changed decisions beyond repeat noise (one domain).</li>
+<li><a href="Articles/2026-12-31%20-%20Congwen%20Liang%20et%20al%20-%20MM-MemAudit%20multimodal%20memory%20audit.html">MM-MemAudit</a>: summarising agents spent three to four times the write tokens and did not beat stored raw records.</li>
+<li><a href="Articles/2026-12-31%20-%20Beichen%20Huang%20et%20al%20-%20EasyMem%20conversational%20memory%20for%20small%20models.html">EasyMem</a>: with small models, five memory systems trailed raw-turn retrieval in 39 of 50 comparisons.</li>
+<li>Earlier this week, <a href="Articles/2026-12-27%20-%20Jason%20McInerney%20-%20ProvGauge%20audit%20of%20memory%20evaluations.html">ProvGauge</a> counted write tokens and <a href="Articles/2026-12-23%20-%20Letta%20Research%20-%20FrontierMemory%20v1.2%20leaderboard.html">FrontierMemory v1.2</a> found the memory-writing model moves later-task pass rates from 4.4% to 77.8%.</li>
 </ul>
-<p><em>For Agent Engine:</em> the configurable extraction model is a variable to test, not just a setting. A published harness should report write and read tokens per correct answer against a raw-history arm. Concept: <code>own-task-evaluation</code>.</p>
+<p><em>For Agent Engine:</em> the configurable extraction model is a variable to test. A published harness should compare answer by answer against a raw-history arm, and report write and read tokens. Any consolidation pass needs the same check. Concepts: <code>own-task-evaluation</code>, <code>offline-consolidation</code>.</p>
 </li>
 <li>
 <p><strong>Memory launches lead with provenance and versioned reads.</strong> <em>Carried over</em>, last week’s “database vendors all make the MongoDB pitch”.</p>
@@ -351,7 +350,7 @@
 <tr><td>collection</td><td>agentic-memory</td></tr>
 <tr><td>status</td><td>evolving</td></tr>
 <tr><td>created</td><td>2026-12-21</td></tr>
-<tr><td>updated</td><td>2026-12-31</td></tr>
+<tr><td>updated</td><td>2027-01-01</td></tr>
 <tr><td>tags</td><td>agentic-memory</td></tr>
 </tbody>
 </table>
