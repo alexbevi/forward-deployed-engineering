@@ -35,10 +35,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-37854d24.js";
+            window.path_to_searchindex_js = "searchindex-4f3b78eb.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-407d7f21.js"></script>
+        <script src="toc-e3f59022.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -181,7 +181,7 @@
 <p><a href="Database%20vendor%20memory%20comparison.html">Database vendor memory comparison</a> sets MongoDB beside Redis, SurrealDB and Oracle capability by capability, with ranked gaps.</p>
 <p><a href="Concepts.html">Concepts</a> keeps a capped list of cross-cutting concepts MongoDB may need to lean into, each with an evidence ledger, a MongoDB position from public docs and an implied product action.</p>
 <h2 id="this-weeks-trends"><a class="header" href="#this-weeks-trends">This week’s trends</a></h2>
-<p>Week of 2026-12-28, updated 2027-01-01 from the daily scans for <a href="Memory%20scans/Daily/2026-12-28%20scan.html">Monday</a> to <a href="Memory%20scans/Daily/2027-01-01%20scan.html">Friday</a>. Rewritten in place as each daily scan arrives. A new week starts fresh and carries over trends that still hold. Earlier weeks are in <code>Memory scans/Weekly</code>, starting with the <a href="Memory%20scans/Weekly/2026-12-25%20roll-up.html">2026-12-25 roll-up</a>. What each trend means for Agent Engine is our interpretation, judged from public docs only.</p>
+<p>Week of 2026-12-28, from the <a href="Memory%20scans/Weekly/2027-01-01%20roll-up.html">2027-01-01 roll-up</a> of the daily scans for <a href="Memory%20scans/Daily/2026-12-28%20scan.html">Monday</a> to <a href="Memory%20scans/Daily/2027-01-01%20scan.html">Friday</a>. Rewritten in place as each daily scan arrives. A new week starts fresh and carries over trends that still hold. Earlier weeks are in <code>Memory scans/Weekly</code>, starting with the <a href="Memory%20scans/Weekly/2026-12-25%20roll-up.html">2026-12-25 roll-up</a>. What each trend means for Agent Engine is our interpretation, judged from public docs only.</p>
 <ol>
 <li>
 <p><strong>Memory attacks moved from stolen access to poisoned content.</strong> <em>New this week.</em> Last week’s security evidence was about who can read a store. This week’s papers show harm carried inside the stored memories:</p>
@@ -192,7 +192,7 @@
 <li><a href="Articles/2026-12-28%20-%20Yanli%20Jiang%20et%20al%20-%20TimingAttack%20on%20graph%20agent%20memory.html">TimingAttack</a>: poisoning Graphiti through ordinary messages survives two repair defences.</li>
 <li><a href="Articles/2026-12-27%20-%20Zep%20-%20Graphiti%20MCP%20Server%202.0.0.html">Graphiti MCP 2.0</a> still ships without authentication, and <a href="Articles/2026-12-28%20-%20Redis%20-%20Agent%20Memory%20node%20for%20n8n.html">Redis’s n8n node</a> treats ownership as a filter, not access control.</li>
 </ul>
-<p><em>For Agent Engine:</em> applying user scope inside the database query is the defence MnemBound calls for, and the docs can claim it now. Nothing public screens what gets written or traces a bad memory to its descendants. Write-time screening and lineage are the next asks. Concept: <code>memory-security-tenancy</code>.</p>
+<p><em>For Agent Engine:</em> applying user scope inside the database query is the defence MnemBound calls for, and the docs can claim it now. Nothing public screens memory content for injections or traces a bad memory to its descendants. Write-time screening and lineage are the next asks. Concept: <code>memory-security-tenancy</code>.</p>
 </li>
 <li>
 <p><strong>Deletion is judged on derived data, not on the delete call.</strong> <em>Carried over</em>, last week’s “forgetting became testable”, now stronger.</p>
@@ -201,7 +201,7 @@
 <li><a href="Articles/2026-12-30%20-%20Plastic%20Labs%20-%20Honcho%20v3.10.0%20release.html">Honcho v3.10.0</a> now cascades deletes to derived conclusions and previews the counts with a dry run.</li>
 <li>Last week’s <a href="Articles/2026-12-24%20-%20Zhimei%20Chen%20and%20Mu%20Chen%20-%20Residue%20of%20deletion%20requests%20in%20agent%20memory.html">Chen and Chen</a> and <a href="Articles/2026-12-24%20-%20Haotian%20Chen%20-%20Auth2State.html">Auth2State</a> still frame the bar.</li>
 </ul>
-<p><em>For Agent Engine:</em> a small vendor now documents cascading deletion and Agent Engine’s public SDK has no delete method. The gap is widening, and an erase-one-user demo that probes derived memories and superseded versions is the test to pass. Concept: <code>retention-deletion</code>.</p>
+<p><em>For Agent Engine:</em> a small vendor now documents cascading deletion, while Agent Engine’s public <code>Memory</code> facade lists no delete method and documents no cascade. The gap is widening, and an erase-one-user demo that probes derived memories and superseded versions is the test to pass. Concept: <code>retention-deletion</code>.</p>
 </li>
 <li>
 <p><strong>Shared and team memory is shipping, and its payoff is contested.</strong> <em>Carried over</em>, last week’s “memory is becoming shared”.</p>
@@ -210,7 +210,7 @@
 <li><a href="Articles/2026-12-29%20-%20Letta%20-%20Studying%20swarm%20architectures.html">Letta’s swarm study</a> finds coordination design changes what a swarm writes to shared memory.</li>
 <li><a href="Articles/2026-12-25%20-%20Jyoti%20Leeka%20-%20Engram%20verified%20shared%20memory.html">Engram</a> nets only 2.2% after its own token cost, and 24 of 33 runs lost. MemProp shows sharing also spreads attacks.</li>
 </ul>
-<p><em>For Agent Engine:</em> org visibility already gives a project-wide shared scope. It should come with per-writer attribution and write screening, and not be sold as an automatic win. Candidate concept: <code>cross-agent-shared-memory</code>.</p>
+<p><em>For Agent Engine:</em> org visibility already gives a project-wide shared scope. Direct writes already accept an <code>agent_id</code>. Extracted memories should carry writer attribution too, with write screening, and sharing should not be sold as an automatic win. Candidate concept: <code>cross-agent-shared-memory</code>.</p>
 </li>
 <li>
 <p><strong>Average scores hide what memory processing changes.</strong> <em>Carried over</em>, last week’s “simple baselines keep winning”, now sharper: summaries and consolidation can move answers while the headline number holds.</p>
