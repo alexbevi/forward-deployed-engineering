@@ -12,7 +12,7 @@ This dashboard supports the FDE path: [FDE](FDE.md) links it from execution guid
 
 ## This week's trends
 
-Week of 2026-12-28, updated 2026-12-31 from the daily scans for [Monday](Memory%20scans/Daily/2026-12-28%20scan.md) to [Thursday](Memory%20scans/Daily/2026-12-31%20scan.md). Rewritten in place as each daily scan arrives. A new week starts fresh and carries over trends that still hold. Earlier weeks are in `Memory scans/Weekly`, starting with the [2026-12-25 roll-up](Memory%20scans/Weekly/2026-12-25%20roll-up.md). What each trend means for Agent Engine is our interpretation, judged from public docs only.
+Week of 2026-12-28, updated 2027-01-01 from the daily scans for [Monday](Memory%20scans/Daily/2026-12-28%20scan.md) to [Friday](Memory%20scans/Daily/2027-01-01%20scan.md). Rewritten in place as each daily scan arrives. A new week starts fresh and carries over trends that still hold. Earlier weeks are in `Memory scans/Weekly`, starting with the [2026-12-25 roll-up](Memory%20scans/Weekly/2026-12-25%20roll-up.md). What each trend means for Agent Engine is our interpretation, judged from public docs only.
 
 1. **Memory attacks moved from stolen access to poisoned content.** *New this week.* Last week's security evidence was about who can read a store. This week's papers show harm carried inside the stored memories:
    - [MnemBound](Articles/2026-12-29%20-%20Aditya%20Jain%20et%20al%20-%20MnemBound%20multi-tenant%20memory%20recall.md): real, cited fragments from different tenants combine into false events.
@@ -37,14 +37,13 @@ Week of 2026-12-28, updated 2026-12-31 from the daily scans for [Monday](Memory%
 
    *For Agent Engine:* org visibility already gives a project-wide shared scope. It should come with per-writer attribution and write screening, and not be sold as an automatic win. Candidate concept: `cross-agent-shared-memory`.
 
-4. **Evaluation now counts write cost and later outcomes.** *Carried over*, last week's "simple baselines keep winning", now sharper about cost.
-   - [ProvGauge](Articles/2026-12-27%20-%20Jason%20McInerney%20-%20ProvGauge%20audit%20of%20memory%20evaluations.md): Mem0 beats flat retrieval at equal evidence tokens and trails once write tokens are counted.
-   - [FrontierMemory v1.2](Articles/2026-12-23%20-%20Letta%20Research%20-%20FrontierMemory%20v1.2%20leaderboard.md): the model that writes memory moves later-task pass rates from 4.4% to 77.8%.
-   - [MemoryCraft](Articles/2026-12-25%20-%20Cheng%20Deng%20et%20al%20-%20MemoryCraft%20agent%20memory%20evaluation%20platform.md) finds 24 silent integration defects. [EviMap](Articles/2026-12-30%20-%20Yan%20Zhan%20et%20al%20-%20EviMap%20measured%20evidence%20as%20agent%20memory.md) and [MemOrch](Articles/2026-12-28%20-%20Ivaxi%20Sheth%20et%20al%20-%20MemOrch%20memory%20utilization.md) find stored fixes that do not repeat and correct memories that get misused.
-   - [SparseMem](Articles/2026-12-30%20-%20Zhizhuo%20Yin%20et%20al%20-%20SparseMem.md) matches compared systems with no model calls on write.
-   - One practitioner's [Markdown-versus-MongoDB test](Articles/2026-12-29%20-%20lowbattery-dev%20-%20Markdown%20files%20vs%20MongoDB%20for%20agent%20memory.md) found accuracy close to a tie and far fewer tokens on MongoDB (one author, one model).
+4. **Average scores hide what memory processing changes.** *Carried over*, last week's "simple baselines keep winning", now sharper: summaries and consolidation can move answers while the headline number holds.
+   - [Ray and Park](Articles/2026-12-31%20-%20Unmesa%20Ray%20and%20JeeWoong%20Park%20-%20Decision%20instability%20in%20consolidated%20memory.md): consolidation left Hit@3 unchanged and changed decisions beyond repeat noise (one domain).
+   - [MM-MemAudit](Articles/2026-12-31%20-%20Congwen%20Liang%20et%20al%20-%20MM-MemAudit%20multimodal%20memory%20audit.md): summarising agents spent three to four times the write tokens and did not beat stored raw records.
+   - [EasyMem](Articles/2026-12-31%20-%20Beichen%20Huang%20et%20al%20-%20EasyMem%20conversational%20memory%20for%20small%20models.md): with small models, five memory systems trailed raw-turn retrieval in 39 of 50 comparisons.
+   - Earlier this week, [ProvGauge](Articles/2026-12-27%20-%20Jason%20McInerney%20-%20ProvGauge%20audit%20of%20memory%20evaluations.md) counted write tokens and [FrontierMemory v1.2](Articles/2026-12-23%20-%20Letta%20Research%20-%20FrontierMemory%20v1.2%20leaderboard.md) found the memory-writing model moves later-task pass rates from 4.4% to 77.8%.
 
-   *For Agent Engine:* the configurable extraction model is a variable to test, not just a setting. A published harness should report write and read tokens per correct answer against a raw-history arm. Concept: `own-task-evaluation`.
+   *For Agent Engine:* the configurable extraction model is a variable to test. A published harness should compare answer by answer against a raw-history arm, and report write and read tokens. Any consolidation pass needs the same check. Concepts: `own-task-evaluation`, `offline-consolidation`.
 
 5. **Memory launches lead with provenance and versioned reads.** *Carried over*, last week's "database vendors all make the MongoDB pitch".
    - NeptuneMemory, the [Zeta](Articles/2026-12-28%20-%20Gene%20Zhang%20-%20Zeta%20databases%20for%20AI%20agents.md) database and [Redis MemoryETL](Articles/2026-12-29%20-%20Ashwin%20Hariharan%20-%20Redis%20Agent%20Memory%20MemoryETL.md) (typed, source-linked memories from documents) all put sources and history up front.
@@ -141,5 +140,5 @@ Next evidence step: the owner can check these against Agent Engine's own backlog
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-21 |
-| updated | 2026-12-31 |
+| updated | 2027-01-01 |
 | tags | agentic-memory |

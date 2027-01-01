@@ -1,6 +1,6 @@
 {
   "fingerprint": "589d2e52b9a1297a3f6e616c28a2aaa91f3acefed6ffbc9a2a55f16a12224b85",
-  "source_commit": "a5362b0f50ed8fc01ec9ccc5dcea6bfb38fef3a2",
+  "source_commit": "9234a9bcbce38d223505cc8108eb5bb715502463",
   "records": {
     "AGENTS.md": {
       "path": "AGENTS.md",
@@ -6411,6 +6411,261 @@
         "Interpretation": "interpretation"
       }
     },
+    "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md": {
+      "path": "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+        "author": [
+          "Achira Lin",
+          "Chao Zhang"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51072",
+        "canonical_url": "https://arxiv.org/abs/2612.51072",
+        "publication_date": "2026-12-31",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2027-01-01",
+        "created": "2027-01-01",
+        "updated": "2027-01-01",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "red-tsinghua",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Measures candidate-pool and delivered-evidence completeness beside answer accuracy, which shows where memory systems lose evidence",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Retrieve, Expand, Decide": "retrieve-expand-decide",
+        "Results, as reported by the authors": "results-as-reported-by-the-authors",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md": {
+      "path": "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+        "author": [
+          "Beichen Huang",
+          "Zongxi Li",
+          "Haoran Xie"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50633",
+        "canonical_url": "https://arxiv.org/abs/2612.50633",
+        "publication_date": "2026-12-31",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2027-01-01",
+        "created": "2027-01-01",
+        "updated": "2027-01-01",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "huang-li-xie-lingnan",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "With small models, five published memory systems trailed raw-turn retrieval in 39 of 50 comparisons",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "EasyMem": "easymem",
+        "Results, as reported by the authors": "results-as-reported-by-the-authors",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md": {
+      "path": "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+        "author": [
+          "Beichen Huang",
+          "Zongxi Li",
+          "Haoran Xie"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50226",
+        "canonical_url": "https://arxiv.org/abs/2612.50226",
+        "publication_date": "2026-12-31",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2027-01-01",
+        "created": "2027-01-01",
+        "updated": "2027-01-01",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "huang-li-xie-lingnan",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A read-time filter that judges whether a relevant memory applies to the task cuts preference misuse from 76.5% to 2.8% on one benchmark",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/retrieval"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "When memory misleads": "when-memory-misleads",
+        "Results, as reported by the authors": "results-as-reported-by-the-authors",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md": {
+      "path": "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+        "author": [
+          "Congwen Liang",
+          "Quan Zhou",
+          "Yaoyu Jiang",
+          "Zijun Long"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50504",
+        "canonical_url": "https://arxiv.org/abs/2612.50504",
+        "publication_date": "2026-12-31",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2027-01-01",
+        "created": "2027-01-01",
+        "updated": "2027-01-01",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "mm-memaudit-hunan",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "An audit of 11 multimodal memory systems finds summarising agents spend more write tokens without beating stored raw records",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "MM-MemAudit": "mm-memaudit",
+        "Results, as reported by the authors": "results-as-reported-by-the-authors",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md": {
+      "path": "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "After 7 months, this is the easiest way to give a memory to your AI agents",
+        "author": [
+          "Malik Chohra"
+        ],
+        "site": "Medium",
+        "url": "https://medium.com/codetodeploy/after-7-months-this-is-the-easiest-way-to-give-a-memory-to-your-ai-agents-4b2c8c147507",
+        "canonical_url": "https://medium.com/codetodeploy/after-7-months-this-is-the-easiest-way-to-give-a-memory-to-your-ai-agents-4b2c8c147507",
+        "publication_date": "2026-12-31",
+        "publication_date_basis": "Medium page metadata.",
+        "accessed": "2027-01-01",
+        "created": "2027-01-01",
+        "updated": "2027-01-01",
+        "status": "processed",
+        "source_kind": "practitioner-article",
+        "evidence_family": "chohra-code-meet-ai",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "A small test in which two conflicting rules made an agent behave inconsistently and one phrase in a correction usually stopped a memory being saved",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/practice"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Memory that sticks": "memory-that-sticks",
+        "Results, as reported by the author": "results-as-reported-by-the-author",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
+    "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md": {
+      "path": "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md",
+      "meta": {
+        "type": "article",
+        "collection": "agentic-memory",
+        "title": "Decision Instability Beyond Retrieval Metrics in Consolidated Agent Memory",
+        "author": [
+          "Unmesa Ray",
+          "JeeWoong Park"
+        ],
+        "site": "arXiv",
+        "url": "https://arxiv.org/abs/2612.49782",
+        "canonical_url": "https://arxiv.org/abs/2612.49782",
+        "publication_date": "2026-12-31",
+        "publication_date_basis": "arXiv v1 submission date.",
+        "accessed": "2027-01-01",
+        "created": "2027-01-01",
+        "updated": "2027-01-01",
+        "status": "processed",
+        "source_kind": "research-paper",
+        "evidence_family": "ray-park-unlv",
+        "evidence_basis": [
+          "reported-experiment"
+        ],
+        "contribution": "Consolidating stored experiences left Hit@3 unchanged and accuracy within a point, yet changed individual decisions beyond repeat variability",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/evaluation"
+        ],
+        "themes": [
+          "[[Themes/Agent memory products]]"
+        ],
+        "resources": [],
+        "role_applications": []
+      },
+      "headings": {
+        "Decision instability in consolidated memory": "decision-instability-in-consolidated-memory",
+        "Results, as reported by the authors": "results-as-reported-by-the-authors",
+        "Limits": "limits",
+        "Interpretation": "interpretation"
+      }
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "path": "Articles/undated - Atlassian - Forward deployed engineering playbook.md",
       "meta": {
@@ -6772,7 +7027,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-22",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -6797,7 +7052,7 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 19,
+        "independent_sources": 23,
         "content_types": [
           "paper",
           "vendor",
@@ -6805,11 +7060,11 @@
         ],
         "product_action": "Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-31",
+        "last_evidence": "2027-01-01",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -6841,7 +7096,11 @@
           "[[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory]]",
           "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]",
           "[[Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory]]",
-          "[[Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization]]"
+          "[[Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization]]",
+          "[[Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models]]",
+          "[[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit]]",
+          "[[Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access]]",
+          "[[Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks]]"
         ]
       },
       "headings": {
@@ -6984,18 +7243,18 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
         "evidence_strength": "strong",
-        "independent_sources": 14,
+        "independent_sources": 16,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Add a scheduled consolidation pass that merges and summarises memories, and gate each merge on a replay check that earlier answerable questions stay answerable.",
         "first_seen": "2026-12-11",
-        "last_evidence": "2026-12-31",
+        "last_evidence": "2027-01-01",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -7019,7 +7278,9 @@
           "[[Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard]]",
           "[[Articles/2026-12-24 - Yiheng Sun et al - State in plain words agent handoffs]]",
           "[[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026]]",
-          "[[Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention]]"
+          "[[Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention]]",
+          "[[Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory]]",
+          "[[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit]]"
         ]
       },
       "headings": {
@@ -7100,18 +7361,18 @@
         "mongodb_position": "gap",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-types",
         "evidence_strength": "strong",
-        "independent_sources": 13,
+        "independent_sources": 14,
         "content_types": [
           "paper",
           "vendor"
         ],
         "product_action": "Return the source turn or snapshot with each memory, and accept an as-of time on memory search.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-31",
+        "last_evidence": "2027-01-01",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -7137,7 +7398,8 @@
           "[[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall]]",
           "[[Articles/2026-12-28 - Redis - Agent Memory node for n8n]]",
           "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]",
-          "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]"
+          "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]",
+          "[[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit]]"
         ]
       },
       "headings": {
@@ -7284,7 +7546,7 @@
         "mongodb_position": "partial",
         "mongodb_position_source": "https://www.mongodb.com/docs/agentengine/add-features/memory-extraction",
         "evidence_strength": "strong",
-        "independent_sources": 18,
+        "independent_sources": 20,
         "content_types": [
           "paper",
           "vendor",
@@ -7292,11 +7554,11 @@
         ],
         "product_action": "Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.",
         "first_seen": "2026-12-21",
-        "last_evidence": "2026-12-31",
+        "last_evidence": "2027-01-01",
         "last_reviewed": "2026-12-22",
         "owner_decision": null,
         "created": "2026-12-22",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/concept"
@@ -7325,7 +7587,9 @@
           "[[Articles/2026-12-28 - Yanli Jiang et al - TimingAttack on graph agent memory]]",
           "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]",
           "[[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas]]",
-          "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]"
+          "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]",
+          "[[Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks]]",
+          "[[Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability]]"
         ]
       },
       "headings": {
@@ -7405,7 +7669,7 @@
         "collection": "agentic-memory",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory"
         ]
@@ -7641,6 +7905,30 @@
         "Sources and influencers": "sources-and-influencers"
       }
     },
+    "Memory scans/Daily/2027-01-01 scan.md": {
+      "path": "Memory scans/Daily/2027-01-01 scan.md",
+      "meta": {
+        "type": "index",
+        "collection": "agentic-memory",
+        "scan_kind": "daily",
+        "scan_date": "2027-01-01",
+        "status": "reviewed",
+        "created": "2027-01-01",
+        "updated": "2027-01-01",
+        "tags": [
+          "agentic-memory",
+          "agentic-memory/scan"
+        ]
+      },
+      "headings": {
+        "Memory scan 2027-01-01": "memory-scan-2027-01-01",
+        "Coverage": "coverage",
+        "Papers": "papers",
+        "Vendors and products": "vendors-and-products",
+        "Community and practitioners": "community-and-practitioners",
+        "Sources and influencers": "sources-and-influencers"
+      }
+    },
     "Memory scans/Sources and influencers.md": {
       "path": "Memory scans/Sources and influencers.md",
       "meta": {
@@ -7649,7 +7937,7 @@
         "scan_kind": "sources",
         "status": "evolving",
         "created": "2026-12-21",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "tags": [
           "agentic-memory",
           "agentic-memory/scan"
@@ -14035,6 +14323,70 @@
       "source_blob": "eaa337efb291a23b55dd219048590614161296bb",
       "sha256": "2dc643d4bd59aee3e2ced457527fcdd11de9993cdd9346aa6c94bc045d8f9e06"
     },
+    "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "02dad9b1ebd8dab4bc8ae1bde48dcb59a30c0fbc",
+      "sha256": "7eb27654629e5e075511545d04a32f8c299caeea4367e4ee2b86df4f48963673"
+    },
+    "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "fd36b772b77685b4bd1d20e483d994956860c079",
+      "sha256": "deb1ac0682c26d28836a066ae98f223ede1d3fdbe2bf5ff9847daa1c6845cd58"
+    },
+    "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md": {
+      "dependencies": {
+        "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models": [
+          "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md",
+          ""
+        ],
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "d5e55532593029bcb590bb67fd9cbc3fdf708210",
+      "sha256": "fb708b8a6167cc4d765f90e96034917b037071737ac921e7041bb0c395051db9"
+    },
+    "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "00981c2166701c0b1db7071487cc1e6e0ed1283e",
+      "sha256": "51997c7497d3c9f85b9e1a382d16e1bb34c894bb67aeb9da318591ea8e07a392"
+    },
+    "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "c897518855d0c64be634eef2c859b3175f625ea1",
+      "sha256": "5e6340909fbcbcbe85eecfbfbd0bedfae408e6d4e031b842250a630e32139b17"
+    },
+    "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md": {
+      "dependencies": {
+        "Themes/Agent memory products": [
+          "Themes/Agent memory products.md",
+          ""
+        ]
+      },
+      "source_blob": "1138098d9163ab6bdc7a8cc1ab957808c567b476",
+      "sha256": "1b8cfd9e5a839eb38d840bd8566717d6dc8978d0c180d1113f83a483a2d64df2"
+    },
     "Articles/undated - Atlassian - Forward deployed engineering playbook.md": {
       "dependencies": {
         "Attachments/atlassian-fde-playbook-c9cd5956a217.pdf": [
@@ -14472,7 +14824,7 @@
     },
     "Bases/Memory concepts.md": {
       "dependencies": {
-        "base:Bases/Memory concepts.base": "13aba049e9426a35b075019f330d7948103e4051daeb0ad3dfdb22a462d588b9",
+        "base:Bases/Memory concepts.base": "49a7846ecbd3d8ad3271be2f1edada672a7b8aa7c0a2e5c230a392e86b9d4d55",
         "Concepts/Benchmark divergence and own-task evaluation.md": [
           "Concepts/Benchmark divergence and own-task evaluation.md",
           ""
@@ -14511,11 +14863,11 @@
         ]
       },
       "source_blob": "3685232327609e55a0aa6d1a88afe9cfaf704315",
-      "sha256": "226416118554d450e75be9f7a83ded4807e6c37deac19ed5c135dc2313aa6041"
+      "sha256": "ac861a5ac728c12865e9da7bb9ba4af50b44a085fc29d529eeb266ce09ecab68"
     },
     "Bases/Memory scans.md": {
       "dependencies": {
-        "base:Bases/Memory scans.base": "bc659c59a6b408efe940599873c60cfe918b257a8e663d14099a61b230618f41",
+        "base:Bases/Memory scans.base": "45bf84fbb12f551674dfe7f1fa6be6a9ef509c740d6ce29cf3565ae9e9a451dc",
         "Memory scans/Daily/2026-12-21 scan.md": [
           "Memory scans/Daily/2026-12-21 scan.md",
           ""
@@ -14552,6 +14904,10 @@
           "Memory scans/Daily/2026-12-31 scan.md",
           ""
         ],
+        "Memory scans/Daily/2027-01-01 scan.md": [
+          "Memory scans/Daily/2027-01-01 scan.md",
+          ""
+        ],
         "Memory scans/Sources and influencers.md": [
           "Memory scans/Sources and influencers.md",
           ""
@@ -14562,11 +14918,11 @@
         ]
       },
       "source_blob": "da0b754b15a1260ae86ad41c2e7252c7604f2578",
-      "sha256": "1dd82bd65a3c500b20164b7ee554a3d61794ee279f106c7267b5923640aa209d"
+      "sha256": "c48e6107363c21a533c724976f44e66b715ac235627c378a2f7ec53b0c38ccd8"
     },
     "Bases/Memory sources.md": {
       "dependencies": {
-        "base:Bases/Memory sources.base": "7c27e2e9406b9465cd5802b2603203819c9ad1b80d9eaa78820269596b57a8bd",
+        "base:Bases/Memory sources.base": "12ec19d1dcc27765241fcca57d08085eab2089aa35477683f326bec5a4c968e8",
         "Articles/2025-07-25 - Partenit - Ontological memory in AI.md": [
           "Articles/2025-07-25 - Partenit - Ontological memory in AI.md",
           ""
@@ -14855,6 +15211,30 @@
           "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem.md",
           ""
         ],
+        "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md": [
+          "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md": [
+          "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md": [
+          "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md": [
+          "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md": [
+          "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md": [
+          "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md",
+          ""
+        ],
         "Articles/undated - Hindsight AI - Homepage benchmark claims.md": [
           "Articles/undated - Hindsight AI - Homepage benchmark claims.md",
           ""
@@ -14873,7 +15253,7 @@
         ]
       },
       "source_blob": "d37da8c88123d887b06436f41bd3ee8682f6fa5f",
-      "sha256": "6c6b5e6852b70845ee156ef7cd2bdb83930ce31af910cbfb3723e2c03688bd3b"
+      "sha256": "742c8a3447d0985522792ff587dfd70a47acc8ead853b37be019f945854090a6"
     },
     "Bases/Memory vendors.md": {
       "dependencies": {
@@ -15949,6 +16329,10 @@
           "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization.md",
           ""
         ],
+        "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability": [
+          "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md",
+          ""
+        ],
         "Memory scans/Weekly/2026-12-25 roll-up": [
           "Memory scans/Weekly/2026-12-25 roll-up.md",
           ""
@@ -15958,8 +16342,8 @@
           ""
         ]
       },
-      "source_blob": "539294dcceb5a40c9a436dc8facb2f0a0ab38569",
-      "sha256": "acc9342f25635385e19a3f54f8f56d5661ce4075a80d7b594aa7cf809d50f13f"
+      "source_blob": "a0a0743ec9103aec2f85aa33b870a34b35c9814a",
+      "sha256": "4ad5cdc1d78967beee7aa33be241210664da8520d91443b6e6a2cdd5f2c80d6b"
     },
     "Concepts/Benchmark divergence and own-task evaluation.md": {
       "dependencies": {
@@ -15981,6 +16365,22 @@
         ],
         "Resources/Databricks Agent Bricks Memory": [
           "Resources/Databricks Agent Bricks Memory.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models": [
+          "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit": [
+          "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access": [
+          "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks": [
+          "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md",
           ""
         ],
         "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory": [
@@ -16064,8 +16464,8 @@
           ""
         ]
       },
-      "source_blob": "6ebcf11a468b9413339ccc9d0fbf3dd5e2519016",
-      "sha256": "6ab9939e456b0d20e0eba0b286595b6bfc91d7cac905f14be10fb3b764b6c76e"
+      "source_blob": "c5b13ffba22b0821310829fd24485bbcc63c72ff",
+      "sha256": "75559d9174c809ce38472f2a42139d143c7c429689a1a2143f655225deb51f21"
     },
     "Concepts/Database-native memory.md": {
       "dependencies": {
@@ -16229,6 +16629,14 @@
           "Resources/Hindsight.md",
           ""
         ],
+        "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory": [
+          "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit": [
+          "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+          ""
+        ],
         "Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention": [
           "Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention.md",
           ""
@@ -16282,8 +16690,8 @@
           ""
         ]
       },
-      "source_blob": "8c7d68a67757458baa2fa6640ce7efaf703fca07",
-      "sha256": "c44a31d67f93fd597bec6e45f793d653cc2610dd85ace45e73ced489ceb7c75f"
+      "source_blob": "8404c2148f5b2eb89af6744f0656bde52a9461da",
+      "sha256": "9d435fb128d408afa84fb23f2b09205bc871aed523b9b2d64348c8bd926b97f6"
     },
     "Concepts/Ontology and controlled vocabulary.md": {
       "dependencies": {
@@ -16365,6 +16773,10 @@
           "Resources/Oracle AI Agent Memory.md",
           ""
         ],
+        "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit": [
+          "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+          ""
+        ],
         "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL": [
           "Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL.md",
           ""
@@ -16422,8 +16834,8 @@
           ""
         ]
       },
-      "source_blob": "ecf992db7a45ddb89ba4fb36fcd26ab1de1a9c23",
-      "sha256": "6149ae747d19c2862c93d087f61212f454e76e51ab600a2bceeddf2d49013fb8"
+      "source_blob": "86dff3567527983119444cc45526f2003c4570cf",
+      "sha256": "b1607cfa2b71f74206ee1cc638c8a991019f1645a7994b842e0eab784ecbab79"
     },
     "Concepts/Retention, expiry and scoped deletion.md": {
       "dependencies": {
@@ -16599,6 +17011,14 @@
           "Resources/Oracle AI Agent Memory.md",
           ""
         ],
+        "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks": [
+          "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability": [
+          "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md",
+          ""
+        ],
         "Resources/NeptuneMemory": [
           "Resources/NeptuneMemory.md",
           ""
@@ -16668,8 +17088,8 @@
           ""
         ]
       },
-      "source_blob": "4807029377f2c527de113a9e8296dec951aad559",
-      "sha256": "89bf6fed6543980c9940173cdbe62506603fcaadb4d26708a06a91b1ce4cace4"
+      "source_blob": "6de27513473c4bddbfbfa6c5bb7d7604b5f821df",
+      "sha256": "4f0d653a41a8b66767b120f69c8fff5296858a281dc3a500f1de13690ff80ae6"
     },
     "Database vendor memory comparison.md": {
       "dependencies": {
@@ -16989,8 +17409,8 @@
           "Memory scans/Daily/2026-12-28 scan.md",
           ""
         ],
-        "Memory scans/Daily/2026-12-31 scan": [
-          "Memory scans/Daily/2026-12-31 scan.md",
+        "Memory scans/Daily/2027-01-01 scan": [
+          "Memory scans/Daily/2027-01-01 scan.md",
           ""
         ],
         "Memory scans/Weekly/2026-12-25 roll-up": [
@@ -17053,32 +17473,24 @@
           "Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory.md",
           ""
         ],
+        "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory": [
+          "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit": [
+          "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models": [
+          "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md",
+          ""
+        ],
         "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations": [
           "Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations.md",
           ""
         ],
         "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard": [
           "Articles/2026-12-23 - Letta Research - FrontierMemory v1.2 leaderboard.md",
-          ""
-        ],
-        "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform": [
-          "Articles/2026-12-25 - Cheng Deng et al - MemoryCraft agent memory evaluation platform.md",
-          ""
-        ],
-        "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory": [
-          "Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory.md",
-          ""
-        ],
-        "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization": [
-          "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization.md",
-          ""
-        ],
-        "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem": [
-          "Articles/2026-12-30 - Zhizhuo Yin et al - SparseMem.md",
-          ""
-        ],
-        "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory": [
-          "Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory.md",
           ""
         ],
         "Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents": [
@@ -17226,8 +17638,8 @@
           ""
         ]
       },
-      "source_blob": "1e50b2e9c9dcb52087ca08338e1176031bdef47e",
-      "sha256": "c63e0d3329d38dc3ad527816e3faf0250f76fc49dead6ad2cc9985352c2b1e22"
+      "source_blob": "fc44d3b658a80575dec1629ab60032150b468c06",
+      "sha256": "f7f9b2c8325fb2b8c6299f0a656ab6bf4b91646ea7b5a4f706f5e956756ce4f4"
     },
     "Memory scans/Daily/2026-12-21 scan.md": {
       "dependencies": {
@@ -17607,10 +18019,48 @@
       "source_blob": "280b16b064af511c0d4c4f0ae72c3bcfa6f92f7f",
       "sha256": "053ca226cb60874a4a8d4c3b50229a0f4e2209393782049de997227fe8e204a5"
     },
+    "Memory scans/Daily/2027-01-01 scan.md": {
+      "dependencies": {
+        "Concepts": [
+          "Concepts.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory": [
+          "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models": [
+          "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit": [
+          "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access": [
+          "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability": [
+          "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks": [
+          "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md",
+          ""
+        ],
+        "Memory scans/Sources and influencers": [
+          "Memory scans/Sources and influencers.md",
+          ""
+        ]
+      },
+      "source_blob": "48ed1e876109659038f82a40e77a70b0e90271af",
+      "sha256": "34d645edfecfb52e9d406a0c7b8d0e2f15fe9d2fb9b99a88691404622368a12e"
+    },
     "Memory scans/Sources and influencers.md": {
       "dependencies": {},
-      "source_blob": "ef9f04fc8c31126c6fd9275b11e412f10de36e5f",
-      "sha256": "ccf22683c61ef3a5fb0151f431816565d602c2fa1438c9010b38b916e504376e"
+      "source_blob": "f51a15b4e912b89c26de9e398201c4989d92a46c",
+      "sha256": "e2827c5755676bf7a5387f6eee38a2cb942136fbd26e8c9ccd35e074d7d04101"
     },
     "Memory scans/Weekly/2026-12-25 roll-up.md": {
       "dependencies": {
@@ -19772,6 +20222,30 @@
           "Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization.md",
           ""
         ],
+        "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory": [
+          "Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models": [
+          "Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability": [
+          "Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access": [
+          "Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit": [
+          "Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit.md",
+          ""
+        ],
+        "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks": [
+          "Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks.md",
+          ""
+        ],
         "Articles/2026-12-29 - Letta - Studying swarm architectures": [
           "Articles/2026-12-29 - Letta - Studying swarm architectures.md",
           ""
@@ -19833,8 +20307,8 @@
           ""
         ]
       },
-      "source_blob": "9be0366148a0eb0c4308fd6903fbec6c157b91c5",
-      "sha256": "171c46490e36f59c08d4a4a5eacf6746dbc2f955bbc1c2863c0c48890059a8b8"
+      "source_blob": "1b3c298b62b9cb220b66ef3c8b3708b99edb56a7",
+      "sha256": "15225c175f973725cafbad2608ee979bc83d6d4f6bcb1616b13c601de6fdc884"
     },
     "Themes/Agent-assisted performance engineering.md": {
       "dependencies": {

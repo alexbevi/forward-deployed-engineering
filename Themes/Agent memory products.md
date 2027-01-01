@@ -83,6 +83,12 @@ Research and open projects, read as reported experiments:
 - [EviMap](../Articles/2026-12-30%20-%20Yan%20Zhan%20et%20al%20-%20EviMap%20measured%20evidence%20as%20agent%20memory.md). Apparent fixes stored as memory are often not repeatable.
 - [SAVOR](../Articles/2026-12-30%20-%20William%20Watson%20and%20Nicole%20Cho%20-%20SAVOR%20online%20memory%20retention.md). Learned retention under a fixed memory budget.
 - [MemOrch](../Articles/2026-12-28%20-%20Ivaxi%20Sheth%20et%20al%20-%20MemOrch%20memory%20utilization.md). Right memory in context, wrong use of it.
+- [Ray and Park](../Articles/2026-12-31%20-%20Unmesa%20Ray%20and%20JeeWoong%20Park%20-%20Decision%20instability%20in%20consolidated%20memory.md). Consolidation changes decisions while retrieval metrics hold.
+- [EasyMem](../Articles/2026-12-31%20-%20Beichen%20Huang%20et%20al%20-%20EasyMem%20conversational%20memory%20for%20small%20models.md). Memory systems against raw turns with small models.
+- [When memory misleads](../Articles/2026-12-31%20-%20Beichen%20Huang%20et%20al%20-%20When%20memory%20misleads%20task-conditioned%20applicability.md). Relevant memories that do not apply.
+- [Retrieve, Expand, Decide](../Articles/2026-12-31%20-%20Achira%20Lin%20and%20Chao%20Zhang%20-%20Retrieve%20Expand%20Decide%20memory%20access.md). Evidence completeness beside answer accuracy.
+- [MM-MemAudit](../Articles/2026-12-31%20-%20Congwen%20Liang%20et%20al%20-%20MM-MemAudit%20multimodal%20memory%20audit.md). Summaries against raw records in multimodal memory.
+- [Chohra](../Articles/2026-12-31%20-%20Malik%20Chohra%20-%20Giving%20agents%20memory%20that%20sticks.md). Missed memory writes and conflicting rules.
 - [Letta swarm architectures](../Articles/2026-12-29%20-%20Letta%20-%20Studying%20swarm%20architectures.md). How agent swarms share context and build memory.
 - [Redis MemoryETL](../Articles/2026-12-29%20-%20Ashwin%20Hariharan%20-%20Redis%20Agent%20Memory%20MemoryETL.md). Typed records from documents with revision provenance.
 - [Honcho v3.10.0](../Articles/2026-12-30%20-%20Plastic%20Labs%20-%20Honcho%20v3.10.0%20release.md). Cascading delete over derived conclusions.

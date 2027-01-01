@@ -29,14 +29,14 @@ As of 2026-12-22: nine active, cap 10. All start as `watching`. No owner decisio
 | Concept | Slug | Status | MongoDB position | Strength | Last evidence |
 | --- | --- | --- | --- | --- | --- |
 | [Ontology and controlled vocabulary](Concepts/Ontology%20and%20controlled%20vocabulary.md) | `ontology-vocabulary` | watching | gap | weak | 2026-12-31 |
-| [Versioned memory and supersession](Concepts/Versioned%20memory%20and%20supersession.md) | `versioned-supersession` | watching | partial | strong | 2026-12-31 |
+| [Versioned memory and supersession](Concepts/Versioned%20memory%20and%20supersession.md) | `versioned-supersession` | watching | partial | strong | 2027-01-01 |
 | [Security, tenancy and secrets in memory](Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.md) | `memory-security-tenancy` | watching | partial | moderate | 2026-12-31 |
 | [Hybrid and lexical retrieval](Concepts/Hybrid%20and%20lexical%20retrieval.md) | `hybrid-lexical-retrieval` | watching | have | strong | 2026-12-31 |
-| [Provenance and as-of reads](Concepts/Provenance%20and%20as-of%20reads.md) | `provenance-as-of-reads` | watching | gap | strong | 2026-12-31 |
-| [Benchmark divergence and own-task evaluation](Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.md) | `own-task-evaluation` | watching | gap | strong | 2026-12-31 |
+| [Provenance and as-of reads](Concepts/Provenance%20and%20as-of%20reads.md) | `provenance-as-of-reads` | watching | gap | strong | 2027-01-01 |
+| [Benchmark divergence and own-task evaluation](Concepts/Benchmark%20divergence%20and%20own-task%20evaluation.md) | `own-task-evaluation` | watching | gap | strong | 2027-01-01 |
 | [Database-native memory](Concepts/Database-native%20memory.md) | `database-native-memory` | watching | have | strong | 2026-12-31 |
 | [Retention, expiry and scoped deletion](Concepts/Retention%2C%20expiry%20and%20scoped%20deletion.md) | `retention-deletion` | watching | gap | strong | 2026-12-31 |
-| [Offline consolidation and silent-loss checks](Concepts/Offline%20consolidation%20and%20silent-loss%20checks.md) | `offline-consolidation` | watching | partial | strong | 2026-12-31 |
+| [Offline consolidation and silent-loss checks](Concepts/Offline%20consolidation%20and%20silent-loss%20checks.md) | `offline-consolidation` | watching | partial | strong | 2027-01-01 |
 
 Two seeded concepts clear the bar only narrowly. In [Security, tenancy and secrets in memory](Concepts/Security%2C%20tenancy%20and%20secrets%20in%20memory.md) and [Database-native memory](Concepts/Database-native%20memory.md), every measured or product source is a vendor. Since 2026-12-23, database-native memory also has one non-vendor paper, which argues without measuring.
 
@@ -50,7 +50,7 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 - `code-memory`: memory of repository structure for coding agents. Two sources: [Spanner code graphs](Articles/2026-12-19%20-%20Charlie%20Qian%20and%20Piyush%20Mathur%20-%20Spanner%20Graph%20code%20graphs%20for%20coding%20agents.md) and [Eggshell](Articles/2026-12-20%20-%20momonpya%20-%20Eggshell%20agent%20work%20cache.md). Added 2026-12-23: [Cognee v1.6.18](Articles/2026-12-22%20-%20Cognee%20-%20cognee%20v1.6.18%20release.md) extends its code graph, a third source. For the Friday roll-up to test against the bar.
 - `handoff-state-packets`: passing small deterministic state at agent or model handoffs instead of prose. One source: [Amnesic Orchestration](Articles/2026-12-17%20-%20TJ%20Barton%20-%20Amnesic%20Orchestration.md). Second source added 2026-12-28: [Sun et al](Articles/2026-12-24%20-%20Yiheng%20Sun%20et%20al%20-%20State%20in%20plain%20words%20agent%20handoffs.md) on state lost across natural-language handoffs.
 - `executable-memory`: experience stored as programs or rules that decide actions, not as text the model reads. One source, abstract only: [Memory as Program](https://arxiv.org/abs/2612.38570) (2026-12-24 scan).
-- `memory-utilization-control`: deciding how each retrieved memory may shape an answer (use, hold back, ignore). One source: [MemOrch](Articles/2026-12-28%20-%20Ivaxi%20Sheth%20et%20al%20-%20MemOrch%20memory%20utilization.md) (added 2026-12-31).
+- `memory-utilization-control`: deciding how each retrieved memory may shape an answer (use, hold back, ignore). One source: [MemOrch](Articles/2026-12-28%20-%20Ivaxi%20Sheth%20et%20al%20-%20MemOrch%20memory%20utilization.md) (added 2026-12-31). Second family added 2027-01-01: [TCAL](Articles/2026-12-31%20-%20Beichen%20Huang%20et%20al%20-%20When%20memory%20misleads%20task-conditioned%20applicability.md), which judges at read time whether a relevant memory applies. Still below the bar: two paper families, no vendor or practitioner source.
 
 ## How this is maintained
 
@@ -60,6 +60,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 - **Monthly pass.** Once a month, review the list against the cap: merge overlaps, park what has gone quiet, and check that each MongoDB position still matches the public docs.
 
 ## Change log
+
+2027-01-01: daily scan added ledger entries to four concepts and a second source to the `memory-utilization-control` candidate. Status, strength and owner decisions unchanged.
 
 2026-12-31: daily scan added ledger entries to nine concepts, sources to the `cross-agent-shared-memory` and `graph-memory` candidates, and one new candidate, `memory-utilization-control`. Status, strength and owner decisions unchanged.
 
@@ -91,5 +93,5 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 | collection | agentic-memory |
 | status | evolving |
 | created | 2026-12-22 |
-| updated | 2026-12-31 |
+| updated | 2027-01-01 |
 | tags | agentic-memory; agentic-memory/concept |
