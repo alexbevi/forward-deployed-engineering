@@ -6,18 +6,18 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 19
+independent_sources: 23
 content_types:
   - paper
   - vendor
   - practitioner
 product_action: Publish an own-task evaluation harness and results for Agent Engine memory, with a raw-history arm, a fixed reader and judge, and accuracy and token cost per correct answer reported together.
 first_seen: 2026-12-11
-last_evidence: 2026-12-31
+last_evidence: 2027-01-01
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -48,6 +48,10 @@ sources:
   - "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
   - "[[Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory]]"
   - "[[Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization]]"
+  - "[[Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models]]"
+  - "[[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit]]"
+  - "[[Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access]]"
+  - "[[Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks]]"
 ---
 
 # Benchmark divergence and own-task evaluation
@@ -66,6 +70,10 @@ Self-run benchmark claims: [[Resources/Oracle AI Agent Memory]], [[Resources/Hon
 
 ## Evidence ledger
 
+- 2027-01-01, measured: [[Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models|EasyMem]]: with small models, five memory systems trailed raw-turn retrieval in 39 of 50 comparisons. Run by a competing author.
+- 2027-01-01, measured: [[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit|MM-MemAudit]] shows an average moving 0.6 points while 20.8% of answers flip.
+- 2027-01-01, measured: [[Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access|Lin and Zhang]] report evidence completeness beside accuracy and find selection steps dropping evidence from good candidate pools.
+- 2027-01-01, measured: [[Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks|Chohra]] found one closing phrase in a correction dropped memory saves from 5 of 5 to 1 of 10. Very small counts, one model.
 - 2026-12-31, measured: [[Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory|EviMap]] finds that 63 apparent harness fixes include many that are not repeatable; in the 23 hardest the edit won only 12 comparisons.
 - 2026-12-31, measured: [[Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization|MemOrch]] shows correctly supplied memories still cause over-personalization and safety failures, which recall scores do not measure.
 - 2026-12-29, measured: [[Articles/2026-12-27 - Jason McInerney - ProvGauge audit of memory evaluations|ProvGauge]] (vendor-authored) finds Mem0 14 to 16 points ahead of flat retrieval at equal evidence tokens on 400 LoCoMo questions, and 6 to 7 points behind once the baselines also get the tokens Mem0 spent writing memory.

@@ -6,18 +6,18 @@ status: watching
 mongodb_position: partial
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-extraction
 evidence_strength: strong
-independent_sources: 18
+independent_sources: 20
 content_types:
   - paper
   - vendor
   - practitioner
 product_action: Keep superseded memory versions queryable as a chain, default reads to the current version, and publish a stale-answer measurement.
 first_seen: 2026-12-21
-last_evidence: 2026-12-31
+last_evidence: 2027-01-01
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -45,6 +45,8 @@ sources:
   - "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
   - "[[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas]]"
   - "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]"
+  - "[[Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks]]"
+  - "[[Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability]]"
 ---
 
 # Versioned memory and supersession
@@ -66,6 +68,8 @@ Interpretation. Stale-as-current answers are the failure buyers notice first. Mo
 
 ## Evidence ledger
 
+- 2027-01-01, measured: [[Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks|Chohra]]: two contradicting rules among 40 were followed one way in eight chats and the other in two, until one was retired. Very small counts.
+- 2027-01-01, measured: [[Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability|TCAL]] checks preference retractions at read time and reports leakage from retractions the retrieved pool misses as an open limit.
 - 2026-12-31, vendor-claim: [[Resources/NeptuneMemory|NeptuneMemory]] documents procedure version chains with `validFrom` and `validUntil` and compare-and-swap updates.
 - 2026-12-30, measured: [[Articles/2026-12-29 - Abhishek Chauhan and Jawid Baktash - Cost of incomplete memory schemas|Cost of incomplete schemas]] shows a same-slot replacement rule clearing stale values in 200 of 200 scripted updates but removing valid list items in 600 of 800 cases when names drift.
 - 2026-12-29, measured: [[Articles/2026-12-28 - Wenjing Tan et al - MEMFORGET selective forgetting|MEMFORGET]] finds six memory systems trail a full-context baseline on temporal updating, with LangMem best at 68.00 against 74.30.

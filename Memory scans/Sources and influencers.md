@@ -4,7 +4,7 @@ collection: agentic-memory
 scan_kind: sources
 status: evolving
 created: 2026-12-21
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - agentic-memory
   - agentic-memory/scan
@@ -69,3 +69,8 @@ People and publications worth watching for agent memory. An entry is a candidate
 | Zhijun Gao group (Peking University) | [arXiv 2612.48915](https://arxiv.org/abs/2612.48915) | Evidence-based memory of agent harness edits | 2026-12-31 | 1 | candidate |
 | William Watson and Nicole Cho | [arXiv 2612.48925](https://arxiv.org/abs/2612.48925) | Retention under a fixed memory budget | 2026-12-31 | 1 | candidate |
 | Ivaxi Sheth and co-authors | [arXiv 2612.45291](https://arxiv.org/abs/2612.45291) | How retrieved memories are used, not only retrieved | 2026-12-31 | 1 | candidate |
+| Unmesa Ray and JeeWoong Park (UNLV) | [arXiv 2612.49782](https://arxiv.org/abs/2612.49782) | Decision-level test of memory consolidation | 2027-01-01 | 1 | candidate |
+| Beichen Huang, Zongxi Li and Haoran Xie (Lingnan) | [arXiv 2612.50633](https://arxiv.org/abs/2612.50633), [GitHub Beichen-Hg](https://github.com/Beichen-Hg/EasyMem) | Two measured memory papers on 2026-12-31 with code | 2027-01-01 | 1 | candidate |
+| Achira Lin and Chao Zhang (Tsinghua) | [arXiv 2612.51072](https://arxiv.org/abs/2612.51072) | Stage-level evaluation of memory access | 2027-01-01 | 1 | candidate |
+| Zijun Long group (Hunan University) | [arXiv 2612.50504](https://arxiv.org/abs/2612.50504) | Audit of multimodal agent memory | 2027-01-01 | 1 | candidate |
+| Malik Chohra | [Medium, CodeToDeploy](https://medium.com/codetodeploy/after-7-months-this-is-the-easiest-way-to-give-a-memory-to-your-ai-agents-4b2c8c147507) | Practitioner test of agent memory writes. Promotes own starter kit | 2027-01-01 | 1 | candidate |

@@ -94,6 +94,12 @@ Research and open projects, read as reported experiments:
 - [[Articles/2026-12-30 - Yan Zhan et al - EviMap measured evidence as agent memory|EviMap]]. Apparent fixes stored as memory are often not repeatable.
 - [[Articles/2026-12-30 - William Watson and Nicole Cho - SAVOR online memory retention|SAVOR]]. Learned retention under a fixed memory budget.
 - [[Articles/2026-12-28 - Ivaxi Sheth et al - MemOrch memory utilization|MemOrch]]. Right memory in context, wrong use of it.
+- [[Articles/2026-12-31 - Unmesa Ray and JeeWoong Park - Decision instability in consolidated memory|Ray and Park]]. Consolidation changes decisions while retrieval metrics hold.
+- [[Articles/2026-12-31 - Beichen Huang et al - EasyMem conversational memory for small models|EasyMem]]. Memory systems against raw turns with small models.
+- [[Articles/2026-12-31 - Beichen Huang et al - When memory misleads task-conditioned applicability|When memory misleads]]. Relevant memories that do not apply.
+- [[Articles/2026-12-31 - Achira Lin and Chao Zhang - Retrieve Expand Decide memory access|Retrieve, Expand, Decide]]. Evidence completeness beside answer accuracy.
+- [[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit|MM-MemAudit]]. Summaries against raw records in multimodal memory.
+- [[Articles/2026-12-31 - Malik Chohra - Giving agents memory that sticks|Chohra]]. Missed memory writes and conflicting rules.
 - [[Articles/2026-12-29 - Letta - Studying swarm architectures|Letta swarm architectures]]. How agent swarms share context and build memory.
 - [[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL|Redis MemoryETL]]. Typed records from documents with revision provenance.
 - [[Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release|Honcho v3.10.0]]. Cascading delete over derived conclusions.

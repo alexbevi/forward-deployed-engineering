@@ -6,17 +6,17 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 13
+independent_sources: 14
 content_types:
   - paper
   - vendor
 product_action: Return the source turn or snapshot with each memory, and accept an as-of time on memory search.
 first_seen: 2026-12-21
-last_evidence: 2026-12-31
+last_evidence: 2027-01-01
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -41,6 +41,7 @@ sources:
   - "[[Articles/2026-12-28 - Redis - Agent Memory node for n8n]]"
   - "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]"
   - "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]"
+  - "[[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit]]"
 ---
 
 # Provenance and as-of reads
@@ -62,6 +63,7 @@ Interpretation. Agents that act on memory need to justify an answer and to recon
 
 ## Evidence ledger
 
+- 2027-01-01, measured: [[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit|MM-MemAudit]] finds a source-preserving store matching or beating summarised memory, which supports keeping the raw record beside each memory.
 - 2026-12-31, vendor-claim: [[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL|Redis MemoryETL]] names the source document and revision on each extracted record and checks source and memory access separately.
 - 2026-12-31, vendor-claim: [[Articles/2026-12-10 - AWS - NeptuneMemory announcement|NeptuneMemory]] keeps decisions with reasons and evidence; its repository records agent, session and time on every graph write.
 - 2026-12-30, measured: [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|MnemBound]] finds that opaque provenance handles cannot detect cross-tenant composition; verification needed a trusted same-boundary signal.
