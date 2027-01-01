@@ -3,7 +3,7 @@ type: resource
 collection: agentic-memory
 status: reviewed
 created: '2026-12-21'
-updated: '2026-12-22'
+updated: '2027-01-01'
 tags:
 - agentic-memory
 - agentic-memory/product
@@ -84,6 +84,8 @@ All paths are under `content/agentengine/source/` in the Agent Engine docs check
 ## Change notes
 
 2026-12-22: re-checked the live pages and the Python memory SDK reference. `retrieval` moved from `[vector]` to `[vector, keyword, hybrid]` because the SDK documents text and hybrid modes. The governance cell now records identity enforcement, the facade has no public delete method, and custom types are documented. No implication class applies to this row. See [[Database vendor memory comparison]].
+
+2027-01-01: re-read the public SDK and API pages in part. Direct writes (`save_semantic` and others) accept an `agent_id` and, for semantic facts, a `source` string, and `agent_id` is filterable. The `Memory` facade still lists no delete method, though the SDK page says a project owner may delete another user's record. No cell changed class.
 
 ## Backlog
 

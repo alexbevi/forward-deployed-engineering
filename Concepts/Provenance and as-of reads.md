@@ -6,7 +6,7 @@ status: watching
 mongodb_position: gap
 mongodb_position_source: https://www.mongodb.com/docs/agentengine/add-features/memory-types
 evidence_strength: strong
-independent_sources: 14
+independent_sources: 16
 content_types:
   - paper
   - vendor
@@ -42,6 +42,8 @@ sources:
   - "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]"
   - "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]"
   - "[[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit]]"
+  - "[[Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release]]"
+  - "[[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents]]"
 ---
 
 # Provenance and as-of reads
@@ -64,8 +66,10 @@ Interpretation. Agents that act on memory need to justify an answer and to recon
 ## Evidence ledger
 
 - 2027-01-01, measured: [[Articles/2026-12-31 - Congwen Liang et al - MM-MemAudit multimodal memory audit|MM-MemAudit]] finds a source-preserving store matching or beating summarised memory, which supports keeping the raw record beside each memory.
+- 2026-12-31, vendor-claim: [[Articles/2026-12-30 - Plastic Labs - Honcho v3.10.0 release|Honcho v3.10.0]] deletes the conclusions derived from a deleted conclusion or session, which relies on recording which messages each conclusion cites.
 - 2026-12-31, vendor-claim: [[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL|Redis MemoryETL]] names the source document and revision on each extracted record and checks source and memory access separately.
 - 2026-12-31, vendor-claim: [[Articles/2026-12-10 - AWS - NeptuneMemory announcement|NeptuneMemory]] keeps decisions with reasons and evidence; its repository records agent, session and time on every graph write.
+- 2026-12-30, opinion: [[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents|Zeta]] describes provenance links from facts to the turns that produced them and reads of past versions. Architecture report with no memory measurement.
 - 2026-12-30, measured: [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|MnemBound]] finds that opaque provenance handles cannot detect cross-tenant composition; verification needed a trusted same-boundary signal.
 - 2026-12-30, vendor-claim: [[Articles/2026-12-28 - Redis - Agent Memory node for n8n|Redis's n8n node]] returns session, event or document revision references with each extracted memory.
 - 2026-12-29, measured: [[Articles/2026-12-25 - Jyoti Leeka - Engram verified shared memory|Engram]] keeps provenance and validity on each memory and checks claims against current evidence before acting; its gates blocked 7 of 7 misleading actions in a three-episode replay.

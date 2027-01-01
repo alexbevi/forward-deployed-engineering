@@ -72,6 +72,8 @@ Below the bar. One line each: slug, why it might matter, sources so far.
 
 ## Change log
 
+2027-01-01: the [[Memory scans/Weekly/2027-01-01 roll-up|weekly roll-up]] added four ledger entries the daily scans had tagged but not recorded (two to provenance, one each to security and database-native memory). It proposes admitting `cross-agent-shared-memory` and other changes, which await the owner. Status, strength and owner decisions unchanged.
+
 2027-01-01: daily scan added ledger entries to four concepts and a second source to the `memory-utilization-control` candidate. Status, strength and owner decisions unchanged.
 
 2026-12-31: daily scan added ledger entries to nine concepts, sources to the `cross-agent-shared-memory` and `graph-memory` candidates, and one new candidate, `memory-utilization-control`. Status, strength and owner decisions unchanged.

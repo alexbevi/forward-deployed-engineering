@@ -17,7 +17,7 @@ last_evidence: 2026-12-31
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -41,6 +41,7 @@ sources:
   - "[[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory]]"
   - "[[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents]]"
   - "[[Articles/2026-12-10 - AWS - NeptuneMemory announcement]]"
+  - "[[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL]]"
 ---
 
 # Database-native memory
@@ -59,6 +60,7 @@ Interpretation. It mostly no longer does. MongoDB, Redis, SurrealDB and Oracle a
 
 ## Evidence ledger
 
+- 2026-12-31, vendor-claim: [[Articles/2026-12-29 - Ashwin Hariharan - Redis Agent Memory MemoryETL|Redis MemoryETL]] stores records extracted from documents beside conversation memories, so one search returns both.
 - 2026-12-31, vendor-claim: [[Articles/2026-12-10 - AWS - NeptuneMemory announcement|NeptuneMemory]] puts shared team memory for coding agents in the customer's Neptune graph.
 - 2026-12-30, opinion: [[Articles/2026-12-28 - Gene Zhang - Zeta databases for AI agents|Zeta]] argues for turns, extracted facts and recall in one transactional engine with versioned reads. Architecture report with no memory measurement.
 - 2026-12-29, measured: [[Articles/2026-12-29 - lowbattery-dev - Markdown files vs MongoDB for agent memory|A small repository benchmark]] finds one MongoDB document per fact with vector search used 1,522 tokens per question at 5,000 facts against 8,981 for markdown search, at similar accuracy. Generated facts, one model.

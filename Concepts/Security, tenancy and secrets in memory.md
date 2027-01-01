@@ -17,7 +17,7 @@ last_evidence: 2026-12-31
 last_reviewed: 2026-12-22
 owner_decision: null
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-01
 tags:
   - agentic-memory
   - agentic-memory/concept
@@ -45,6 +45,7 @@ sources:
   - "[[Articles/2026-12-29 - Jingxian Shuai et al - MemResidue]]"
   - "[[Articles/2026-12-28 - Redis - Agent Memory node for n8n]]"
   - "[[Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks]]"
+  - "[[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026]]"
 ---
 
 # Security, tenancy and secrets in memory
@@ -68,6 +69,7 @@ Interpretation. Atlas already sells encryption, network isolation and access con
 ## Evidence ledger
 
 - 2026-12-31, measured: [[Articles/2026-12-29 - Ocean Monjur et al - MemProp memory propagation attacks|MemProp]] carries one injected prompt through agents' memories to a distant agent despite a perimeter safety monitor, at 53.0% and 42.2% mean success on a GPT-OSS-20B backbone.
+- 2026-12-30, opinion: [[Articles/2026-12-29 - Rudraj Mehta - State of AI Memory 2026|Mem0's year review]] names planted memories and out-of-scope preferences among failure sources and predicts that shared memory gets the access, retention and audit controls of company data.
 - 2026-12-30, measured: [[Articles/2026-12-29 - Aditya Jain et al - MnemBound multi-tenant memory recall|MnemBound]] finds boundary-invalid recall in 2,378 of 2,400 responses once fragments from several tenants share a context, and 0 of 2,400 when retrieval keeps boundaries. Synthetic corpus.
 - 2026-12-30, measured: [[Articles/2026-12-29 - Jingxian Shuai et al - MemResidue|MemResidue]] finds that keeping a generated memory raises source-related residue in the next memory by 12.2 and 5.8 points, behind outputs that can look safe.
 - 2026-12-30, vendor-claim: [[Articles/2026-12-28 - Redis - Agent Memory node for n8n|Redis's n8n node]] documents that memory ownership is a filter, not access control.
